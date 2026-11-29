@@ -227,6 +227,12 @@
       "date": "2026-11-28",
       "title": "Inflation novembre 2026 : 2,9 %, ce que ça change pour toi",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "ticket-restaurant-supermarche-2027-senat",
+      "date": "2026-11-29",
+      "title": "Ticket restaurant supermarché 2027 : le Sénat vote la suite",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
