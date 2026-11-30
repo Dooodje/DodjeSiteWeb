@@ -152,5 +152,19 @@
       "id": "6b0d75474c6b24fbb02a83af",
       "status": "draft"
     }
+  },
+  {
+    "id": "2026-12-01-x-5",
+    "reseau": "x",
+    "date": "2026-12-01",
+    "heure": "10:15",
+    "rubrique": "reponse-quiz",
+    "texte": "Réponse au quiz d'hier soir : A, 60 € par jour.\n\nFin juin 2015, la Grèce ferme ses banques jusqu'au 6 juillet. Aux distributeurs, impossible de retirer plus de 60 € par jour. Le but : empêcher que tout le monde vide son compte en même temps.\n\nLa même peur qu'en Argentine en 2001 : une banque ne garde jamais tout ton argent en caisse.",
+    "statut": "brouillon",
+    "envoyeLe": "2026-11-30T13:09:50.242Z",
+    "buffer": {
+      "id": "6b0d759e4c6b24fbb02abaa5",
+      "status": "draft"
+    }
   }
 ]
