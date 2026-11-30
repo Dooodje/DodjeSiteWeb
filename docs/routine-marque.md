@@ -20,6 +20,8 @@ Pour chaque requête, note : la position de dodje.fr, le titre et la description
 
 Si une page ne s'ouvre pas, dis-le dans le rapport et passe à la suite, ne contourne pas.
 
+**Fiabilité** : ton outil de recherche web n'est pas Google.fr. N'écris jamais « absent de Google » d'après lui : note « non mesuré sur Google.fr ». La Search Console de dodje.fr est déjà vérifiée et les sitemaps envoyés (25/11/2026) : ne le recommande plus. Au 30/11/2026, Google.fr montrait dodje.fr en 1er sur « dodje » (avec sous-liens), mais proposait encore « Essayez avec cette orthographe : dodge ».
+
 ## 3. Écrire le rapport
 
 `docs/rapports/marque-AAAA-MM-JJ.md` : un tableau requête / Google / App Store / Google Play, la tendance par rapport au rapport précédent (↑ ↓ =), et 3 actions maximum, classées par impact.

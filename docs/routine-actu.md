@@ -9,6 +9,9 @@ Tu travailles seul : personne ne relit avant publication. Le contrôle (`scripts
 2. Lis `docs/charte-editoriale.md` et `docs/format-article.md`.
 3. Regarde la date du jour à Paris. Si `data/actu-auto-log.json` contient déjà une entrée à cette date, **arrête-toi** : l'actu du jour est faite.
 4. `node scripts/contenu.mjs sujets actu` : ce qui est déjà publié. Ne refais pas un sujet traité, sauf s'il y a un fait nouveau et daté (et alors, angle différent et nouveau slug).
+5. **Sujet déjà traité.** Si `verifier` affiche « même sujet que … », deux pages vont se concurrencer sur Google. Choisis un autre sujet, sauf si un fait nouveau et daté rend l'ancienne page fausse ou dépassée (date de versement changée, taux publié…). Dans ce cas :
+   - si l'ancienne page a un fichier `content/actualites/<ancien-slug>.json` (écrite par une routine), mets-la à jour au lieu de créer une page : même slug, `"update": true` ;
+   - sinon (page écrite à la main, par exemple par Baptiste), ne la modifie pas : publie ta page et ajoute dans `public/_redirects` la ligne `/actualites/<ancien-slug> /actualites/<nouveau-slug> 301`, puis remplace dans le site les liens vers l'ancienne URL (`npm run validate:seo` refuse un lien vers une redirection). Signale-le dans ton compte rendu.
 
 ## 2. Choisir LE sujet
 
