@@ -6,12 +6,13 @@
     "heure": "08:15",
     "rubrique": "guide",
     "texte": "Prime de Noël 2026 : elle part à partir du mardi 15 décembre. Ce qu'il faut savoir pour ne pas stresser devant ton compte 👇\n\nQui la touche ?\nLes personnes qui ont touché le RSA, l'ASS ou l'AER. Environ 2,3 millions de foyers, selon Service Public. Aucune démarche : la CAF, la MSA ou France Travail la versent toutes seules.\n\nQui ne la touche pas ?\nSi tu touches seulement les APL, les allocations familiales ou la prime d'activité, tu n'y as pas droit. Et c'est une seule prime par foyer, pas une par personne.\n\nCombien ?\n→ Personne seule au RSA : 152,45 €\n→ Couple sans enfant : 228,68 €\n→ Couple avec 2 enfants : 320,15 €\n→ ASS ou AER : 152,45 €, quel que soit le foyer\nElle n'est pas imposable.\n\nPourquoi elle n'est pas là le 15 ?\nLe 15 décembre, c'est la date d'envoi. Selon ta banque, le virement peut mettre jusqu'à 8 jours ouvrés. Avec le 25 décembre férié, ça peut aller jusqu'au lundi 28 décembre. Pas la peine d'appeler la CAF avant.\n\nUn détail : le versement dépend d'un décret qui n'était pas encore publié fin novembre. La date est annoncée, pas encore gravée dans le marbre.\n\nTous les montants : https://dodje.fr/actualites/prime-de-noel-2026-versement-15-decembre",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T12:40:28.715Z",
     "buffer": {
-      "id": "6b0d6ebd1641148c7b959867",
-      "status": "draft"
-    }
+      "id": "6b0d789ed64d6216bfdcc9c5",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:38.913Z"
   },
   {
     "id": "2026-12-01-x-2",
@@ -20,7 +21,7 @@
     "heure": "12:30",
     "rubrique": "chiffre",
     "texte": "Ton Livret A te rapporte de l'argent. Et pourtant, tu t'appauvris un peu. Explication en 2 minutes.\n\nLe Livret A rapporte 1,7 % par an. Les prix, eux, ont augmenté de 2,9 % sur un an en novembre, selon l'estimation de l'Insee publiée le 27 novembre 2026.\n\nSur 1 000 € pendant un an :\n→ ton livret te verse 17 €\n→ les mêmes courses coûtent 29 € de plus\n→ résultat, tu as perdu 12 € de pouvoir d'achat\n\nC'est ce qu'on appelle le rendement réel : le taux affiché moins l'inflation. Ici, 1,7 moins 2,9, soit 1,2 point dans le rouge.\n\nAlors, on fuit le Livret A ?\nNon. Il n'est pas fait pour s'enrichir. Il est fait pour avoir de l'argent dispo du jour au lendemain, sans pouvoir perdre un euro. C'est l'endroit logique pour ton épargne de précaution : la somme qui t'évite le découvert quand la voiture lâche.\n\nCe qu'il faut retenir :\n→ l'argent de secours sur un livret, c'est cohérent\n→ l'argent dont tu n'auras pas besoin avant des années, le laisser dormir là te coûte un peu chaque année, tant que les prix montent plus vite que le taux\n\nProchain rendez-vous : le taux du Livret A sera revu au 1er février 2027. La Banque de France le calcule en janvier à partir de l'inflation de juillet à décembre 2026.",
-    "statut": "brouillon",
+    "statut": "retire",
     "envoyeLe": "2026-11-30T12:40:29.180Z",
     "buffer": {
       "id": "6b0d6ebe7f6c1e910ccdce34",
@@ -34,12 +35,13 @@
     "heure": "18:00",
     "rubrique": "quiz",
     "texte": "Petit quiz.\n\nEn août 2000, l'action Enron vaut 90,75 $. C'est la 7e entreprise des États-Unis.\n\n15 mois plus tard, elle vaut combien ?\n\nA. 45 $\nB. 12 $\nC. 0,26 $\n\nRéponse demain matin, pour les 25 ans de sa faillite.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T12:40:30.125Z",
     "buffer": {
-      "id": "6b0d6ebedd175526b444a906",
-      "status": "draft"
-    }
+      "id": "6b0d789fd64d6216bfdccaac",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:39.824Z"
   },
   {
     "id": "2026-12-01-x-4",
@@ -48,12 +50,13 @@
     "heure": "21:00",
     "rubrique": "coulisses",
     "texte": "Problème du jour : quand tu tapes « dodje » sur Google, il te propose « dodge ». Les pick-up américains.\n\nNous, on fait un jeu gratuit pour comprendre l'argent. Avec un j.\n\nPourquoi Google fait ça ? Parce que « dodje » est un mot rare, à une lettre d'une marque énorme. Il pense que tu t'es trompé.\n\nÇa s'arrange quand assez de gens écrivent Dodje correctement et cliquent sur nous quand ils nous cherchent. Donc si tu parles de nous un jour : Dodje, avec un j. Google finira par comprendre.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T12:40:30.263Z",
     "buffer": {
-      "id": "6b0d6ebe1641148c7b9598e3",
-      "status": "draft"
-    }
+      "id": "6b0d78a0d64d6216bfdccb09",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:40.169Z"
   },
   {
     "id": "2026-12-01-li-1",
@@ -67,7 +70,8 @@
     "buffer": {
       "id": "6b0d6ebedd175526b444a922",
       "status": "draft"
-    }
+    },
+    "erreurProgrammation": "Invalid post: LinkedIn first comment requires a paid plan. Please upgrade to use this feature."
   },
   {
     "id": "2026-12-01-li-2",
@@ -81,7 +85,8 @@
     "buffer": {
       "id": "6b0d6ebfdd175526b444a952",
       "status": "draft"
-    }
+    },
+    "erreurProgrammation": "Invalid post: LinkedIn first comment requires a paid plan. Please upgrade to use this feature."
   },
   {
     "id": "2026-12-02-li-1",
@@ -95,7 +100,8 @@
     "buffer": {
       "id": "6b0d6ebf8662a3cafbe15ece",
       "status": "draft"
-    }
+    },
+    "erreurProgrammation": "Invalid post: LinkedIn first comment requires a paid plan. Please upgrade to use this feature."
   },
   {
     "id": "2026-12-02-x-1",
@@ -104,12 +110,13 @@
     "heure": "08:30",
     "rubrique": "histoire",
     "texte": "Il y a 25 ans jour pour jour, la 7e entreprise des États-Unis faisait faillite. Ses salariés ont tout perdu deux fois.\n\nRéponse au quiz d'hier : C. L'action Enron est passée de 90,75 $ en août 2000 à 0,26 $ le 30 novembre 2001.\n\nEnron, c'était qui ?\nUn géant texan de l'énergie. En 2000 : 111 milliards de dollars de chiffre d'affaires et 21 000 salariés, selon History.com. Le genre d'entreprise dont personne n'imaginait la chute.\n\nQu'est-ce qui a cassé ?\nDes pertes et des dettes cachées dans des sociétés à côté, hors des comptes officiels. En octobre 2001, Enron annonce une perte de 638 millions de dollars. La confiance s'effondre en quelques semaines. Le 2 décembre 2001, faillite.\n\nPourquoi « deux fois » ?\nBeaucoup de salariés avaient leur épargne retraite en actions Enron. Le même mois, ils ont perdu leur emploi et leur épargne.\n\nCe que ça veut dire pour toi\n→ Ton salaire dépend déjà de ton employeur. Si ton épargne en dépend aussi, tu cumules le risque.\n→ Une entreprise énorme et admirée peut tomber. Grosse et solide, ce n'est pas pareil.\n→ Quand quelque chose monte sans que personne n'arrive à expliquer comment, c'est un signal d'alerte, pas une preuve de réussite.\n\nL'histoire complète : https://dodje.fr/histoire/faillite-enron-2001-scandale-comptable\n\nPas un conseil en investissement.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T12:43:01.846Z",
     "buffer": {
-      "id": "6b0d6f5701baa2487da58cd7",
-      "status": "draft"
-    }
+      "id": "6b0d78a03788edeecc2c115a",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:40.678Z"
   },
   {
     "id": "2026-11-30-x-1",
@@ -118,12 +125,13 @@
     "heure": "16:30",
     "rubrique": "actu",
     "texte": "Les prix montent moins vite en novembre : 2,9 % sur un an, contre 3,4 % en octobre. Ce que ça change pour ton argent, en 2 minutes 👇\n\nC'est qui, qui le dit ?\nL'Insee, dans son estimation provisoire du 27 novembre. Les économistes attendaient 3,2 %. Sur un seul mois, les prix reculent même de 0,7 %. Le chiffre définitif tombe le 11 décembre.\n\nPourquoi ça ralentit ?\nSurtout grâce à l'énergie : sa hausse sur un an passe de 24,1 % à 19,2 %. L'essence et le gazole ont reculé. Le gaz, lui, accélère. Si tu te chauffes au gaz, ta facture d'hiver n'en profite pas.\n\nEt au supermarché ?\nPas de répit. L'alimentation monte de 1,3 % sur un an, et les produits frais de 9,4 %. La moyenne de 2,9 % cache donc des écarts : ta propre inflation dépend de ce que tu mets dans ton panier.\n\nEt ton épargne ?\nLe Livret A rapporte 1,7 % depuis le 1er août. Sur 1 000 € laissés un an :\n→ tu gagnes 17 € d'intérêts\n→ ce qui coûtait 1 000 € en coûte 1 029 €\n→ il te manque 12 € pour acheter la même chose\n\nUn an plus tôt, en novembre 2025, l'inflation n'était que de 0,9 %. Les prix montent toujours, simplement moins vite.\n\nCe qu'il faut retenir\n→ Le Livret A reste l'endroit logique pour ton épargne de précaution : dispo tout de suite et sans impôt. Il ne protège juste pas de la hausse des prix.\n→ Note le 11 décembre : chiffre définitif de l'Insee.\n→ Le taux du Livret A au 1er février 2027 sera calculé en janvier. Rien n'est annoncé : d'ici là, il reste à 1,7 %.\n\nL'article complet : https://dodje.fr/actualites/inflation-novembre-2026-2-9-livret-a",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T13:08:21.969Z",
     "buffer": {
-      "id": "6b0d7547b4a6658092d0e46c",
-      "status": "draft"
-    }
+      "id": "6b0d78a15b27ba8359be9fdb",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:41.414Z"
   },
   {
     "id": "2026-11-30-x-2",
@@ -132,12 +140,13 @@
     "heure": "18:30",
     "rubrique": "ce-jour-la",
     "texte": "Il y a 25 ans, un 30 novembre, l'Argentine vivait sa dernière journée avant le gel des comptes bancaires. Les clients couraient déjà vers les guichets.\n\nQue s'est-il passé ?\nPendant tout 2001, les Argentins retirent environ 18 milliards de dollars des banques. Entre le 28 et le 30 novembre, 3,6 milliards de plus s'envolent en trois jours, rapporte La Nación.\n\nPourquoi cette panique ?\nDepuis 1991, la loi fixe 1 peso = 1 dollar. Les gens déposent donc leurs économies en toute confiance, souvent en dollars. Mais en 2001, l'économie recule pour la troisième année de suite (-4,4 %) et plus personne ne croit que le taux tiendra.\n\nPourquoi les banques ne peuvent pas rendre l'argent ?\nUne banque ne garde jamais tout en caisse : elle en prête la plus grande partie. Si tout le monde vient en même temps, il n'y a pas assez de billets.\n\nEt le lendemain ?\nLe samedi 1er décembre, le ministre Domingo Cavallo annonce à la télé : 250 pesos de retrait en liquide par semaine, dès le lundi 3. Prévu pour 90 jours, le « corralito » (le petit enclos) dure un an. Le 20 décembre, le président démissionne. En 2002, les dépôts en dollars sont convertis à 1,40 peso alors que le dollar monte à 4 pesos.\n\nCe que ça veut dire pour toi\n→ Un compte en banque, c'est une promesse. Elle tient tant que tout le monde ne la teste pas en même temps.\n→ En France, le Fonds de garantie des dépôts protège contre la faillite d'une banque. Il ne protège pas d'une monnaie qui s'effondre.\n→ Quand on a vu son compte gelé une fois, on s'en méfie longtemps : c'est pour ça qu'on garde de l'épargne disponible, et pas tout au même endroit.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T13:08:23.347Z",
     "buffer": {
-      "id": "6b0d7547d64d6216bfdaa52e",
-      "status": "draft"
-    }
+      "id": "6b0d78a14560d8c5baaf9b54",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:41.989Z"
   },
   {
     "id": "2026-11-30-x-3",
@@ -146,12 +155,13 @@
     "heure": "20:30",
     "rubrique": "quiz",
     "texte": "Petit quiz. En juin 2015, pendant la crise, les banques grecques ont limité les retraits aux distributeurs à :\n\nA. 60 € par jour\nB. 600 € par jour\nC. 20 € par semaine\n\nRéponse demain matin.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T13:08:23.509Z",
     "buffer": {
-      "id": "6b0d75474c6b24fbb02a83af",
-      "status": "draft"
-    }
+      "id": "6b0d78a24560d8c5baaf9b86",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:42.684Z"
   },
   {
     "id": "2026-12-01-x-5",
@@ -160,11 +170,26 @@
     "heure": "10:15",
     "rubrique": "reponse-quiz",
     "texte": "Réponse au quiz d'hier soir : A, 60 € par jour.\n\nFin juin 2015, la Grèce ferme ses banques jusqu'au 6 juillet. Aux distributeurs, impossible de retirer plus de 60 € par jour. Le but : empêcher que tout le monde vide son compte en même temps.\n\nLa même peur qu'en Argentine en 2001 : une banque ne garde jamais tout ton argent en caisse.",
-    "statut": "brouillon",
+    "statut": "programme",
     "envoyeLe": "2026-11-30T13:09:50.242Z",
     "buffer": {
-      "id": "6b0d759e4c6b24fbb02abaa5",
-      "status": "draft"
+      "id": "6b0d78a2d64d6216bfdcccc8",
+      "status": "scheduled"
+    },
+    "programmeLe": "2026-11-30T13:22:43.189Z"
+  },
+  {
+    "id": "2026-12-01-x-6",
+    "reseau": "x",
+    "date": "2026-12-01",
+    "heure": "12:30",
+    "rubrique": "ce-jour-la",
+    "texte": "Le 1er décembre 1913, Henry Ford lance une idée qui fait encore baisser le prix de presque tout ce que tu achètes. Elle tient en un mot : la chaîne 👇\n\nLe problème de départ\nLa Ford T sort en 1908. Elle est solide, simple, pas trop chère. Mais pas assez pour Henry Ford, qui veut une voiture « pour la multitude ».\n\nL'idée\nAu lieu que les ouvriers tournent autour de la voiture, c'est la voiture qui avance devant eux, poste par poste. Chacun refait toujours le même geste.\n\nLe résultat\nSelon History.com, le temps pour assembler une voiture passe de plus de 12 heures à 1 heure et 33 minutes. Les historiens ne sont pas tous d'accord sur la date exacte : certains placent les premiers essais quelques semaines plus tôt, à l'automne 1913.\n\nPourquoi ça te concerne encore\n→ Produire plus vite, c'est produire moins cher : c'est ce qu'on appelle un gain de productivité.\n→ C'est pour ça qu'un objet fabriqué en masse coûte bien moins qu'un objet fait à la main.\n→ Et c'est aussi pour ça qu'un salaire peut monter sans que les prix suivent : quand chaque heure de travail produit plus, il y a plus à partager.\n\nDans Dodje, c'est l'atelier : ton travail produit des Dodji, et chaque amélioration te fait produire plus avec le même effort.",
+    "statut": "programme",
+    "envoyeLe": "2026-11-30T13:22:43.192Z",
+    "buffer": {
+      "id": "6b0d78a44b32df8baf163ff0",
+      "status": "scheduled"
     }
   }
 ]
