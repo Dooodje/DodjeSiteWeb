@@ -110,5 +110,47 @@
       "id": "6b0d6f5701baa2487da58cd7",
       "status": "draft"
     }
+  },
+  {
+    "id": "2026-11-30-x-1",
+    "reseau": "x",
+    "date": "2026-11-30",
+    "heure": "16:30",
+    "rubrique": "actu",
+    "texte": "Les prix montent moins vite en novembre : 2,9 % sur un an, contre 3,4 % en octobre. Ce que ça change pour ton argent, en 2 minutes 👇\n\nC'est qui, qui le dit ?\nL'Insee, dans son estimation provisoire du 27 novembre. Les économistes attendaient 3,2 %. Sur un seul mois, les prix reculent même de 0,7 %. Le chiffre définitif tombe le 11 décembre.\n\nPourquoi ça ralentit ?\nSurtout grâce à l'énergie : sa hausse sur un an passe de 24,1 % à 19,2 %. L'essence et le gazole ont reculé. Le gaz, lui, accélère. Si tu te chauffes au gaz, ta facture d'hiver n'en profite pas.\n\nEt au supermarché ?\nPas de répit. L'alimentation monte de 1,3 % sur un an, et les produits frais de 9,4 %. La moyenne de 2,9 % cache donc des écarts : ta propre inflation dépend de ce que tu mets dans ton panier.\n\nEt ton épargne ?\nLe Livret A rapporte 1,7 % depuis le 1er août. Sur 1 000 € laissés un an :\n→ tu gagnes 17 € d'intérêts\n→ ce qui coûtait 1 000 € en coûte 1 029 €\n→ il te manque 12 € pour acheter la même chose\n\nUn an plus tôt, en novembre 2025, l'inflation n'était que de 0,9 %. Les prix montent toujours, simplement moins vite.\n\nCe qu'il faut retenir\n→ Le Livret A reste l'endroit logique pour ton épargne de précaution : dispo tout de suite et sans impôt. Il ne protège juste pas de la hausse des prix.\n→ Note le 11 décembre : chiffre définitif de l'Insee.\n→ Le taux du Livret A au 1er février 2027 sera calculé en janvier. Rien n'est annoncé : d'ici là, il reste à 1,7 %.\n\nL'article complet : https://dodje.fr/actualites/inflation-novembre-2026-2-9-livret-a",
+    "statut": "brouillon",
+    "envoyeLe": "2026-11-30T13:08:21.969Z",
+    "buffer": {
+      "id": "6b0d7547b4a6658092d0e46c",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "2026-11-30-x-2",
+    "reseau": "x",
+    "date": "2026-11-30",
+    "heure": "18:30",
+    "rubrique": "ce-jour-la",
+    "texte": "Il y a 25 ans, un 30 novembre, l'Argentine vivait sa dernière journée avant le gel des comptes bancaires. Les clients couraient déjà vers les guichets.\n\nQue s'est-il passé ?\nPendant tout 2001, les Argentins retirent environ 18 milliards de dollars des banques. Entre le 28 et le 30 novembre, 3,6 milliards de plus s'envolent en trois jours, rapporte La Nación.\n\nPourquoi cette panique ?\nDepuis 1991, la loi fixe 1 peso = 1 dollar. Les gens déposent donc leurs économies en toute confiance, souvent en dollars. Mais en 2001, l'économie recule pour la troisième année de suite (-4,4 %) et plus personne ne croit que le taux tiendra.\n\nPourquoi les banques ne peuvent pas rendre l'argent ?\nUne banque ne garde jamais tout en caisse : elle en prête la plus grande partie. Si tout le monde vient en même temps, il n'y a pas assez de billets.\n\nEt le lendemain ?\nLe samedi 1er décembre, le ministre Domingo Cavallo annonce à la télé : 250 pesos de retrait en liquide par semaine, dès le lundi 3. Prévu pour 90 jours, le « corralito » (le petit enclos) dure un an. Le 20 décembre, le président démissionne. En 2002, les dépôts en dollars sont convertis à 1,40 peso alors que le dollar monte à 4 pesos.\n\nCe que ça veut dire pour toi\n→ Un compte en banque, c'est une promesse. Elle tient tant que tout le monde ne la teste pas en même temps.\n→ En France, le Fonds de garantie des dépôts protège contre la faillite d'une banque. Il ne protège pas d'une monnaie qui s'effondre.\n→ Quand on a vu son compte gelé une fois, on s'en méfie longtemps : c'est pour ça qu'on garde de l'épargne disponible, et pas tout au même endroit.",
+    "statut": "brouillon",
+    "envoyeLe": "2026-11-30T13:08:23.347Z",
+    "buffer": {
+      "id": "6b0d7547d64d6216bfdaa52e",
+      "status": "draft"
+    }
+  },
+  {
+    "id": "2026-11-30-x-3",
+    "reseau": "x",
+    "date": "2026-11-30",
+    "heure": "20:30",
+    "rubrique": "quiz",
+    "texte": "Petit quiz. En juin 2015, pendant la crise, les banques grecques ont limité les retraits aux distributeurs à :\n\nA. 60 € par jour\nB. 600 € par jour\nC. 20 € par semaine\n\nRéponse demain matin.",
+    "statut": "brouillon",
+    "envoyeLe": "2026-11-30T13:08:23.509Z",
+    "buffer": {
+      "id": "6b0d75474c6b24fbb02a83af",
+      "status": "draft"
+    }
   }
 ]
