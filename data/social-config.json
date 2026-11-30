@@ -1,5 +1,5 @@
 {
-  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md. premium=true (X) : posts longs jusqu'à 4 000 caractères. commentaire : posté sous chaque post (LinkedIn : premier commentaire ; X : réponse au post). liensParSemaine : liens dans le texte des posts, sur 7 jours glissants.",
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md. premium=true (X) : posts longs jusqu'à 4 000 caractères. commentaire : posté sous chaque post (LinkedIn : premier commentaire ; X : réponse au post). liensParSemaine : liens dans le texte des posts, sur 7 jours glissants. linkedin.premierCommentaire=false : Buffer gratuit refuse le premier commentaire LinkedIn, la phrase est ajoutée en dernière ligne du post (true avec une offre Buffer payante).",
   "commentaire": "Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr",
   "x": {
     "actif": true,
@@ -81,6 +81,7 @@
       ],
       "dimanche": []
     },
-    "liensParSemaine": 2
+    "liensParSemaine": 2,
+    "premierCommentaire": false
   }
 }

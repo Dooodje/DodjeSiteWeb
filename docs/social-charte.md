@@ -17,7 +17,7 @@ Exemples validés : `content/social/exemples/`. Relis-les avant d'écrire.
 ## Le commentaire Dodje (automatique)
 
 Sous **chaque** post part le commentaire « Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr » (`commentaire` dans `data/social-config.json`).
-Sur LinkedIn, c'est le premier commentaire ; sur X, une réponse au post (en fin de fil s'il y a un fil). Il est ajouté à l'envoi : ne l'écris pas dans le texte.
+Sur X, c'est une réponse au post (en fin de fil s'il y a un fil). Sur LinkedIn, Buffer gratuit refuse le premier commentaire : la phrase est ajoutée en dernière ligne du post (`"premierCommentaire": false`) ; avec une offre Buffer payante, passer à `true` pour en faire un vrai premier commentaire. Il est ajouté à l'envoi : ne l'écris pas dans le texte.
 
 ## Varier, toujours
 

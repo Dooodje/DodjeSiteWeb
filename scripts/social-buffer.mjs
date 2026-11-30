@@ -113,7 +113,7 @@ const DELETE = `mutation($input: DeletePostInput!) {
 
 // Passage en mode auto : chaque brouillon encore à venir est supprimé de Buffer et recréé programmé, à la même heure,
 // avec le contenu actuel du fichier (commentaire Dodje compris). Un brouillon déjà supprimé à la main n'est pas recréé.
-async function promouvoir(reseau, log, cache) {
+async function promouvoir(reseau, log, cache, echecs) {
   let n = 0
   for (const entry of log.filter((x) => x.reseau === reseau && x.statut === 'brouillon' && x.buffer?.id)) {
     if (new Date(parisToIso(entry.date, entry.heure)).getTime() < Date.now() + 10 * 60e3) continue
@@ -130,21 +130,22 @@ async function promouvoir(reseau, log, cache) {
         continue
       }
       if (item.err.length) { console.log(`✗ ${entry.id} : refusé par le contrôle, laissé en brouillon`); continue }
-      const d = (await gql(DELETE, { input: { id: entry.buffer.id } })).deletePost
-      if (d?.message && !d.id) {
-        if (/not found|introuvable/i.test(d.message)) { entry.statut = 'supprime'; console.log(`- ${entry.id} : brouillon supprimé dans Buffer, pas recréé`); continue }
-        throw new Error(d.message)
-      }
+      // D'abord créer le post programmé, ensuite seulement supprimer le brouillon : rien ne peut se perdre en route.
       const image = item.post.visuel ? imageUrl(item.post.id) : null
       const input = entreeBuffer(reseau, item.post, item.texte, { channelId: await canalDe(reseau, cache), mode: 'auto', date: entry.date, image })
       const r = (await gql(CREATE, { input })).createPost
       if (r?.message && !r.post) throw new Error(r.message)
+      const ancien = entry.buffer.id
       Object.assign(entry, { statut: 'programme', buffer: { id: r.post.id, status: r.post.status }, programmeLe: new Date().toISOString() })
+      delete entry.erreurProgrammation
+      const d = (await gql(DELETE, { input: { id: ancien } })).deletePost
+      if (d?.message && !d.id && !/not found/i.test(d.message)) console.log(`! ${entry.id} : programmé, mais l'ancien brouillon n'a pas pu être supprimé (${d.message})`)
       console.log(`✓ ${entry.id} programmé (${entry.date} ${entry.heure}), avec le commentaire`)
       n++
     } catch (e) {
       console.log(`✗ ${entry.id} : ${String(e.message).slice(0, 300)}`)
       entry.erreurProgrammation = String(e.message).slice(0, 300)
+      echecs.n++
     }
   }
   return n
@@ -161,6 +162,10 @@ function carteLien(url) {
 
 // Entrée de createPost pour un post (exportée pour les essais).
 export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image }) {
+  const cfg = config()
+  // Buffer gratuit refuse le premier commentaire LinkedIn : la phrase va alors en dernière ligne du post.
+  const commentaireDansTexte = reseau === 'linkedin' && cfg.commentaire && cfg.linkedin?.premierCommentaire === false
+  if (commentaireDansTexte) texte = `${texte}\n\n${cfg.commentaire}`
   const input = {
     channelId,
     text: texte,
@@ -172,7 +177,7 @@ export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image
     source: 'dodje-social'
   }
   if (mode !== 'auto') input.saveToDraft = true
-  const commentaire = config().commentaire
+  const commentaire = cfg.commentaire
   // X : pas de « premier commentaire » dans l'API Buffer, il devient une réponse au post (dernier élément du fil).
   const suite = [...(post.fil || []), ...(commentaire ? [commentaire] : [])]
   if (reseau === 'x' && suite.length) {
@@ -182,7 +187,7 @@ export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image
     const lien = liens(texte)[0]
     const linkedin = {}
     if (lien && !image) linkedin.linkAttachment = carteLien(lien)
-    if (commentaire) linkedin.firstComment = commentaire
+    if (commentaire && !commentaireDansTexte) linkedin.firstComment = commentaire
     if (Object.keys(linkedin).length) input.metadata = { linkedin }
   }
   return input
@@ -214,10 +219,11 @@ async function envoyer({ essai }) {
   }
   let envoyes = 0
   let refus = 0
+  const echecs = { n: 0 }
   for (const reseau of ['x', 'linkedin']) {
     const c = cfg[reseau] || {}
     if (!c.actif) { console.log(`${reseau} : arrêté dans data/social-config.json`); continue }
-    if (c.mode === 'auto' && !essai) envoyes += await promouvoir(reseau, log, cache)
+    if (c.mode === 'auto' && !essai) envoyes += await promouvoir(reseau, log, cache, echecs)
     // Aujourd'hui et demain seulement : un vieux fichier ne part jamais en retard.
     const demain = parisDate(new Date(new Date(`${today}T12:00:00Z`).getTime() + 864e5))
     for (const rel of fichiers(reseau, today).filter((r) => path.basename(r, '.json') <= demain)) {
@@ -277,7 +283,7 @@ async function envoyer({ essai }) {
   if (!essai) writeJson(LOG_PATH, log)
   console.log(`\n${envoyes} post(s) envoyé(s).`)
   if (refus) console.log(`${refus} refus du contrôle : le job passe en rouge pour que ça se voie.`)
-  if (refus || (!essai && log.some((x) => x.statut === 'erreur' && x.envoyeLe > new Date(Date.now() - 36e5).toISOString()))) process.exitCode = 1
+  if (refus || echecs.n || (!essai && log.some((x) => x.statut === 'erreur' && x.envoyeLe > new Date(Date.now() - 36e5).toISOString()))) process.exitCode = 1
 }
 
 function entree(reseau, date, post, texte, statut) {
