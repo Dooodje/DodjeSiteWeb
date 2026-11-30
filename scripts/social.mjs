@@ -212,7 +212,8 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   if (liens(t).length > 1) err.push('un seul lien par post')
 
   // Faits : chaque chiffre vient d'une source ou d'un calcul
-  for (const f of chiffresNonSources(t, post)) err.push(`chiffre sans source : « ${f} » (ajoute l'extrait dans sources ou le calcul dans calculs)`)
+  // Une blague peut inventer ses montants (« Moi le 1er du mois : je vais épargner 200 € »), ce ne sont pas des faits.
+  if (post.rubrique !== 'blague') for (const f of chiffresNonSources(t, post)) err.push(`chiffre sans source : « ${f} » (ajoute l'extrait dans sources ou le calcul dans calculs)`)
   const besoinSource = ['actu', 'chiffre', 'histoire', 'ce-jour-la'].includes(post.rubrique)
   if (besoinSource && !(post.sources || []).some((s) => /^https:\/\//.test(s.url || '') && (s.extrait || '').length > 20)) err.push('rubrique factuelle : au moins une source (url + extrait)')
   for (const s of post.sources || []) {
@@ -306,7 +307,13 @@ function sujets(reseau) {
   console.log(`Aujourd'hui : ${parisWeekday(today)} ${today} (Paris). Fichier attendu : content/social/${reseau}/${today}.json`)
   if (fs.existsSync(p(`content/social/${reseau}/${today}.json`))) console.log('⚠ Le fichier du jour existe déjà : arrête-toi.')
   const grille = config()[reseau]?.grille?.[parisWeekday(today)]
-  if (grille) console.log(`Grille du jour : ${grille.join(' · ').replace(/ · /g, ', ')}`)
+  if (grille) console.log(`Grille du jour : ${grille.join(', ')}`)
+  const cfg = config()[reseau] || {}
+  if (cfg.liensParSemaine != null) {
+    const debut = new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
+    const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
+    console.log(`Liens vers dodje.fr encore permis aujourd'hui : ${Math.max(0, Math.min(cfg.lienParJour ?? 1, cfg.liensParSemaine - pris))} (${pris}/${cfg.liensParSemaine} sur les 6 derniers jours)`)
+  }
   console.log(`\nArticles du site des 14 derniers jours (${articles.length}) :`)
   for (const a of articles) console.log(`  ${relayes.has(a.href) ? '  déjà relayé ' : '→ à relayer   '} ${a.date.slice(0, 10)}  https://dodje.fr${a.href}  ${a.title}`)
   console.log(`\nDerniers posts ${RESEAUX[reseau].label} (${recents.length}) :`)

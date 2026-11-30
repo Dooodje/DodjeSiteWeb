@@ -44,7 +44,8 @@ async function visuels() {
   const { Resvg } = await import('@resvg/resvg-js')
   const { articleSvg } = await import('./article-image.mjs')
   const fonts = ['Outfit-Bold.ttf', 'Outfit-Medium.ttf'].map((f) => path.join(rootDir, 'scripts/assets/fonts', f))
-  const depuis = parisDate(new Date(Date.now() - 864e5))
+  // 14 jours : l'image doit rester en ligne tant qu'un brouillon peut être validé et publié.
+  const depuis = parisDate(new Date(Date.now() - 14 * 864e5))
   let n = 0
   for (const reseau of ['x', 'linkedin']) {
     for (const rel of fichiers(reseau, depuis)) {
@@ -155,24 +156,42 @@ async function enLigne(url) {
 async function envoyer({ essai }) {
   const cfg = config()
   const log = journal()
-  const deja = new Set(log.map((x) => x.id))
-  const today = parisDate()
+  // Un envoi en erreur (Buffer indisponible...) est retenté aux déploiements suivants, 3 fois au maximum.
+  const essais = (id) => log.filter((x) => x.id === id && x.statut === 'erreur').length
+  const deja = new Set(log.filter((x) => x.statut !== 'erreur' || essais(x.id) >= 3).map((x) => x.id))
+  // SOCIAL_AUJOURDHUI (AAAA-MM-JJ) : simuler un autre jour, en essai seulement.
+  const today = essai && process.env.SOCIAL_AUJOURDHUI ? process.env.SOCIAL_AUJOURDHUI : parisDate()
   const cache = {}
   if (!essai && !KEY) {
     console.log('Clé Buffer absente (secret BUFFER_API_KEY) : rien n\'est envoyé.')
     return
   }
   let envoyes = 0
+  let refus = 0
   for (const reseau of ['x', 'linkedin']) {
     const c = cfg[reseau] || {}
     if (!c.actif) { console.log(`${reseau} : arrêté dans data/social-config.json`); continue }
     // Aujourd'hui et demain seulement : un vieux fichier ne part jamais en retard.
-    for (const rel of fichiers(reseau, today).slice(0, 2)) {
+    const demain = parisDate(new Date(new Date(`${today}T12:00:00Z`).getTime() + 864e5))
+    for (const rel of fichiers(reseau, today).filter((r) => path.basename(r, '.json') <= demain)) {
+      // Fichier déjà entièrement traité : on ne le recontrôle pas.
+      if ((readJson(rel).posts || []).every((x) => deja.has(x.id))) continue
       const res = verifierFichier(rel, { log })
-      if (!res.ok) { console.log(`✗ ${rel} refusé par le contrôle, rien n'est envoyé (node scripts/social.mjs verifier ${rel})`); continue }
+      // Erreur de fichier (plafond, écarts d'heures, liens de la semaine...) : rien ne part de ce fichier.
+      if (res.errs.length) {
+        console.log(`✗ ${rel} refusé par le contrôle, rien n'est envoyé :\n${res.errs.map((e) => `    ${e}`).join('\n')}`)
+        refus++
+        continue
+      }
       let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && ['brouillon', 'programme'].includes(x.statut)).length
-      for (const { post, texte } of res.posts) {
+      for (const { post, texte, err } of res.posts) {
         if (deja.has(post.id)) continue
+        // Erreur sur un post : lui seul reste de côté (pas de journal, il repartira une fois corrigé).
+        if (err.length) {
+          console.log(`✗ ${post.id} refusé par le contrôle :\n${err.map((e) => `    ${e}`).join('\n')}`)
+          refus++
+          continue
+        }
         if (place <= 0) { console.log(`- ${post.id} : plafond du jour atteint`); continue }
         if (new Date(parisToIso(res.date, post.heure)).getTime() < Date.now() + 10 * 60e3) {
           console.log(`- ${post.id} : heure passée (${post.heure}), pas envoyé`)
@@ -210,7 +229,8 @@ async function envoyer({ essai }) {
   }
   if (!essai) writeJson(LOG_PATH, log)
   console.log(`\n${envoyes} post(s) envoyé(s).`)
-  if (!essai && log.some((x) => x.statut === 'erreur' && x.envoyeLe > new Date(Date.now() - 36e5).toISOString())) process.exitCode = 1
+  if (refus) console.log(`${refus} refus du contrôle : le job passe en rouge pour que ça se voie.`)
+  if (refus || (!essai && log.some((x) => x.statut === 'erreur' && x.envoyeLe > new Date(Date.now() - 36e5).toISOString()))) process.exitCode = 1
 }
 
 function entree(reseau, date, post, texte, statut) {

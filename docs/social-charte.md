@@ -26,7 +26,7 @@ Sur LinkedIn, c'est le premier commentaire ; sur X, une réponse au post (en fin
 - **L'actualité** : ce dont la France parle aujourd'hui autour de l'argent, expliqué simplement et en détail (qui est concerné, combien, quand, quoi faire).
 - **Ce jour-là** (`ce-jour-la`) : un événement de l'histoire de l'argent qui a eu lieu **à la date du jour** (krach, faillite, création d'une monnaie, invention, scandale, record). On va dans le détail : le contexte, les chiffres, les personnages, ce qui s'est passé ensuite, et la leçon pour l'argent d'aujourd'hui. Cherche « <jour> <mois> » + bourse, krach, banque, monnaie, faillite ; croise 2 sources.
 - **Les quiz** marchent très bien : 3 choix, une réponse plus tard dans la journée ou le lendemain, avec l'explication.
-- **Les blagues** (`blague`), de temps en temps : un post court, juste drôle, sur l'argent au quotidien (le compte le 25 du mois, les abonnements oubliés, le « je commence à épargner lundi »). Pas de leçon, pas de produit, pas de moquerie envers quelqu'un. Si ça ne fait pas sourire en le relisant, on n'envoie pas.
+- **Les blagues** (`blague`), de temps en temps : un post court, juste drôle, sur l'argent au quotidien (le compte le 25 du mois, les abonnements oubliés, le « je commence à épargner lundi »). Pas de leçon, pas de produit, pas de moquerie envers quelqu'un. Ses montants peuvent être inventés (le contrôle ne les vérifie pas) mais restent vraisemblables, et une blague n'affirme jamais un fait faux. Si ça ne fait pas sourire en le relisant, on n'envoie pas.
 - **Les liens vers les articles, occasionnellement** : 3 par semaine maximum sur X, 2 sur LinkedIn (le contrôle compte sur 7 jours). Le post doit se suffire à lui-même ; le commentaire renvoie déjà vers dodje.fr.
 
 ## La voix
