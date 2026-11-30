@@ -16,9 +16,13 @@ Tu travailles seul. Selon `data/social-config.json`, tes posts arrivent dans Buf
 Suis la grille du jour (`grille` dans `data/social-config.json`) : 3 ou 4 rubriques. Tu peux en échanger une si l'actualité le justifie.
 - **Tendance d'abord** : cherche sur le web ce dont on parle aujourd'hui en France autour de l'argent (prix, salaires, aides, impôts, banque, arnaques, un gros mouvement de marché, une date limite cette semaine). Un sujet du jour bat un sujet intemporel.
 - **Le site d'abord pour les faits** : l'actu du jour de dodje.fr (`content/actualites/`) et les histoires (`content/histoire/`) ont déjà des sources vérifiées. Reprends-les.
-- `article` : relaie un article marqué « à relayer » par `sujets`. Le post donne l'info essentielle, le lien est un bonus.
+- `article` : relaie un article marqué « à relayer » par `sujets`, pas tous les jours. Le post donne l'info essentielle, le lien est un bonus.
+- `blague` : un post court qui fait sourire sur l'argent au quotidien, sans leçon ni produit.
 - `quiz` le matin ou le midi, et sa `reponse-quiz` le soir dans le même fichier (ou le lendemain matin en ouverture d'un fil).
 - `coulisses` et `appli` : ce qui s'est passé cette semaine chez Dodje. Sources possibles : l'historique du dépôt `Dooodje/DodjeAPP` (ajoute-le en lecture : `add_repo`, access `pull`, puis `git log --since="7 days ago" --oneline`), les rapports `docs/rapports/`, `docs/seo-marque.md`. N'invente rien.
+- **Varie** : jamais deux fois la même rubrique dans la journée, alterne long et court, et suis la section « Varier, toujours » de la charte.
+- `ce-jour-la` : cherche ce qui s'est passé **à la date du jour** dans l'histoire de l'argent (krach, faillite, monnaie, invention, scandale, record) et raconte-le en détail, avec 2 sources croisées.
+- Liens vers les articles : occasionnels (le contrôle compte sur 7 jours). Le commentaire « Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr » est ajouté tout seul sous chaque post : ne l'écris pas.
 - Pas deux fois le même sujet en 60 jours (le contrôle compare avec le journal).
 
 ## 3. Écrire

@@ -125,11 +125,19 @@ export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image
     source: 'dodje-social'
   }
   if (mode !== 'auto') input.saveToDraft = true
-  if (reseau === 'x' && post.fil?.length) {
-    input.metadata = { twitter: { thread: [{ text: texte }, ...post.fil.map((t) => ({ text: t }))] } }
+  const commentaire = config().commentaire
+  // X : pas de « premier commentaire » dans l'API Buffer, il devient une réponse au post (dernier élément du fil).
+  const suite = [...(post.fil || []), ...(commentaire ? [commentaire] : [])]
+  if (reseau === 'x' && suite.length) {
+    input.metadata = { twitter: { thread: [{ text: texte, assets: input.assets }, ...suite.map((t) => ({ text: t }))] } }
   }
-  const lien = liens(texte)[0]
-  if (reseau === 'linkedin' && lien && !image) input.metadata = { linkedin: { linkAttachment: carteLien(lien) } }
+  if (reseau === 'linkedin') {
+    const lien = liens(texte)[0]
+    const linkedin = {}
+    if (lien && !image) linkedin.linkAttachment = carteLien(lien)
+    if (commentaire) linkedin.firstComment = commentaire
+    if (Object.keys(linkedin).length) input.metadata = { linkedin }
+  }
   return input
 }
 

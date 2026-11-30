@@ -29,7 +29,7 @@ export const RESEAUX = {
     emojis: 3,
     hashtags: 1,
     exclamations: 2,
-    rubriques: ['actu', 'guide', 'pedagogie', 'idee-recue', 'quiz', 'reponse-quiz', 'chiffre', 'histoire', 'article', 'coulisses', 'appli', 'question']
+    rubriques: ['actu', 'guide', 'pedagogie', 'ce-jour-la', 'idee-recue', 'quiz', 'reponse-quiz', 'chiffre', 'histoire', 'article', 'coulisses', 'appli', 'question', 'blague']
   },
   linkedin: {
     label: 'LinkedIn',
@@ -39,7 +39,7 @@ export const RESEAUX = {
     emojis: 3,
     hashtags: 3,
     exclamations: 2,
-    rubriques: ['coulisses', 'appli', 'pedagogie', 'guide', 'actu', 'histoire', 'article', 'chiffre']
+    rubriques: ['coulisses', 'appli', 'pedagogie', 'guide', 'actu', 'ce-jour-la', 'histoire', 'article', 'chiffre', 'blague']
   }
 }
 
@@ -213,7 +213,7 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
 
   // Faits : chaque chiffre vient d'une source ou d'un calcul
   for (const f of chiffresNonSources(t, post)) err.push(`chiffre sans source : « ${f} » (ajoute l'extrait dans sources ou le calcul dans calculs)`)
-  const besoinSource = ['actu', 'chiffre', 'histoire'].includes(post.rubrique)
+  const besoinSource = ['actu', 'chiffre', 'histoire', 'ce-jour-la'].includes(post.rubrique)
   if (besoinSource && !(post.sources || []).some((s) => /^https:\/\//.test(s.url || '') && (s.extrait || '').length > 20)) err.push('rubrique factuelle : au moins une source (url + extrait)')
   for (const s of post.sources || []) {
     if (!s.extrait) err.push(`source sans extrait : ${s.url}`)
@@ -259,12 +259,21 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   const cfg = config()[reseau] || {}
   const posts = data.posts || []
   if (posts.length > (cfg.maxParJour ?? 4)) errs.push(`${posts.length} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json)`)
-  const avecLien = posts.filter((x) => liens(x.texte || '').length).length
+  const avecLien = posts.filter((x) => liens([x.texte, ...(x.fil || [])].join(' ')).length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
+  if (cfg.liensParSemaine != null && data.date) {
+    // 6 jours précédents + ce fichier : les liens vers les articles restent occasionnels (le commentaire porte déjà dodje.fr).
+    const debut = new Date(new Date(`${data.date}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
+    const ids = new Set(posts.map((x) => x.id))
+    const avant = log.filter((x) => x.reseau === reseau && x.date >= debut && x.date < data.date && !ids.has(x.id) && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
+    if (avant + avecLien > cfg.liensParSemaine) errs.push(`${avant + avecLien} posts avec lien sur 7 jours : ${cfg.liensParSemaine} maximum (enlève le lien, le commentaire renvoie déjà vers dodje.fr)`)
+  }
   if (reseau === 'x' && cfg.premium && cfg.longsParJour) {
     const longs = posts.filter((x) => longueurX(cleanText(x.texte || '')) > 280).length
     if (longs < Math.min(cfg.longsParJour, posts.length)) errs.push(`${longs} post(s) long(s) : ${cfg.longsParJour} attendus par jour (posts utiles de plus de 280 caractères)`)
   }
+  const vus = posts.map((x) => x.rubrique).filter((r) => r !== 'reponse-quiz')
+  for (const r of new Set(vus)) if (vus.filter((v) => v === r).length > 1) errs.push(`rubrique « ${r} » deux fois dans la journée : varie`)
   const ids = new Set()
   const heures = posts.map((x) => x.heure).sort()
   for (let i = 1; i < heures.length; i++) {

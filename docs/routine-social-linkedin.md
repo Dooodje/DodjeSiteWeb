@@ -19,6 +19,9 @@ Le dimanche, ne publie rien : arrête-toi. Sinon, suis la grille du jour (`grill
 - `pedagogie` et `chiffre` : une notion d'argent expliquée avec un exemple chiffré, à partir de l'actu de la semaine (`content/actualites/`).
 - `histoire` : une histoire de dodje.fr (`content/histoire/`), surtout le jour d'un anniversaire.
 - `article` : un article marqué « à relayer » par `sujets`, raconté sous l'angle « ce que ça veut dire pour toi ».
+- **Varie** : jamais deux fois la même rubrique dans la journée, alterne long et court, et suis la section « Varier, toujours » de la charte.
+- `ce-jour-la` : cherche ce qui s'est passé **à la date du jour** dans l'histoire de l'argent (krach, faillite, monnaie, invention, scandale, record) et raconte-le en détail, avec 2 sources croisées.
+- Liens vers les articles : occasionnels (le contrôle compte sur 7 jours). Le commentaire « Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr » est ajouté tout seul sous chaque post : ne l'écris pas.
 - Pas deux fois le même sujet en 60 jours (le contrôle compare avec le journal). Si X a traité le sujet le même jour, LinkedIn prend un autre angle, plus long et plus personnel.
 
 ## 3. Écrire
