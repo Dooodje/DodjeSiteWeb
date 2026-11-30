@@ -1,0 +1,18 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "id": "2026-12-03-li-1",
+      "heure": "08:30",
+      "rubrique": "appli",
+      "texte": "Pourquoi notre île a un moulin, un phare et une foreuse.\n\nQuand on a dessiné Dodje, on s'est posé une question : comment faire sentir ce qu'est un placement, sans faire un cours ?\n\nNotre réponse : chaque grande notion d'argent devient un bâtiment que tu construis et fais évoluer.\n\n→ L'atelier, c'est ton travail. Il te rapporte tes premiers Dodji, la monnaie du jeu.\n→ Le moulin, c'est ton épargne. Il tourne doucement, sans surprise.\n→ La réserve, c'est ta banque. Tu y ranges tes Dodji, et elle prend des frais chaque semaine. Comme dans la vraie vie.\n→ Le phare, c'est la bourse et les dividendes.\n→ L'agence, c'est l'immobilier et les loyers.\n→ La foreuse, c'est la crypto.\n→ Et l'Arène, la petite dernière : une compétition chaque semaine entre joueurs, ouverte à partir du niveau 5.\n\nL'idée, c'est de ressentir les choses avant de les apprendre par cœur. Quand ta réserve te prend des frais, tu comprends pourquoi on compare les banques. Quand ta foreuse s'emballe puis retombe, tu comprends la volatilité mieux qu'avec une définition.\n\nChaque bâtiment se débloque avec des leçons courtes. On apprend, on construit, on recommence.\n\nComment on joue : https://dodje.fr/jeu\n\nPas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Bâtiments de l'île (appli, src/features/buildings) : l'atelier (emploi), le moulin, la réserve (stockage des Dodji, frais hebdo), le phare (bourse, dividendes), l'agence (immobilier, loyers), la foreuse (crypto), l'Arène (compétition hebdo, disponible au niveau 5)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "id": "2026-12-01-li-1",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "texte": "Tape « dodje » sur Google. Il te répond « dodge ».\n\nC'est notre quotidien depuis le lancement. Dodje, c'est une appli gratuite qui apprend l'argent aux 18-35 ans en jouant. « Dodge », c'est une marque de pick-up américains. Une lettre d'écart, et Google tranche pour les pick-up.\n\nCe qu'on a compris en creusant :\n→ Aucun réglage ne coupe la correction. Google corrige les mots rares proches d'une très grosse marque.\n→ Elle disparaît quand Google reconnaît Dodje comme une entité à part : fiche Wikidata, profils officiels liés entre eux, d'autres sites qui en parlent.\n→ Et quand assez de gens cherchent « dodje » puis cliquent sur nous sans reformuler.\n\nCe qu'on a fait ces derniers jours : une fiche Wikidata, des liens propres entre le site, les stores et nos réseaux, et une règle simple. On ne dit plus jamais « cherche-nous sur le store ». On met le lien direct.\n\nSur l'App Store, l'appli a 29 notes, avec une moyenne de 5 sur 5. Sur Google, on se bat encore contre un pick-up.\n\nSi tu veux nous filer un coup de main, écris Dodje avec un j la prochaine fois que tu en parles. Ça compte vraiment.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Dodje est une appli mobile gratuite (iOS et Android) qui apprend la finance aux 18-35 ans en France par le jeu."
+        },
+        {
+          "url": "interne",
+          "extrait": "docs/seo-marque.md, audit du 25 novembre 2026 : Google, recherche dodje : « Résultats pour dodge ». Wikidata : éléments créés le 25/11/2026. App Store : 29 notes à 5,0."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-li-2",
+      "heure": "12:30",
+      "rubrique": "pedagogie",
+      "texte": "1 000 € sur un Livret A, c'est 17 € d'intérêts sur un an. Et 12 € de pouvoir d'achat en moins.\n\nComment on peut gagner et perdre en même temps ?\n\nL'Insee a publié son estimation le 27 novembre 2026 : les prix ont augmenté de 2,9 % sur un an en novembre. Le Livret A rapporte 1,7 %.\n\nFais le calcul sur 1 000 € :\n→ ton livret te verse 17 €\n→ les mêmes courses coûtent 29 € de plus\n→ tu as plus d'euros, mais tu achètes un peu moins avec\n\nC'est ce qu'on appelle un rendement réel négatif : le taux affiché moins l'inflation. Ici, 1,7 moins 2,9, soit 1,2 point dans le rouge.\n\nÇa ne fait pas du Livret A un mauvais produit. L'argent reste disponible, et tu ne peux pas perdre d'euros dessus. Il protège ton épargne de précaution, il ne la fait pas grossir.\n\nDans Dodje, c'est le rôle du moulin sur ton île : il tourne doucement, il ne fait pas de miracle.\n\nLe chiffre définitif de l'inflation tombe le 11 décembre 2026.",
+      "visuel": {
+        "kicker": "Pédagogie",
+        "titre": "Livret A à 1,7 %, prix à +2,9 % : qui gagne ?"
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/9161375",
+          "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre. Les résultats définitifs seront publiés le 11 décembre 2026."
+        },
+        {
+          "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie",
+          "extrait": "Le Livret A rapporte 1,7 % par an depuis la révision de l'été 2026, soit 1,2 point de moins que la hausse des prix de novembre."
+        }
+      ],
+      "calculs": [
+        "1,7 % de 1 000 € = 17 €",
+        "2,9 % de 1 000 € = 29 €",
+        "29 € - 17 € = 12 €"
+      ]
+    }
+  ]
+}
