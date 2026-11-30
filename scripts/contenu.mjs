@@ -304,7 +304,15 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   for (const p of pages) {
     if (p.slug === a.slug) continue
     const score = overlap(a.title, p.title)
-    if (score >= 0.75) errors.push(`sujet trop proche de ${p.href} (« ${p.title} »)`)
+    if (score >= 0.75) { errors.push(`sujet trop proche de ${p.href} (« ${p.title} »)`); continue }
+    // Ancienne actu ou ancien article dont tous les mots du slug se retrouvent dans le nouvel article :
+    // probablement le même sujet (ex. prime-de-noel-2026 et prime-de-noel-2026-versement-15-decembre).
+    if (!['actualites', 'blog', 'histoire'].includes(p.dir)) continue
+    const mine = new Set([...topicWords(a.title), ...topicWords(a.slug.replace(/-/g, ' ')), ...topicWords(a.primaryKeyword || '')])
+    const theirs = [...topicWords(p.slug.replace(/-/g, ' '))].filter((w) => !/\d/.test(w))
+    if (theirs.length >= 2 && theirs.every((w) => mine.has(w))) {
+      warnings.push(`même sujet que ${p.href} (« ${p.title} ») ? Voir « Sujet déjà traité » dans docs/routine-actu.md avant de publier`)
+    }
   }
   return { errors, warnings }
 }
@@ -526,25 +534,11 @@ export function renderHub(kind) {
   return true
 }
 
-// Bloc « Le journal de l'île » de l'accueil : les 3 derniers articles (actu + histoire), découverts vite par Google.
+// Règle du fondateur : le corps de la page d'accueil ne change jamais (seul son <head> peut changer).
+// Les articles ne sont donc plus affichés sur l'accueil. Si l'ancien bloc « Le journal de l'île » s'y trouve encore, on le retire.
 export function renderHomeLatest() {
-  let html = read('index.html')
-  const latest = [...sortedPages('actu'), ...sortedPages('histoire')].sort((x, y) => String(y.date).localeCompare(String(x.date))).slice(0, 3)
-  const e = escapeHtml
-  const inner = `  <section id="journal" class="sec" aria-labelledby="journal-title">
-    <div class="in" style="max-width:1000px">
-      <div class="center" style="margin:0 auto 20px">
-        <h2 id="journal-title" class="h2 j" style="--i:0">Le journal <span class="lime">de l'île</span></h2>
-        <p class="lead j" style="--i:1;margin-top:10px">L'actu qui touche ton argent et les grandes histoires de la finance, racontées simplement.</p>
-      </div>
-      <div class="journal">
-        ${latest.map((p, i) => `<a class="journal-card j" style="--i:${i + 1}" href="${p.href}"><img src="${imageUrl(p.slug)}" alt="" width="1200" height="675" loading="lazy" decoding="async"><div><span>${e(p.kicker || (p.dir === 'histoire' ? 'Histoire' : 'Actu'))}</span><b>${e(p.title)}</b></div></a>`).join('\n        ')}
-      </div>
-      <p class="faqmore j" style="--i:4"><a href="/actualites">Toutes les actus</a><a href="/histoire">Toutes les histoires</a></p>
-    </div>
-  </section>`
-  const block = replaceBetween(html, 'journal', inner)
-  const next = block ?? html.replace('  <!-- FAQ visible', `<!-- ed:journal:start -->\n${inner}\n            <!-- ed:journal:end -->\n\n  <!-- FAQ visible`)
+  const html = read('index.html')
+  const next = html.replace(/<!-- ed:journal:start -->[\s\S]*?<!-- ed:journal:end -->\n\n/, '')
   if (next !== html) writeFile('index.html', next)
 }
 

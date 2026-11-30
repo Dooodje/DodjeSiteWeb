@@ -5,7 +5,7 @@ Exemple complet : `content/histoire/tulipomanie-1637-premiere-bulle-speculative.
 
 ```
 node scripts/contenu.mjs verifier content/histoire/mon-article.json   # contrôle, n'écrit rien
-node scripts/contenu.mjs publier  content/histoire/mon-article.json   # crée la page, met à jour hubs, accueil et journal
+node scripts/contenu.mjs publier  content/histoire/mon-article.json   # crée la page, met à jour les hubs et le journal (jamais l'accueil)
 node scripts/contenu.mjs sujets histoire                              # ce qui est déjà publié
 node scripts/contenu.mjs liens                                        # pages internes qu'on peut lier
 ```
@@ -35,6 +35,6 @@ Longueur : 650 à 1 600 mots pour une actu, 800 à 2 000 pour une histoire.
 
 Ce que le script fait à la publication :
 - page HTML dans le design éditorial, titre « … | Dodje », auteur Dodje Solutions, données structurées (NewsArticle ou Article, FAQPage), image (créée au déploiement) ;
-- carte en tête du hub (`/actualites` ou `/histoire`) et dans « Le journal de l'île » de l'accueil ;
+- carte en tête du hub (`/actualites` ou `/histoire`) (rien n'est ajouté sur l'accueil : son contenu visible ne change jamais) ;
 - entrée dans le journal (`data/actu-auto-log.json` ou `data/histoire-log.json`), repris par le sitemap, le sitemap Google News (actus), le flux RSS et llms.txt au déploiement ;
 - au déploiement : IndexNow (Bing, Yandex, Seznam...) reçoit les nouvelles URL.
