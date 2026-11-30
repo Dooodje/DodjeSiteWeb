@@ -232,6 +232,8 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   for (const old of log) {
     if (old.id === post.id) continue
     if (old.reseau && old.reseau !== reseau) continue // le même sujet peut passer sur X et sur LinkedIn
+    // Un quiz et sa réponse reprennent forcément les mêmes mots (et un post peut annoncer la suite d'un autre : champ « suite »)
+    if (old.rubrique === 'quiz' || ['reponse-quiz', 'quiz'].includes(post.rubrique) || post.suite === old.id) continue
     if (new Date(old.date).getTime() < depuis) continue
     const o = overlap(old.texte, t0)
     if (o >= 0.6) err.push(`trop proche d'un post du ${old.date} (${old.id}) : ${Math.round(o * 100)} % de mots communs`)
@@ -240,6 +242,7 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   }
   for (const other of autres) {
     if (other === post) continue
+    if ([other.rubrique, post.rubrique].some((r) => ['quiz', 'reponse-quiz'].includes(r)) || post.suite === other.id || other.suite === post.id) continue
     if (overlap(other.texte || '', t0) >= 0.6) err.push(`trop proche du post ${other.id} du même jour`)
   }
   return { texte: t0, fil, err, warn }

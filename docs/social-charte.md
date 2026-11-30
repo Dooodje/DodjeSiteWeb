@@ -96,5 +96,5 @@ Rubriques LinkedIn : `coulisses` (build in public), `appli` (comment le jeu ense
 }
 ```
 
-`fil` (X seulement), `visuel`, `sources` et `calculs` sont facultatifs selon la rubrique. `heure` est l'heure de Paris.
+`fil` (X seulement), `visuel`, `sources` et `calculs` sont facultatifs selon la rubrique. `suite` (facultatif) : l'id d'un post dont celui-ci est la suite (le contrôle des doublons ne les compare pas entre eux ; un quiz et sa réponse sont exemptés d'office). `heure` est l'heure de Paris.
 Le `visuel` est une image aux couleurs du site (carte noire, Boky, dodje.fr), créée au déploiement : `kicker` en 24 caractères maximum, `titre` en 70 caractères maximum.
