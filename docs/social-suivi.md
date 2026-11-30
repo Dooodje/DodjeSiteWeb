@@ -38,8 +38,8 @@ Les clés ne passent jamais par Claude : tu les crées et tu les colles toi-mêm
 ## Les deux modes
 
 Dans `data/social-config.json`, pour chaque réseau :
-- `"mode": "brouillon"` (au départ) : les posts arrivent dans Buffer, onglet Drafts, déjà datés. Tu les relis sur ton téléphone et tu les approuves, modifies ou supprimes. Rien ne sort sans toi.
-- `"mode": "auto"` : les posts sont programmés et partent seuls à leur heure. Tu peux toujours les modifier ou les supprimer dans la file Buffer avant l'heure.
+- `"mode": "brouillon"` : les posts arrivent dans Buffer, onglet Drafts, déjà datés. Tu les relis sur ton téléphone et tu les approuves, modifies ou supprimes. Rien ne sort sans toi.
+- `"mode": "auto"` (depuis le 30 novembre 2026, à la demande du fondateur) : les posts sont programmés et partent seuls à leur heure. Au passage en auto, les brouillons encore à venir sont recréés programmés, avec le commentaire. Tu peux toujours les modifier ou les supprimer dans la file Buffer avant l'heure.
 
 On peut passer X en auto et garder LinkedIn en brouillon, par exemple.
 

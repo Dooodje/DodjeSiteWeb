@@ -104,6 +104,52 @@ const CREATE = `mutation($input: CreatePostInput!) {
   }
 }`
 
+const DELETE = `mutation($input: DeletePostInput!) {
+  deletePost(input: $input) {
+    ... on DeletePostSuccess { id }
+    ... on MutationError { message }
+  }
+}`
+
+// Passage en mode auto : chaque brouillon encore à venir est supprimé de Buffer et recréé programmé, à la même heure,
+// avec le contenu actuel du fichier (commentaire Dodje compris). Un brouillon déjà supprimé à la main n'est pas recréé.
+async function promouvoir(reseau, log, cache) {
+  let n = 0
+  for (const entry of log.filter((x) => x.reseau === reseau && x.statut === 'brouillon' && x.buffer?.id)) {
+    if (new Date(parisToIso(entry.date, entry.heure)).getTime() < Date.now() + 10 * 60e3) continue
+    const rel = `content/social/${reseau}/${entry.date}.json`
+    const res = fs.existsSync(path.join(rootDir, rel)) ? verifierFichier(rel, { log }) : null
+    const item = res?.posts.find((p) => p.post.id === entry.id)
+    try {
+      // Retiré du fichier (remplacé par un autre post) : le brouillon est supprimé de Buffer.
+      if (!item) {
+        const d = (await gql(DELETE, { input: { id: entry.buffer.id } })).deletePost
+        if (d?.message && !d.id && !/not found/i.test(d.message)) throw new Error(d.message)
+        entry.statut = 'retire'
+        console.log(`- ${entry.id} : retiré du fichier, brouillon supprimé de Buffer`)
+        continue
+      }
+      if (item.err.length) { console.log(`✗ ${entry.id} : refusé par le contrôle, laissé en brouillon`); continue }
+      const d = (await gql(DELETE, { input: { id: entry.buffer.id } })).deletePost
+      if (d?.message && !d.id) {
+        if (/not found|introuvable/i.test(d.message)) { entry.statut = 'supprime'; console.log(`- ${entry.id} : brouillon supprimé dans Buffer, pas recréé`); continue }
+        throw new Error(d.message)
+      }
+      const image = item.post.visuel ? imageUrl(item.post.id) : null
+      const input = entreeBuffer(reseau, item.post, item.texte, { channelId: await canalDe(reseau, cache), mode: 'auto', date: entry.date, image })
+      const r = (await gql(CREATE, { input })).createPost
+      if (r?.message && !r.post) throw new Error(r.message)
+      Object.assign(entry, { statut: 'programme', buffer: { id: r.post.id, status: r.post.status }, programmeLe: new Date().toISOString() })
+      console.log(`✓ ${entry.id} programmé (${entry.date} ${entry.heure}), avec le commentaire`)
+      n++
+    } catch (e) {
+      console.log(`✗ ${entry.id} : ${String(e.message).slice(0, 300)}`)
+      entry.erreurProgrammation = String(e.message).slice(0, 300)
+    }
+  }
+  return n
+}
+
 // Carte de lien LinkedIn pour une page de dodje.fr (titre, description et image de l'article).
 function carteLien(url) {
   const m = url.match(/^https:\/\/(?:www\.)?dodje\.fr\/(actualites|histoire|blog|guides|outils)\/([^/?#]+)/)
@@ -171,6 +217,7 @@ async function envoyer({ essai }) {
   for (const reseau of ['x', 'linkedin']) {
     const c = cfg[reseau] || {}
     if (!c.actif) { console.log(`${reseau} : arrêté dans data/social-config.json`); continue }
+    if (c.mode === 'auto' && !essai) envoyes += await promouvoir(reseau, log, cache)
     // Aujourd'hui et demain seulement : un vieux fichier ne part jamais en retard.
     const demain = parisDate(new Date(new Date(`${today}T12:00:00Z`).getTime() + 864e5))
     for (const rel of fichiers(reseau, today).filter((r) => path.basename(r, '.json') <= demain)) {

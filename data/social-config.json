@@ -3,27 +3,27 @@
   "commentaire": "Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr",
   "x": {
     "actif": true,
-    "mode": "brouillon",
+    "mode": "auto",
     "premium": true,
     "maxParJour": 4,
     "longsParJour": 2,
     "lienParJour": 1,
     "grille": {
       "lundi": [
-        "actu",
         "ce-jour-la",
+        "actu",
         "quiz",
         "reponse-quiz"
       ],
       "mardi": [
+        "ce-jour-la",
         "guide",
         "appli",
-        "blague",
-        "question"
+        "blague"
       ],
       "mercredi": [
+        "ce-jour-la",
         "actu",
-        "histoire",
         "quiz",
         "reponse-quiz"
       ],
@@ -34,10 +34,10 @@
         "coulisses"
       ],
       "vendredi": [
+        "ce-jour-la",
         "actu",
         "pedagogie",
-        "blague",
-        "question"
+        "blague"
       ],
       "samedi": [
         "ce-jour-la",
@@ -46,8 +46,8 @@
         "reponse-quiz"
       ],
       "dimanche": [
+        "ce-jour-la",
         "histoire",
-        "appli",
         "blague"
       ]
     },
@@ -55,12 +55,12 @@
   },
   "linkedin": {
     "actif": true,
-    "mode": "brouillon",
+    "mode": "auto",
     "maxParJour": 2,
     "grille": {
       "lundi": [
-        "coulisses",
-        "actu"
+        "ce-jour-la",
+        "coulisses"
       ],
       "mardi": [
         "guide"
@@ -70,12 +70,11 @@
         "appli"
       ],
       "jeudi": [
-        "pedagogie",
-        "histoire"
+        "pedagogie"
       ],
       "vendredi": [
-        "coulisses",
-        "chiffre"
+        "ce-jour-la",
+        "coulisses"
       ],
       "samedi": [
         "appli"

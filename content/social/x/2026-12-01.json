@@ -43,28 +43,22 @@
       ]
     },
     {
-      "id": "2026-12-01-x-2",
+      "id": "2026-12-01-x-6",
       "heure": "12:30",
-      "rubrique": "chiffre",
-      "texte": "Ton Livret A te rapporte de l'argent. Et pourtant, tu t'appauvris un peu. Explication en 2 minutes.\n\nLe Livret A rapporte 1,7 % par an. Les prix, eux, ont augmenté de 2,9 % sur un an en novembre, selon l'estimation de l'Insee publiée le 27 novembre 2026.\n\nSur 1 000 € pendant un an :\n→ ton livret te verse 17 €\n→ les mêmes courses coûtent 29 € de plus\n→ résultat, tu as perdu 12 € de pouvoir d'achat\n\nC'est ce qu'on appelle le rendement réel : le taux affiché moins l'inflation. Ici, 1,7 moins 2,9, soit 1,2 point dans le rouge.\n\nAlors, on fuit le Livret A ?\nNon. Il n'est pas fait pour s'enrichir. Il est fait pour avoir de l'argent dispo du jour au lendemain, sans pouvoir perdre un euro. C'est l'endroit logique pour ton épargne de précaution : la somme qui t'évite le découvert quand la voiture lâche.\n\nCe qu'il faut retenir :\n→ l'argent de secours sur un livret, c'est cohérent\n→ l'argent dont tu n'auras pas besoin avant des années, le laisser dormir là te coûte un peu chaque année, tant que les prix montent plus vite que le taux\n\nProchain rendez-vous : le taux du Livret A sera revu au 1er février 2027. La Banque de France le calcule en janvier à partir de l'inflation de juillet à décembre 2026.",
+      "rubrique": "ce-jour-la",
+      "texte": "Le 1er décembre 1913, Henry Ford lance une idée qui fait encore baisser le prix de presque tout ce que tu achètes. Elle tient en un mot : la chaîne 👇\n\nLe problème de départ\nLa Ford T sort en 1908. Elle est solide, simple, pas trop chère. Mais pas assez pour Henry Ford, qui veut une voiture « pour la multitude ».\n\nL'idée\nAu lieu que les ouvriers tournent autour de la voiture, c'est la voiture qui avance devant eux, poste par poste. Chacun refait toujours le même geste.\n\nLe résultat\nSelon History.com, le temps pour assembler une voiture passe de plus de 12 heures à 1 heure et 33 minutes. Les historiens ne sont pas tous d'accord sur la date exacte : certains placent les premiers essais quelques semaines plus tôt, à l'automne 1913.\n\nPourquoi ça te concerne encore\n→ Produire plus vite, c'est produire moins cher : c'est ce qu'on appelle un gain de productivité.\n→ C'est pour ça qu'un objet fabriqué en masse coûte bien moins qu'un objet fait à la main.\n→ Et c'est aussi pour ça qu'un salaire peut monter sans que les prix suivent : quand chaque heure de travail produit plus, il y a plus à partager.\n\nDans Dodje, c'est l'atelier : ton travail produit des Dodji, et chaque amélioration te fait produire plus avec le même effort.",
       "visuel": {
-        "kicker": "Le chiffre",
-        "titre": "Livret A : 1,7 %. Les prix : +2,9 %."
+        "kicker": "Ce jour-là",
+        "titre": "1er décembre 1913 : la chaîne de Ford"
       },
       "sources": [
         {
-          "url": "https://www.insee.fr/fr/statistiques/9161375",
-          "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre."
-        },
-        {
-          "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie",
-          "extrait": "Le Livret A rapporte 1,7 % par an depuis la révision de l'été 2026, soit 1,2 point de moins que la hausse des prix de novembre. La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026."
+          "url": "https://www.history.com/this-day-in-history/december-1/fords-assembly-line-starts-rolling",
+          "extrait": "On December 1, 1913, Henry Ford installs the first moving assembly line for the mass production of an entire automobile. His innovation reduced the time it took to build a car from more than 12 hours to one hour and 33 minutes. Ford's Model T, introduced in 1908, was simple, sturdy and relatively inexpensive."
         }
       ],
       "calculs": [
-        "1,7 % de 1 000 € = 17 €",
-        "2,9 % de 1 000 € = 29 €",
-        "29 € - 17 € = 12 €"
+        "1 heure et 33 minutes = 1 h 33 (History.com : one hour and 33 minutes)."
       ]
     },
     {
