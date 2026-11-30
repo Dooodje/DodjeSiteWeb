@@ -1,0 +1,78 @@
+{
+  "reseau": "x",
+  "date": "2026-11-30",
+  "posts": [
+    {
+      "id": "2026-11-30-x-1",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "texte": "Les prix montent moins vite en novembre : 2,9 % sur un an, contre 3,4 % en octobre. Ce que ça change pour ton argent, en 2 minutes 👇\n\nC'est qui, qui le dit ?\nL'Insee, dans son estimation provisoire du 27 novembre. Les économistes attendaient 3,2 %. Sur un seul mois, les prix reculent même de 0,7 %. Le chiffre définitif tombe le 11 décembre.\n\nPourquoi ça ralentit ?\nSurtout grâce à l'énergie : sa hausse sur un an passe de 24,1 % à 19,2 %. L'essence et le gazole ont reculé. Le gaz, lui, accélère. Si tu te chauffes au gaz, ta facture d'hiver n'en profite pas.\n\nEt au supermarché ?\nPas de répit. L'alimentation monte de 1,3 % sur un an, et les produits frais de 9,4 %. La moyenne de 2,9 % cache donc des écarts : ta propre inflation dépend de ce que tu mets dans ton panier.\n\nEt ton épargne ?\nLe Livret A rapporte 1,7 % depuis le 1er août. Sur 1 000 € laissés un an :\n→ tu gagnes 17 € d'intérêts\n→ ce qui coûtait 1 000 € en coûte 1 029 €\n→ il te manque 12 € pour acheter la même chose\n\nUn an plus tôt, en novembre 2025, l'inflation n'était que de 0,9 %. Les prix montent toujours, simplement moins vite.\n\nCe qu'il faut retenir\n→ Le Livret A reste l'endroit logique pour ton épargne de précaution : dispo tout de suite et sans impôt. Il ne protège juste pas de la hausse des prix.\n→ Note le 11 décembre : chiffre définitif de l'Insee.\n→ Le taux du Livret A au 1er février 2027 sera calculé en janvier. Rien n'est annoncé : d'ici là, il reste à 1,7 %.\n\nL'article complet : https://dodje.fr/actualites/inflation-novembre-2026-2-9-livret-a",
+      "visuel": {
+        "kicker": "Inflation",
+        "titre": "2,9 % en novembre, après 3,4 % en octobre"
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/9161375",
+          "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre. Sur un mois, les prix à la consommation se replieraient de 0,7 % en novembre 2026, après +0,4 % en octobre. Sur un an, l'indice des prix à la consommation harmonisé augmenterait de 3,2 % en novembre 2026, après +3,7 % en octobre. Tableau : Alimentation 1,2 puis 1,3 ; dont produits frais 8,0 puis 9,4 ; autre alimentation 0,3 puis 0,2 ; Énergie 24,1 puis 19,2 ; Produits manufacturés -0,2 puis -0,2 ; Services 2,6 puis 2,3 ; Ensemble novembre 2025 : 0,9. Les résultats définitifs seront publiés le 11 décembre 2026."
+        },
+        {
+          "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie",
+          "extrait": "Les économistes attendaient 3,2 %. 3,4 % en octobre, son plus haut niveau depuis décembre 2023. Le chiffre de novembre est le plus bas depuis août. Il reste plus de trois fois supérieur aux 0,9 % de novembre 2025. Les prix du gaz accélèrent au contraire. Le Livret A rapporte 1,7 % par an depuis la révision de l'été 2026, soit 1,2 point de moins que la hausse des prix de novembre. Le Livret A rémunère 1,70 % depuis le 1er août 2026. La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026. L'Insee publiera les résultats définitifs le 11 décembre 2026 à 8h45."
+        }
+      ],
+      "calculs": [
+        "1,7 % de 1 000 € = 17 €",
+        "1 000 € x 1,029 = 1 029 €",
+        "1 029 € - 1 000 € - 17 € = 12 € (arrondi)"
+      ]
+    },
+    {
+      "id": "2026-11-30-x-2",
+      "heure": "18:30",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 25 ans, un 30 novembre, l'Argentine vivait sa dernière journée avant le gel des comptes bancaires. Les clients couraient déjà vers les guichets.\n\nQue s'est-il passé ?\nPendant tout 2001, les Argentins retirent environ 18 milliards de dollars des banques. Entre le 28 et le 30 novembre, 3,6 milliards de plus s'envolent en trois jours, rapporte La Nación.\n\nPourquoi cette panique ?\nDepuis 1991, la loi fixe 1 peso = 1 dollar. Les gens déposent donc leurs économies en toute confiance, souvent en dollars. Mais en 2001, l'économie recule pour la troisième année de suite (-4,4 %) et plus personne ne croit que le taux tiendra.\n\nPourquoi les banques ne peuvent pas rendre l'argent ?\nUne banque ne garde jamais tout en caisse : elle en prête la plus grande partie. Si tout le monde vient en même temps, il n'y a pas assez de billets.\n\nEt le lendemain ?\nLe samedi 1er décembre, le ministre Domingo Cavallo annonce à la télé : 250 pesos de retrait en liquide par semaine, dès le lundi 3. Prévu pour 90 jours, le « corralito » (le petit enclos) dure un an. Le 20 décembre, le président démissionne. En 2002, les dépôts en dollars sont convertis à 1,40 peso alors que le dollar monte à 4 pesos.\n\nCe que ça veut dire pour toi\n→ Un compte en banque, c'est une promesse. Elle tient tant que tout le monde ne la teste pas en même temps.\n→ En France, le Fonds de garantie des dépôts protège contre la faillite d'une banque. Il ne protège pas d'une monnaie qui s'effondre.\n→ Quand on a vu son compte gelé une fois, on s'en méfie longtemps : c'est pour ça qu'on garde de l'épargne disponible, et pas tout au même endroit.",
+      "sources": [
+        {
+          "url": "https://newbagehot.yale.edu/docs/argentina-national-bank-holidays-2001",
+          "extrait": "Starting in 1991, Argentina operated a currency board regime. The authorities restricted withdrawals from demand deposit accounts to 250 Argentine pesos (ARS). Culminating in the resignation of President de la Rúa and Minister of Economy Domingo Cavallo on December 20. These measures led to riots in which over 20 demonstrators were killed. The government announced that it would default on USD 141 billion in outstanding foreign debt. On January 6, 2002, Congress ended Argentina's convertibility regime. Demand deposits: December 2, 2002."
+        },
+        {
+          "url": "https://www.cronista.com/finanzas-mercados/se-cumplen-20-anos-del-corralito-la-medida-que-desato-la-furia-de-los-ahorristas",
+          "extrait": "Anunció por televisión que los ahorristas tendrían un límite de extracción semanal de hasta 250 pesos. El límite iba a ser de $ 1000 mensuales. La medida empezó a funcionar el lunes 3. Para ese entonces, habían salido de sistema bancario unos u$s 18 mil millones a lo largo de 2001. El 5 de diciembre el FMI anunció que no enviaría a la Argentina un desembolso de u$s 1260 millones. La bisagra no fue el corralito. La bisagra fue el corralón."
+        },
+        {
+          "url": "https://www.lanacion.com.ar/economia/corralito-la-medida-por-90-dias-que-acelero-el-estallido-de-diciembre-de-2001-nid20122021/",
+          "extrait": "Limitaba el retiro de depósitos de los bancos hasta $250 por persona y por semana, que inicialmente iba a durar 90 días. El corralito, que iba a durar 90 días, se extendió por un año. Una caída de US$3600 millones entre el 28 y el 30 de noviembre. El 19 de diciembre el presidente De La Rúa decretó el estado de sitio. En 2001, la economía completó su tercer año de caída consecutiva, con un desplome del 4,4%. La devaluación del peso llevó a la pobreza por encima del 50%."
+        },
+        {
+          "url": "https://www.diariodecuyo.com.ar/argentina/A-20-anos-del-corralito-la-medida-que-marco-la-mayor-catastrofe-economica-y-social-del-pais-20211201-0003.html",
+          "extrait": "El 1 de diciembre de 2001 firmó el decreto 1570, un paquete de medidas ideado por el ministro de Economía, Domingo Cavallo. La única limitación es que podrá extraer en efectivo, en billetes o monedas, hasta 250 pesos por semana. Iba a tener, según los planes iniciales, una vigencia de 90 días. Desembocó en la represión del 19 y 20 de diciembre. La medida se mantuvo en vigencia por un año. El FMI anunció que no realizaría el desembolso acordado de 1260 millones."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Corralito",
+          "extrait": "Economic measures taken in Argentina at the end of 2001 by Minister of Economy Domingo Cavallo: a limit of cash withdrawals of 250 ARS per week (at that time US$1 = 1 ARS). The government froze all bank accounts, initially for 90 days. President Fernando de la Rúa resigned on 20 December 2001 after violent riots. US denominated debt and deposits were forcibly exchanged for Argentine pesos at 1.4 pesos per dollar for deposits. The exchange rate spiked to 4 ARS/USD."
+        }
+      ],
+      "calculs": [
+        "Du 30 novembre 2001 au 30 novembre 2026 : 25 ans.",
+        "3 600 millions de dollars = 3,6 milliards de dollars."
+      ]
+    },
+    {
+      "id": "2026-11-30-x-3",
+      "heure": "20:30",
+      "rubrique": "quiz",
+      "texte": "Petit quiz. En juin 2015, pendant la crise, les banques grecques ont limité les retraits aux distributeurs à :\n\nA. 60 € par jour\nB. 600 € par jour\nC. 20 € par semaine\n\nRéponse demain matin.",
+      "sources": [
+        {
+          "url": "https://www.dhnet.be/actu/economie/2015/06/29/grece-banques-fermees-jusquau-6-juillet-retraits-limites-a-60-euros-NQGSMSWI6RG6BLGQJRX5A7OQ3U/",
+          "extrait": "Dépêche AFP du 29 juin 2015. Les établissements bancaires grecs resteront fermés jusqu'au 6 juillet. Les retraits aux guichets automatiques seront durant cette période limités à 60 euros par jour. Les mesures radicales de contrôle des capitaux ont été décidées afin de protéger le système bancaire."
+        }
+      ],
+      "calculs": [
+        "Choix B : 10 x 60 € = 600 € (réponse fausse). Choix C : 20 € par semaine (réponse fausse). Bonne réponse : A, 60 € par jour."
+      ]
+    }
+  ]
+}
