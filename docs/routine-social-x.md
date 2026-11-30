@@ -18,7 +18,7 @@ Suis la grille du jour (`grille` dans `data/social-config.json`) : 3 ou 4 rubriq
 - **Le site d'abord pour les faits** : l'actu du jour de dodje.fr (`content/actualites/`) et les histoires (`content/histoire/`) ont déjà des sources vérifiées. Reprends-les.
 - `article` : relaie un article marqué « à relayer » par `sujets`, pas tous les jours. Le post donne l'info essentielle, le lien est un bonus.
 - `blague` : un post court qui fait sourire sur l'argent au quotidien, sans leçon ni produit.
-- `quiz` le matin ou le midi, et sa `reponse-quiz` le soir dans le même fichier (ou le lendemain matin en ouverture d'un fil).
+- `quiz` le matin ou le midi, et sa `reponse-quiz` le soir dans le même fichier. Un quiz du soir n'est permis que si tu annonces la réponse « demain matin » : `sujets` te rappellera alors le quiz ouvert le lendemain, et **le premier post du jour donne la réponse** avec l'explication.
 - `coulisses` et `appli` : ce qui s'est passé cette semaine chez Dodje. Sources possibles : l'historique du dépôt `Dooodje/DodjeAPP` (ajoute-le en lecture : `add_repo`, access `pull`, puis `git log --since="7 days ago" --oneline`), les rapports `docs/rapports/`, `docs/seo-marque.md`. N'invente rien.
 - **Varie** : jamais deux fois la même rubrique dans la journée, alterne long et court, et suis la section « Varier, toujours » de la charte.
 - `ce-jour-la` : cherche ce qui s'est passé **à la date du jour** dans l'histoire de l'argent (krach, faillite, monnaie, invention, scandale, record) et raconte-le en détail, avec 2 sources croisées.

@@ -183,7 +183,7 @@ async function envoyer({ essai }) {
         refus++
         continue
       }
-      let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && ['brouillon', 'programme'].includes(x.statut)).length
+      let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && x.rubrique !== 'reponse-quiz' && ['brouillon', 'programme'].includes(x.statut)).length
       for (const { post, texte, err } of res.posts) {
         if (deja.has(post.id)) continue
         // Erreur sur un post : lui seul reste de côté (pas de journal, il repartira une fois corrigé).
@@ -192,7 +192,7 @@ async function envoyer({ essai }) {
           refus++
           continue
         }
-        if (place <= 0) { console.log(`- ${post.id} : plafond du jour atteint`); continue }
+        if (place <= 0 && post.rubrique !== 'reponse-quiz') { console.log(`- ${post.id} : plafond du jour atteint`); continue }
         if (new Date(parisToIso(res.date, post.heure)).getTime() < Date.now() + 10 * 60e3) {
           console.log(`- ${post.id} : heure passée (${post.heure}), pas envoyé`)
           if (!essai) log.push(entree(reseau, res.date, post, texte, 'expire'))
@@ -217,7 +217,7 @@ async function envoyer({ essai }) {
           entry.buffer = { id: r.post.id, status: r.post.status }
           console.log(`✓ ${post.id} envoyé à Buffer (${r.post.status}, ${post.heure})`)
           envoyes++
-          place--
+          if (post.rubrique !== 'reponse-quiz') place--
         } catch (e) {
           entry.statut = 'erreur'
           entry.erreur = String(e.message).slice(0, 300)

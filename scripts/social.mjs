@@ -259,7 +259,9 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   if (!path.basename(rel, '.json').endsWith(data.date || '§')) errs.push('le nom du fichier doit être la date (AAAA-MM-JJ.json)')
   const cfg = config()[reseau] || {}
   const posts = data.posts || []
-  if (posts.length > (cfg.maxParJour ?? 4)) errs.push(`${posts.length} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json)`)
+  // La réponse à un quiz est un petit post en plus : elle ne compte pas dans le plafond du jour.
+  const comptes = posts.filter((x) => x.rubrique !== 'reponse-quiz').length
+  if (comptes > (cfg.maxParJour ?? 4)) errs.push(`${comptes} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json), réponse au quiz non comptée`)
   const avecLien = posts.filter((x) => liens([x.texte, ...(x.fil || [])].join(' ')).length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
   if (cfg.liensParSemaine != null && data.date) {
@@ -296,7 +298,7 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
 /* ------------------------------------------------------------------ aide à la rédaction */
 
 function sujets(reseau) {
-  const today = parisDate()
+  const today = process.env.SOCIAL_AUJOURDHUI || parisDate() // SOCIAL_AUJOURDHUI : simuler un autre jour
   const log = journal().filter((x) => x.reseau === reseau)
   const recents = log.slice(-40)
   const relayes = new Set(journal().flatMap((x) => liens(x.texte)).map((u) => u.replace(/^https:\/\/(www\.)?dodje\.fr/, '').replace(/\/$/, '')))
@@ -314,6 +316,11 @@ function sujets(reseau) {
     const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
     console.log(`Liens vers dodje.fr encore permis aujourd'hui : ${Math.max(0, Math.min(cfg.lienParJour ?? 1, cfg.liensParSemaine - pris))} (${pris}/${cfg.liensParSemaine} sur les 6 derniers jours)`)
   }
+  // Quiz de la veille sans réponse : la réponse ouvre la journée (rubrique reponse-quiz, ou en tête d'un post long).
+  const hier = new Date(new Date(`${today}T12:00:00Z`).getTime() - 864e5).toISOString().slice(0, 10)
+  const ouverts = log.filter((x) => x.rubrique === 'quiz' && x.date >= hier && x.date < today && ['brouillon', 'programme'].includes(x.statut))
+    .filter((q) => !log.some((r) => r.rubrique === 'reponse-quiz' && (r.date > q.date || (r.date === q.date && r.heure > q.heure))))
+  for (const q of ouverts) console.log(`⚠ Quiz du ${q.date} à ${q.heure} sans réponse : donne la réponse ce matin (premier post, rubrique reponse-quiz ou en tête d'un post long). Le quiz : « ${String(q.texte).replace(/\n+/g, ' ').slice(0, 160)}... »`)
   console.log(`\nArticles du site des 14 derniers jours (${articles.length}) :`)
   for (const a of articles) console.log(`  ${relayes.has(a.href) ? '  déjà relayé ' : '→ à relayer   '} ${a.date.slice(0, 10)}  https://dodje.fr${a.href}  ${a.title}`)
   console.log(`\nDerniers posts ${RESEAUX[reseau].label} (${recents.length}) :`)
