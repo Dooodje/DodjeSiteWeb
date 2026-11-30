@@ -1,0 +1,32 @@
+{
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md.",
+  "x": {
+    "actif": true,
+    "mode": "brouillon",
+    "maxParJour": 4,
+    "lienParJour": 1,
+    "grille": {
+      "lundi": ["actu", "idee-recue", "quiz", "reponse-quiz"],
+      "mardi": ["chiffre", "article", "question"],
+      "mercredi": ["histoire", "idee-recue", "quiz", "reponse-quiz"],
+      "jeudi": ["actu", "coulisses", "chiffre"],
+      "vendredi": ["histoire", "article", "question"],
+      "samedi": ["idee-recue", "quiz", "reponse-quiz"],
+      "dimanche": ["chiffre", "appli", "question"]
+    }
+  },
+  "linkedin": {
+    "actif": true,
+    "mode": "brouillon",
+    "maxParJour": 2,
+    "grille": {
+      "lundi": ["coulisses", "actu"],
+      "mardi": ["pedagogie"],
+      "mercredi": ["histoire", "appli"],
+      "jeudi": ["article"],
+      "vendredi": ["coulisses", "chiffre"],
+      "samedi": ["pedagogie"],
+      "dimanche": []
+    }
+  }
+}

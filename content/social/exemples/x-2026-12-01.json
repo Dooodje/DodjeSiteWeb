@@ -1,0 +1,45 @@
+{
+  "reseau": "x",
+  "date": "2026-12-01",
+  "posts": [
+    {
+      "id": "2026-12-01-x-1",
+      "heure": "08:15",
+      "rubrique": "chiffre",
+      "texte": "Ton Livret A rapporte 1,7 %. Les prix ont pris 2,9 % sur un an en novembre, selon l'Insee.\n\nSur 1 000 € : 17 € d'intérêts, mais 29 € de plus pour les mêmes courses.\n\nTon épargne est à l'abri. Elle ne grossit pas pour autant.",
+      "visuel": { "kicker": "Le chiffre", "titre": "Livret A : 1,7 %. Les prix : +2,9 %." },
+      "sources": [
+        { "url": "https://www.insee.fr/fr/statistiques/9161375", "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre." },
+        { "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie", "extrait": "Le Livret A rémunère 1,70 % depuis le 1er août 2026." }
+      ],
+      "calculs": ["1,7 % de 1 000 € = 17 €", "2,9 % de 1 000 € = 29 €"]
+    },
+    {
+      "id": "2026-12-01-x-2",
+      "heure": "12:30",
+      "rubrique": "article",
+      "texte": "Prime de Noël : virement à partir du mardi 15 décembre.\n\n152,45 € pour une personne seule au RSA, 320,15 € pour un couple avec 2 enfants. Aucune démarche.\n\nMais selon ta banque, ça peut arriver jusqu'au 28 décembre.\n\nLes montants : https://dodje.fr/actualites/prime-de-noel-2026-versement-15-decembre",
+      "sources": [
+        { "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502", "extrait": "Bénéficiaires du RSA en métropole et en Outre-mer (sauf Mayotte) : personne seule 152,45 € ; couple avec 2 enfants 320,15 €. À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026." }
+      ],
+      "calculs": ["8 jours ouvrés après le mardi 15 décembre 2026 (le 25 décembre étant férié) = lundi 28 décembre 2026."]
+    },
+    {
+      "id": "2026-12-01-x-3",
+      "heure": "18:00",
+      "rubrique": "quiz",
+      "texte": "Petit quiz.\n\nEn août 2000, l'action Enron vaut 90,75 $. C'est la 7e entreprise des États-Unis.\n\n15 mois plus tard, elle vaut combien ?\n\nA. 45 $\nB. 12 $\nC. 0,26 $\n\nRéponse demain matin, pour les 25 ans de sa faillite.",
+      "sources": [
+        { "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy", "extrait": "Enron rose as high as number seven on Fortune magazine's list. Enron's stock price dropping from $90.75 in August 2000 to $0.26 by closing on November 30, 2001." },
+        { "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy", "extrait": "The company's stock price plummeted from a high of $90 per share in mid-2000 to less than $12 by the beginning of November 2001." }
+      ],
+      "calculs": ["D'août 2000 à novembre 2001 : 15 mois.", "Mauvaise réponse du quiz : 90,75 $ divisé par 2, arrondi à 45 $.", "Du 2 décembre 2001 au 2 décembre 2026 : 25 ans."]
+    },
+    {
+      "id": "2026-12-01-x-4",
+      "heure": "21:00",
+      "rubrique": "coulisses",
+      "texte": "Problème du jour : quand tu tapes « dodje » sur Google, il te propose « dodge ».\n\nLes pick-up américains.\n\nNous, on fait un jeu gratuit pour comprendre l'argent. Avec un j.\n\nSi tu parles de nous un jour, écris bien Dodje. Google finira par comprendre."
+    }
+  ]
+}

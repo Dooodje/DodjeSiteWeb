@@ -45,6 +45,10 @@ jobs:
           node scripts/article-image.mjs --missing
           node scripts/contenu.mjs hubs
 
+      # Visuels des posts X et LinkedIn (content/social) : Buffer les lit sur dodje.fr/img/social/.
+      - name: Visuels des réseaux sociaux
+        run: node scripts/social-buffer.mjs visuels
+
       - name: Build
         run: npm run build
 

@@ -1,0 +1,59 @@
+name: Réseaux sociaux (Buffer)
+
+# Les tâches planifiées « social X » et « social LinkedIn » committent content/social/<réseau>/<date>.json.
+# Après la mise en ligne de dodje.fr (visuels compris), ce workflow contrôle les posts et les envoie à Buffer :
+# en brouillon (tu valides dans Buffer) ou programmés, selon data/social-config.json.
+# Arrêt d'urgence : "actif": false dans data/social-config.json, ou « Disable workflow » dans l'onglet Actions.
+
+on:
+  workflow_run:
+    workflows: [Deploy]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "envoyer : envoie les posts du jour. canaux : affiche les canaux Buffer (pour trouver les id)."
+        type: choice
+        options: [envoyer, canaux]
+        default: envoyer
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  envoyer:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Envoyer à Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_X_CHANNEL_ID: ${{ vars.BUFFER_X_CHANNEL_ID }}
+          BUFFER_LINKEDIN_CHANNEL_ID: ${{ vars.BUFFER_LINKEDIN_CHANNEL_ID }}
+        run: node scripts/social-buffer.mjs ${{ inputs.action || 'envoyer' }}
+
+      - name: Enregistrer le journal
+        if: always()
+        run: |
+          git config user.name "dodje-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/social-log.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "social: journal des envois"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

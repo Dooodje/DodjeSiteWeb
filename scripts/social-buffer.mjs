@@ -1,0 +1,223 @@
+#!/usr/bin/env node
+/**
+ * Visuels et envoi des posts vers Buffer (GitHub Actions).
+ *
+ *   node scripts/social-buffer.mjs visuels            crée public/img/social/<id>.png pour les posts qui ont un visuel (déploiement)
+ *   node scripts/social-buffer.mjs envoyer            envoie à Buffer les posts d'aujourd'hui et de demain pas encore envoyés
+ *   node scripts/social-buffer.mjs envoyer --essai    n'envoie rien : affiche les requêtes qui partiraient
+ *   node scripts/social-buffer.mjs canaux             liste les canaux Buffer (id, réseau, nom)
+ *
+ * Buffer ne reçoit pas de fichier : les images doivent être en ligne. Le workflow social.yml tourne donc
+ * après le déploiement de dodje.fr (workflow_run), quand https://dodje.fr/img/social/<id>.png répond.
+ *
+ * Secret lu dans l'environnement (jamais dans le dépôt) : BUFFER_API_KEY.
+ * Facultatif : BUFFER_X_CHANNEL_ID, BUFFER_LINKEDIN_CHANNEL_ID (sinon détectés automatiquement).
+ * Réglages et arrêt : data/social-config.json. Journal : data/social-log.json.
+ */
+import fs from 'fs'
+import path from 'path'
+import { rootDir, config, journal, readJson, writeJson, LOG_PATH, verifierFichier, parisDate, parisToIso, liens } from './social.mjs'
+import { pageMeta } from './contenu.mjs'
+
+const API = 'https://api.buffer.com'
+const SITE = 'https://dodje.fr'
+const KEY = process.env.BUFFER_API_KEY
+const IMG_DIR = 'public/img/social'
+const FORMAT = { x: { w: 1200, h: 675 }, linkedin: { w: 1200, h: 1200 } }
+const SERVICE = { x: 'twitter', linkedin: 'linkedin' }
+
+/* ------------------------------------------------------------------ fichiers de posts */
+
+// Fichiers du réseau dont la date est >= « depuis » (AAAA-MM-JJ), triés.
+function fichiers(reseau, depuis) {
+  const dir = path.join(rootDir, 'content/social', reseau)
+  if (!fs.existsSync(dir)) return []
+  return fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f.slice(0, 10) >= depuis).sort()
+    .map((f) => `content/social/${reseau}/${f}`)
+}
+
+export const imageUrl = (id) => `${SITE}/img/social/${id}.png`
+
+/* ------------------------------------------------------------------ visuels (déploiement) */
+
+async function visuels() {
+  const { Resvg } = await import('@resvg/resvg-js')
+  const { articleSvg } = await import('./article-image.mjs')
+  const fonts = ['Outfit-Bold.ttf', 'Outfit-Medium.ttf'].map((f) => path.join(rootDir, 'scripts/assets/fonts', f))
+  const depuis = parisDate(new Date(Date.now() - 864e5))
+  let n = 0
+  for (const reseau of ['x', 'linkedin']) {
+    for (const rel of fichiers(reseau, depuis)) {
+      for (const post of readJson(rel).posts || []) {
+        if (!post.visuel || !post.id) continue
+        const out = path.join(rootDir, IMG_DIR, `${post.id}.png`)
+        if (fs.existsSync(out)) continue
+        const svg = articleSvg({ kicker: post.visuel.kicker, title: post.visuel.titre }, FORMAT[reseau])
+        const png = new Resvg(svg, { fitTo: { mode: 'width', value: FORMAT[reseau].w }, font: { fontFiles: fonts, loadSystemFonts: false, defaultFontFamily: 'Outfit' } }).render().asPng()
+        fs.mkdirSync(path.dirname(out), { recursive: true })
+        fs.writeFileSync(out, png)
+        n++
+      }
+    }
+  }
+  console.log(`Visuels de posts créés : ${n}`)
+}
+
+/* ------------------------------------------------------------------ API Buffer (GraphQL) */
+
+async function gql(query, variables = {}) {
+  const res = await fetch(API, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, variables })
+  })
+  const json = await res.json().catch(() => ({}))
+  if (res.status === 429) throw new Error(`Buffer : limite de requêtes atteinte, réessaie dans ${res.headers.get('retry-after') || '?'} s`)
+  if (!res.ok || json.errors?.length) throw new Error(`Buffer ${res.status} : ${JSON.stringify(json.errors || json).slice(0, 300)}`)
+  return json.data
+}
+
+async function canaux() {
+  const d = await gql('query { account { organizations { id name } } }')
+  const out = []
+  for (const org of d.account.organizations) {
+    const c = await gql('query($id: OrganizationId!) { channels(input: { organizationId: $id }) { id name displayName service type isDisconnected isQueuePaused } }', { id: org.id })
+    for (const ch of c.channels) out.push({ ...ch, organisation: org.name })
+  }
+  return out
+}
+
+async function canalDe(reseau, cache) {
+  const env = reseau === 'x' ? process.env.BUFFER_X_CHANNEL_ID : process.env.BUFFER_LINKEDIN_CHANNEL_ID
+  if (env) return env
+  cache.list ||= await canaux()
+  const ok = cache.list.filter((c) => String(c.service).toLowerCase() === SERVICE[reseau] && !c.isDisconnected)
+  if (ok.length !== 1) throw new Error(`${ok.length} canal(aux) ${SERVICE[reseau]} dans Buffer : précise la variable BUFFER_${reseau.toUpperCase()}_CHANNEL_ID (voir « canaux »)`)
+  return ok[0].id
+}
+
+const CREATE = `mutation($input: CreatePostInput!) {
+  createPost(input: $input) {
+    ... on PostActionSuccess { post { id status dueAt } }
+    ... on MutationError { message }
+  }
+}`
+
+// Carte de lien LinkedIn pour une page de dodje.fr (titre, description et image de l'article).
+function carteLien(url) {
+  const m = url.match(/^https:\/\/(?:www\.)?dodje\.fr\/(actualites|histoire|blog|guides|outils)\/([^/?#]+)/)
+  const meta = m ? pageMeta(m[1], `${m[2].replace(/\.html$/, '')}.html`) : null
+  if (!meta) return { url }
+  // L'image 16:9 de chaque article est créée au déploiement (article-image.mjs --missing).
+  return { url, title: meta.title, description: meta.description, thumbnail: { url: `${SITE}/img/articles/${m[2].replace(/\.html$/, '')}-16x9.png` } }
+}
+
+// Entrée de createPost pour un post (exportée pour les essais).
+export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image }) {
+  const input = {
+    channelId,
+    text: texte,
+    schedulingType: 'automatic',
+    mode: 'customScheduled',
+    dueAt: new Date(parisToIso(date, post.heure)).toISOString(),
+    needsApproval: false,
+    assets: image ? [{ image: { url: image } }] : [],
+    source: 'dodje-social'
+  }
+  if (mode !== 'auto') input.saveToDraft = true
+  if (reseau === 'x' && post.fil?.length) {
+    input.metadata = { twitter: { thread: [{ text: texte }, ...post.fil.map((t) => ({ text: t }))] } }
+  }
+  const lien = liens(texte)[0]
+  if (reseau === 'linkedin' && lien && !image) input.metadata = { linkedin: { linkAttachment: carteLien(lien) } }
+  return input
+}
+
+async function enLigne(url) {
+  for (let i = 0; i < 6; i++) {
+    const r = await fetch(url, { method: 'HEAD' }).catch(() => null)
+    if (r?.ok) return true
+    await new Promise((ok) => setTimeout(ok, 20000))
+  }
+  return false
+}
+
+/* ------------------------------------------------------------------ envoi */
+
+async function envoyer({ essai }) {
+  const cfg = config()
+  const log = journal()
+  const deja = new Set(log.map((x) => x.id))
+  const today = parisDate()
+  const cache = {}
+  if (!essai && !KEY) {
+    console.log('Clé Buffer absente (secret BUFFER_API_KEY) : rien n\'est envoyé.')
+    return
+  }
+  let envoyes = 0
+  for (const reseau of ['x', 'linkedin']) {
+    const c = cfg[reseau] || {}
+    if (!c.actif) { console.log(`${reseau} : arrêté dans data/social-config.json`); continue }
+    // Aujourd'hui et demain seulement : un vieux fichier ne part jamais en retard.
+    for (const rel of fichiers(reseau, today).slice(0, 2)) {
+      const res = verifierFichier(rel, { log })
+      if (!res.ok) { console.log(`✗ ${rel} refusé par le contrôle, rien n'est envoyé (node scripts/social.mjs verifier ${rel})`); continue }
+      let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && ['brouillon', 'programme'].includes(x.statut)).length
+      for (const { post, texte } of res.posts) {
+        if (deja.has(post.id)) continue
+        if (place <= 0) { console.log(`- ${post.id} : plafond du jour atteint`); continue }
+        if (new Date(parisToIso(res.date, post.heure)).getTime() < Date.now() + 10 * 60e3) {
+          console.log(`- ${post.id} : heure passée (${post.heure}), pas envoyé`)
+          if (!essai) log.push(entree(reseau, res.date, post, texte, 'expire'))
+          continue
+        }
+        const entry = entree(reseau, res.date, post, texte, c.mode === 'auto' ? 'programme' : 'brouillon')
+        try {
+          let image = post.visuel ? imageUrl(post.id) : null
+          if (image && !essai && !(await enLigne(image))) {
+            console.log(`! ${post.id} : visuel pas encore en ligne, envoyé sans image`)
+            image = null
+          }
+          const channelId = essai ? `<canal ${reseau}>` : await canalDe(reseau, cache)
+          const input = entreeBuffer(reseau, post, texte, { channelId, mode: c.mode, date: res.date, image })
+          if (essai) {
+            console.log(`\n[essai] ${post.id} → ${input.saveToDraft ? 'brouillon' : 'programmé'} ${input.dueAt}${image ? ' + visuel' : ''}${input.metadata ? ` + ${Object.keys(input.metadata)[0]}` : ''}`)
+            console.log([texte, ...(post.fil || [])].join('\n  ---\n').split('\n').map((l) => `    ${l}`).join('\n'))
+            continue
+          }
+          const r = (await gql(CREATE, { input })).createPost
+          if (r?.message && !r.post) throw new Error(r.message)
+          entry.buffer = { id: r.post.id, status: r.post.status }
+          console.log(`✓ ${post.id} envoyé à Buffer (${r.post.status}, ${post.heure})`)
+          envoyes++
+          place--
+        } catch (e) {
+          entry.statut = 'erreur'
+          entry.erreur = String(e.message).slice(0, 300)
+          console.log(`✗ ${post.id} : ${entry.erreur}`)
+        }
+        if (!essai) log.push(entry)
+      }
+    }
+  }
+  if (!essai) writeJson(LOG_PATH, log)
+  console.log(`\n${envoyes} post(s) envoyé(s).`)
+  if (!essai && log.some((x) => x.statut === 'erreur' && x.envoyeLe > new Date(Date.now() - 36e5).toISOString())) process.exitCode = 1
+}
+
+function entree(reseau, date, post, texte, statut) {
+  return { id: post.id, reseau, date, heure: post.heure, rubrique: post.rubrique, texte, ...(post.fil ? { fil: post.fil } : {}), statut, envoyeLe: new Date().toISOString() }
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const [cmd] = process.argv.slice(2)
+  if (cmd === 'visuels') await visuels()
+  else if (cmd === 'envoyer') await envoyer({ essai: process.argv.includes('--essai') })
+  else if (cmd === 'canaux') {
+    if (!KEY) { console.log('BUFFER_API_KEY requis.'); process.exit(1) }
+    for (const c of await canaux()) console.log(`${c.id}  ${c.service}/${c.type}  ${c.displayName || c.name}  (${c.organisation})${c.isDisconnected ? ' DÉCONNECTÉ' : ''}`)
+  } else {
+    console.log('Usage : node scripts/social-buffer.mjs visuels | envoyer [--essai] | canaux')
+    process.exit(1)
+  }
+}

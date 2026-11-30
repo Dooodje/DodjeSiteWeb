@@ -1,0 +1,24 @@
+{
+  "reseau": "x",
+  "date": "2026-12-02",
+  "posts": [
+    {
+      "id": "2026-12-02-x-1",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "texte": "Il y a 25 ans jour pour jour, Enron faisait faillite.\n\nRéponse au quiz d'hier : son action est passée de 90,75 $ à 0,26 $ en 15 mois. C, donc.\n\nComment la 7e entreprise des États-Unis s'est effondrée, le fil 👇",
+      "fil": [
+        "Enron, c'est un géant texan de l'énergie. En 2000 : 111 milliards de dollars de chiffre d'affaires et 21 000 salariés, selon History.com.\n\nSur le papier, une machine à cash.",
+        "Le problème : des pertes et des dettes cachées dans des sociétés à côté, hors des comptes officiels.\n\nEn octobre 2001, Enron annonce une perte de 638 millions de dollars. La confiance s'effondre en quelques semaines.",
+        "Le 2 décembre 2001, faillite.\n\nLes plus touchés : les salariés. Beaucoup avaient leur épargne retraite en actions Enron. Ils ont perdu leur job et leur épargne le même mois.",
+        "La leçon : ne mets pas ton salaire et ton épargne dans le même panier.\n\nL'histoire complète : https://dodje.fr/histoire/faillite-enron-2001-scandale-comptable"
+      ],
+      "visuel": { "kicker": "Histoire", "titre": "Enron : de 90,75 $ à 0,26 $ en 15 mois" },
+      "sources": [
+        { "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy", "extrait": "On December 2, 2001, the Enron Corporation files for Chapter 11 bankruptcy protection in a New York court. Enron rose as high as number seven on Fortune magazine's list. In 2000, the company employed 21,000 people and posted revenue of $111 billion. Enron's stock price dropping from $90.75 in August 2000 to $0.26 by closing on November 30, 2001." },
+        { "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy", "extrait": "In October Enron shocked investors when it announced that it was going to post a $638 million loss for the third quarter." }
+      ],
+      "calculs": ["Du 2 décembre 2001 au 2 décembre 2026 : 25 ans.", "D'août 2000 à novembre 2001 : 15 mois."]
+    }
+  ]
+}
