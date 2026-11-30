@@ -96,5 +96,19 @@
       "id": "6b0d6ebf8662a3cafbe15ece",
       "status": "draft"
     }
+  },
+  {
+    "id": "2026-12-02-x-1",
+    "reseau": "x",
+    "date": "2026-12-02",
+    "heure": "08:30",
+    "rubrique": "histoire",
+    "texte": "Il y a 25 ans jour pour jour, la 7e entreprise des États-Unis faisait faillite. Ses salariés ont tout perdu deux fois.\n\nRéponse au quiz d'hier : C. L'action Enron est passée de 90,75 $ en août 2000 à 0,26 $ le 30 novembre 2001.\n\nEnron, c'était qui ?\nUn géant texan de l'énergie. En 2000 : 111 milliards de dollars de chiffre d'affaires et 21 000 salariés, selon History.com. Le genre d'entreprise dont personne n'imaginait la chute.\n\nQu'est-ce qui a cassé ?\nDes pertes et des dettes cachées dans des sociétés à côté, hors des comptes officiels. En octobre 2001, Enron annonce une perte de 638 millions de dollars. La confiance s'effondre en quelques semaines. Le 2 décembre 2001, faillite.\n\nPourquoi « deux fois » ?\nBeaucoup de salariés avaient leur épargne retraite en actions Enron. Le même mois, ils ont perdu leur emploi et leur épargne.\n\nCe que ça veut dire pour toi\n→ Ton salaire dépend déjà de ton employeur. Si ton épargne en dépend aussi, tu cumules le risque.\n→ Une entreprise énorme et admirée peut tomber. Grosse et solide, ce n'est pas pareil.\n→ Quand quelque chose monte sans que personne n'arrive à expliquer comment, c'est un signal d'alerte, pas une preuve de réussite.\n\nL'histoire complète : https://dodje.fr/histoire/faillite-enron-2001-scandale-comptable\n\nPas un conseil en investissement.",
+    "statut": "brouillon",
+    "envoyeLe": "2026-11-30T12:43:01.846Z",
+    "buffer": {
+      "id": "6b0d6f5701baa2487da58cd7",
+      "status": "draft"
+    }
   }
 ]
