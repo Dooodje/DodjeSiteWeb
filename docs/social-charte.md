@@ -22,19 +22,28 @@ Le pote qui s'y connaît, pas le prof ni le banquier, ni le « growth hacker ».
 - Jamais moqueur envers le lecteur. On peut être irrévérencieux envers les systèmes, pas envers les gens.
 - Les réseaux de Dodje ne font pas de politique, ne commentent pas les drames, n'encouragent jamais à acheter ou vendre quoi que ce soit.
 
-## X (@DodjeApp)
+## X (@DodjeApp, compte Premium)
 
-- **280 caractères** (un lien compte pour 23, un emoji pour 2). La première ligne fait tout le travail.
+Le compte est Premium : les posts peuvent être longs (le contrôle accepte jusqu'à 4 000 caractères, `"premium": true` dans `data/social-config.json`).
+**On en profite pour être vraiment utile** : un post long Dodje, c'est un mini-guide que le lecteur enregistre ou partage à un pote.
+
 - 3 à 4 posts par jour, au moins 2 h d'écart, entre 07:00 et 22:00. Créneaux qui marchent : 08:00-08:30, 12:15-12:45, 18:00-18:30, 21:00.
-- 2 emojis maximum, 1 hashtag maximum (souvent aucun), 1 point d'exclamation maximum.
-- **1 lien par jour maximum** : X montre moins les posts avec lien. Le lien va à la fin.
-- Un **fil** (`fil`, 7 posts maximum) pour les histoires et les explications en plusieurs étapes. Le premier post annonce la suite (« le fil 👇 »).
+- **Au moins 2 posts longs par jour** (plus de 280 caractères, idéalement 600 à 1 500), plus 1 ou 2 courts (quiz, question, coulisses).
+- **L'accroche** : le premier paragraphe (220 caractères maximum) est tout ce qu'on voit avant « Afficher plus ». Il promet un bénéfice clair : « Ce qu'il faut savoir pour ne pas stresser devant ton compte », « Explication en 2 minutes ».
+- **La structure d'un post long** : des intertitres courts qui sont les questions que le lecteur se pose (« Qui la touche ? », « Combien ? », « Pourquoi elle n'est pas là le 15 ? »), des listes avec « → », des paragraphes de 1 à 3 phrases, une ligne vide entre chaque bloc.
+- **Utile, ça veut dire** : des montants, des dates, qui a droit à quoi, quoi faire et quand, l'erreur à éviter. Le lecteur doit pouvoir agir ou comprendre sans cliquer nulle part.
+- Une fin qui sert : « Ce qu'il faut retenir », le prochain rendez-vous daté, ou le lien vers l'article complet. Jamais un résumé de ce qu'on vient de lire.
+- 3 emojis maximum (souvent un seul, « 👇 » après l'accroche), 1 hashtag maximum (souvent aucun), 2 points d'exclamation maximum.
+- **1 lien par jour maximum**, en fin de post. Sur un post long, X n'affiche pas d'aperçu du lien : le post doit se suffire à lui-même.
 - Un **visuel** (`visuel`) sur 1 post par jour environ : le chiffre du jour ou le titre d'une histoire.
+- Le **fil** (`fil`) reste possible, mais le post long le remplace presque toujours.
 
 Rubriques X :
 | Rubrique | Ce que c'est | Exemple d'accroche |
 |---|---|---|
 | `actu` | Ce qui change cette semaine pour l'argent des 18-35 ans | « La prime de Noël tombe le 15 décembre. » |
+| `guide` | Le mode d'emploi pratique d'un sujet du moment (post long) : qui, combien, quand, quoi faire | « Prime de Noël : ce qu'il faut savoir pour ne pas stresser devant ton compte 👇 » |
+| `pedagogie` | Une notion expliquée avec un exemple chiffré (post long) | « Ton Livret A te rapporte de l'argent. Et pourtant, tu t'appauvris. » |
 | `idee-recue` | Une phrase que tout le monde répète, démontée | « « Changer de tranche fait baisser ton salaire. » Non. » |
 | `quiz` | Une question à 3 choix, réponse plus tard dans la journée ou le lendemain | « Petit quiz. » |
 | `reponse-quiz` | La réponse, avec l'explication en une phrase | « Réponse au quiz de ce matin : C. » |
@@ -55,7 +64,7 @@ Rubriques X :
 - 3 emojis maximum, 3 hashtags maximum (en fin de post, facultatif).
 - Dès qu'on parle de bourse, de crypto ou de placement : terminer par « Pas un conseil en investissement. »
 
-Rubriques LinkedIn : `coulisses` (build in public), `appli` (comment le jeu enseigne), `pedagogie` (une notion expliquée avec un exemple chiffré), `actu` (ce qui change, angle « ce que ça veut dire »), `histoire` (une histoire de l'argent et sa leçon), `article` (relais d'un article, avec l'essentiel dans le post), `chiffre`.
+Rubriques LinkedIn : `coulisses` (build in public), `appli` (comment le jeu enseigne), `guide` (le mode d'emploi d'un sujet du moment), `pedagogie` (une notion expliquée avec un exemple chiffré), `actu` (ce qui change, angle « ce que ça veut dire »), `histoire` (une histoire de l'argent et sa leçon), `article` (relais d'un article, avec l'essentiel dans le post), `chiffre`.
 
 ## Les faits
 

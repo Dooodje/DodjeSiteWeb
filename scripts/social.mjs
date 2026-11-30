@@ -23,11 +23,13 @@ export const LOG_PATH = 'data/social-log.json'
 export const RESEAUX = {
   x: {
     label: 'X',
-    max: 280, // caractères pondérés (lien = 23, emoji = 2)
-    emojis: 2,
+    max: 280, // caractères pondérés (lien = 23, emoji = 2) ; compte Premium : maxPremium
+    maxPremium: 4000, // X Premium accepte 25 000, mais au-delà de 4 000 plus personne ne lit
+    accroche: 220, // premier paragraphe d'un post long : visible avant « Afficher plus »
+    emojis: 3,
     hashtags: 1,
-    exclamations: 1,
-    rubriques: ['actu', 'idee-recue', 'quiz', 'reponse-quiz', 'chiffre', 'histoire', 'article', 'coulisses', 'appli', 'question']
+    exclamations: 2,
+    rubriques: ['actu', 'guide', 'pedagogie', 'idee-recue', 'quiz', 'reponse-quiz', 'chiffre', 'histoire', 'article', 'coulisses', 'appli', 'question']
   },
   linkedin: {
     label: 'LinkedIn',
@@ -37,7 +39,7 @@ export const RESEAUX = {
     emojis: 3,
     hashtags: 3,
     exclamations: 2,
-    rubriques: ['coulisses', 'appli', 'pedagogie', 'actu', 'histoire', 'article', 'chiffre']
+    rubriques: ['coulisses', 'appli', 'pedagogie', 'guide', 'actu', 'histoire', 'article', 'chiffre']
   }
 }
 
@@ -162,10 +164,15 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
 
   // Longueur
   if (reseau === 'x') {
+    const max = config().x?.premium ? R.maxPremium : R.max
     ;[t0, ...fil].forEach((part, i) => {
       const n = longueurX(part)
-      if (n > R.max) err.push(`${i ? `post ${i + 1} du fil` : 'post'} trop long pour X : ${n}/${R.max}`)
+      if (n > max) err.push(`${i ? `post ${i + 1} du fil` : 'post'} trop long pour X : ${n}/${max}`)
     })
+    if (longueurX(t0) > 280) {
+      const first = t0.split(/\n\s*\n/)[0]
+      if (first.length > R.accroche) err.push(`post long : le premier paragraphe (l'accroche visible avant « Afficher plus ») fait ${first.length}/${R.accroche} caractères`)
+    }
     if (fil.length && !/(🧵|\(1\/|1\/\d)/.test(t0) && !/\n?👇|⬇️|suite|fil/i.test(t0)) warn.push('premier post d\'un fil : annonce la suite (« Le fil 👇 » ou « 1/5 »)')
   } else {
     if (t.length > R.max) err.push(`trop long : ${t.length}/${R.max} caractères`)
@@ -176,7 +183,7 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
 
   // Ton
   for (const b of [...BANNED, ...BANNED_SOCIAL]) {
-    const re = b === 'vous' ? /\bvous\b/i : null
+    const re = b === 'vous' ? /(^|[^\p{L}-])vous(?![\p{L}-])/iu : null
     if (re ? re.test(t) : low.includes(b)) err.push(b === 'vous' ? 'vouvoiement : on tutoie toujours' : `tournure interdite : « ${b} »`)
   }
   if (emojis(t) > R.emojis) err.push(`trop d'emojis : ${emojis(t)}/${R.emojis}`)
@@ -251,6 +258,10 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   if (posts.length > (cfg.maxParJour ?? 4)) errs.push(`${posts.length} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json)`)
   const avecLien = posts.filter((x) => liens(x.texte || '').length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
+  if (reseau === 'x' && cfg.premium && cfg.longsParJour) {
+    const longs = posts.filter((x) => longueurX(cleanText(x.texte || '')) > 280).length
+    if (longs < Math.min(cfg.longsParJour, posts.length)) errs.push(`${longs} post(s) long(s) : ${cfg.longsParJour} attendus par jour (posts utiles de plus de 280 caractères)`)
+  }
   const ids = new Set()
   const heures = posts.map((x) => x.heure).sort()
   for (let i = 1; i < heures.length; i++) {
@@ -304,7 +315,7 @@ function afficher(res) {
   for (const e of res.errs) console.log(`✗ ${e}`)
   for (const r of res.posts) {
     const mark = r.err.length ? '✗' : '✓'
-    const n = res.reseau === 'x' ? `${longueurX(r.texte)}/280${r.fil.length ? ` + fil de ${r.fil.length}` : ''}` : `${r.texte.length} car.`
+    const n = res.reseau === 'x' ? `${longueurX(r.texte)} car.${r.fil.length ? ` + fil de ${r.fil.length}` : ''}` : `${r.texte.length} car.`
     console.log(`${mark} ${r.post.id} ${r.post.heure} [${r.post.rubrique}] ${n}`)
     for (const e of r.err) console.log(`    ✗ ${e}`)
     for (const w of r.warn) console.log(`    ! ${w}`)

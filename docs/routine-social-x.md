@@ -1,6 +1,6 @@
 # Tâche planifiée : les posts X du jour (@DodjeApp)
 
-Objectif : **3 à 4 posts par jour sur X**, tendance, utiles et un peu drôles, pour faire connaître Dodje auprès des 18-35 ans.
+Objectif : **3 à 4 posts par jour sur X**, dont **au moins 2 posts longs vraiment utiles** (le compte est Premium), tendance et un peu drôles, pour faire connaître Dodje auprès des 18-35 ans.
 Tu travailles seul. Selon `data/social-config.json`, tes posts arrivent dans Buffer en brouillon (le fondateur valide) ou partent seuls : écris toujours comme s'ils partaient seuls.
 
 ## 1. Préparer
@@ -25,7 +25,9 @@ Suis la grille du jour (`grille` dans `data/social-config.json`) : 3 ou 4 rubriq
 
 Crée `content/social/x/<AAAA-MM-JJ>.json` (format : `docs/social-charte.md`). Ids : `<date>-x-1`, `<date>-x-2`...
 - Heures : entre 07:00 et 22:00, 2 h d'écart minimum, en commençant au moins 2 h après l'heure actuelle (le post doit être envoyé avant son heure).
-- Une accroche qui arrête le pouce : une situation vécue, une idée reçue, un chiffre étonnant. Pas de « Le saviez-vous ».
+- **Au moins 2 posts longs** (`guide`, `pedagogie`, `histoire`, `actu`, `chiffre` : 600 à 1 500 caractères), structurés en questions que le lecteur se pose, avec les montants, les dates et quoi faire. Modèles : `content/social/exemples/x-2026-12-01.json` (prime de Noël, Livret A) et `x-2026-12-02.json` (Enron).
+- Le test d'un post long : est-ce que quelqu'un l'enregistrerait ou l'enverrait à un pote ? Si non, ajoute le concret qui manque (qui a droit, combien, quand, l'erreur à éviter) ou fais-en un post court.
+- Une accroche qui arrête le pouce (le premier paragraphe, 220 caractères maximum, est tout ce qu'on voit avant « Afficher plus ») : une situation vécue, une idée reçue, un chiffre étonnant, plus la promesse de ce qu'on va apprendre. Pas de « Le saviez-vous ».
 - Un seul message par post. Le lecteur doit apprendre un truc même s'il ne clique jamais.
 - 1 visuel par jour environ, sur le post le plus fort.
 - Relis chaque post à voix haute : si ça sonne comme une pub ou un manuel, réécris.

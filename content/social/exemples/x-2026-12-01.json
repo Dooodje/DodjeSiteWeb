@@ -5,24 +5,50 @@
     {
       "id": "2026-12-01-x-1",
       "heure": "08:15",
-      "rubrique": "chiffre",
-      "texte": "Ton Livret A rapporte 1,7 %. Les prix ont pris 2,9 % sur un an en novembre, selon l'Insee.\n\nSur 1 000 € : 17 € d'intérêts, mais 29 € de plus pour les mêmes courses.\n\nTon épargne est à l'abri. Elle ne grossit pas pour autant.",
-      "visuel": { "kicker": "Le chiffre", "titre": "Livret A : 1,7 %. Les prix : +2,9 %." },
+      "rubrique": "guide",
+      "texte": "Prime de Noël 2026 : elle part à partir du mardi 15 décembre. Ce qu'il faut savoir pour ne pas stresser devant ton compte 👇\n\nQui la touche ?\nLes personnes qui ont touché le RSA, l'ASS ou l'AER. Environ 2,3 millions de foyers, selon Service Public. Aucune démarche : la CAF, la MSA ou France Travail la versent toutes seules.\n\nQui ne la touche pas ?\nSi tu touches seulement les APL, les allocations familiales ou la prime d'activité, tu n'y as pas droit. Et c'est une seule prime par foyer, pas une par personne.\n\nCombien ?\n→ Personne seule au RSA : 152,45 €\n→ Couple sans enfant : 228,68 €\n→ Couple avec 2 enfants : 320,15 €\n→ ASS ou AER : 152,45 €, quel que soit le foyer\nElle n'est pas imposable.\n\nPourquoi elle n'est pas là le 15 ?\nLe 15 décembre, c'est la date d'envoi. Selon ta banque, le virement peut mettre jusqu'à 8 jours ouvrés. Avec le 25 décembre férié, ça peut aller jusqu'au lundi 28 décembre. Pas la peine d'appeler la CAF avant.\n\nUn détail : le versement dépend d'un décret qui n'était pas encore publié fin novembre. La date est annoncée, pas encore gravée dans le marbre.\n\nTous les montants : https://dodje.fr/actualites/prime-de-noel-2026-versement-15-decembre",
       "sources": [
-        { "url": "https://www.insee.fr/fr/statistiques/9161375", "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre." },
-        { "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie", "extrait": "Le Livret A rémunère 1,70 % depuis le 1er août 2026." }
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026, pour les personnes qui ont bénéficié du RSA, de l'ASS ou de l'AER. Elle concerne environ 2,3 millions de ménages aux revenus modestes. Le versement de la prime de Noël 2026 est conditionné à la publication d'un décret ministériel. ASS ou AER : le montant est fixe et s'élève à 152,45 €. La prime de Noël n'est pas imposable."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "Bénéficiaires du RSA en métropole et en Outre-mer (sauf Mayotte) : personne seule 152,45 € ; couple sans enfant 228,68 € ; couple avec 2 enfants 320,15 €."
+        },
+        {
+          "url": "https://money.wizbii.com/advices/prime-de-noel-2026-date-versement",
+          "extrait": "Le versement sera effectué automatiquement par la Caf, la MSA ou France Travail, selon l'allocation perçue. Les personnes percevant uniquement des aides au logement, des allocations familiales ou la prime d'activité ne sont donc pas éligibles à cette aide. Une seule prime de Noël est versée par foyer. Il faudra parfois patienter jusqu'à 8 jours ouvrés pour recevoir l'argent."
+        }
       ],
-      "calculs": ["1,7 % de 1 000 € = 17 €", "2,9 % de 1 000 € = 29 €"]
+      "calculs": [
+        "8 jours ouvrés après le mardi 15 décembre 2026 (16, 17, 18, 21, 22, 23, 24 puis 28 décembre, le 25 décembre étant férié) = lundi 28 décembre 2026."
+      ]
     },
     {
       "id": "2026-12-01-x-2",
       "heure": "12:30",
-      "rubrique": "article",
-      "texte": "Prime de Noël : virement à partir du mardi 15 décembre.\n\n152,45 € pour une personne seule au RSA, 320,15 € pour un couple avec 2 enfants. Aucune démarche.\n\nMais selon ta banque, ça peut arriver jusqu'au 28 décembre.\n\nLes montants : https://dodje.fr/actualites/prime-de-noel-2026-versement-15-decembre",
+      "rubrique": "chiffre",
+      "texte": "Ton Livret A te rapporte de l'argent. Et pourtant, tu t'appauvris un peu. Explication en 2 minutes.\n\nLe Livret A rapporte 1,7 % par an. Les prix, eux, ont augmenté de 2,9 % sur un an en novembre, selon l'estimation de l'Insee publiée le 27 novembre 2026.\n\nSur 1 000 € pendant un an :\n→ ton livret te verse 17 €\n→ les mêmes courses coûtent 29 € de plus\n→ résultat, tu as perdu 12 € de pouvoir d'achat\n\nC'est ce qu'on appelle le rendement réel : le taux affiché moins l'inflation. Ici, 1,7 moins 2,9, soit 1,2 point dans le rouge.\n\nAlors, on fuit le Livret A ?\nNon. Il n'est pas fait pour s'enrichir. Il est fait pour avoir de l'argent dispo du jour au lendemain, sans pouvoir perdre un euro. C'est l'endroit logique pour ton épargne de précaution : la somme qui t'évite le découvert quand la voiture lâche.\n\nCe qu'il faut retenir :\n→ l'argent de secours sur un livret, c'est cohérent\n→ l'argent dont tu n'auras pas besoin avant des années, le laisser dormir là te coûte un peu chaque année, tant que les prix montent plus vite que le taux\n\nProchain rendez-vous : le taux du Livret A sera revu au 1er février 2027. La Banque de France le calcule en janvier à partir de l'inflation de juillet à décembre 2026.",
+      "visuel": {
+        "kicker": "Le chiffre",
+        "titre": "Livret A : 1,7 %. Les prix : +2,9 %."
+      },
       "sources": [
-        { "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502", "extrait": "Bénéficiaires du RSA en métropole et en Outre-mer (sauf Mayotte) : personne seule 152,45 € ; couple avec 2 enfants 320,15 €. À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026." }
+        {
+          "url": "https://www.insee.fr/fr/statistiques/9161375",
+          "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre."
+        },
+        {
+          "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie",
+          "extrait": "Le Livret A rapporte 1,7 % par an depuis la révision de l'été 2026, soit 1,2 point de moins que la hausse des prix de novembre. La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026."
+        }
       ],
-      "calculs": ["8 jours ouvrés après le mardi 15 décembre 2026 (le 25 décembre étant férié) = lundi 28 décembre 2026."]
+      "calculs": [
+        "1,7 % de 1 000 € = 17 €",
+        "2,9 % de 1 000 € = 29 €",
+        "29 € - 17 € = 12 €"
+      ]
     },
     {
       "id": "2026-12-01-x-3",
@@ -30,16 +56,26 @@
       "rubrique": "quiz",
       "texte": "Petit quiz.\n\nEn août 2000, l'action Enron vaut 90,75 $. C'est la 7e entreprise des États-Unis.\n\n15 mois plus tard, elle vaut combien ?\n\nA. 45 $\nB. 12 $\nC. 0,26 $\n\nRéponse demain matin, pour les 25 ans de sa faillite.",
       "sources": [
-        { "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy", "extrait": "Enron rose as high as number seven on Fortune magazine's list. Enron's stock price dropping from $90.75 in August 2000 to $0.26 by closing on November 30, 2001." },
-        { "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy", "extrait": "The company's stock price plummeted from a high of $90 per share in mid-2000 to less than $12 by the beginning of November 2001." }
+        {
+          "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy",
+          "extrait": "On December 2, 2001, the Enron Corporation files for Chapter 11 bankruptcy protection in a New York court. Enron rose as high as number seven on Fortune magazine's list. In 2000, the company employed 21,000 people and posted revenue of $111 billion. Enron's stock price dropping from $90.75 in August 2000 to $0.26 by closing on November 30, 2001."
+        },
+        {
+          "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+          "extrait": "In October Enron shocked investors when it announced that it was going to post a $638 million loss for the third quarter. The company's stock price plummeted from a high of $90 per share in mid-2000 to less than $12 by the beginning of November 2001."
+        }
       ],
-      "calculs": ["D'août 2000 à novembre 2001 : 15 mois.", "Mauvaise réponse du quiz : 90,75 $ divisé par 2, arrondi à 45 $.", "Du 2 décembre 2001 au 2 décembre 2026 : 25 ans."]
+      "calculs": [
+        "D'août 2000 à novembre 2001 : 15 mois.",
+        "Mauvaise réponse du quiz : 90,75 $ divisé par 2, arrondi à 45 $.",
+        "Du 2 décembre 2001 au 2 décembre 2026 : 25 ans."
+      ]
     },
     {
       "id": "2026-12-01-x-4",
       "heure": "21:00",
       "rubrique": "coulisses",
-      "texte": "Problème du jour : quand tu tapes « dodje » sur Google, il te propose « dodge ».\n\nLes pick-up américains.\n\nNous, on fait un jeu gratuit pour comprendre l'argent. Avec un j.\n\nSi tu parles de nous un jour, écris bien Dodje. Google finira par comprendre."
+      "texte": "Problème du jour : quand tu tapes « dodje » sur Google, il te propose « dodge ». Les pick-up américains.\n\nNous, on fait un jeu gratuit pour comprendre l'argent. Avec un j.\n\nPourquoi Google fait ça ? Parce que « dodje » est un mot rare, à une lettre d'une marque énorme. Il pense que tu t'es trompé.\n\nÇa s'arrange quand assez de gens écrivent Dodje correctement et cliquent sur nous quand ils nous cherchent. Donc si tu parles de nous un jour : Dodje, avec un j. Google finira par comprendre."
     }
   ]
 }

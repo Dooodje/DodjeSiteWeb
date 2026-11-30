@@ -1,18 +1,51 @@
 {
-  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md.",
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md. premium=true (X) : posts longs jusqu'à 4 000 caractères.",
   "x": {
     "actif": true,
     "mode": "brouillon",
+    "premium": true,
     "maxParJour": 4,
+    "longsParJour": 2,
     "lienParJour": 1,
     "grille": {
-      "lundi": ["actu", "idee-recue", "quiz", "reponse-quiz"],
-      "mardi": ["chiffre", "article", "question"],
-      "mercredi": ["histoire", "idee-recue", "quiz", "reponse-quiz"],
-      "jeudi": ["actu", "coulisses", "chiffre"],
-      "vendredi": ["histoire", "article", "question"],
-      "samedi": ["idee-recue", "quiz", "reponse-quiz"],
-      "dimanche": ["chiffre", "appli", "question"]
+      "lundi": [
+        "actu",
+        "guide",
+        "quiz",
+        "reponse-quiz"
+      ],
+      "mardi": [
+        "guide",
+        "chiffre",
+        "question"
+      ],
+      "mercredi": [
+        "histoire",
+        "pedagogie",
+        "quiz",
+        "reponse-quiz"
+      ],
+      "jeudi": [
+        "actu",
+        "guide",
+        "coulisses"
+      ],
+      "vendredi": [
+        "histoire",
+        "article",
+        "question"
+      ],
+      "samedi": [
+        "idee-recue",
+        "guide",
+        "quiz",
+        "reponse-quiz"
+      ],
+      "dimanche": [
+        "pedagogie",
+        "appli",
+        "question"
+      ]
     }
   },
   "linkedin": {
@@ -20,12 +53,27 @@
     "mode": "brouillon",
     "maxParJour": 2,
     "grille": {
-      "lundi": ["coulisses", "actu"],
-      "mardi": ["pedagogie"],
-      "mercredi": ["histoire", "appli"],
-      "jeudi": ["article"],
-      "vendredi": ["coulisses", "chiffre"],
-      "samedi": ["pedagogie"],
+      "lundi": [
+        "coulisses",
+        "actu"
+      ],
+      "mardi": [
+        "guide"
+      ],
+      "mercredi": [
+        "histoire",
+        "appli"
+      ],
+      "jeudi": [
+        "article"
+      ],
+      "vendredi": [
+        "coulisses",
+        "chiffre"
+      ],
+      "samedi": [
+        "pedagogie"
+      ],
       "dimanche": []
     }
   }
