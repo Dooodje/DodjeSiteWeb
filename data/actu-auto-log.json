@@ -233,6 +233,12 @@
       "date": "2026-11-29",
       "title": "Ticket restaurant supermarché 2027 : le Sénat vote la suite",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "prime-de-noel-2026-versement-15-decembre",
+      "date": "2026-11-30",
+      "title": "Prime de Noël 2026 : versement le 15 décembre, les montants",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
