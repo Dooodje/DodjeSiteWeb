@@ -1,0 +1,97 @@
+{
+  "kind": "histoire",
+  "slug": "faillite-enron-2001-scandale-comptable",
+  "kicker": "Arnaques et scandales",
+  "title": "Faillite d'Enron : de 90 dollars à 26 cents en 15 mois",
+  "primaryKeyword": "faillite enron",
+  "metaDescription": "Le 2 décembre 2001, Enron, 7e groupe américain, fait faillite. Son action passe de 90,75 $ à 0,26 $ et 12 000 salariés perdent leur épargne retraite.",
+  "eventDate": "2001-12-02",
+  "bluf": "Le 2 décembre 2001, il y a 25 ans, le géant texan de l'énergie Enron se déclare en faillite à New York. Un an plus tôt, c'était la 7e entreprise des États-Unis selon Fortune. Son action est passée de 90,75 $ en août 2000 à 0,26 $ le 30 novembre 2001, selon History.com. Ses comptes cachaient des pertes et des dettes, et ses salariés ont perdu leur épargne retraite.",
+  "keyFigures": [
+    { "value": "90,75 $", "label": "le cours de l'action Enron en août 2000, selon History.com" },
+    { "value": "0,26 $", "label": "le cours à la clôture du 30 novembre 2001, deux jours avant la faillite" },
+    { "value": "586 millions $", "label": "les bénéfices gonflés sur quatre ans, avoués en novembre 2001 selon l'IRES" },
+    { "value": "12 000", "label": "salariés du plan d'épargne retraite qui ont presque tout perdu, selon l'IRES" }
+  ],
+  "keyPoints": [
+    "En 2000, Enron emploie 21 000 personnes, affiche 111 milliards de dollars de chiffre d'affaires et se classe 7e entreprise américaine, selon History.com.",
+    "Ses dirigeants cachent des pertes et des dettes dans des filiales hors bilan, dont certaines sont gérées par le directeur financier Andrew Fastow lui-même.",
+    "En octobre 2001, Enron annonce 638 millions de dollars de pertes trimestrielles, puis avoue en novembre avoir gonflé ses bénéfices de 586 millions sur quatre ans.",
+    "Le 2 décembre 2001, l'entreprise se place sous la protection du chapitre 11 : c'est alors la plus grosse faillite d'entreprise de l'histoire américaine.",
+    "Les salariés, dont l'épargne retraite était placée surtout en actions Enron, perdent leur emploi et leurs économies en même temps."
+  ],
+  "sections": [
+    {
+      "h2": "Enron, c'était quoi avant la chute ?",
+      "html": "<p><strong>En 2000, Enron est la 7e entreprise des États-Unis au classement Fortune, avec 21 000 salariés et 111 milliards de dollars de chiffre d'affaires, selon History.com.</strong> Elle passe devant IBM et AT&amp;T, rappelle l'IRES, un institut de recherche français.</p><p>Au départ, Enron transporte du gaz au Texas. Puis la boîte de Houston se transforme en salle de marché géante : elle achète et revend de l'électricité, du gaz, et à peu près tout ce qui peut s'échanger. Wall Street adore. Les analystes la présentent comme l'entreprise du futur. Son patron, Kenneth Lay, est une star. En février 2001, son bras droit Jeffrey Skilling devient directeur général, selon l'Encyclopædia Britannica.</p><p>Petit détail sur les chiffres : l'IRES parle de 100 milliards de dollars de chiffre d'affaires, History.com et MoneyWeek de 111 milliards. Dans les deux cas, c'est énorme. Et dans les deux cas, une partie de ce succès était un décor de cinéma.</p>"
+    },
+    {
+      "h2": "Comment Enron a maquillé ses comptes ?",
+      "html": "<p><strong>Enron cachait ses pertes et ses dettes dans des filiales créées pour l'occasion, hors de ses comptes officiels, selon l'Encyclopædia Britannica.</strong> D'après MoneyWeek, 16 milliards de dollars de dettes dormaient ainsi loin des regards.</p><p>Le premier truc s'appelle la comptabilité « au prix du marché ». En gros, quand Enron signe un contrat qui doit rapporter pendant des années, elle inscrit tout de suite dans ses comptes le profit qu'elle espère. Si le contrat tourne mal plus tard, le bénéfice a déjà été affiché. Imagine que tu comptes dès aujourd'hui tous les salaires de ta future carrière comme de l'argent déjà gagné.</p><p>Le deuxième truc, ce sont les « entités ad hoc » : des sociétés montées avec des partenaires extérieurs, où Enron transfère ses activités qui perdent de l'argent. Ironie de l'histoire : certaines étaient dirigées par Andrew Fastow, le directeur financier d'Enron. Selon l'IRES, il a tiré plus de 30 millions de dollars de ces filiales avant d'être renvoyé.</p>"
+    },
+    {
+      "h2": "Que s'est-il passé entre octobre et décembre 2001 ?",
+      "html": "<p><strong>En octobre 2001, Enron annonce une perte de 638 millions de dollars sur le trimestre et une baisse de 1,2 milliard de ses fonds propres, selon l'Encyclopædia Britannica.</strong> C'est le début de la fin.</p><p>Quelques mois plus tôt, une vice-présidente, Sherron Watkins, avait envoyé à Kenneth Lay un mémo anonyme. Elle s'inquiétait des montages de Fastow et prévenait d'un possible scandale comptable. Le message n'a pas arrêté la machine.</p><p>Après l'annonce d'octobre, tout s'enchaîne. Fastow est renvoyé. Début novembre, l'action est déjà tombée sous 12 dollars. Puis Enron avoue avoir gonflé ses bénéfices de 586 millions de dollars sur les quatre dernières années, selon l'IRES. Un concurrent, Dynegy, accepte de racheter le groupe pour 8,4 milliards de dollars. Trois semaines plus tard, il renonce. Le 30 novembre, l'action clôture à 0,26 dollar. Le 2 décembre 2001, Enron se place sous la protection du chapitre 11 de la loi américaine sur les faillites, devant un tribunal de New York.</p>"
+    },
+    {
+      "h2": "Qui a payé la note ?",
+      "html": "<p><strong>Les salariés ont tout perdu en même temps : leur emploi et leur épargne retraite, placée surtout en actions Enron, selon l'Encyclopædia Britannica.</strong></p><p>D'après l'IRES, 4 500 salariés sont licenciés du jour au lendemain, soit 60 % des effectifs du siège de Houston. Chacun reçoit une indemnité de 4 500 $, quelle que soit son ancienneté. History.com, lui, parle de 5 600 emplois perdus à la fin de l'année. Les chiffres varient selon ce qu'on compte, mais le choc est le même.</p><p>Le plus dur, c'est la retraite. Aux États-Unis, beaucoup de salariés épargnent pour leurs vieux jours via un plan appelé 401(k). Chez Enron, ce plan était rempli d'actions de l'entreprise. Selon l'IRES, les 12 000 salariés concernés ont perdu quasiment toute sa valeur, parfois les économies de toute une vie. History.com chiffre à près de 2,1 milliards de dollars les plans de retraite partis en fumée.</p>"
+    },
+    {
+      "h2": "Qu'est devenu le scandale Enron ensuite ?",
+      "html": "<p><strong>Le scandale a fait tomber les dirigeants, le cabinet d'audit Arthur Andersen, et a changé la loi américaine dès 2002 avec le Sarbanes-Oxley Act, selon l'Encyclopædia Britannica.</strong></p><p>Andrew Fastow plaide coupable et témoigne contre ses anciens patrons. En mai 2006, Jeffrey Skilling est reconnu coupable de 19 chefs d'accusation sur 35, et Kenneth Lay de 10 chefs de fraude et de complot, selon History.com. En octobre 2006, Skilling, 52 ans, est condamné à plus de 24 ans de prison.</p><p>Arthur Andersen, l'un des plus grands cabinets d'audit au monde, avait détruit des documents qui accusaient Enron. Ses auditeurs sont condamnés, puis la décision est annulée en appel. Trop tard : la réputation du cabinet ne s'en relève pas. Quant au record de la plus grosse faillite américaine, il ne tient pas longtemps. Lehman Brothers le bat sept ans plus tard, en 2008, rappelle MoneyWeek.</p>"
+    },
+    {
+      "h2": "Pourquoi Enron compte encore pour ton argent ?",
+      "html": "<p><strong>Parce qu'Enron montre deux pièges toujours actuels : croire une entreprise parce qu'elle est à la mode, et mettre son salaire et son épargne dans le même panier.</strong></p><p>Le premier piège, c'est l'histoire trop belle. Une entreprise que tout le monde adore, des profits qui montent sans arrêt, des montages que personne ne comprend vraiment. On l'a vu avec les bulbes de la <a href=\"/histoire/tulipomanie-1637-premiere-bulle-speculative\">tulipomanie</a>, on le revoit avec certaines cryptos. Quand tu ne comprends pas comment une boîte gagne son argent, c'est une information, pas un détail.</p><p>Le deuxième piège est plus discret. Les salariés d'Enron avaient leur travail, leur salaire et leur retraite liés à une seule entreprise. Sur l'île de Dodje, c'est comme si ton atelier, ton moulin et ton phare dépendaient du même bâtiment : s'il brûle, tout part avec. C'est pour ça qu'on parle de diversification, l'idée derrière les fonds indiciels expliqués dans notre guide des <a href=\"/guides/etf-debutant-france-2026\">ETF pour débutants</a>. Et pour les bases, lis notre guide pour <a href=\"/guides/comprendre-la-bourse\">comprendre la bourse sans jargon</a>.</p>"
+    }
+  ],
+  "lesson": "Ne mets jamais toutes tes économies dans l'entreprise qui te paie déjà ton salaire. Si elle coule, tu perds ton job et ton épargne le même jour. Répartis ton argent entre plusieurs placements, et méfie-toi d'une entreprise dont tu ne comprends pas comment elle gagne son argent.",
+  "definitions": [
+    { "term": "Chapitre 11", "definition": "Une procédure de la loi américaine qui protège une entreprise de ses créanciers pendant qu'elle essaie de se réorganiser." },
+    { "term": "Hors bilan", "definition": "Des dettes ou des engagements qui n'apparaissent pas dans les comptes principaux d'une entreprise, souvent logés dans des filiales." },
+    { "term": "Plan 401(k)", "definition": "Un plan d'épargne retraite américain alimenté par le salarié et souvent par son employeur, proche d'un PER d'entreprise en France." },
+    { "term": "Cabinet d'audit", "definition": "Une société indépendante chargée de vérifier que les comptes d'une entreprise sont sincères." }
+  ],
+  "faq": [
+    { "question": "Quand Enron a fait faillite ?", "answer": "Enron s'est placée sous la protection du chapitre 11 de la loi américaine sur les faillites le 2 décembre 2001, devant un tribunal de New York. C'était alors la plus grosse faillite d'entreprise des États-Unis." },
+    { "question": "Pourquoi Enron a fait faillite ?", "answer": "Enron cachait ses pertes et ses dettes dans des filiales hors bilan et gonflait ses bénéfices. Quand la vérité est sortie, en octobre et novembre 2001, les investisseurs ont fui et le rachat par Dynegy a été abandonné." },
+    { "question": "Combien valait l'action Enron ?", "answer": "L'action Enron valait 90,75 dollars en août 2000 et 0,26 dollar à la clôture du 30 novembre 2001, selon History.com, soit une chute de plus de 99 %." },
+    { "question": "Qu'est-il arrivé aux salariés d'Enron ?", "answer": "Des milliers de salariés ont été licenciés, dont 4 500 du jour au lendemain selon l'IRES. Leur épargne retraite, investie surtout en actions Enron, a presque entièrement disparu." },
+    { "question": "Qu'est-ce que la loi Sarbanes-Oxley ?", "answer": "C'est une loi américaine de 2002, adoptée après le scandale Enron. Elle punit sévèrement la destruction ou la falsification des documents comptables, selon l'Encyclopædia Britannica." }
+  ],
+  "internalLinks": [
+    { "href": "/histoire/tulipomanie-1637-premiere-bulle-speculative", "label": "Tulipomanie : la première bulle" },
+    { "href": "/guides/etf-debutant-france-2026", "label": "ETF pour débutants" },
+    { "href": "/guides/comprendre-la-bourse", "label": "Comprendre la bourse" },
+    { "href": "/guides/investissement-debutant", "label": "Investissement débutant" }
+  ],
+  "calculs": [
+    "Du 2 décembre 2001 au 2 décembre 2026 : 25 ans.",
+    "D'août 2000 à novembre 2001 : environ 15 mois.",
+    "2001 + 7 ans = 2008, faillite de Lehman Brothers.",
+    "De 90,75 $ à 0,26 $ : 26 cents, une chute de plus de 99 %."
+  ],
+  "sources": [
+    {
+      "label": "History.com, « Enron files for bankruptcy » (2 décembre 2001)",
+      "url": "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy",
+      "extrait": "On December 2, 2001, the Enron Corporation files for Chapter 11 bankruptcy protection in a New York court. Enron rose as high as number seven on Fortune magazine's list. In 2000, the company employed 21,000 people and posted revenue of $111 billion. Enron's stock price dropping from $90.75 in August 2000 to $0.26 by closing on November 30, 2001. Dynegy canceled a planned $8.4 billion buy-out. Wiped out some 5,600 jobs and liquidated almost $2.1 billion in pension plans. In May 2006, Skilling was convicted of 19 of 35 counts, while Lay was found guilty on 10 counts. That October, the 52-year-old Skilling was sentenced to more than 24 years in prison."
+    },
+    {
+      "label": "Encyclopædia Britannica, « Enron scandal : downfall and bankruptcy »",
+      "url": "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+      "extrait": "In February 2001 Skilling took over as Enron's chief executive officer. In October Enron shocked investors when it announced that it was going to post a $638 million loss for the third quarter and take a $1.2 billion reduction in shareholder equity owing in part to Fastow's partnerships. The company's stock price plummeted from a high of $90 per share in mid-2000 to less than $12 by the beginning of November 2001. The news caused Enron's stock to drop to under $1 per share. On December 2, 2001, Enron filed for Chapter 11 bankruptcy protection. The Sarbanes-Oxley Act (2002) imposed harsh penalties."
+    },
+    {
+      "label": "IRES, Chronique internationale n° 74, « Enron » (Catherine Sauviat, janvier 2002, PDF)",
+      "url": "https://ires.fr/wp-content/uploads/2023/01/C74-1usa.pdf",
+      "extrait": "En décembre 2001, le groupe Enron déposait son bilan. L'action s'échangeait à son pic à 90$ en août 2000 et passe sous la barre de 1$ en décembre 2001. En 2000, il émarge au 7ème rang du classement Fortune, devançant IBM et AT&T. Il réalise un chiffre d'affaire de 100 milliards de $. En octobre, perte nette de 638 millions de $. Les bénéfices ont été surévalués de 586 millions de $ sur les quatre dernières années. Plus de 30 millions de $ de revenus. Le groupe licencie 4 500 salariés, soit 60 % des effectifs du siège à Houston. Indemnité de 4 500 $. Les 12 000 salariés impliqués dans le plan 401k d'Enron ont perdu quasiment toute la valeur."
+    },
+    {
+      "label": "MoneyWeek, « 2 December 2001: Enron files for bankruptcy »",
+      "url": "https://moneyweek.com/362230/2-december-2001-enron-files-for-bankruptcy",
+      "extrait": "At the turn of the century, energy trader Enron was America's seventh biggest company, reporting revenues of $111bn. But hidden in the accounts lay colossal debts of $16bn. In a little over a year, the share price fell by over 99% from a high of $90 in August 2000. On 2 December 2001, Enron filed for Chapter 11 bankruptcy. It was the biggest corporate bankruptcy at the time (although dwarfed by the collapse of Lehman Brothers just seven years later)."
+    }
+  ]
+}
