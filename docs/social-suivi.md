@@ -3,8 +3,8 @@
 ## Comment ça marche
 
 ```
-06:00  tâche planifiée « social X »         → écrit content/social/x/<date>.json (3-4 posts), contrôle, commit
-06:30  tâche planifiée « social LinkedIn »  → écrit content/social/linkedin/<date>.json (1-2 posts), contrôle, commit
+06:00  tâche planifiée « social X »         → écrit content/social/x/<date>.json (3-4 posts dont 2 longs), contrôle, commit
+06:30  tâche planifiée « social LinkedIn »  → écrit content/social/linkedin/<date>.json (1-2 posts, lundi-samedi), contrôle, commit
        push sur main → Deploy (crée les visuels sur dodje.fr/img/social/)
                      → workflow « Réseaux sociaux (Buffer) » : recontrôle, envoie à Buffer
        Buffer publie aux heures prévues (mode auto) ou garde en brouillon (mode brouillon)
@@ -31,7 +31,9 @@ Les clés ne passent jamais par Claude : tu les crées et tu les colles toi-mêm
 4. **Test** : onglet Actions → « Réseaux sociaux (Buffer) » → Run workflow → action `canaux`. Le journal du job doit lister X et LinkedIn.
    Si tu as aussi ton profil LinkedIn perso dans Buffer, copie l'id de la page et ajoute-le dans l'onglet Variables : `BUFFER_LINKEDIN_CHANNEL_ID`
    (et `BUFFER_X_CHANNEL_ID` si plusieurs comptes X).
-5. **Tâches planifiées** : Claude crée les deux routines (06:00 et 06:30, heure de Paris) avec ton accord.
+5. **Tâches planifiées** : créées le 30 novembre 2026 (modèle Sonnet 5.5, comme les routines du site mais en plus léger) :
+   - « Dodje : posts X du jour », tous les jours à 06:00 : https://claude.ai/code/routines/trig_01DVScoYXM5WoJdXC87FrPcg
+   - « Dodje : posts LinkedIn du jour », du lundi au samedi à 06:30 : https://claude.ai/code/routines/trig_01StJPQPppXJbcTDytH7nUQC
 
 ## Les deux modes
 
@@ -55,7 +57,7 @@ Du plus doux au plus radical :
 1. **Un post** : supprime-le dans Buffer.
 2. **Un réseau** : dans `data/social-config.json`, passe `"actif": false` pour `x` ou `linkedin`. Plus rien n'est envoyé et la tâche planifiée s'arrête d'elle-même.
 3. **Tout, tout de suite** : dans Buffer, « Pause queue » sur le canal, ou supprime la clé API (https://publish.buffer.com/settings/api).
-4. **Les tâches planifiées** : claude.ai/code → Routines → désactive « Dodje social X » et « Dodje social LinkedIn ».
+4. **Les tâches planifiées** : https://claude.ai/code/routines → désactive « Dodje : posts X du jour » et « Dodje : posts LinkedIn du jour ».
 5. **L'envoi** : GitHub → Actions → « Réseaux sociaux (Buffer) » → ⋯ → Disable workflow.
 
 ## Coûts et plafonds
