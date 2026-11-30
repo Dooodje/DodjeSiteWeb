@@ -17,7 +17,7 @@
       ],
       "mardi": [
         "guide",
-        "chiffre",
+        "appli",
         "blague",
         "question"
       ],
@@ -41,7 +41,7 @@
       ],
       "samedi": [
         "ce-jour-la",
-        "idee-recue",
+        "appli",
         "quiz",
         "reponse-quiz"
       ],
@@ -70,14 +70,15 @@
         "appli"
       ],
       "jeudi": [
-        "pedagogie"
+        "pedagogie",
+        "histoire"
       ],
       "vendredi": [
         "coulisses",
         "chiffre"
       ],
       "samedi": [
-        "histoire"
+        "appli"
       ],
       "dimanche": []
     },

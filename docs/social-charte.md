@@ -12,7 +12,7 @@ Exemples validés : `content/social/exemples/`. Relis-les avant d'écrire.
   - App Store : `https://apps.apple.com/fr/app/dodje-finance-jeux-le%C3%A7ons/id6743447215`
   - Google Play : `https://play.google.com/store/apps/details?id=xyz.dodje.app&hl=fr`
 - L'univers : une île à développer, la monnaie Dodji, des leçons courtes. Les bâtiments : l'atelier (le travail), le moulin (l'épargne), la réserve (la banque, avec des frais chaque semaine), le phare (la bourse, les dividendes), l'agence (l'immobilier, les loyers), la foreuse (la crypto), l'Arène (compétition chaque semaine, à partir du niveau 5).
-- Le produit arrive à la fin, jamais dans l'accroche. Pas plus d'un post sur trois qui parle de l'appli.
+- Le produit arrive à la fin, jamais dans l'accroche. Pas plus d'un post sur trois qui parle de l'appli, mais l'appli revient chaque semaine : nouveautés, fonctionnalités, histoire du projet (voir « L'appli Dodje comme source » dans les routines).
 
 ## Le commentaire Dodje (automatique)
 

@@ -24,6 +24,16 @@ Le dimanche, ne publie rien : arrête-toi. Sinon, suis la grille du jour (`grill
 - Liens vers les articles : occasionnels (le contrôle compte sur 7 jours). Le commentaire « Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr » est ajouté tout seul sous chaque post : ne l'écris pas.
 - Pas deux fois le même sujet en 60 jours (le contrôle compare avec le journal). Si X a traité le sujet le même jour, LinkedIn prend un autre angle, plus long et plus personnel.
 
+## L'appli Dodje comme source (dépôt `Dooodje/DodjeAPP`)
+
+Le dépôt de l'appli est attaché à la tâche (sinon : `add_repo`, owner `Dooodje`, repo `DodjeAPP`, access `pull`). **Lecture seule : tu n'y modifies rien.**
+Il nourrit les rubriques `appli` et `coulisses`, au moins 2 fois par semaine :
+- **Les nouveautés** : `git log --since="14 days ago" --oneline`. Les commits « Version x.y.z : ... » résument ce qui sort. Une fonction n'est annoncée que si elle est **déjà dans les stores** : sa version (ou une plus récente) a un commit « Build : iOS ... » ou « Build : Android ... » et le numéro de version est dans `app.json`. Sinon, elle reste secrète.
+- **Les fonctionnalités** : `CLAUDE.md` (carte de l'appli), `src/features/` (bâtiments, Patrimoine, quêtes, Arène, niveaux, coffres, parrainage, événements de saison...), `src/features/buildings/CLAUDE.md` (les 7 bâtiments et ce qu'ils enseignent), `contenu-saisonnier/`. Raconte une fonction par ce qu'elle fait comprendre au joueur, pas comme une fiche produit.
+- **L'histoire du projet** : `docs/posts-x-fondateur.md`, 50 posts longs du fondateur (débuts en avril 2025, la grande suppression de décembre 2025, le passage à l'île...). Tu peux en adapter un : réécris-le au tutoiement, dans le format de ce réseau, et **ne reprends jamais un chiffre marqué « (à vérifier) »**. Le contrôle des doublons empêche de raconter deux fois la même histoire.
+- Jamais de détail technique interne (noms de fichiers, Firebase, prix de revient, données d'utilisateurs, chiffres de téléchargement non publiés). En cas de doute, ne le dis pas.
+- Source à déclarer : `{ "url": "interne", "extrait": "<le passage du commit ou du doc, mot pour mot>" }`.
+
 ## 3. Écrire
 
 Crée `content/social/linkedin/<AAAA-MM-JJ>.json` (format : `docs/social-charte.md`). Ids : `<date>-li-1`, `<date>-li-2`.
