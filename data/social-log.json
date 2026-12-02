@@ -205,5 +205,33 @@
       "id": "6b0fa397c64318af526b27ca",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-02-x-2",
+    "reseau": "x",
+    "date": "2026-12-02",
+    "heure": "16:30",
+    "rubrique": "actu",
+    "texte": "Chèque énergie 2026 pas reçu ? Il te reste jusqu'au 31 décembre pour le demander. Ce qu'il faut savoir 👇\n\nCombien ?\nDe 48 à 277 €, selon tes revenus et la taille de ton foyer, d'après Service Public. En moyenne, autour de 153 €.\n\nQui y a droit ?\nTon revenu fiscal de référence, divisé par les unités de consommation du foyer, doit être sous 11 000 €.\n→ 1re personne : 1 unité\n→ 2e personne : 0,5\n→ chaque personne en plus : 0,3\nUn couple sans enfant compte donc 1,5 unité.\n\nPourquoi tu ne l'as peut-être pas reçu ?\nL'envoi automatique rate du monde. Selon le Médiateur national de l'énergie, 1,8 million de foyers éligibles n'ont rien reçu en 2025.\n\nCe qu'il te faut pour le demander\n→ une pièce d'identité\n→ ton avis d'imposition 2025\n→ une attestation de contrat d'électricité de moins de 3 mois\n\nAttention aux arnaques : aucune administration ne te demande tes coordonnées bancaires pour le chèque énergie. Un SMS qui le fait, c'est une arnaque.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-02T11:14:42.967Z",
+    "buffer": {
+      "id": "6b0ffda3b7370d9bdffe04a5",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-02-x-3",
+    "reseau": "x",
+    "date": "2026-12-02",
+    "heure": "19:30",
+    "rubrique": "quiz",
+    "texte": "Petit quiz.\n\nCombien de foyers avaient droit au chèque énergie en 2025, mais n'ont rien reçu ?\n\nA. 180 000\nB. 800 000\nC. 1,8 million\n\nRéponse demain matin.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-02T11:14:43.498Z",
+    "buffer": {
+      "id": "6b0ffda3f15b5e1147c425ce",
+      "status": "scheduled"
+    }
   }
 ]
