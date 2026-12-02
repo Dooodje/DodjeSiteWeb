@@ -17,6 +17,12 @@
       "date": "2026-11-30",
       "title": "Faillite d'Enron : de 90 dollars à 26 cents en 15 mois",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "naissance-du-franc-1360-rancon-jean-le-bon",
+      "date": "2026-12-02",
+      "title": "Naissance du franc : une pièce d'or pour payer une rançon",
+      "engine": "claude-scheduled"
     }
   ]
 }
