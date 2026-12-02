@@ -245,6 +245,12 @@
       "date": "2026-12-01",
       "title": "Chèque énergie 2026 : demande avant le 31 décembre",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "date": "2026-12-02",
+      "title": "Livret A : verser avant le 15 décembre 2026, retirer après",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
