@@ -8,7 +8,7 @@ Tu travailles seul. Selon `data/social-config.json`, tes posts arrivent dans Buf
 1. Le dépôt GitHub `Dooodje/DodjeSiteWeb` doit être disponible avec droit d'écriture. S'il ne l'est pas, ajoute-le (outil `add_repo`, owner `Dooodje`, repo `DodjeSiteWeb`, access `push`) puis clone-le (`git clone --depth 50`). Sinon `git pull --rebase origin main`.
 2. Lis `docs/social-charte.md` en entier, puis les exemples `content/social/exemples/x-*.json`.
 3. `node scripts/social.mjs sujets x` : la date du jour à Paris, la grille du jour, les articles du site à relayer et les derniers posts.
-   - S'il dit que le fichier du jour existe déjà, **arrête-toi**.
+   - S'il dit que le fichier du jour existe déjà, **arrête-toi**. S'il dit qu'il existe mais qu'il est incomplet, **complète-le** : garde les posts déjà là tels quels, ajoute les rubriques manquantes de la grille (nouveaux id, heures encore à venir).
    - Si `"actif": false` pour `x` dans `data/social-config.json`, **arrête-toi**.
 
 ## 2. Choisir les sujets
@@ -18,7 +18,7 @@ Suis la grille du jour (`grille` dans `data/social-config.json`) : 3 ou 4 rubriq
 - **Le site d'abord pour les faits** : l'actu du jour de dodje.fr (`content/actualites/`) et les histoires (`content/histoire/`) ont déjà des sources vérifiées. Reprends-les.
 - `article` : relaie un article marqué « à relayer » par `sujets`, pas tous les jours. Le post donne l'info essentielle, le lien est un bonus.
 - `blague` : un post court qui fait sourire sur l'argent au quotidien, sans leçon ni produit.
-- `quiz` le matin ou le midi, et sa `reponse-quiz` le soir dans le même fichier. Un quiz du soir n'est permis que si tu annonces la réponse « demain matin » : `sujets` te rappellera alors le quiz ouvert le lendemain, et **le premier post du jour donne la réponse** avec l'explication.
+- `quiz` le matin ou le midi, et sa `reponse-quiz` le soir dans le même fichier. Un quiz du soir n'est permis que si tu annonces la réponse « demain matin » : `sujets` te rappellera alors le quiz ouvert le lendemain, et **le premier post du jour donne la réponse** avec l'explication, dans un **post court à part** (rubrique `reponse-quiz`). Jamais collée en tête d'un autre post : **un post = un sujet**, chaque rubrique de la grille a son propre post (le contrôle bloque sinon).
 - `coulisses` et `appli` : ce qui s'est passé cette semaine chez Dodje. Sources possibles : l'historique du dépôt `Dooodje/DodjeAPP` (ajoute-le en lecture : `add_repo`, access `pull`, puis `git log --since="7 days ago" --oneline`), les rapports `docs/rapports/`, `docs/seo-marque.md`. N'invente rien.
 - **Varie** : jamais deux fois la même rubrique dans la journée, alterne long et court, et suis la section « Varier, toujours » de la charte.
 - `ce-jour-la` (le format préféré du fondateur : **tous les jours sur X**, 3 fois par semaine sur LinkedIn) : cherche ce qui s'est passé **à la date du jour** dans l'histoire de l'argent (krach, faillite, monnaie, invention, scandale, record) et raconte-le en détail, avec 2 sources croisées. Varie les époques et les pays (Antiquité, monnaies, banques, bourses, crypto, inventions, scandales). Si rien de solide ne tombe pile ce jour-là, prends un événement à 3 jours près en le disant (« il y a 90 ans cette semaine »). Ne raconte jamais deux fois le même événement (le journal le vérifie).

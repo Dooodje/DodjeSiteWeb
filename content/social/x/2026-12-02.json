@@ -25,6 +25,52 @@
         "Du 2 décembre 2001 au 2 décembre 2026 : 25 ans.",
         "D'août 2000 à novembre 2001 : 15 mois."
       ]
+    },
+    {
+      "id": "2026-12-02-x-2",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "texte": "Chèque énergie 2026 pas reçu ? Il te reste jusqu'au 31 décembre pour le demander. Ce qu'il faut savoir 👇\n\nCombien ?\nDe 48 à 277 €, selon tes revenus et la taille de ton foyer, d'après Service Public. En moyenne, autour de 153 €.\n\nQui y a droit ?\nTon revenu fiscal de référence, divisé par les unités de consommation du foyer, doit être sous 11 000 €.\n→ 1re personne : 1 unité\n→ 2e personne : 0,5\n→ chaque personne en plus : 0,3\nUn couple sans enfant compte donc 1,5 unité.\n\nPourquoi tu ne l'as peut-être pas reçu ?\nL'envoi automatique rate du monde. Selon le Médiateur national de l'énergie, 1,8 million de foyers éligibles n'ont rien reçu en 2025.\n\nCe qu'il te faut pour le demander\n→ une pièce d'identité\n→ ton avis d'imposition 2025\n→ une attestation de contrat d'électricité de moins de 3 mois\n\nAttention aux arnaques : aucune administration ne te demande tes coordonnées bancaires pour le chèque énergie. Un SMS qui le fait, c'est une arnaque.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885",
+          "extrait": "Le montant des chèques énergie varie de 48 à 277 €, en fonction des revenus et de la composition du foyer fiscal. Vous pourrez demander cette aide financière jusqu'au 31 décembre 2026. Aucune administration ne vous demandera vos coordonnées bancaires pour vous permettre de bénéficier du dispositif."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33667",
+          "extrait": "Revenu fiscal de référence inférieur à 11 000 € par unité de consommation (UC) sur l'avis d'imposition de l'année N-2."
+        },
+        {
+          "url": "https://www.hellowatt.fr/blog/cheque-energie-2026-oubli/",
+          "extrait": "1,8 million de foyers éligibles au chèque énergie n'ont rien reçu en 2025, selon le Médiateur national de l'énergie. Pour rappel, le montant varie entre 48 et 277 € (pour une moyenne de 153 €)."
+        },
+        {
+          "url": "https://www.economiematin.fr/cheque-energie-2026-demande-31-decembre-montant-justificatifs",
+          "extrait": "Le calcul attribue une unité à la première personne, 0,5 à la deuxième et 0,3 à chacune des suivantes. Un couple sans enfant, par exemple, représente 1,5 unité de consommation selon le barème général."
+        },
+        {
+          "url": "https://www.moneyvox.fr/energie/actualites/109287/cheque-energie-2026-il-reste-moins-de-deux-mois-pour-demander-aide-voila-comment-faire",
+          "extrait": "Pièces : copie d'un justificatif d'identité du demandeur, copie de l'avis d'imposition 2025 sur le revenu 2024, copie de l'attestation de contrat d'électricité au nom et prénom du demandeur datant de moins de trois mois."
+        }
+      ],
+      "calculs": [
+        "Moins de 3 mois : attestation datant de moins de trois mois."
+      ]
+    },
+    {
+      "id": "2026-12-02-x-3",
+      "heure": "19:30",
+      "rubrique": "quiz",
+      "texte": "Petit quiz.\n\nCombien de foyers avaient droit au chèque énergie en 2025, mais n'ont rien reçu ?\n\nA. 180 000\nB. 800 000\nC. 1,8 million\n\nRéponse demain matin.",
+      "sources": [
+        {
+          "url": "https://www.hellowatt.fr/blog/cheque-energie-2026-oubli/",
+          "extrait": "1,8 million de foyers éligibles au chèque énergie n'ont rien reçu en 2025, selon le Médiateur national de l'énergie. Pour rappel, le montant varie entre 48 et 277 € (pour une moyenne de 153 €)."
+        }
+      ],
+      "calculs": [
+        "Mauvaises réponses du quiz : 180 000 et 800 000."
+      ]
     }
   ]
 }

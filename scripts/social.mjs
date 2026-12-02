@@ -161,6 +161,9 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   if (!/^\d{2}:\d{2}$/.test(post.heure || '')) err.push('heure au format HH:MM (heure de Paris)')
   if (!R.rubriques.includes(post.rubrique)) err.push(`rubrique inconnue (${R.rubriques.join(', ')})`)
   if (!t) err.push('texte vide')
+  // La réponse au quiz est toujours un post court à part : collée en tête d'un post long, elle fond plusieurs posts en un seul.
+  const dejaParti = log.some((x) => x.id === post.id && ['brouillon', 'programme'].includes(x.statut))
+  if (post.rubrique !== 'reponse-quiz' && !dejaParti && /r[ée]ponse (au|du) quiz/i.test(t)) err.push('la réponse au quiz est un post court à part (rubrique reponse-quiz), jamais collée dans un autre post')
 
   // Longueur
   if (reseau === 'x') {
@@ -262,6 +265,8 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   // La réponse à un quiz est un petit post en plus : elle ne compte pas dans le plafond du jour.
   const comptes = posts.filter((x) => x.rubrique !== 'reponse-quiz').length
   if (comptes > (cfg.maxParJour ?? 4)) errs.push(`${comptes} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json), réponse au quiz non comptée`)
+  const min = cfg.minParJour ?? 1
+  if (comptes < min) errs.push(`${comptes} post(s) hors réponse au quiz : ${min} minimum par jour (data/social-config.json), un post par rubrique de la grille, jamais plusieurs sujets dans un même post`)
   const avecLien = posts.filter((x) => liens([x.texte, ...(x.fil || [])].join(' ')).length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
   if (cfg.liensParSemaine != null && data.date) {
@@ -307,7 +312,12 @@ function sujets(reseau) {
     .filter((a) => a.date && Date.now() - new Date(a.date).getTime() < 14 * 864e5)
     .sort((a, b) => b.date.localeCompare(a.date))
   console.log(`Aujourd'hui : ${parisWeekday(today)} ${today} (Paris). Fichier attendu : content/social/${reseau}/${today}.json`)
-  if (fs.existsSync(p(`content/social/${reseau}/${today}.json`))) console.log('⚠ Le fichier du jour existe déjà : arrête-toi.')
+  if (fs.existsSync(p(`content/social/${reseau}/${today}.json`))) {
+    const deja = (readJson(`content/social/${reseau}/${today}.json`).posts || []).filter((x) => x.rubrique !== 'reponse-quiz').length
+    const min = config()[reseau]?.minParJour ?? 1
+    if (deja >= min) console.log('⚠ Le fichier du jour existe déjà : arrête-toi.')
+    else console.log(`⚠ Le fichier du jour existe déjà mais n'a que ${deja} post(s) sur ${min} minimum : complète-le. Ne touche pas aux posts déjà là, ajoute les rubriques manquantes de la grille avec de nouveaux id, à des heures encore à venir.`)
+  }
   const grille = config()[reseau]?.grille?.[parisWeekday(today)]
   if (grille) console.log(`Grille du jour : ${grille.join(', ')}`)
   const cfg = config()[reseau] || {}
@@ -316,11 +326,11 @@ function sujets(reseau) {
     const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
     console.log(`Liens vers dodje.fr encore permis aujourd'hui : ${Math.max(0, Math.min(cfg.lienParJour ?? 1, cfg.liensParSemaine - pris))} (${pris}/${cfg.liensParSemaine} sur les 6 derniers jours)`)
   }
-  // Quiz de la veille sans réponse : la réponse ouvre la journée (rubrique reponse-quiz, ou en tête d'un post long).
+  // Quiz de la veille sans réponse : la réponse ouvre la journée, dans un post court à part (rubrique reponse-quiz).
   const hier = new Date(new Date(`${today}T12:00:00Z`).getTime() - 864e5).toISOString().slice(0, 10)
   const ouverts = log.filter((x) => x.rubrique === 'quiz' && x.date >= hier && x.date < today && ['brouillon', 'programme'].includes(x.statut))
     .filter((q) => !log.some((r) => r.rubrique === 'reponse-quiz' && (r.date > q.date || (r.date === q.date && r.heure > q.heure))))
-  for (const q of ouverts) console.log(`⚠ Quiz du ${q.date} à ${q.heure} sans réponse : donne la réponse ce matin (premier post, rubrique reponse-quiz ou en tête d'un post long). Le quiz : « ${String(q.texte).replace(/\n+/g, ' ').slice(0, 160)}... »`)
+  for (const q of ouverts) console.log(`⚠ Quiz du ${q.date} à ${q.heure} sans réponse : donne la réponse ce matin dans un post court à part (premier post, rubrique reponse-quiz), jamais collée dans un autre post. Le quiz : « ${String(q.texte).replace(/\n+/g, ' ').slice(0, 160)}... »`)
   console.log(`\nArticles du site des 14 derniers jours (${articles.length}) :`)
   for (const a of articles) console.log(`  ${relayes.has(a.href) ? '  déjà relayé ' : '→ à relayer   '} ${a.date.slice(0, 10)}  https://dodje.fr${a.href}  ${a.title}`)
   console.log(`\nDerniers posts ${RESEAUX[reseau].label} (${recents.length}) :`)
