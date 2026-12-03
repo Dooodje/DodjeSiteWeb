@@ -1,0 +1,88 @@
+{
+  "kind": "actu",
+  "slug": "prelevement-a-la-source-2027-moduler-avant-6-decembre",
+  "kicker": "Impôts",
+  "title": "Prélèvement à la source 2027 : remodule avant le 6 décembre",
+  "primaryKeyword": "prélèvement à la source 2027",
+  "metaDescription": "Ton taux de prélèvement modulé en 2026 expire le 31 décembre, selon impots.gouv.fr. Refais la démarche avant le 6 décembre pour ta paie de janvier 2027.",
+  "bluf": "Si tu as baissé ou augmenté ton taux de prélèvement à la source en 2026, il ne vaut que jusqu'au 31 décembre 2026, selon impots.gouv.fr. Au 1er janvier 2027, c'est le taux de ta dernière déclaration qui revient. Pour garder ton taux modulé sur ta paie de janvier 2027, refais la démarche avant le 6 décembre, conseille MoneyVox.",
+  "keyFigures": [
+    { "value": "6 décembre", "label": "date conseillée pour que ta paie de janvier 2027 suive" },
+    { "value": "31 décembre 2026", "label": "fin de validité des taux modulés en 2026" },
+    { "value": "1 à 3 mois", "label": "délai d'application par ton employeur" },
+    { "value": "5 %", "label": "écart minimum pour avoir le droit de baisser ton taux" }
+  ],
+  "keyPoints": [
+    "Un taux modulé en 2026, à la hausse ou à la baisse, s'arrête le 31 décembre 2026, selon impots.gouv.fr.",
+    "Au 1er janvier 2027, ton employeur applique le taux issu de ta dernière déclaration de revenus.",
+    "La démarche pour 2027 est ouverte depuis la fin novembre 2026, dans ton espace sur impots.gouv.fr.",
+    "MoneyVox conseille d'agir avant le 6 décembre pour que ta paie de janvier 2027 en tienne compte.",
+    "Une baisse n'est acceptée que si l'écart dépasse 5 % entre le prélèvement modulé et le prélèvement normal."
+  ],
+  "sections": [
+    {
+      "h2": "Pourquoi ton taux modulé s'arrête le 31 décembre 2026",
+      "html": "<p><strong>Selon impots.gouv.fr, les modifications de taux de prélèvement à la source sont valables uniquement pour l'année civile en cours : un taux modulé en 2026 s'applique jusqu'au 31 décembre 2026, pas au-delà.</strong> Le fisc ne reconduit rien tout seul.</p><p>Au 1er janvier 2027, ton employeur reprend le taux calculé après ta dernière déclaration de revenus, celle du printemps 2026 sur tes revenus 2025. C'est logique du point de vue de l'administration : ta modulation reposait sur une estimation de tes revenus 2026. Pour 2027, il lui faut une nouvelle estimation.</p><p>Beaucoup de gens l'ignorent. Ils ont baissé leur taux une fois, après une perte de revenus, et découvrent en janvier une ligne d'impôt plus grosse sur leur fiche de paie.</p>"
+    },
+    {
+      "h2": "Qui doit refaire la démarche avant le 6 décembre",
+      "html": "<p><strong>Tu es concerné si tu as modulé ton taux en 2026 et que ta situation de 2026 continue en 2027 : revenus en baisse, temps partiel, enfant à charge, passage au statut de parent isolé.</strong> Ce sont les cas que cite impots.gouv.fr pour justifier une actualisation.</p><ul><li><strong>Tu as baissé ton taux en 2026</strong> et tes revenus restent bas en 2027 : sans démarche, ton prélèvement remonte en janvier.</li><li><strong>Tu as augmenté ton taux en 2026</strong>, par exemple pour ne pas avoir de grosse facture à la rentrée : sans démarche, il redescend. Tu risques alors un complément d'impôt à payer plus tard.</li><li><strong>Tu n'as jamais touché à ton taux</strong> : rien ne change pour toi au 1er janvier 2027, sauf si ta situation a bougé.</li></ul><p>MoneyVox, dans son point sur décembre 2026 publié le 1er décembre, résume : si tu as modulé ton taux en cours d'année, il faut recommencer la manœuvre avant le 6 décembre pour que ce soit pris en compte sur ton bulletin de paie de janvier 2027.</p>"
+    },
+    {
+      "h2": "Ce que ça change sur ta paie : un exemple chiffré",
+      "html": "<p><strong>Sur un salaire net imposable de 1 600 € par mois, passer d'un taux de 2 % à un taux de 6 % fait grimper le prélèvement de 32 € à 96 €, soit 64 € de moins sur ta paie de janvier 2027.</strong> Les taux de cet exemple sont fictifs, le mécanisme est réel.</p><p>Prends Léa. Elle est passée à temps partiel en 2026 et a baissé son taux de 6 % à 2 %. Elle reste à temps partiel en 2027. Si elle ne refait rien, son employeur repasse à 6 % au 1er janvier.</p><table><thead><tr><th>Taux appliqué</th><th>Prélèvement sur 1 600 €</th></tr></thead><tbody><tr><td>2 % (taux modulé)</td><td>32 €</td></tr><tr><td>6 % (taux de sa déclaration)</td><td>96 €</td></tr><tr><td>Différence par mois</td><td>64 €</td></tr></tbody></table><p>Comme l'employeur met de 1 à 3 mois pour appliquer un nouveau taux, l'écart peut durer jusqu'à 3 mois : 192 € prélevés en trop. Cet argent n'est pas perdu. Il te sera rendu après ta déclaration des revenus 2027. Mais en janvier, entre les cadeaux et les soldes, 64 € qui manquent se sentent.</p>"
+    },
+    {
+      "h2": "Comment refaire la démarche en 5 minutes",
+      "html": "<p><strong>Connecte-toi à ton espace Particuliers sur impots.gouv.fr, menu « Prélèvement à la source », et actualise ton taux avec une estimation de tes revenus 2027 : selon impots.gouv.fr, c'est possible depuis la fin novembre 2026.</strong> Tu reçois un courriel de confirmation à la fin.</p><ol><li>Prépare une estimation de tes revenus et de tes charges pour l'année (salaire, pension alimentaire versée, versements sur un plan d'épargne retraite).</li><li>Dans « Prélèvement à la source », choisis d'actualiser ton taux suite à une hausse ou une baisse de revenus.</li><li>Vérifie dans « consulter vos taux » le prochain taux applicable et sa date d'application.</li></ol><p>Pour une baisse, une condition s'ajoute : impots.gouv.fr exige un écart de plus de 5 % entre le prélèvement avec ton nouveau taux et celui que tu paierais sans modulation. Si l'écart est trop faible, la baisse est refusée.</p><p>Pour estimer ton revenu net imposable, notre calculateur de salaire brut en net donne une bonne base.</p>"
+    },
+    {
+      "h2": "Et si tu rates le 6 décembre ?",
+      "html": "<p><strong>Fais-le quand même : selon impots.gouv.fr, le taux est transmis à ton employeur, qui l'applique dans un délai de 1 à 3 mois, avec une moyenne de 2 mois.</strong> Le 6 décembre n'est pas une date légale. C'est un repère pratique pour que le taux arrive à temps pour la paie de janvier.</p><p>Si tu agis plus tard, ton taux modulé reviendra simplement en février ou en mars 2027. Les mois prélevés au mauvais taux seront rattrapés lors de ta déclaration de revenus. Pas de pénalité, juste un décalage de trésorerie.</p><p>Reste honnête dans ton estimation. Le fisc compare ensuite avec ta vraie déclaration, et une baisse trop optimiste se paie au moment du solde.</p><p>Dans Dodje, c'est le genre de détail qui se règle à l'atelier, là où tombe ton salaire : un réglage d'une minute qui évite un trou dans ton budget du mois.</p>"
+    }
+  ],
+  "faq": [
+    { "question": "Mon taux de prélèvement modulé est-il reconduit en 2027 ?", "answer": "Non. Selon impots.gouv.fr, une modulation ne vaut que pour l'année civile en cours. Ton taux modulé en 2026 s'arrête le 31 décembre 2026, et il faut refaire la démarche pour 2027." },
+    { "question": "Quand modifier son taux de prélèvement à la source pour janvier 2027 ?", "answer": "Dès maintenant. La démarche est ouverte depuis la fin novembre 2026, et MoneyVox conseille d'agir avant le 6 décembre pour que ta paie de janvier 2027 en tienne compte." },
+    { "question": "Combien de temps pour qu'un nouveau taux soit appliqué ?", "answer": "De 1 à 3 mois selon impots.gouv.fr, avec une moyenne de 2 mois. C'est ton employeur ou ta caisse qui applique le taux transmis par le fisc." },
+    { "question": "Peut-on toujours baisser son taux de prélèvement ?", "answer": "Non. impots.gouv.fr exige un écart de plus de 5 % entre le prélèvement avec le taux modulé et celui sans modulation. En dessous, la baisse est refusée." },
+    { "question": "Que se passe-t-il si je ne fais rien ?", "answer": "Au 1er janvier 2027, ton employeur applique le taux issu de ta dernière déclaration de revenus. L'éventuel trop-prélevé te sera rendu après ta déclaration des revenus 2027." }
+  ],
+  "internalLinks": [
+    { "href": "/actualites/modifier-avance-credit-impot-10-decembre-2026", "label": "Modifier l'avance de crédit d'impôt avant le 10 décembre" },
+    { "href": "/blog/impots-avant-31-decembre-2026-checklist", "label": "Impôts : 6 choses à faire avant le 31 décembre 2026" },
+    { "href": "/outils/calculateur-salaire-brut-net", "label": "Calculateur de salaire brut en net" },
+    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Comment lire sa fiche de paie" }
+  ],
+  "sources": [
+    {
+      "label": "impots.gouv.fr : Comment puis-je diminuer mon taux de prélèvement à la source ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/comment-puis-je-diminuer-mon-taux-de-prelevement-la-source-jusqua-quand-ce",
+      "extrait": "Il est recommandé d'actualiser votre taux si vos revenus, vos charges ou votre situation ont changé (enfants à charge, passage au statut de parent isolé). Vous devez disposer d'une estimation de vos revenus et de vos charges pour 2026. La modulation à la baisse de votre taux est soumise à l'existence d'un écart de plus de 5 %. Les tiers collecteurs appliquent le taux dans un délai allant de 1 à 3 mois. Le nouveau taux s'applique jusqu'au 31/12/2026. Au 1er janvier 2027, c'est le taux issu de votre dernière déclaration de revenus qui s'appliquera. Vous pourrez le moduler à nouveau à partir de la fin novembre 2026."
+    },
+    {
+      "label": "impots.gouv.fr : Pourquoi la modification de taux que j'ai effectuée n'est plus appliquée ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/pourquoi-la-modification-de-taux-de-prelevement-la-source-que-jai-effectuee",
+      "extrait": "Les modifications de taux de prélèvement à la source sont valables uniquement pour l'année civile en cours. Pour conserver ou modifier à nouveau votre taux pour l'année suivante, agissez dès la fin du mois de novembre. Les tiers collecteurs disposent d'un délai moyen de 2 mois pour appliquer le nouveau taux. Sans action de votre part, le taux calculé à l'issue de votre dernière déclaration de revenus s'appliquera."
+    },
+    {
+      "label": "impots.gouv.fr : Comment puis-je augmenter mon taux de prélèvement à la source ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/comment-puis-je-augmenter-mon-taux-de-prelevement-la-source",
+      "extrait": "Un taux modulé à la hausse s'applique jusqu'au 31 décembre 2026. Au 1er janvier 2027, c'est le taux de votre dernière déclaration qui s'applique. Les tiers collecteurs prennent le taux en compte dans un délai allant de 1 à 3 mois. Consultez le prochain taux applicable et sa date d'application dans la rubrique consulter vos taux."
+    },
+    {
+      "label": "MoneyVox : tout ce qui change en décembre pour votre budget (1er décembre 2026)",
+      "url": "https://www.moneyvox.fr/votre-argent/actualites/111285/retraite-heures-creuses-fin-des-jours-rouges-tempo-tout-ce-qui-change-en-decembre-pour-votre-budget",
+      "extrait": "Si vous avez modulé votre taux de prélèvement à la source en cours d'année, il faut recommencer la manœuvre avant le 6 décembre pour que cela soit pris en compte sur votre bulletin de paie de janvier 2027. Article publié le mardi 1er décembre 2026."
+    }
+  ],
+  "calculs": [
+    "Exemple fictif : 1 600 € x 2 % = 32 €.",
+    "Exemple fictif : 1 600 € x 6 % = 96 €.",
+    "96 € - 32 € = 64 € de moins par mois.",
+    "Délai maximum de 3 mois : 64 € x 3 = 192 €.",
+    "Revenus 2025 déclarés au printemps 2026 ; revenus 2027 déclarés en 2028.",
+    "Taux modulé revenu en février ou en mars 2027 si la démarche est faite après le 6 décembre (délai de 1 à 3 mois).",
+    "Démarche en 5 minutes, 3 étapes, réglage d'une minute."
+  ]
+}

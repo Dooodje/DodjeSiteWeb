@@ -251,6 +251,12 @@
       "date": "2026-12-02",
       "title": "Livret A : verser avant le 15 décembre 2026, retirer après",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "prelevement-a-la-source-2027-moduler-avant-6-decembre",
+      "date": "2026-12-03",
+      "title": "Prélèvement à la source 2027 : remodule avant le 6 décembre",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
