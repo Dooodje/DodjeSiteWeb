@@ -1,0 +1,109 @@
+{
+  "reseau": "x",
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "id": "2026-12-03-x-1",
+      "heure": "08:30",
+      "rubrique": "reponse-quiz",
+      "texte": "Réponse au quiz d'hier : C, 1,8 million.\n\n1,8 million de foyers éligibles au chèque énergie n'ont rien reçu en 2025, selon le Médiateur national de l'énergie. Si tu fais partie des oubliés, tu peux encore le demander jusqu'au 31 décembre.",
+      "sources": [
+        {
+          "url": "https://www.hellowatt.fr/blog/cheque-energie-2026-oubli/",
+          "extrait": "1,8 million de foyers éligibles au chèque énergie n'ont rien reçu en 2025, selon le Médiateur national de l'énergie. Pour rappel, le montant varie entre 48 et 277 € (pour une moyenne de 153 €)."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885",
+          "extrait": "Vous pourrez demander cette aide financière jusqu'au 31 décembre 2026."
+        }
+      ],
+      "calculs": []
+    },
+    {
+      "id": "2026-12-03-x-2",
+      "heure": "10:45",
+      "rubrique": "guide",
+      "texte": "Ton taux de prélèvement à la source modulé s'arrête le 31 décembre. Sans action de ta part, ta paie de janvier peut surprendre. Ce qu'il faut faire avant dimanche 6 décembre 👇\n\nQui est concerné ?\nCeux qui ont baissé ou augmenté leur taux en 2026. Si tu n'y as jamais touché, rien ne change pour toi au 1er janvier 2027, sauf si ta situation a bougé.\n\nQue se passe-t-il le 1er janvier ?\nLes modifications de taux ne valent que pour l'année en cours, selon impots.gouv.fr. Au 1er janvier 2027, ton employeur reprend le taux de ta dernière déclaration de revenus. Le fisc ne reconduit rien tout seul.\n\nÇa change quoi sur ta paie ?\nExemple fictif : 1 600 € nets imposables par mois, taux baissé à 2 % pendant l'année, puis retour à 6 %.\n→ à 2 % : 32 € prélevés\n→ à 6 % : 96 € prélevés\n→ écart : 64 € en moins sur ta paie de janvier\nEt comme ton employeur met de 1 à 3 mois pour appliquer un nouveau taux, ça peut durer jusqu'à 192 €. Le trop-prélevé t'est rendu après ta déclaration de l'an prochain, mais en attendant, ça se sent.\n\nPourquoi le 6 décembre ?\nMoneyVox conseille d'agir avant cette date pour que ta paie de janvier suive. Ce n'est pas une date légale : si tu la rates, fais-le quand même, le nouveau taux arrivera simplement un peu plus tard.\n\nComment faire ?\n→ espace Particuliers sur impots.gouv.fr, rubrique « Prélèvement à la source »\n→ actualise ton taux avec une estimation de tes revenus et de tes charges\n→ vérifie le prochain taux et sa date dans « consulter vos taux »\n\nL'erreur à éviter : pour baisser ton taux, il faut un écart de plus de 5 % avec ce que tu paierais sans modulation. Et reste honnête dans ton estimation : le fisc compare avec ta vraie déclaration.",
+      "sources": [
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/comment-puis-je-diminuer-mon-taux-de-prelevement-la-source-jusqua-quand-ce",
+          "extrait": "Il est recommandé d'actualiser votre taux si vos revenus, vos charges ou votre situation ont changé (enfants à charge, passage au statut de parent isolé). La modulation à la baisse de votre taux est soumise à l'existence d'un écart de plus de 5 %. Les tiers collecteurs appliquent le taux dans un délai allant de 1 à 3 mois. Le nouveau taux s'applique jusqu'au 31/12/2026. Au 1er janvier 2027, c'est le taux issu de votre dernière déclaration de revenus qui s'appliquera. Vous pourrez le moduler à nouveau à partir de la fin novembre 2026."
+        },
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/pourquoi-la-modification-de-taux-de-prelevement-la-source-que-jai-effectuee",
+          "extrait": "Les modifications de taux de prélèvement à la source sont valables uniquement pour l'année civile en cours. Pour conserver ou modifier à nouveau votre taux pour l'année suivante, agissez dès la fin du mois de novembre. Sans action de votre part, le taux calculé à l'issue de votre dernière déclaration de revenus s'appliquera."
+        },
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111285/retraite-heures-creuses-fin-des-jours-rouges-tempo-tout-ce-qui-change-en-decembre-pour-votre-budget",
+          "extrait": "Si vous avez modulé votre taux de prélèvement à la source en cours d'année, il faut recommencer la manœuvre avant le 6 décembre pour que cela soit pris en compte sur votre bulletin de paie de janvier 2027. Article publié le mardi 1er décembre 2026."
+        }
+      ],
+      "calculs": [
+        "2 % de 1 600 € = 32 €",
+        "6 % de 1 600 € = 96 €",
+        "96 € - 32 € = 64 €",
+        "3 mois x 64 € = 192 €",
+        "Le 6 décembre 2026 est un dimanche."
+      ]
+    },
+    {
+      "id": "2026-12-03-x-3",
+      "heure": "13:00",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 13 ans jour pour jour, une grande ville américaine a obtenu le droit de faire faillite. Detroit, 18,5 milliards de dollars de dettes.\n\nQue s'est-il passé le 3 décembre 2013 ?\nLe juge fédéral Steven Rhodes a tranché : « Detroit était et reste insolvable. » La ville pouvait donc se placer sous la protection de la loi sur les faillites, face à ses créanciers. Selon UPI, c'était la plus grosse faillite d'une ville dans l'histoire des États-Unis.\n\nCombien devait-elle ?\nEnviron 18,5 milliards de dollars, selon NPR. Une ville ne peut pas être liquidée comme une entreprise : on ne vend pas les rues. La loi lui laisse donc une porte de sortie, mais sous le contrôle d'un juge.\n\nEt les retraités de la ville ?\nC'est le point qui a fait le plus de bruit. Le juge a estimé que les pensions pouvaient être traitées comme n'importe quelle autre dette, donc être réduites. Plusieurs créanciers ont aussitôt annoncé qu'ils feraient appel.\n\nEt ensuite ?\nLe prochain rendez-vous fixé à l'administrateur d'urgence de la ville, Kevyn Orr, était le 1er mars 2014 : le temps de proposer un plan pour s'en sortir.\n\nCe que ça veut dire pour toi\n→ Une promesse de retraite vaut ce que vaut celui qui la paie. Pas de promesse de revenu sans regarder qui peut la tenir.\n→ Une dette qui grossit finit toujours par se régler, d'une façon ou d'une autre, et rarement par ceux qui l'ont créée.\n→ Avoir plusieurs sources de revenu, et pas seulement une, c'est ce qui protège quand l'une d'elles se fissure.",
+      "visuel": {
+        "kicker": "Histoire",
+        "titre": "Detroit : 18,5 milliards de dettes"
+      },
+      "sources": [
+        {
+          "url": "https://www.npr.org/sections/thetwo-way/2013/12/03/248357115/detroit-is-eligible-for-bankruptcy-protection-judge-rules",
+          "extrait": "The embattled city is trying to work its way out from under $18.5 billion in debt. In issuing his decision, Judge Steven Rhodes said \"the court finds that Detroit was and is insolvent.\" Rhodes also said the city can seek to cut pensions for its retirees as it works to reduce its debt. Several creditors have already signaled they plan to appeal."
+        },
+        {
+          "url": "https://www.michiganpublic.org/politics-government/2013-12-03/judge-rules-detroit-is-eligible-for-bankruptcy-city-can-protect-itself-under-chapter-9",
+          "extrait": "U.S. Bankruptcy Judge Steven Rhodes ruled this morning that the city of Detroit is allowed to protect itself from creditors, including the city's pensioners. Rhodes said pensions can be treated like any other debt and are subject to potential cuts. The next deadline for the city's emergency manager, Kevyn Orr, is March 1, 2014."
+        },
+        {
+          "url": "https://www.upi.com/Top_News/2023/12/03/On-This-Day-Judge-OKs-Detroits-largest-municipal-bankruptcy-in-US/6791701535269/",
+          "extrait": "In 2013, a federal judge ruled that Detroit was eligible for the largest municipal bankruptcy in U.S. history."
+        }
+      ],
+      "calculs": [
+        "Du 3 décembre 2013 au 3 décembre 2026 : 13 ans."
+      ]
+    },
+    {
+      "id": "2026-12-03-x-4",
+      "heure": "17:00",
+      "rubrique": "idee-recue",
+      "texte": "« Je mets 1 000 € sur mon Livret A le 20, ça rapporte dès le lendemain. » Non.\n\nLe Livret A compte les intérêts par quinzaines entières, selon Service Public. Les quinzaines démarrent le 1er et le 16 du mois.\n→ dépôt du 1er au 15 : il compte à partir du 16\n→ dépôt à partir du 16 : il compte à partir du 1er du mois suivant\n\nDonc ton virement du 20 décembre attend le 1er janvier pour commencer à rapporter. Un dépôt le 15 décembre, lui, travaille dès le 16.\n\nPour les retraits, c'est l'inverse : retire à partir du 16 pour ne pas perdre la quinzaine en cours.\n\nÀ 1,7 %, une quinzaine sur 1 000 € vaut 0,71 €. Pas de quoi s'affoler, mais autant ne pas l'offrir pour rien.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant. Retrait du 1er au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/facileco/specificites-livret-a-interets",
+          "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les quinzaines commencent donc le 1er et le 16 de chaque mois. Les dépôts effectués pendant une quinzaine ne portent intérêt qu'à la date de la quinzaine suivante."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 1,7 % = 17 € par an, divisé par 24 quinzaines = 0,708 €, soit 0,71 €."
+      ]
+    },
+    {
+      "id": "2026-12-03-x-5",
+      "heure": "21:00",
+      "rubrique": "coulisses",
+      "texte": "Changer les règles d'un jeu en pleine partie, c'est le meilleur moyen de se fâcher avec tout le monde. Même quand c'est pour améliorer l'économie.\n\nEn octobre 2026, avec la 1.7.2, on a revu toute la grille des prix des bâtiments, pour qu'un nouveau joueur avance mieux dès sa première semaine.\n\nProblème : des joueurs économisaient depuis des jours pour une amélioration précise, avec l'ancien prix en tête. Si on changeait tout d'un coup, leur plan tombait à l'eau. Et dans une appli qui apprend à faire confiance aux règles de l'argent, c'était la dernière chose à faire.\n\nNotre solution : deux grilles qui cohabitent. Si tu es encore sur une version d'avant la 1.7.2, on continue d'appliquer l'ancienne. La nouvelle arrive quand tu fais la mise à jour.\n\nPour le joueur, c'est invisible, et c'est le but. Ça nous a coûté du boulot en plus. Mais la confiance dans les règles, une fois perdue, un patch ne la rend pas.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "En octobre 2026, avec la 1.7.2, on a revu toute la grille des prix des bâtiments. L'idée, c'était qu'un nouveau joueur avance mieux au début : première amélioration dans la première semaine. Si t'es encore sur une version d'avant la 1.7.2, il continue d'appliquer l'ancienne grille. La nouvelle s'applique quand tu fais la mise à jour."
+        }
+      ],
+      "calculs": []
+    }
+  ]
+}
