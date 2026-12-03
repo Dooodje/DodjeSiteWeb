@@ -247,5 +247,75 @@
       "id": "6b10f3f0d3dcc50e9515e8a1",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-03-x-1",
+    "reseau": "x",
+    "date": "2026-12-03",
+    "heure": "08:30",
+    "rubrique": "reponse-quiz",
+    "texte": "Réponse au quiz d'hier : C, 1,8 million.\n\n1,8 million de foyers éligibles au chèque énergie n'ont rien reçu en 2025, selon le Médiateur national de l'énergie. Si tu fais partie des oubliés, tu peux encore le demander jusqu'au 31 décembre.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-03T05:14:22.439Z",
+    "buffer": {
+      "id": "6b10faaf5b599d9ceaade94d",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-03-x-2",
+    "reseau": "x",
+    "date": "2026-12-03",
+    "heure": "10:45",
+    "rubrique": "guide",
+    "texte": "Ton taux de prélèvement à la source modulé s'arrête le 31 décembre. Sans action de ta part, ta paie de janvier peut surprendre. Ce qu'il faut faire avant dimanche 6 décembre 👇\n\nQui est concerné ?\nCeux qui ont baissé ou augmenté leur taux en 2026. Si tu n'y as jamais touché, rien ne change pour toi au 1er janvier 2027, sauf si ta situation a bougé.\n\nQue se passe-t-il le 1er janvier ?\nLes modifications de taux ne valent que pour l'année en cours, selon impots.gouv.fr. Au 1er janvier 2027, ton employeur reprend le taux de ta dernière déclaration de revenus. Le fisc ne reconduit rien tout seul.\n\nÇa change quoi sur ta paie ?\nExemple fictif : 1 600 € nets imposables par mois, taux baissé à 2 % pendant l'année, puis retour à 6 %.\n→ à 2 % : 32 € prélevés\n→ à 6 % : 96 € prélevés\n→ écart : 64 € en moins sur ta paie de janvier\nEt comme ton employeur met de 1 à 3 mois pour appliquer un nouveau taux, ça peut durer jusqu'à 192 €. Le trop-prélevé t'est rendu après ta déclaration de l'an prochain, mais en attendant, ça se sent.\n\nPourquoi le 6 décembre ?\nMoneyVox conseille d'agir avant cette date pour que ta paie de janvier suive. Ce n'est pas une date légale : si tu la rates, fais-le quand même, le nouveau taux arrivera simplement un peu plus tard.\n\nComment faire ?\n→ espace Particuliers sur impots.gouv.fr, rubrique « Prélèvement à la source »\n→ actualise ton taux avec une estimation de tes revenus et de tes charges\n→ vérifie le prochain taux et sa date dans « consulter vos taux »\n\nL'erreur à éviter : pour baisser ton taux, il faut un écart de plus de 5 % avec ce que tu paierais sans modulation. Et reste honnête dans ton estimation : le fisc compare avec ta vraie déclaration.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-03T05:14:23.133Z",
+    "buffer": {
+      "id": "6b10faaf29c7a3183cd08b4c",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-03-x-3",
+    "reseau": "x",
+    "date": "2026-12-03",
+    "heure": "13:00",
+    "rubrique": "ce-jour-la",
+    "texte": "Il y a 13 ans jour pour jour, une grande ville américaine a obtenu le droit de faire faillite. Detroit, 18,5 milliards de dollars de dettes.\n\nQue s'est-il passé le 3 décembre 2013 ?\nLe juge fédéral Steven Rhodes a tranché : « Detroit était et reste insolvable. » La ville pouvait donc se placer sous la protection de la loi sur les faillites, face à ses créanciers. Selon UPI, c'était la plus grosse faillite d'une ville dans l'histoire des États-Unis.\n\nCombien devait-elle ?\nEnviron 18,5 milliards de dollars, selon NPR. Une ville ne peut pas être liquidée comme une entreprise : on ne vend pas les rues. La loi lui laisse donc une porte de sortie, mais sous le contrôle d'un juge.\n\nEt les retraités de la ville ?\nC'est le point qui a fait le plus de bruit. Le juge a estimé que les pensions pouvaient être traitées comme n'importe quelle autre dette, donc être réduites. Plusieurs créanciers ont aussitôt annoncé qu'ils feraient appel.\n\nEt ensuite ?\nLe prochain rendez-vous fixé à l'administrateur d'urgence de la ville, Kevyn Orr, était le 1er mars 2014 : le temps de proposer un plan pour s'en sortir.\n\nCe que ça veut dire pour toi\n→ Une promesse de retraite vaut ce que vaut celui qui la paie. Pas de promesse de revenu sans regarder qui peut la tenir.\n→ Une dette qui grossit finit toujours par se régler, d'une façon ou d'une autre, et rarement par ceux qui l'ont créée.\n→ Avoir plusieurs sources de revenu, et pas seulement une, c'est ce qui protège quand l'une d'elles se fissure.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-03T05:14:23.431Z",
+    "buffer": {
+      "id": "6b10fab0f0f85dd52c59b132",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-03-x-4",
+    "reseau": "x",
+    "date": "2026-12-03",
+    "heure": "17:00",
+    "rubrique": "idee-recue",
+    "texte": "« Je mets 1 000 € sur mon Livret A le 20, ça rapporte dès le lendemain. » Non.\n\nLe Livret A compte les intérêts par quinzaines entières, selon Service Public. Les quinzaines démarrent le 1er et le 16 du mois.\n→ dépôt du 1er au 15 : il compte à partir du 16\n→ dépôt à partir du 16 : il compte à partir du 1er du mois suivant\n\nDonc ton virement du 20 décembre attend le 1er janvier pour commencer à rapporter. Un dépôt le 15 décembre, lui, travaille dès le 16.\n\nPour les retraits, c'est l'inverse : retire à partir du 16 pour ne pas perdre la quinzaine en cours.\n\nÀ 1,7 %, une quinzaine sur 1 000 € vaut 0,71 €. Pas de quoi s'affoler, mais autant ne pas l'offrir pour rien.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-03T05:14:24.660Z",
+    "buffer": {
+      "id": "6b10fab029c7a3183cd08bf3",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-03-x-5",
+    "reseau": "x",
+    "date": "2026-12-03",
+    "heure": "21:00",
+    "rubrique": "coulisses",
+    "texte": "Changer les règles d'un jeu en pleine partie, c'est le meilleur moyen de se fâcher avec tout le monde. Même quand c'est pour améliorer l'économie.\n\nEn octobre 2026, avec la 1.7.2, on a revu toute la grille des prix des bâtiments, pour qu'un nouveau joueur avance mieux dès sa première semaine.\n\nProblème : des joueurs économisaient depuis des jours pour une amélioration précise, avec l'ancien prix en tête. Si on changeait tout d'un coup, leur plan tombait à l'eau. Et dans une appli qui apprend à faire confiance aux règles de l'argent, c'était la dernière chose à faire.\n\nNotre solution : deux grilles qui cohabitent. Si tu es encore sur une version d'avant la 1.7.2, on continue d'appliquer l'ancienne. La nouvelle arrive quand tu fais la mise à jour.\n\nPour le joueur, c'est invisible, et c'est le but. Ça nous a coûté du boulot en plus. Mais la confiance dans les règles, une fois perdue, un patch ne la rend pas.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-03T05:14:24.881Z",
+    "buffer": {
+      "id": "6b10fab0f2ff418fa8b01920",
+      "status": "scheduled"
+    }
   }
 ]
