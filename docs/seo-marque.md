@@ -99,9 +99,53 @@ Règles : une tâche par jour, la plus haute non cochée. Construire et valider 
 - [ ] Mise à jour des guides les plus anciens (dates, chiffres officiels, liens).
 - [ ] Contrôle hebdomadaire : la recherche « dodje » sur Google, Bing et Google Play, noté dans le journal.
 
-## 4. Journal
+## 4. Search Console : point de départ du 4 décembre 2026
+
+Relevé fait le 4/12/2026 (données jusqu'au 2/12). Refaire le point **entre le 18 décembre 2026 et le 4 janvier 2027**, sur les mêmes périodes.
+Priorités lues par les routines : `data/seo-priorites.json`.
+
+### Chiffres de départ
+
+| Période | Clics | Impressions | CTR | Position |
+|---|---|---|---|---|
+| 3 mois (3/09 au 2/12) | 401 | 46 200 | 0,9 % | 14 |
+| 28 jours (5/11 au 2/12) | 224 | 30 400 | 0,7 % | 13,8 |
+
+Par rubrique, 28 jours :
+
+| Rubrique | Pages vues par Google | Clics | Impressions | CTR | Position |
+|---|---|---|---|---|---|
+| /blog/ | 34 | 105 | 17 712 | 0,59 % | 8,7 |
+| /actualites/ | 54 | 26 | 6 809 | 0,38 % | 20,1 |
+| /guides/ | 42 | 59 | 3 383 | 1,74 % | 15,2 |
+| /outils/ | 19 | 2 | 1 466 | 0,14 % | 38,3 |
+| /glossaire/ | 9 | 0 | 441 | 0 % | 45,8 |
+| /histoire/ | 3 | 1 | 102 | 0,98 % | 8,9 |
+| accueil | 1 | 28 | 664 | 4,2 % | 5,3 |
+
+Par jour : environ 300 impressions et 4 clics par jour mi-novembre, 3 000 à 4 900 impressions par jour du 26 au 30/11 (Black Friday, Cyber Monday),
+puis 1 579 le 1/12 et 1 178 le 2/12. Appareils (28 j) : mobile 136 clics / 17 662 impressions (position 10,3), ordinateur 81 / 12 402 (position 19).
+Requête « dodje » (28 j) : 252 impressions, 4 clics, position 4,4.
+Indexation : 185 pages indexées, 50 non indexées, dont 19 « explorée, actuellement non indexée » (validation en échec, avec
+/actualites/prime-de-noel-2026-versement-15-decembre) et 10 « détectée, actuellement non indexée » (surtout des /outils/).
+Pas de rapport Discover ni Google News dans la Search Console : pas encore assez de volume.
+
+Pages modifiées le 4/12 (title et meta seulement), à comparer au prochain point :
+
+| Page | Avant (28 j) |
+|---|---|
+| /outils/calculateur-assurance-vie | 338 impressions, 0 clic, position 28,4 |
+| /outils/calculateur-per | 153 impressions, 0 clic, position 55,5 |
+| /guides/pret-etudiant-taux-zero-2026 | 1 699 impressions, 5 clics, position 19,7 |
+
+Règles changées le 4/12 : titre avec la réponse (date ou montant) et l'année (`docs/charte-editoriale.md`, point 1) ;
+avertissement de `contenu.mjs verifier` sur les titres d'actu sans chiffre ; routines actu et histoire : lire `data/seo-priorites.json`,
+mettre à jour les pages qui ont déjà des impressions, anticiper les sujets datés (`docs/routine-actu.md`, `docs/routine-histoire.md`).
+
+## 5. Journal
 
 | Date | Tâche | Résultat |
 |---|---|---|
 | 2026-11-25 | Audit initial | Correction en « dodge » sur Google, Bing, DuckDuckGo et Google Play |
 | 2026-11-25 | Audit Bing Webmaster Tools | IndexNow refusé par Bing (403) : clé changée, soumission après chaque mise en ligne. 15 descriptions raccourcies, hreflang ajouté à 15 pages. Plan backlinks dans docs/backlinks.md |
+| 2026-12-04 | Point Search Console (3 mois, 28 j, 7 j) | Chiffres de départ en section 4. 3 titles et metas revus, règles de titre et priorités des routines mises à jour |

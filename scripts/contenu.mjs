@@ -254,6 +254,8 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   const exists = ['actualites', 'histoire', 'blog', 'guides'].some((d) => fs.existsSync(path.join(rootDir, d, `${a.slug}.html`)))
   if (exists && !allowExisting) errors.push(`une page ${a.slug}.html existe déjà`)
   if (a.title.length < 30 || a.title.length > 62) errors.push(`titre de ${a.title.length} caractères (30 à 62 ; « | Dodje » est ajouté automatiquement)`)
+  if (kind === 'actu' && !/\d/.test(a.title)) warnings.push('titre sans chiffre ni date : les recherches portent sur une date ou un montant, mets la réponse dans le titre (charte, point 1)')
+  if (/ce qui change vraiment|ce que ça change pour toi/i.test(a.title)) warnings.push('fin de titre vague : remplace-la par le chiffre ou la date (charte, point 1)')
   if (!a.metaDescription || a.metaDescription.length < 110 || a.metaDescription.length > 158) errors.push(`meta description de ${a.metaDescription?.length || 0} caractères (110 à 158)`)
   if (!/[.!?]$/.test(a.metaDescription || '')) errors.push('la meta description doit finir par un point')
   if (!a.kicker || a.kicker.length > 32) errors.push('rubrique (kicker) absente ou trop longue (32 caractères max)')

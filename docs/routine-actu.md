@@ -15,6 +15,11 @@ Tu travailles seul : personne ne relit avant publication. Le contrôle (`scripts
 
 ## 2. Choisir LE sujet
 
+**D'abord, lis `data/seo-priorites.json`** (relevé Search Console). Ordre de priorité :
+1. **Mettre à jour une page qui a déjà des impressions** (`pagesAvecImpressions`) quand un fait nouveau et officiel la rend incomplète ou dépassée (chiffre définitif de l'Insee, décret SMIC, taux publié). Une page qui a déjà une position sur Google remonte plus vite qu'une page neuve. Page avec un fichier `content/actualites/<slug>.json` : même slug, `"update": true`. Page sans fichier JSON : ne la réécris pas, signale-la dans ton compte rendu.
+2. **Anticiper** : un sujet de `calendrierRecherche` dont la fenêtre `publierEntre` est ouverte. Les pages Black Friday publiées 8 jours avant l'événement sont montées en première page (positions 5 à 10) et ont fait 75 % des impressions du site fin novembre. Un sujet que les gens chercheront dans 3 à 15 jours vaut plus qu'un fait d'hier.
+3. Sinon, l'actu du jour, comme ci-dessous.
+
 Cherche sur le web (recherches courtes, plusieurs angles) ce qui a changé ou va changer **dans les 7 prochains jours ou depuis 3 jours** pour l'argent des particuliers en France :
 - impôts, prélèvement à la source, dates limites ;
 - épargne : Livret A, LEP, PEL, assurance-vie, taux ;
@@ -37,7 +42,8 @@ Pense recherche Google : quelle phrase les gens tapent ? (« prime de noël 2026
 ## 4. Écrire
 
 Crée `content/actualites/<slug>.json` en suivant `docs/format-article.md`. Rappels :
-- titre avec le mot-clé au début et un chiffre ou une date ;
+- titre avec le mot-clé au début et **la réponse dedans** (la date ou le montant que les gens cherchent), plus l'année (voir la charte, point 1) ;
+- FAQ : reprends les questions telles qu'on les tape (« c'est quand… », « quel est le montant… ») ;
 - « En bref » qui donne toute la réponse ;
 - une section « Ce que ça change pour toi » ou « Ce que tu peux faire » ;
 - un exemple chiffré concret (et le calcul dans `calculs`) ;

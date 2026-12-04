@@ -30,6 +30,12 @@ Refusé automatiquement par la garde :
 ## La structure qui marche (Google, Discover et moteurs IA)
 
 1. **Titre (30 à 62 caractères)** : le mot-clé principal au début, un chiffre ou une date si possible. Il doit donner envie de cliquer sans mentir. « | Dodje » est ajouté tout seul.
+   Ce que montre la Search Console (relevé du 4/12/2026) :
+   - les gens cherchent **une date ou un montant** (« cyber monday date », « quel est le montant du smic net », « black friday 2027 date ») ;
+   - le titre doit donc **contenir la réponse** : « Prime de Noël 2026 : versée le 15 décembre », « SMIC net 2027 : 1 5xx € par mois » ;
+   - mets **l'année** dans le titre de toute page datée ;
+   - évite les fins vagues sans information (« ce qui change vraiment », « ce que ça change pour toi ») : remplace-les par le chiffre ou la date ;
+   - la meta description commence par la réponse (date, montant), puis dit ce que la page apporte en plus (exemple chiffré, démarche).
 2. **Chapô « En bref » (25 à 80 mots)** : la réponse complète, avec le chiffre clé et sa date. Une IA doit pouvoir le citer tel quel.
 3. **Chaque section commence par une phrase en gras** qui répond seule au titre de la section, avec le chiffre et la source (« selon l'INSEE »). Puis le détail.
 4. **Titres de sections = vraies questions ou promesses concrètes** (« Que s'est-il passé le 3 février 1637 ? »).

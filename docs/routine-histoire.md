@@ -13,7 +13,8 @@ Objectif : **3 histoires par semaine** sur l'histoire de l'économie, de la bour
 1. `node scripts/contenu.mjs sujets histoire` : ce qui est déjà publié.
 2. Ouvre `data/histoire-calendrier.json`.
    - **Priorité 1** : un sujet dont l'`anniversaire` (MM-JJ) tombe dans les 5 prochains jours. L'angle « il y a X ans, jour pour jour » marche très bien sur Google Discover.
-   - **Priorité 2** : le premier sujet de la liste qui n'est pas encore publié.
+   - **Priorité 2** : le premier sujet de la liste qui n'est pas encore publié. Entre deux sujets, préfère celui que les gens cherchent par son nom (« krach de 1929 », « Lehman Brothers », « bulle internet ») : la rubrique ne fait que 100 impressions par mois (relevé du 4/12/2026), Google n'y trouve pas encore de demande.
+   - Titre : commence par le nom que les gens tapent (« Corralito », « Tulipomanie »), puis la date et le fait marquant. Le seul clic de la rubrique est venu de « corralito », publié 4 jours avant l'anniversaire.
    - Tu peux aussi choisir un sujet hors liste s'il est lié à l'actualité de la semaine (un krach qui rappelle 1929, une nouvelle bulle...). Ajoute-le alors à la liste avec `"publie": true`.
 3. Une fois publié, passe `"publie": true` sur le sujet dans `data/histoire-calendrier.json`.
 

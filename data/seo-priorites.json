@@ -1,0 +1,35 @@
+{
+  "_lisezmoi": "Relevé Google Search Console (dodje.fr) du 4 décembre 2026, données jusqu'au 2 décembre. Lu par les routines actu et histoire (docs/routine-actu.md, docs/routine-histoire.md). À rafraîchir à chaque point Search Console. Les dates du calendrier sont des repères : vérifie toujours la date exacte sur une source officielle avant de l'écrire.",
+  "releve": "2026-12-04",
+  "periode": "28 jours (5 novembre - 2 décembre 2026)",
+  "pagesAvecImpressions": [
+    { "url": "/blog/cyber-monday-2026-date-difference-black-friday", "impressions": 10199, "clics": 40, "position": 9.6, "auteur": "Baptiste", "note": "Événement passé. Fond intouchable (Baptiste)." },
+    { "url": "/blog/black-friday-ou-soldes-janvier-quand-acheter", "impressions": 3213, "clics": 35, "position": 7.2, "auteur": "Baptiste", "note": "Prend aussi « soldes janvier 2027 » (position 11)." },
+    { "url": "/guides/pret-etudiant-taux-zero-2026", "impressions": 1699, "clics": 5, "position": 19.7, "note": "Title et meta revus le 04/12. Le fond mérite une mise à jour sourcée (position 20 à 35 sur « prêt étudiant taux zéro »)." },
+    { "url": "/blog/retour-remboursement-black-friday-droits", "impressions": 1063, "clics": 7, "position": 5.6, "auteur": "Baptiste" },
+    { "url": "/blog/black-friday-2026-date-calendrier", "impressions": 611, "clics": 1, "position": 12.3, "auteur": "Baptiste", "note": "Google l'affiche sur « black friday 2027 date » (environ 500 impressions en 28 jours), mais la page ne parle pas de 2027." },
+    { "url": "/actualites/inflation-novembre-2026-2-9-livret-a", "impressions": 550, "clics": 1, "position": 8.4, "note": "Routine. Mettre à jour (update: true) quand l'Insee publie le chiffre définitif ou celui de décembre, plutôt que créer une nouvelle page." },
+    { "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours", "impressions": 479, "clics": 4, "position": 6.1 },
+    { "url": "/actualites/mutuelle-hausse-2027-resilier", "impressions": 422, "clics": 5, "position": 5.8 },
+    { "url": "/outils/calculateur-assurance-vie", "impressions": 338, "clics": 0, "position": 28.4, "note": "Title et meta revus le 04/12 (« simulateur »)." },
+    { "url": "/outils/calculateur-per", "impressions": 153, "clics": 0, "position": 55.5, "note": "Title et meta revus le 04/12 (« simulateur »)." },
+    { "url": "/actualites/smic-decembre-2026-hausse-1-6-montant-net", "impressions": null, "clics": null, "position": null, "note": "Reçoit les 301 des 6 anciennes pages SMIC, qui faisaient 4 600 à 2 000 impressions chacune sur 3 mois. Les requêtes SMIC sont le plus gros réservoir du site. Page encore annoncée « provisoire, décret attendu » : la mettre à jour dès que le montant officiel est publié." }
+  ],
+  "quickWins": [
+    { "requete": "black friday 2027 date (et variantes)", "impressions28j": 500, "position": 10.5, "piste": "Ajouter la date 2027 sur une page existante (Baptiste ou toi, à décider) plutôt qu'une nouvelle page." },
+    { "requete": "inflation novembre 2026", "impressions28j": 226, "position": 10.2, "piste": "Page existante à mettre à jour avec le chiffre définitif de l'Insee." },
+    { "requete": "quel est le montant du smic net", "impressions28j": 149, "position": 10.8, "piste": "Title de la page SMIC au format question + réponse chiffrée." },
+    { "requete": "soldes janvier 2027", "impressions28j": 45, "position": 11.4, "piste": "Actu dédiée fin décembre (voir calendrier)." },
+    { "requete": "pret etudiant taux 0 / taux zero", "impressions3mois": 427, "position": 28, "piste": "Mise à jour sourcée du guide." }
+  ],
+  "calendrierRecherche": [
+    { "sujet": "Prime de Noël 2026 : date de versement", "publierEntre": "déjà publiée", "note": "/actualites/prime-de-noel-2026-versement-15-decembre est « explorée, actuellement non indexée » au 04/12 : la renforcer (update) plutôt que doubler." },
+    { "sujet": "SMIC au 1er janvier 2027 : montant net et brut", "publierEntre": "dès l'annonce officielle (mi-décembre)", "note": "Mettre à jour la page SMIC existante, ne pas en créer une autre." },
+    { "sujet": "Soldes d'hiver 2027 : dates et règles", "publierEntre": "2026-12-20 / 2026-12-30", "note": "Début annoncé le mercredi 6 janvier 2027 selon la page Black Friday ou soldes : vérifier sur economie.gouv.fr." },
+    { "sujet": "Ce qui change au 1er janvier 2027 (argent)", "publierEntre": "2026-12-26 / 2026-12-31" },
+    { "sujet": "Paiement CAF et prestations de janvier 2027", "publierEntre": "2026-12-28 / 2027-01-03", "note": "Mettre à jour la page calendrier CAF existante si possible." },
+    { "sujet": "Revalorisation des retraites janvier 2027", "publierEntre": "dès la publication du taux officiel", "note": "Page existante /actualites/revalorisation-retraites-janvier-2027 (position 34) : mettre à jour." },
+    { "sujet": "Taux du Livret A au 1er février 2027", "publierEntre": "jour de la proposition de la Banque de France (mi-janvier)" },
+    { "sujet": "Black Friday 2027 : date", "publierEntre": "à décider", "note": "Thanksgiving tombe le 4e jeudi de novembre : jeudi 25 novembre 2027, donc Black Friday le 26 et Cyber Monday le 29 novembre 2027." }
+  ]
+}
