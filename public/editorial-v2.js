@@ -80,7 +80,7 @@
     });
   }
 
-  /* ---------- Barre du bas : texte selon le thème, Boky animé ---------- */
+  /* ---------- Barre du bas : texte selon le thème ---------- */
   var THEMES = {
     atelier: "L'atelier : ton job, en mini-jeu",
     moulin: 'Le moulin : ton épargne, en jeu',
@@ -98,20 +98,5 @@
     if (sub && THEMES[article.dataset.theme]) sub.textContent = THEMES[article.dataset.theme];
     var cta = bar.querySelector('.dlcta');
     if (cta) cta.textContent = 'Jouer';
-    var img = bar.querySelector('img');
-    if (img && !reduced) {
-      var box = document.createElement('span');
-      box.className = 'dlboky-lot';
-      box.setAttribute('aria-hidden', 'true');
-      img.replaceWith(box);
-      box.appendChild(img);
-      var started = false;
-      var start = function () {
-        if (started || bar.classList.contains('off')) return;
-        started = true;
-        play(box, '/landing/lottie/boky-salut.json', true);
-      };
-      window.addEventListener('scroll', start, { passive: true });
-    }
   }
 })();
