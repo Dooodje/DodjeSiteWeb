@@ -166,6 +166,10 @@ function ensureHead(html) {
   } else {
     html = html.replace('</head>', `    <meta name="theme-color" content="#4A72B5">\n</head>`)
   }
+  // Bannière native iOS « Obtenir » (Safari), comme sur l'accueil
+  if (!/name=["']apple-itunes-app["']/i.test(html)) {
+    html = html.replace('</head>', `    <meta name="apple-itunes-app" content="app-id=6743447215, app-argument=https://dodje.fr/">\n</head>`)
+  }
   if (!html.includes('html{background:#4A72B5}')) {
     html = html.replace('</head>', `    <style>html{background:#4A72B5}</style>\n</head>`)
   }

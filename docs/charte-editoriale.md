@@ -36,6 +36,12 @@ Refusé automatiquement par la garde :
    - mets **l'année** dans le titre de toute page datée ;
    - évite les fins vagues sans information (« ce qui change vraiment », « ce que ça change pour toi ») : remplace-les par le chiffre ou la date ;
    - la meta description commence par la réponse (date, montant), puis dit ce que la page apporte en plus (exemple chiffré, démarche).
+   - **55 caractères maximum** (« | Dodje » en plus) et la réponse dans les 45 premiers : au-delà, Google mobile coupe ;
+   - modèles (détail et exemples dans `docs/plan-ctr-conversion.md`, partie 1.3) :
+     date → « Soldes d'hiver 2027 : du 6 janvier au 2 février » ; montant → « SMIC décembre 2026 : 1 501,94 € net par mois » ;
+     date limite → « PER avant le 31/12/2026 : jusqu'à 37 680 € déductibles » ; problème → « Carte bancaire piratée : les étapes du remboursement » ;
+     histoire → « Enron : de 90 dollars à 26 cents en 15 mois » ;
+   - écris 3 titres candidats et garde celui où la réponse arrive le plus tôt.
 2. **Chapô « En bref » (25 à 80 mots)** : la réponse complète, avec le chiffre clé et sa date. Une IA doit pouvoir le citer tel quel.
 3. **Chaque section commence par une phrase en gras** qui répond seule au titre de la section, avec le chiffre et la source (« selon l'INSEE »). Puis le détail.
 4. **Titres de sections = vraies questions ou promesses concrètes** (« Que s'est-il passé le 3 février 1637 ? »).

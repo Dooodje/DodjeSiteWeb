@@ -2,15 +2,27 @@
   "kind": "actu",
   "slug": "inflation-novembre-2026-2-9-livret-a",
   "kicker": "Pouvoir d'achat",
-  "title": "Inflation novembre 2026 : 2,9 %, ce que ça change pour toi",
+  "title": "Inflation novembre 2026 : 2,9 % sur un an selon l'Insee",
   "primaryKeyword": "inflation novembre 2026",
   "metaDescription": "Inflation de novembre 2026 : 2,9 % sur un an selon l'Insee, après 3,4 % en octobre. Carburants, courses, Livret A à 1,7 % : ce que ça change.",
   "bluf": "Selon l'estimation provisoire de l'Insee publiée le 27 novembre 2026, les prix ont augmenté de 2,9 % sur un an en novembre, après 3,4 % en octobre. Les carburants expliquent l'essentiel de la baisse. Les produits frais, eux, grimpent de 9,4 %. Avec un Livret A à 1,7 %, ton épargne perd encore 1,2 point face aux prix. Le chiffre définitif tombe le 11 décembre 2026.",
   "keyFigures": [
-    { "value": "2,9 %", "label": "hausse des prix sur un an en novembre 2026 (Insee, provisoire)" },
-    { "value": "3,4 %", "label": "le chiffre d'octobre 2026" },
-    { "value": "19,2 %", "label": "hausse de l'énergie sur un an, après 24,1 % en octobre" },
-    { "value": "9,4 %", "label": "hausse des produits frais sur un an" }
+    {
+      "value": "2,9 %",
+      "label": "hausse des prix sur un an en novembre 2026 (Insee, provisoire)"
+    },
+    {
+      "value": "3,4 %",
+      "label": "le chiffre d'octobre 2026"
+    },
+    {
+      "value": "19,2 %",
+      "label": "hausse de l'énergie sur un an, après 24,1 % en octobre"
+    },
+    {
+      "value": "9,4 %",
+      "label": "hausse des produits frais sur un an"
+    }
   ],
   "keyPoints": [
     "L'inflation retombe à 2,9 % sur un an en novembre 2026, contre 3,4 % en octobre, selon l'Insee.",
@@ -46,22 +58,58 @@
     }
   ],
   "definitions": [
-    { "term": "Inflation", "definition": "La hausse générale des prix sur une période. Une inflation de 2,9 % sur un an veut dire que ce qui coûtait 100 € il y a un an coûte en moyenne 102,90 €." },
-    { "term": "Estimation provisoire", "definition": "Le premier chiffre publié par l'Insee à la fin du mois, sur des données incomplètes. Le chiffre définitif arrive environ deux semaines plus tard." },
-    { "term": "IPCH", "definition": "L'indice des prix à la consommation harmonisé. Il est calculé de la même façon dans tous les pays de l'Union européenne pour pouvoir les comparer." }
+    {
+      "term": "Inflation",
+      "definition": "La hausse générale des prix sur une période. Une inflation de 2,9 % sur un an veut dire que ce qui coûtait 100 € il y a un an coûte en moyenne 102,90 €."
+    },
+    {
+      "term": "Estimation provisoire",
+      "definition": "Le premier chiffre publié par l'Insee à la fin du mois, sur des données incomplètes. Le chiffre définitif arrive environ deux semaines plus tard."
+    },
+    {
+      "term": "IPCH",
+      "definition": "L'indice des prix à la consommation harmonisé. Il est calculé de la même façon dans tous les pays de l'Union européenne pour pouvoir les comparer."
+    }
   ],
   "faq": [
-    { "question": "Quelle est l'inflation en novembre 2026 ?", "answer": "Selon l'estimation provisoire de l'Insee du 27 novembre 2026, les prix ont augmenté de 2,9 % sur un an en novembre 2026, après 3,4 % en octobre." },
-    { "question": "Pourquoi l'inflation baisse en novembre 2026 ?", "answer": "Surtout à cause des carburants. La hausse de l'énergie sur un an passe de 24,1 % à 19,2 %, grâce au repli des produits pétroliers, selon l'Insee." },
-    { "question": "Quand sera publiée l'inflation définitive de novembre 2026 ?", "answer": "L'Insee publiera les résultats définitifs le 11 décembre 2026 à 8h45." },
-    { "question": "Le Livret A rapporte-t-il plus que l'inflation ?", "answer": "Non. Le Livret A rapporte 1,7 % depuis le 1er août 2026, soit 1,2 point de moins que l'inflation de novembre 2026. Sur 1 000 €, il manque environ 12 € de pouvoir d'achat sur un an." },
-    { "question": "Les courses augmentent-elles encore ?", "answer": "Oui. L'alimentation augmente de 1,3 % sur un an en novembre 2026 et les produits frais de 9,4 %, selon l'Insee." }
+    {
+      "question": "Quelle est l'inflation en novembre 2026 ?",
+      "answer": "Selon l'estimation provisoire de l'Insee du 27 novembre 2026, les prix ont augmenté de 2,9 % sur un an en novembre 2026, après 3,4 % en octobre."
+    },
+    {
+      "question": "Pourquoi l'inflation baisse en novembre 2026 ?",
+      "answer": "Surtout à cause des carburants. La hausse de l'énergie sur un an passe de 24,1 % à 19,2 %, grâce au repli des produits pétroliers, selon l'Insee."
+    },
+    {
+      "question": "Quand sera publiée l'inflation définitive de novembre 2026 ?",
+      "answer": "L'Insee publiera les résultats définitifs le 11 décembre 2026 à 8h45."
+    },
+    {
+      "question": "Le Livret A rapporte-t-il plus que l'inflation ?",
+      "answer": "Non. Le Livret A rapporte 1,7 % depuis le 1er août 2026, soit 1,2 point de moins que l'inflation de novembre 2026. Sur 1 000 €, il manque environ 12 € de pouvoir d'achat sur un an."
+    },
+    {
+      "question": "Les courses augmentent-elles encore ?",
+      "answer": "Oui. L'alimentation augmente de 1,3 % sur un an en novembre 2026 et les produits frais de 9,4 %, selon l'Insee."
+    }
   ],
   "internalLinks": [
-    { "href": "/outils/calculateur-inflation", "label": "Calculateur d'inflation" },
-    { "href": "/actualites/taux-livret-a-fevrier-2027-prevision", "label": "Taux du Livret A au 1er février 2027" },
-    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" },
-    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" }
+    {
+      "href": "/outils/calculateur-inflation",
+      "label": "Calculateur d'inflation"
+    },
+    {
+      "href": "/actualites/taux-livret-a-fevrier-2027-prevision",
+      "label": "Taux du Livret A au 1er février 2027"
+    },
+    {
+      "href": "/blog/epargne-de-precaution-combien-mettre-de-cote",
+      "label": "Épargne de précaution : combien mettre de côté"
+    },
+    {
+      "href": "/guides/faire-son-budget",
+      "label": "Faire son budget sans se mentir"
+    }
   ],
   "sources": [
     {
@@ -89,5 +137,6 @@
     "Définition : 2,9 % de 100 € = 2,90 €, donc 102,90 €",
     "Écart Livret A : 2,9 - 1,7 = 1,2 point",
     "Moyenne sur six mois : de juillet à décembre = 6 mois"
-  ]
+  ],
+  "update": true
 }
