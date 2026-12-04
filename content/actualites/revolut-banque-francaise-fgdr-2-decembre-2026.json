@@ -1,0 +1,88 @@
+{
+  "kind": "actu",
+  "slug": "revolut-banque-francaise-fgdr-2-decembre-2026",
+  "kicker": "Banque",
+  "title": "Revolut banque française : ce qui change le 2 décembre 2026",
+  "primaryKeyword": "revolut banque française",
+  "metaDescription": "Revolut banque française : depuis le 2 décembre 2026, tes dépôts sont garantis par le FGDR jusqu'à 100 000 €. IBAN et carte inchangés, rien à faire.",
+  "bluf": "Depuis le 2 décembre 2026, les comptes des clients français de Revolut passent chez Revolut Bank S.A., une banque française agréée le 10 août 2026 par l'ACPR et la BCE. Tes dépôts sont désormais garantis par le FGDR français jusqu'à 100 000 € par déposant. Selon Moneyvox, tu gardes ton IBAN et ta carte, et tu n'as aucune démarche à faire.",
+  "keyFigures": [
+    { "value": "2 décembre 2026", "label": "début de la bascule vers Revolut Bank S.A." },
+    { "value": "100 000 €", "label": "garantie du FGDR par déposant et par banque" },
+    { "value": "9 millions", "label": "clients français concernés, selon Moneyvox" },
+    { "value": "10 août 2026", "label": "agrément bancaire français par l'ACPR et la BCE" }
+  ],
+  "keyPoints": [
+    "Les clients français de Revolut basculent de Revolut Bank UAB (Lituanie) vers Revolut Bank S.A., une banque française, entre le 2 et le 5 décembre 2026.",
+    "Depuis le 2 décembre 2026, tes dépôts sont couverts par le FGDR français, à hauteur de 100 000 € par déposant.",
+    "Selon Moneyvox, tu gardes ton IBAN, ta carte et ton appli : aucune démarche n'est nécessaire.",
+    "La garantie de 100 000 € s'applique par banque, tous comptes confondus, selon le ministère de l'Économie.",
+    "Si tu investis en bourse ou en crypto via l'appli, vérifie quelle entité gère ces produits : la garantie des dépôts ne couvre que l'argent déposé."
+  ],
+  "sections": [
+    {
+      "h2": "Qu'est-ce qui a changé pour Revolut le 2 décembre 2026 ?",
+      "html": "<p><strong>Depuis le 2 décembre 2026, les clients français de Revolut dépendent de Revolut Bank S.A., une banque de droit français, et plus de sa filiale lituanienne, selon Moneyvox.</strong> Le transfert concerne 9 millions de clients français d'après Moneyvox.</p><p>Jusqu'ici, ton compte Revolut était tenu par Revolut Bank UAB, en Lituanie. La néobanque a obtenu son agrément bancaire français le 10 août 2026, auprès de l'ACPR et de la Banque centrale européenne, selon le Journal du Geek. La bascule se fait entre le 2 et le 5 décembre 2026.</p><p>Dit simplement : ta banque reste la même appli, mais son passeport change. C'est désormais le gendarme bancaire français, l'ACPR, qui la surveille avec la BCE.</p>"
+    },
+    {
+      "h2": "Ce que ça change pour toi, concrètement",
+      "html": "<p><strong>Pour ton usage de tous les jours, presque rien : selon Moneyvox, tu gardes ton IBAN, ta carte de paiement et l'accès à l'application, sans aucune démarche.</strong> Tes virements programmés et tes prélèvements continuent donc comme avant.</p><p>Le vrai changement est invisible. C'est la garantie de ton argent si la banque fait faillite. Avant, c'était le système lituanien. Depuis le 2 décembre 2026, c'est le Fonds de garantie des dépôts et de résolution (FGDR), le filet de sécurité de toutes les banques françaises.</p><p>Le montant protégé ne bouge pas : 100 000 € par déposant. Mais si un jour il faut indemniser, tu auras affaire à un organisme français, en français, avec les règles que tu peux lire sur le site du ministère de l'Économie.</p><p>Dans Dodje, c'est le rôle de la réserve : l'endroit où dort ton argent de tous les jours. Savoir qui garantit cette réserve fait partie des bases.</p>"
+    },
+    {
+      "h2": "Comment marche la garantie de 100 000 € ?",
+      "html": "<p><strong>Selon le ministère de l'Économie, la règle est de 100 000 € par déposant et par établissement, tous comptes confondus.</strong> Pour un compte joint, la garantie monte à 200 000 € maximum, car chaque titulaire a droit à sa part.</p><ul><li><strong>Par banque, pas par compte.</strong> Si tu as plusieurs comptes ou poches chez Revolut, tout s'additionne sous le même plafond de 100 000 €.</li><li><strong>Les livrets réglementés sont à part.</strong> Le Livret A, le LDDS et le LEP sont garantis en totalité par l'État, et non par le mécanisme de garantie des dépôts, d'après le ministère de l'Économie.</li><li><strong>Les placements ne sont pas des dépôts.</strong> Des actions ou des cryptos ne sont pas couvertes par la garantie des dépôts, car leur valeur peut baisser.</li></ul><p>Un exemple. Lucas a 130 000 € chez Revolut après la vente d'un appartement familial. Si la banque faisait faillite, 100 000 € seraient couverts par le FGDR. Les 30 000 € restants ne le seraient pas. Mettre une partie dans une autre banque règlerait le problème.</p><p>Pour la plupart d'entre nous, avec quelques centaines ou milliers d'euros sur le compte, la question ne se pose même pas : tout est couvert.</p>"
+    },
+    {
+      "h2": "Bourse et crypto sur Revolut : ce que tu dois vérifier",
+      "html": "<p><strong>Si tu achètes des actions ou des cryptos dans l'appli, le Journal du Geek conseille de vérifier quelle entité gère ces produits, car le transfert du 2 décembre 2026 vise d'abord ton compte bancaire.</strong> Ces services peuvent dépendre de sociétés différentes du groupe.</p><p>Pour le savoir, ouvre tes documents dans l'appli ou les conditions générales de chaque service. Le nom de la société et son pays y figurent.</p><p>Et garde en tête la différence de fond. Un dépôt, c'est de l'argent que la banque te doit. Une action ou une crypto, c'est un actif qui peut perdre de la valeur. Aucune garantie ne te protège contre une baisse des cours.</p>"
+    },
+    {
+      "h2": "Tu ne voulais pas de ce transfert ?",
+      "html": "<p><strong>Le seul moyen de refuser était de résilier ta convention de compte, gratuitement, avant la bascule, selon le Journal du Geek.</strong> D'après Cyroco, il n'existe pas d'option pour rester rattaché à l'entité lituanienne après le 5 décembre 2026.</p><p>Si tu n'as rien fait, tu as donc accepté les nouvelles conditions. Ça ne t'empêche pas de partir plus tard. Tu peux toujours fermer un compte et changer de banque, comme pour n'importe quel établissement.</p><p>Si tu hésites entre néobanques, compare d'abord les frais et les services dont tu te sers vraiment. Le pays de l'agrément n'est qu'un critère parmi d'autres.</p>"
+    },
+    {
+      "h2": "Attention aux faux conseillers qui parlent de « migration »",
+      "html": "<p><strong>Selon Moneyvox, le transfert ne nécessite aucune démarche de ta part : un appel, un SMS ou un mail qui te demande de valider quelque chose pour la migration doit te mettre en alerte.</strong> Les escrocs adorent les changements dont tout le monde parle.</p><ul><li>Ne donne jamais un code reçu par SMS, ni tes identifiants, à quelqu'un qui t'appelle.</li><li>Ne valide pas dans l'appli une opération que tu n'as pas lancée toi-même.</li><li>Ne clique pas sur un lien reçu par SMS pour « mettre à jour ton compte ». Passe par l'appli.</li></ul><p>En cas de doute, raccroche et contacte Revolut depuis l'appli. Un vrai conseiller ne te reprochera jamais d'avoir vérifié.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "FGDR", "definition": "Fonds de garantie des dépôts et de résolution : l'organisme qui indemnise les clients d'une banque française en faillite, jusqu'à 100 000 € par déposant et par banque." },
+    { "term": "ACPR", "definition": "Autorité de contrôle prudentiel et de résolution, rattachée à la Banque de France : elle agrée et surveille les banques et les assureurs en France." }
+  ],
+  "faq": [
+    { "question": "Revolut est-elle une banque française ?", "answer": "Oui. Revolut Bank S.A. a obtenu son agrément bancaire français le 10 août 2026, et les clients français y sont transférés entre le 2 et le 5 décembre 2026." },
+    { "question": "Mon argent sur Revolut est-il garanti ?", "answer": "Oui. Depuis le 2 décembre 2026, tes dépôts sont couverts par le FGDR français jusqu'à 100 000 € par déposant. Les actions et les cryptos ne sont pas des dépôts et ne sont pas couvertes par cette garantie." },
+    { "question": "Est-ce que mon IBAN Revolut change ?", "answer": "Non. Selon Moneyvox, tu gardes ton IBAN, ta carte et ton accès à l'application, sans aucune démarche." },
+    { "question": "Dois-je faire quelque chose pour le transfert Revolut ?", "answer": "Non, le transfert est automatique. Méfie-toi de tout appel ou message qui te demande de valider une opération pour la migration." }
+  ],
+  "internalLinks": [
+    { "href": "/guides/top-5-neobanques-france-2026", "label": "Top 5 des néobanques notées /10" },
+    { "href": "/actualites/frais-bancaires-2027-hausse-changer-de-banque", "label": "Frais bancaires 2027 : les hausses et comment les refuser" },
+    { "href": "/blog/carte-bancaire-piratee-achat-en-ligne-que-faire", "label": "Carte piratée après un achat en ligne : que faire ?" }
+  ],
+  "sources": [
+    {
+      "label": "Ministère de l'Économie : la garantie bancaire des dépôts",
+      "url": "https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots",
+      "extrait": "La règle : 100 000 € par déposant et par établissement. Les sommes placées sur le Livret A, le LDDS et le LEP sont garanties en totalité par l'Etat, et non par le mécanisme de garantie des dépôts. Pour un compte joint, chaque titulaire est couvert, soit une garantie de 200 000 € maximum pour le compte joint."
+    },
+    {
+      "label": "Moneyvox : Revolut Bank, ce qui change pour les dépôts des 9 millions de clients français",
+      "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111541/revolut-bank-ce-qui-change-pour-les-depots-des-9-millions-de-clients-francais",
+      "extrait": "Revolut a finalisé la migration des 9 millions de clients français vers Revolut Bank S.A. Depuis le 2 décembre 2026, c'est donc le Fonds de garantie des dépôts et de résolution (FGDR) qui couvre leurs dépôts, à hauteur de 100 000 euros par déposant. Vous gardez votre IBAN, votre carte de paiement et l'accès à l'application Revolut. Pour les clients de Revolut, ce transfert est transparent et ne nécessite aucune démarche."
+    },
+    {
+      "label": "Journal du Geek : Revolut va transférer vos comptes en France",
+      "url": "https://www.journaldugeek.com/2026/10/03/revolut-va-transferer-vos-comptes-en-france-voila-ce-que-ca-change-vraiment/",
+      "extrait": "Le transfert vers Revolut Bank S.A. aura lieu entre le 2 et le 5 décembre 2026. L'agrément bancaire a été obtenu le 10 août 2026 auprès de l'ACPR et de la Banque centrale européenne. Le client qui refuse doit résilier sa convention de compte, gratuitement, avant la bascule. Les utilisateurs qui investissent en Bourse ou en cryptomonnaies doivent vérifier quelle entité gère leurs produits."
+    },
+    {
+      "label": "Cyroco : Revolut, vos comptes migrent vers la France dès décembre 2026",
+      "url": "https://www.cyroco.com/actualites/revolut-transfert-comptes-france-decembre-2026-actu/",
+      "extrait": "Jusqu'ici, la filiale était Revolut Bank UAB (Lituanie). La bascule est automatique entre le 2 et le 5 décembre 2026. IBAN, BIC, cartes et fonctionnalités restent inchangés. Il n'existe pas d'option pour rester rattaché à l'entité lituanienne après le 5 décembre 2026."
+    }
+  ],
+  "calculs": [
+    "130 000 € - 100 000 € de garantie FGDR = 30 000 € non couverts"
+  ]
+}

@@ -257,6 +257,12 @@
       "date": "2026-12-03",
       "title": "Prélèvement à la source 2027 : remodule avant le 6 décembre",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "revolut-banque-francaise-fgdr-2-decembre-2026",
+      "date": "2026-12-04",
+      "title": "Revolut banque française : ce qui change le 2 décembre 2026",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
