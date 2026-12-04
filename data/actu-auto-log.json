@@ -85,12 +85,6 @@
       "title": "Plafond du PEA : 150 000 € (octobre 2026)"
     },
     {
-      "slug": "smic-decembre-2026-hausse-1-6-montant-net",
-      "date": "2026-11-19",
-      "title": "SMIC décembre 2026 : environ 1 502 € net après +1,6 %",
-      "engine": "claude"
-    },
-    {
       "slug": "anthropic-introduction-bourse-ipo-ant",
       "date": "2026-11-19",
       "title": "IPO Anthropic : l'action ANT entre en bourse à 83 dollars",
@@ -262,6 +256,12 @@
       "slug": "revolut-banque-francaise-fgdr-2-decembre-2026",
       "date": "2026-12-04",
       "title": "Revolut banque française : ce qui change le 2 décembre 2026",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "smic-decembre-2026-hausse-1-6-montant-net",
+      "date": "2026-11-19",
+      "title": "SMIC décembre 2026 : 1 501,94 € net par mois",
       "engine": "claude-scheduled"
     }
   ],
