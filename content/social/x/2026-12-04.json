@@ -1,0 +1,76 @@
+{
+  "reseau": "x",
+  "date": "2026-12-04",
+  "posts": [
+    {
+      "id": "2026-12-04-x-1",
+      "heure": "08:45",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 8 ans jour pour jour, un tweet a aidé à faire perdre près de 800 points au Dow Jones en une séance. Comment une phrase de trois mots peut secouer la Bourse 👇\n\nQue s'est-il passé le 4 décembre 2018 ?\nLe Dow Jones, l'indice des grandes entreprises américaines, a clôturé en baisse de 799,36 points, soit 3,10 %, à 25 027,07, selon UPI. Le S&P 500 a perdu 3,24 % et le Nasdaq 3,8 %. C'était la plus forte baisse en une journée depuis le 10 octobre, d'après CNBC.\n\nQuel tweet ?\nCelui du président américain sur les négociations commerciales avec la Chine : « Si ça ne marche pas, rappelez-vous que je suis un Tariff Man. » Un homme des droits de douane. Les investisseurs ont compris que de nouvelles taxes sur les produits chinois pouvaient arriver.\n\nPourquoi ça a fait si peur ?\nDes droits de douane, c'est un impôt sur ce qu'on importe. Les entreprises paient plus cher, vendent moins ou augmentent leurs prix. Et la Bourse n'aime pas ce qu'elle ne peut pas prévoir.\n\nEt les taux ?\nAutre signal : le taux des emprunts de l'État américain à 3 ans a dépassé celui à 5 ans. Normalement, plus on prête longtemps, plus on est payé. Quand c'est l'inverse, des investisseurs craignent un ralentissement de l'économie.\n\nCe que ça veut dire pour toi\n→ Un indice qui perd 3 % en une journée arrive, et ça ne veut pas dire que ton épargne disparaît.\n→ Les marchés réagissent aux annonces, parfois plus qu'aux faits.\n→ Si voir ton placement chuter te rend malade, c'est que tu en as mis trop pour ton horizon.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Il y a 8 ans",
+        "titre": "Le Dow perd près de 800 points"
+      },
+      "sources": [
+        {
+          "url": "https://www.upi.com/Top_News/US/2018/12/04/Dow-Jones-falls-nearly-800-points-amid-trade-war-recession-fears/5271543957654/?sl=4",
+          "extrait": "The Dow Jones Industrial Average closed down 799.36 points or, 3.10 percent, at 25,027.07. The S&P 500 fell 3.24 percent and the Nasdaq Composite slid 3.8 percent. The yield on the three-year Treasury note surpassed its five-year counterpart on Monday. Trump wrote: But if not remember I am a Tariff Man."
+        },
+        {
+          "url": "https://www.cnbc.com/2018/12/06/the-market-is-tanking-this-week-heres-what-you-need-to-know.html",
+          "extrait": "The Dow fell about 800 points on Tuesday, its biggest daily decline since Oct. 10th. Trump called himself a Tariff Man in a tweet and threatened more tariffs on China if trade talks fail. The White House acknowledged Tuesday that no such deal existed."
+        }
+      ],
+      "calculs": [
+        "Du 4 décembre 2018 au 4 décembre 2026 : 8 ans.",
+        "Obligation à 3 ans (three-year) contre obligation à 5 ans (five-year).",
+        "Un seul tweet : la veille, plus la baisse la plus forte depuis le 10 octobre."
+      ]
+    },
+    {
+      "id": "2026-12-04-x-2",
+      "heure": "12:30",
+      "rubrique": "pedagogie",
+      "texte": "Ton placement perd 50 %, puis regagne 50 %. Tu es revenu à zéro ? Non. Le calcul qui explique pourquoi une chute fait plus mal qu'une hausse ne répare 👇\n\nL'exemple\nTu as 1 000 €.\n→ le placement perd 50 % : il te reste 500 €\n→ il regagne 50 % : tu as 500 + 250 = 750 €\nTu as encore perdu 250 €.\n\nPourquoi ?\nLes 50 % de hausse s'appliquent sur 500 €, pas sur 1 000 €. La base a changé. Une baisse t'enlève de l'argent qui ne travaille plus ensuite.\n\nCombien faut-il remonter pour revenir à l'équilibre ?\n→ après une baisse de 10 % : +11,1 %\n→ après une baisse de 20 % : +25 %\n→ après une baisse de 50 % : +100 %\nIl faut que ton argent double pour effacer une chute de moitié.\n\nCe que ça change pour toi\nC'est pour ça qu'on dit qu'éviter les grosses pertes compte plus que courir après les gros gains. Et pourquoi un placement très risqué doit rester une petite partie de ton argent, pas ton fonds de roulement.\n\nOn peut aussi le retourner : plus tu laisses du temps, plus les marchés ont l'occasion de remonter. Mais rien n'est promis. Le temps aide, il ne garantit rien.\n\nLe test avant de placer : si tu perdais la moitié demain, est-ce que tu pourrais attendre sans toucher à cet argent ? Si la réponse est non, c'est trop.\n\nPas un conseil en investissement.",
+      "calculs": [
+        "1 000 € - 50 % = 500 €",
+        "500 € x 50 % = 250 €",
+        "500 € + 250 € = 750 €",
+        "1 000 € - 750 € = 250 €",
+        "100 / 90 = 1,111 : +11,1 % après -10 %",
+        "100 / 80 = 1,25 : +25 % après -20 %",
+        "100 / 50 = 2 : +100 % après -50 %"
+      ]
+    },
+    {
+      "id": "2026-12-04-x-3",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "texte": "Si tu as un compte Revolut en France, ta banque a changé de pays depuis mercredi. Ce que ça change pour ton argent, et ce que ça ne change pas 👇\n\nQu'est-ce qui s'est passé ?\nDepuis le 2 décembre 2026, les clients français de Revolut dépendent de Revolut Bank S.A., une banque française, et plus de la filiale lituanienne. Environ 9 millions de clients, selon Moneyvox. L'agrément a été donné le 10 août 2026 par l'ACPR et la BCE.\n\nQuoi faire ?\nRien. Selon Moneyvox, tu gardes ton IBAN, ta carte et l'appli. La bascule se fait entre le 2 et le 5 décembre.\n\nCe qui change vraiment\nLa garantie de tes dépôts. C'est désormais le FGDR, le fonds de garantie français, qui couvre jusqu'à 100 000 € par déposant, d'après le ministère de l'Économie.\n\nComment marche ce plafond ?\n→ il s'applique par banque, tous tes comptes chez elle additionnés\n→ compte joint : jusqu'à 200 000 €, chaque titulaire est couvert\n→ Livret A, LDDS et LEP : garantis en totalité par l'État, à part\nExemple : 130 000 € chez une même banque, 100 000 € sont couverts, 30 000 € ne le sont pas.\n\nPour la plupart d'entre nous, avec quelques milliers d'euros, tout est couvert.\n\nUn point d'attention\nLa garantie ne protège que les dépôts. Des actions ou des cryptos achetées dans l'appli n'en font pas partie. Selon le Journal du Geek, vérifie quelle entité gère ces produits dans tes documents.",
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/banque-en-ligne/actualites/111541/revolut-bank-ce-qui-change-pour-les-depots-des-9-millions-de-clients-francais",
+          "extrait": "Revolut a finalisé la migration des 9 millions de clients français vers Revolut Bank S.A. Depuis le 2 décembre 2026, c'est donc le Fonds de garantie des dépôts et de résolution (FGDR) qui couvre leurs dépôts, à hauteur de 100 000 euros par déposant. Vous gardez votre IBAN, votre carte de paiement et l'accès à l'application Revolut. Pour les clients de Revolut, ce transfert est transparent et ne nécessite aucune démarche."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots",
+          "extrait": "La règle : 100 000 € par déposant et par établissement. Les sommes placées sur le Livret A, le LDDS et le LEP sont garanties en totalité par l'Etat, et non par le mécanisme de garantie des dépôts. Pour un compte joint, chaque titulaire est couvert, soit une garantie de 200 000 € maximum pour le compte joint."
+        },
+        {
+          "url": "https://www.journaldugeek.com/2026/10/03/revolut-va-transferer-vos-comptes-en-france-voila-ce-que-ca-change-vraiment/",
+          "extrait": "Le transfert vers Revolut Bank S.A. aura lieu entre le 2 et le 5 décembre 2026. L'agrément bancaire a été obtenu le 10 août 2026 auprès de l'ACPR et de la Banque centrale européenne. Le client qui refuse doit résilier sa convention de compte, gratuitement, avant la bascule. Les utilisateurs qui investissent en Bourse ou en cryptomonnaies doivent vérifier quelle entité gère leurs produits."
+        }
+      ],
+      "calculs": [
+        "130 000 € - 100 000 € = 30 000 €",
+        "Le 2 décembre 2026 est un mercredi."
+      ]
+    },
+    {
+      "id": "2026-12-04-x-4",
+      "heure": "20:45",
+      "rubrique": "blague",
+      "texte": "Ma résolution de décembre : « Je ne dépense plus rien jusqu'à Noël. »\n\nElle a tenu jusqu'à ce que je voie « livraison offerte dès un certain montant ». J'ai ajouté un article pour économiser les frais de port."
+    }
+  ]
+}
