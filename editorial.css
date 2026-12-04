@@ -421,3 +421,4 @@ body.ed .v2 .content-updated { margin: 4px 0 0; text-align: center; color: rgba(
   body.ed .v2 .v2-answer, body.ed .v2 .v2-block, body.ed .v2 .v2-get { border-radius: 24px; }
   body.ed .v2 .v2-sec { padding: 24px 20px; }
 }
+body.ed .content-layout.v2 { margin-top: 12px; }
