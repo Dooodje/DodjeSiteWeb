@@ -42,6 +42,14 @@ Refusé automatiquement par la garde :
      date limite → « PER avant le 31/12/2026 : jusqu'à 37 680 € déductibles » ; problème → « Carte bancaire piratée : les étapes du remboursement » ;
      histoire → « Enron : de 90 dollars à 26 cents en 15 mois » ;
    - écris 3 titres candidats et garde celui où la réponse arrive le plus tôt.
+   - **Accroche (demande de l'utilisateur du 4/12/2026 : des titres qui donnent vraiment envie de cliquer).** Après la réponse, ajoute ce qui fait cliquer :
+     - l'enjeu pour le lecteur : « …ce que tu perds sur ton Livret A », « …qui y a droit » ;
+     - le contraste ou la surprise chiffrée : « de 90 dollars à 26 cents », « 0 € de frais, mais un vrai crédit » ;
+     - l'urgence réelle : « avant le 31/12 », « dès le 6 janvier » ;
+     - le concret : un montant en euros plutôt qu'un pourcentage quand c'est possible.
+     Interdit, même pour attirer : promettre ce que la page ne donne pas, cacher la réponse pour forcer le clic (« vous n'allez pas croire… »),
+     les majuscules et les points d'exclamation dans le titre, inventer une urgence. Google rétrograde les titres trompeurs et les sujets d'argent sont surveillés de près.
+     Test final : un lecteur qui ne clique pas doit déjà avoir la réponse ; celui qui clique doit trouver plus que ce que le titre promet.
 2. **Chapô « En bref » (25 à 80 mots)** : la réponse complète, avec le chiffre clé et sa date. Une IA doit pouvoir le citer tel quel.
 3. **Chaque section commence par une phrase en gras** qui répond seule au titre de la section, avec le chiffre et la source (« selon l'INSEE »). Puis le détail.
 4. **Titres de sections = vraies questions ou promesses concrètes** (« Que s'est-il passé le 3 février 1637 ? »).
