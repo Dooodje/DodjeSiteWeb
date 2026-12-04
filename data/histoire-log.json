@@ -23,6 +23,12 @@
       "date": "2026-12-02",
       "title": "Naissance du franc : une pièce d'or pour payer une rançon",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "dogecoin-2013-crypto-nee-d-une-blague",
+      "date": "2026-12-04",
+      "title": "Dogecoin : la crypto née d'une blague en 2013",
+      "engine": "claude-scheduled"
     }
   ]
 }
