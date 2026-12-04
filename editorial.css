@@ -226,15 +226,17 @@ body.ed .content-layout .ed-meta a.ed-by:hover { color: #fff; }
  * ===================================================================== */
 body.ed .content-layout.v2 { box-shadow: none; }
 body.ed .v2 > * { max-width: var(--ed-measure); }
-body.ed .v2 .v2-home {
-  display: inline-flex; align-items: center; gap: 8px; margin: 0 0 22px; padding: 6px 14px 6px 6px;
-  border-radius: 999px; background: var(--ed-card); color: var(--ed-soft); font-size: 13px; font-weight: 600;
-  text-decoration: none; transition: color .2s, background .2s;
+/* Haut de page : centré, comme les blocs */
+body.ed .v2 .v2-top { max-width: none; margin: 4px 0 28px; text-align: center; }
+body.ed .v2 .v2-crumb { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; color: var(--ed-mute); }
+body.ed .v2 .v2-crumb a { color: var(--ed-soft); font-weight: 700; text-decoration: none; }
+body.ed .v2 .v2-crumb a:hover { color: #fff; }
+body.ed .v2 .v2-crumb .legal-eyebrow {
+  display: inline; margin: 0; padding: 0; background: none; border-radius: 0; color: var(--ed-lime);
+  font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
 }
-body.ed .v2 .v2-home:hover { color: #fff; background: var(--ed-card-2); }
-body.ed .v2 .v2-home img { width: 22px; height: 22px; }
-body.ed .v2 .legal-eyebrow { display: flex; width: max-content; }
-body.ed .v2 .ed-meta { margin-bottom: 26px; }
+body.ed .v2 .v2-top h1 { margin: 0 auto 14px; max-width: 18ch; text-align: center; font-size: clamp(2rem, 7.4vw, 3.2rem); text-wrap: balance; }
+body.ed .v2 .v2-top .ed-meta { display: block; margin: 0; color: var(--ed-mute); font-size: .9rem; }
 
 /* La réponse : un seul bloc en haut, même format que la carte appli */
 body.ed .v2 .v2-answer { margin: 0 0 40px; padding: 36px 22px 10px; border-radius: 32px; background: var(--ed-card); text-align: center; }

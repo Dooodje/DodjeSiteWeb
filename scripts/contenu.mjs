@@ -550,10 +550,11 @@ function articleV2(kind, a, { published, modifiedIso, minutes, related, pages })
             </aside>`
   return `    <main class="content-page">
         <article class="content-layout v2" data-editorial="${kind}" data-design="v2" data-theme="${themeKey}">
-            <a class="v2-home" href="/"><img src="/landing/img/MascotteHappy.svg" alt="" width="22" height="22">Dodje, le jeu pour comprendre l'argent</a>
-            <p class="legal-eyebrow">${e(a.kicker)}</p>
-            <h1>${e(a.title)}</h1>
-            <p class="ed-meta"><span>Mis à jour le <time datetime="${modifiedIso}">${formatDateFr(modifiedIso)}</time></span><span class="ed-dot"></span><span>${minutes} min de lecture</span></p>
+            <header class="v2-top">
+                <p class="v2-crumb"><a href="/">Dodje</a><span aria-hidden="true">›</span><span class="legal-eyebrow">${e(a.kicker)}</span></p>
+                <h1>${e(a.title)}</h1>
+                <p class="ed-meta">Mis à jour le <time datetime="${modifiedIso}">${formatDateFr(modifiedIso)}</time>, ${minutes} min de lecture</p>
+            </header>
 
             <section class="v2-answer" aria-label="La réponse">
 ${main ? `                <div class="v2-answer__main"><b>${e(main.value)}</b><span>${e(main.label)}</span></div>
