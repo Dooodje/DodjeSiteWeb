@@ -1,5 +1,6 @@
 import { cleanWording, cleanText } from './scripts/clean-wording.mjs'
 import { applyChrome } from './scripts/site-chrome.mjs'
+import { toV2 } from './scripts/article-v2.mjs'
 import fs from 'fs'
 import path from 'path'
 import { execFileSync } from 'child_process'
@@ -1035,6 +1036,7 @@ export function injectSeoHeadPlugin(rootDir) {
         out = injectNewsArticleReview(out, filePath, rootDir)
         out = injectGameCta(out, filePath)
         out = injectSiteChrome(out, filePath)
+        out = toV2(out, filePath)
         out = injectBreadcrumbsJsonLd(out, filePath)
         out = injectWebPageSchema(out, filePath, pageUrl)
         out = injectHubItemList(out, filePath)

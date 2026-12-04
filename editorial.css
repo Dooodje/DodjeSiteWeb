@@ -422,3 +422,18 @@ body.ed .v2 .content-updated { margin: 4px 0 0; text-align: center; color: rgba(
   body.ed .v2 .v2-sec { padding: 24px 20px; }
 }
 body.ed .content-layout.v2 { margin-top: 12px; }
+
+/* ---------- v2 appliqué au build aux anciens articles (blog, guides, actus, histoire) ---------- */
+body.ed .v2 .v2-note { margin: 0 auto 18px; max-width: 56ch; text-align: center; }
+body.ed .v2 .v2-note p { margin: 0; color: var(--ed-mute); font-size: .85rem; line-height: 1.5; }
+body.ed .v2 .v2-note strong { color: var(--ed-soft); }
+body.ed .v2 .v2-card--txt { padding: 18px 20px; }
+body.ed .v2 .v2-sec > h2:first-child { margin-top: 0; }
+body.ed .v2 .v2-sec h3 { margin-top: 24px; }
+body.ed .v2 .v2-sec > p, body.ed .v2 .v2-sec > ul, body.ed .v2 .v2-sec > ol { max-width: none; margin-left: 0; margin-right: 0; }
+body.ed .v2 .v2-sec .compare-table-wrap, body.ed .v2 .v2-sec .content-table { max-width: 100%; overflow-x: auto; }
+body.ed .v2 .v2-sec .compare-table, body.ed .v2 .v2-sec .compare-table th, body.ed .v2 .v2-sec .compare-table td { border: 0; }
+body.ed .v2 .v2-sec .compare-table tr:nth-child(even) td { background: var(--ed-card); }
+body.ed .v2 .v2-sec .content-note { max-width: none; margin: 16px 0; padding: 16px 18px; border: 0; border-radius: 16px; background: var(--ed-card); }
+body.ed .v2 .v2-more .content-defs, body.ed .v2 .v2-more section { margin: 0; padding: 0; background: none; }
+body.ed .v2 .v2-more div.v2-ymyl p { margin: 0; color: var(--ed-mute); font-size: .85rem; }
