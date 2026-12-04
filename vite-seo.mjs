@@ -865,7 +865,7 @@ function optimizeBackgroundVideo(html) {
 }
 
 function injectGameCta(html, filePath) {
-  if (html.includes('content-cta-game')) return html
+  if (html.includes('content-cta-game') || html.includes('data-design="v2"')) return html
   if (filePath === 'index.html' || filePath === 'jeu.html' || filePath === 'blog.html') return html
   if (filePath.endsWith('index.html')) return html
   if (

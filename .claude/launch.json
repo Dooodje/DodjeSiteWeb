@@ -33,6 +33,18 @@
         "--strictPort"
       ],
       "port": 5173
+    },
+    {
+      "name": "dist",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4330",
+        "--directory",
+        "dist"
+      ],
+      "port": 4330
     }
   ]
 }

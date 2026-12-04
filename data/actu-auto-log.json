@@ -223,12 +223,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "prime-de-noel-2026-versement-15-decembre",
-      "date": "2026-11-30",
-      "title": "Prime de Noël 2026 : versement le 15 décembre, les montants",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "cheque-energie-2026-demande-31-decembre",
       "date": "2026-12-01",
       "title": "Chèque énergie 2026 : demande avant le 31 décembre",
@@ -262,6 +256,12 @@
       "slug": "inflation-novembre-2026-2-9-livret-a",
       "date": "2026-11-28",
       "title": "Inflation novembre 2026 : 2,9 % sur un an selon l'Insee",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "prime-de-noel-2026-versement-15-decembre",
+      "date": "2026-11-30",
+      "title": "Prime de Noël 2026 : 152,45 €, versée le 15 décembre",
       "engine": "claude-scheduled"
     }
   ],

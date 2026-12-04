@@ -2,15 +2,27 @@
   "kind": "actu",
   "slug": "prime-de-noel-2026-versement-15-decembre",
   "kicker": "Aides",
-  "title": "Prime de Noël 2026 : versement le 15 décembre, les montants",
+  "title": "Prime de Noël 2026 : 152,45 €, versée le 15 décembre",
   "primaryKeyword": "prime de noël 2026 date",
   "metaDescription": "Prime de Noël 2026 : versée à partir du 15 décembre selon Service Public, 152,45 € pour une personne seule au RSA. Montants, délais et cas de janvier.",
   "bluf": "La prime de Noël 2026 sera versée à partir du mardi 15 décembre 2026, selon Service Public, aux bénéficiaires du RSA, de l'ASS ou de l'AER. Une personne seule touche 152,45 €, un couple avec deux enfants au RSA 320,15 €. Aucune démarche à faire. Le décret n'était pas encore publié le 27 novembre 2026, et ta banque peut ajouter jusqu'à 8 jours ouvrés de délai.",
   "keyFigures": [
-    { "value": "15 décembre 2026", "label": "début du versement par la CAF, la MSA et France Travail" },
-    { "value": "152,45 €", "label": "personne seule au RSA, ou tout bénéficiaire de l'ASS et de l'AER" },
-    { "value": "2,3 millions", "label": "ménages concernés selon Service Public" },
-    { "value": "60,98 €", "label": "en plus par enfant au-delà du 5e" }
+    {
+      "value": "15 décembre 2026",
+      "label": "début du versement par la CAF, la MSA et France Travail"
+    },
+    {
+      "value": "152,45 €",
+      "label": "personne seule au RSA, ou tout bénéficiaire de l'ASS et de l'AER"
+    },
+    {
+      "value": "2,3 millions",
+      "label": "ménages concernés selon Service Public"
+    },
+    {
+      "value": "60,98 €",
+      "label": "en plus par enfant au-delà du 5e"
+    }
   ],
   "keyPoints": [
     "Service Public annonce un versement à partir du 15 décembre 2026 pour le RSA, l'ASS et l'AER.",
@@ -46,16 +58,40 @@
     }
   ],
   "faq": [
-    { "question": "Quelle est la date de versement de la prime de Noël 2026 ?", "answer": "La prime de Noël 2026 est versée à partir du 15 décembre 2026, selon Service Public. Selon ta banque, l'argent peut apparaître jusqu'à 8 jours ouvrés plus tard." },
-    { "question": "Quel est le montant de la prime de Noël 2026 pour une personne seule ?", "answer": "Une personne seule au RSA touche 152,45 €. C'est aussi le montant fixe pour tous les bénéficiaires de l'ASS et de l'AER." },
-    { "question": "Faut-il faire une demande pour la prime de Noël ?", "answer": "Non. La CAF, la MSA ou France Travail la versent automatiquement. Un message qui te demande tes coordonnées pour la recevoir est une arnaque." },
-    { "question": "La prime de Noël est-elle versée avec la prime d'activité ?", "answer": "Non. La prime d'activité seule, les APL ou les allocations familiales ne donnent pas droit à la prime de Noël. Il faut avoir perçu le RSA, l'ASS ou l'AER." },
-    { "question": "La prime de Noël est-elle imposable ?", "answer": "Non. Selon Service Public, la prime de Noël n'est pas imposable et ne se déclare pas." }
+    {
+      "question": "Quelle est la date de versement de la prime de Noël 2026 ?",
+      "answer": "La prime de Noël 2026 est versée à partir du 15 décembre 2026, selon Service Public. Selon ta banque, l'argent peut apparaître jusqu'à 8 jours ouvrés plus tard."
+    },
+    {
+      "question": "Quel est le montant de la prime de Noël 2026 pour une personne seule ?",
+      "answer": "Une personne seule au RSA touche 152,45 €. C'est aussi le montant fixe pour tous les bénéficiaires de l'ASS et de l'AER."
+    },
+    {
+      "question": "Faut-il faire une demande pour la prime de Noël ?",
+      "answer": "Non. La CAF, la MSA ou France Travail la versent automatiquement. Un message qui te demande tes coordonnées pour la recevoir est une arnaque."
+    },
+    {
+      "question": "La prime de Noël est-elle versée avec la prime d'activité ?",
+      "answer": "Non. La prime d'activité seule, les APL ou les allocations familiales ne donnent pas droit à la prime de Noël. Il faut avoir perçu le RSA, l'ASS ou l'AER."
+    },
+    {
+      "question": "La prime de Noël est-elle imposable ?",
+      "answer": "Non. Selon Service Public, la prime de Noël n'est pas imposable et ne se déclare pas."
+    }
   ],
   "internalLinks": [
-    { "href": "/actualites/calendrier-caf-decembre-2026-janvier-2027", "label": "Paiement CAF décembre 2026 : le calendrier" },
-    { "href": "/blog/methode-des-enveloppes-budget-noel", "label": "Méthode des enveloppes : un budget qui tient jusqu'à Noël" },
-    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" }
+    {
+      "href": "/actualites/calendrier-caf-decembre-2026-janvier-2027",
+      "label": "Paiement CAF décembre 2026 : le calendrier"
+    },
+    {
+      "href": "/blog/methode-des-enveloppes-budget-noel",
+      "label": "Méthode des enveloppes : un budget qui tient jusqu'à Noël"
+    },
+    {
+      "href": "/guides/faire-son-budget",
+      "label": "Faire son budget sans se mentir"
+    }
   ],
   "sources": [
     {
@@ -84,5 +120,25 @@
     "274,41 € - 50 € = 224,41 €.",
     "Au-delà de 5 enfants : 60,98 € par enfant supplémentaire.",
     "Article précédent du 22 octobre 2026 : versement attendu vers le 16 décembre ; 16 - 15 = 1 jour d'avance."
-  ]
+  ],
+  "update": true,
+  "design": "v2",
+  "quiz": {
+    "question": "Combien touche une personne seule au RSA avec la prime de Noël 2026 ?",
+    "answers": [
+      {
+        "text": "60,98 €",
+        "correct": false
+      },
+      {
+        "text": "152,45 €",
+        "correct": true
+      },
+      {
+        "text": "320,15 €",
+        "correct": false
+      }
+    ],
+    "explanation": "Selon Service Public, une personne seule au RSA touche 152,45 €. Les 320,15 €, c'est pour un couple avec deux enfants au RSA."
+  }
 }

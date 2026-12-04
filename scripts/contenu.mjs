@@ -55,6 +55,21 @@ export const BANNED = [
   'paysage financier', 'au cœur de', 'il était une fois', 'tapisserie', 'naviguer dans', 'dans le paysage'
 ]
 
+// Les bâtiments de l'île (mêmes textes que l'accueil) : un par grand thème d'argent.
+export const ILE = {
+  atelier: { name: "L'atelier", role: 'Ton job', lot: 'bat-atelier', text: "C'est ton job, un mini-jeu quotidien pour récupérer tes Dodji.", re: /salaire|smic|travail|emploi|job|ch[oô]mage|retraite|imp[oô]t|fisc|pr[ée]l[èe]vement/i },
+  moulin: { name: 'Le moulin', role: 'Ton épargne', lot: 'bat-moulin', text: 'Ton épargne de précaution : sûre, mais pas très généreuse.', re: /[ée]pargne|livret|lep|pel|assurance.vie/i },
+  reserve: { name: 'La réserve', role: 'Ta banque', lot: 'bat-reserve', text: "Elle protège ton argent, mais l'inflation le grignote.", re: /banque|aide|caf|prime|budget|inflation|prix|conso|achat|arnaque|cr[ée]dit|mutuelle|[ée]nergie/i },
+  phare: { name: 'Le phare', role: 'Tes placements', lot: 'bat-phare', text: 'Actions et ETF pour faire grandir ton patrimoine.', re: /bourse|action|etf|march[ée]|krach|bulle|placement|investi/i },
+  agence: { name: "L'agence", role: 'Ton immobilier', lot: 'bat-agence', text: 'Achète, loue, valorise, pierre après pierre.', re: /immobili|logement|loyer|dpe|taux immo|foncier/i },
+  foreuse: { name: 'La foreuse', role: 'Ton wallet', lot: 'bat-foreuse', text: 'Bitcoin, Ethereum : comprends avant de te lancer.', re: /crypto|bitcoin|ethereum|dogecoin|blockchain|stablecoin/i }
+}
+export function themeOf(a) {
+  if (a.theme && ILE[a.theme]) return a.theme
+  const hay = `${a.kicker} ${a.primaryKeyword} ${a.title}`
+  return Object.keys(ILE).find((k) => ILE[k].re.test(hay)) || 'reserve'
+}
+
 const ALLOWED_TAGS = new Set(['p', 'ul', 'ol', 'li', 'strong', 'em', 'a', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'br', 'blockquote'])
 
 /* ------------------------------------------------------------------ utilitaires */
@@ -236,6 +251,11 @@ export function normalize(raw, links) {
   a.internalLinks = (a.internalLinks || []).map((l) => ({ href: String(l.href).replace(/\/$/, '') || '/', label: t(l.label) })).filter((l) => links.has(l.href))
   a.sources = (a.sources || []).map((s) => ({ label: t(s.label), url: cleanUrl(String(s.url || '').trim()), extrait: String(s.extrait || '') }))
   a.calculs = (a.calculs || []).map(String)
+  a.design = a.design === 'v2' ? 'v2' : ''
+  if (a.theme && !ILE[a.theme]) a.theme = ''
+  a.quiz = a.quiz && a.quiz.question
+    ? { question: t(a.quiz.question), answers: (a.quiz.answers || []).slice(0, 3).map((r) => ({ text: t(r.text), correct: Boolean(r.correct) })), explanation: t(a.quiz.explanation || '') }
+    : null
   return a
 }
 
@@ -285,7 +305,8 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
 
   // Chiffres : tous doivent venir des sources ou des calculs déclarés
   const evidence = new Set([...numbersIn(a.sources.map((s) => s.extrait).join(' ')), ...numbersIn(a.calculs.join(' '))])
-  const body = [a.bluf, a.lesson || '', ...a.keyPoints, ...a.keyFigures.map((f) => `${f.value} : ${f.label}`), ...a.sections.map((s) => stripHtml(s.html)), ...a.faq.map((f) => f.answer)].join(' | ')
+  const body = [a.bluf, a.lesson || '', ...a.keyPoints, ...a.keyFigures.map((f) => `${f.value} : ${f.label}`), ...a.sections.map((s) => stripHtml(s.html)), ...a.faq.map((f) => f.answer), ...(a.quiz ? [a.quiz.question, ...a.quiz.answers.map((r) => r.text), a.quiz.explanation] : [])].join(' | ')
+  if (a.quiz && a.quiz.answers.filter((r) => r.correct).length !== 1) errors.push('quiz : 2 ou 3 réponses, dont une seule correcte')
   const facts = factsIn(body)
   const unsourced = [...new Set(facts.filter((f) => !evidence.has(f.n)).map((f) => f.raw))]
   const yearsMissing = unsourced.filter((r) => /^\d{4}$/.test(r))
@@ -409,9 +430,11 @@ export function renderArticle(kind, a, { published, modified, pages = [] } = {})
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/dodje-apple-touch.png">
     <link rel="stylesheet" href="../styles.css">
     <script type="application/ld+json">${json(ld)}</script>
-    <script type="application/ld+json">${json(faqLd)}</script>
+    <script type="application/ld+json">${json(faqLd)}</script>${a.design === 'v2' ? `
+    <script src="/editorial-v2.js" defer></script>` : ''}
 </head>
 <body>
+${a.design === 'v2' ? articleV2(kind, a, { published, modifiedIso, minutes, related, pages }) : `
     <main class="content-page">
         <article class="content-layout" data-editorial="${kind}">
             <p class="legal-eyebrow">${e(a.kicker)}</p>
@@ -476,10 +499,133 @@ ${related.length ? `
             </div>
             <p class="content-updated">Mis à jour le ${formatDateFr(modifiedIso)}</p>
         </article>
-    </main>
+    </main>`}
 </body>
 </html>
 `
+}
+
+/**
+ * Article « v2 » : moins de blocs, l'appli présente 3 fois (île, quiz, carte Boky), un seul bloc « À lire ensuite ».
+ * Même contenu indexé que la v1 (chapô, points clés, sections, FAQ, sources, définitions), seule la mise en page change.
+ */
+function articleV2(kind, a, { published, modifiedIso, minutes, related, pages }) {
+  const cfg = KINDS[kind]
+  const e = escapeHtml
+  const themeKey = themeOf(a)
+  const ile = ILE[themeKey]
+  const [main, ...others] = a.keyFigures
+  const table = (h) => h.replace(/<table>/g, '<div class="content-table"><table>').replace(/<\/table>/g, '</table></div>')
+  const section = (s) => `<section class="v2-sec"><h2>${e(s.h2)}</h2>\n                ${table(s.html)}</section>`
+  const ileAt = Math.min(2, a.sections.length - 1)
+  const quizAt = Math.min(4, a.sections.length)
+  const byHref = new Map(pages.map((p) => [p.href, p]))
+  const next = [...related, ...a.internalLinks.map((l) => byHref.get(l.href) || null).filter((p) => p && /^\/(actualites|histoire|blog|guides)\//.test(p.href))]
+    .filter((p, i, arr) => arr.findIndex((q) => q.href === p.href) === i).slice(0, 3)
+  const cardImg = (href) => `/img/articles/${href.split('/').pop()}-1x1.png`
+  const store = (cls) => `<a class="v2-store ${cls}" href="${cls === 'play' ? PLAY_STORE : APP_STORE}" target="_blank" rel="noopener noreferrer"><span>Télécharger sur</span><b>${cls === 'play' ? 'Google Play' : 'App Store'}</b></a>`
+  const quiz = a.quiz ? `
+            <aside class="v2-block v2-quiz ed-quiz" data-reveal>
+                <p class="v2-tag">Mini-quiz</p>
+                <p class="v2-quiz__q">${e(a.quiz.question)}</p>
+                <div class="v2-quiz__answers">
+                    ${a.quiz.answers.map((r) => `<button type="button" class="v2-quiz__a" data-ok="${r.correct ? 1 : 0}">${e(r.text)}</button>`).join('\n                    ')}
+                </div>
+                <div class="v2-quiz__result" hidden>
+                    <div class="v2-quiz__lot" data-v2lot="" aria-hidden="true"></div>
+                    <p class="v2-quiz__verdict"></p>
+                    ${a.quiz.explanation ? `<p class="v2-quiz__why">${e(a.quiz.explanation)}</p>` : ''}
+                    <p class="v2-quiz__more">Des questions comme ça, il y en a des centaines dans Dodje.</p>
+                    <a class="v2-btn dlhref" href="${APP_STORE}" target="_blank" rel="noopener noreferrer">Continuer dans l'appli</a>
+                </div>
+            </aside>` : ''
+  const ileBlock = `
+            <aside class="v2-block v2-ile ed-ile" data-reveal>
+                <div class="v2-ile__lot" data-v2lot="/landing/lottie/${ile.lot}.json" role="img" aria-label="${e(ile.name)}, un bâtiment de l'île de Dodje"></div>
+                <div class="v2-ile__txt">
+                    <p class="v2-tag">${e(ile.role)} dans Dodje</p>
+                    <p class="v2-ile__title">${e(ile.name)}</p>
+                    <p>${e(ile.text)} Dans le jeu, chaque bâtiment est une vraie notion d'argent.</p>
+                    <a class="v2-btn dlhref" href="${APP_STORE}" target="_blank" rel="noopener noreferrer">Jouer gratuitement</a>
+                </div>
+            </aside>`
+  return `    <main class="content-page">
+        <article class="content-layout v2" data-editorial="${kind}" data-design="v2" data-theme="${themeKey}">
+            <a class="v2-home" href="/"><img src="/landing/img/MascotteHappy.svg" alt="" width="22" height="22">Dodje, le jeu pour comprendre l'argent</a>
+            <p class="legal-eyebrow">${e(a.kicker)}</p>
+            <h1>${e(a.title)}</h1>
+            <p class="ed-meta"><span>Mis à jour le <time datetime="${modifiedIso}">${formatDateFr(modifiedIso)}</time></span><span class="ed-dot"></span><span>${minutes} min de lecture</span></p>
+
+            <section class="v2-answer" aria-label="La réponse">
+${main ? `                <div class="v2-answer__main"><b>${e(main.value)}</b><span>${e(main.label)}</span></div>
+` : ''}                <p class="content-lead"><strong>En bref :</strong> ${e(a.bluf)}</p>
+${others.length ? `                <div class="v2-answer__chips">
+                    ${others.map((f) => `<div><b>${e(f.value)}</b><span>${e(f.label)}</span></div>`).join('\n                    ')}
+                </div>
+` : ''}                <details class="v2-keypoints">
+                    <summary>À retenir en ${a.keyPoints.length} points</summary>
+                    <ul>
+                        ${a.keyPoints.map((p) => `<li>${e(p)}</li>`).join('\n                        ')}
+                    </ul>
+                </details>
+            </section>
+
+            ${a.sections.map((s, i) => section(s) + (i === ileAt - 1 ? ileBlock : '') + (i === quizAt - 1 ? quiz : '')).join('\n\n            ')}
+${a.lesson ? `
+            <div class="ed-lesson">
+                <p class="ed-lesson-title">La leçon pour ton argent</p>
+                <p>${e(a.lesson)}</p>
+            </div>
+` : ''}
+            <section class="v2-sec">
+                <h2>Questions fréquentes</h2>
+                <div class="ed-faq">
+                    ${a.faq.map((f) => `<details><summary>${e(f.question)}</summary><p>${e(f.answer)}</p></details>`).join('\n                    ')}
+                </div>
+            </section>
+
+            <aside class="v2-boky ed-boky" data-reveal>
+                <div class="v2-boky__lot" data-v2lot="/landing/lottie/boky-salut.json" data-loop="1" role="img" aria-label="Boky, la mascotte de Dodje, te salue"><img src="/assets/MascotteSalut.png" alt="" width="1080" height="1080" loading="lazy"></div>
+                <div class="v2-boky__txt">
+                    <p class="v2-tag">L'appli Dodje</p>
+                    <h2>Apprends l'argent en jouant, 3 minutes par jour</h2>
+                    <ul class="v2-boky__list">
+                        <li>Des leçons courtes, des quiz, des Dodji à gagner</li>
+                        <li>Une île à construire : chaque bâtiment est une notion d'argent</li>
+                        <li>Gratuit, sur iPhone et Android, dès 16 ans</li>
+                    </ul>
+                    <div class="v2-boky__stores">${store('apple')}${store('play')}</div>
+                    <a class="v2-boky__more" href="/">Découvrir le jeu</a>
+                </div>
+                <div class="v2-boky__shots" aria-hidden="true">
+                    <img src="/landing/img/app-parcours.jpg" alt="" width="360" height="779" loading="lazy">
+                    <img src="/landing/img/app-lecon.jpg" alt="" width="360" height="779" loading="lazy">
+                </div>
+            </aside>
+${next.length ? `
+            <nav class="v2-next" aria-label="À lire ensuite">
+                <h2>À lire ensuite</h2>
+                <div class="v2-next__grid">
+                    ${next.map((p) => `<a class="v2-card" href="${p.href}"><img src="${cardImg(p.href)}" alt="" width="1200" height="675" loading="lazy" decoding="async"><span>${e(p.title)}</span></a>`).join('\n                    ')}
+                </div>
+                <p class="v2-next__all"><a href="/${cfg.dir}">${cfg.back}</a>${a.internalLinks.filter((l) => !next.some((p) => p.href === l.href)).map((l) => `<a href="${e(l.href)}">${e(l.label)}</a>`).join('')}</p>
+            </nav>
+` : ''}
+            <details class="v2-more">
+                <summary>Sources, définitions et méthode</summary>
+                <h2>Sources</h2>
+                <ul>
+                    ${a.sources.map((s) => `<li><a href="${e(s.url)}" rel="noopener" target="_blank">${e(s.label)}</a></li>`).join('\n                    ')}
+                </ul>
+${a.definitions.length ? `                <h2>Les mots à connaître</h2>
+                <dl>
+                    ${a.definitions.map((d) => `<dt>${e(d.term)}</dt><dd>${e(d.definition)}</dd>`).join('\n                    ')}
+                </dl>
+` : ''}                <p class="v2-ymyl content-ymyl">Contenu éducatif publié par <a href="/guides/equipe-editoriale">${AUTHOR}</a>, éditeur du jeu Dodje. Ce n'est ni un conseil en investissement ni un conseil fiscal personnalisé : vérifie toujours la source officielle avant de décider. Publié le ${formatDateFr(published)}.</p>
+            </details>
+            <p class="content-updated">Mis à jour le ${formatDateFr(modifiedIso)}</p>
+        </article>
+    </main>`
 }
 
 /* ------------------------------------------------------------------ hubs */

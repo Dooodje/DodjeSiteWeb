@@ -23,8 +23,8 @@
   }, { passive: true })
   update()
 
-  // Sommaire, s'il y a au moins 3 grandes parties
-  if (article.querySelector('.ed-toc')) return
+  // Sommaire, s'il y a au moins 3 grandes parties (pas sur la v2, plus courte)
+  if (article.querySelector('.ed-toc') || article.dataset.design === 'v2') return
   var heads = Array.prototype.filter.call(article.querySelectorAll(':scope > h2'), function (h) {
     return !/^(Sources|Questions fréquentes|À lire aussi|Les mots à connaître)$/i.test(h.textContent.trim())
   })
