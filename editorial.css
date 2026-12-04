@@ -236,31 +236,31 @@ body.ed .v2 .v2-home img { width: 22px; height: 22px; }
 body.ed .v2 .legal-eyebrow { display: flex; width: max-content; }
 body.ed .v2 .ed-meta { margin-bottom: 26px; }
 
-/* La réponse : un seul bloc en haut */
-body.ed .v2 .v2-answer {
-  position: relative; margin: 0 0 40px; padding: 22px 22px 8px; border-radius: 24px;
-  background: var(--ed-card);
-}
-body.ed .v2 .v2-answer__main { display: flex; flex-direction: column; gap: 4px; margin-bottom: 14px; }
+/* La réponse : un seul bloc en haut, même format que la carte appli */
+body.ed .v2 .v2-answer { margin: 0 0 40px; padding: 36px 22px 10px; border-radius: 32px; background: var(--ed-card); text-align: center; }
+body.ed .v2 .v2-answer__main { margin: 0 0 18px; }
 body.ed .v2 .v2-answer__main b {
-  font-size: clamp(2.4rem, 9vw, 3.4rem); line-height: 1; letter-spacing: -.04em; font-weight: 800;
-  color: var(--ed-lime);
+  display: block; margin: 0 auto 8px; max-width: 14ch; color: #06D001; font-size: clamp(2.4rem, 9vw, 3.6rem); font-weight: 700; font-style: italic;
+  line-height: .98; letter-spacing: -.04em; text-wrap: balance;
 }
-body.ed .v2 .v2-answer__main span { color: var(--ed-soft); font-size: .95rem; }
+body.ed .v2 .v2-answer__main span { display: block; color: var(--ed-soft); font-size: 1rem; }
 body.ed .v2 .v2-answer .content-lead {
-  margin: 0 0 16px; padding: 0; border: 0; background: none; font-size: 1.06rem; line-height: 1.6; color: var(--ed-text);
+  margin: 0 auto 22px; padding: 0; border: 0; background: none; max-width: 56ch; text-align: center;
+  font-size: 1.02rem; line-height: 1.6; color: var(--ed-text);
 }
-body.ed .v2 .v2-answer__chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 14px; }
-body.ed .v2 .v2-answer__chips div { padding: 12px 14px; border-radius: 16px; background: var(--ed-card-2); }
-body.ed .v2 .v2-answer__chips b { display: block; color: #fff; font-size: 1.15rem; font-weight: 800; }
-body.ed .v2 .v2-answer__chips span { display: block; color: var(--ed-mute); font-size: .82rem; line-height: 1.35; margin-top: 2px; }
+body.ed .v2 .v2-answer__chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 28px; margin: 0 0 18px; }
+body.ed .v2 .v2-answer__chips div { flex: 0 1 180px; }
+body.ed .v2 .v2-answer__chips b { display: block; color: #fff; font-size: 1.35rem; font-weight: 700; font-style: italic; letter-spacing: -.02em; }
+body.ed .v2 .v2-answer__chips span { display: block; margin-top: 2px; color: var(--ed-mute); font-size: .82rem; line-height: 1.35; }
+body.ed .v2 .v2-keypoints { text-align: center; }
 body.ed .v2 .v2-keypoints summary {
-  cursor: pointer; list-style: none; padding: 14px 28px 14px 0; position: relative; color: var(--ed-lime); font-weight: 700; font-size: .95rem;
+  cursor: pointer; list-style: none; display: inline-block; padding: 12px 0; color: var(--ed-lime); font-weight: 700; font-size: .95rem;
 }
 body.ed .v2 .v2-keypoints summary::-webkit-details-marker { display: none; }
-body.ed .v2 .v2-keypoints summary::after { content: "+"; position: absolute; right: 2px; top: 9px; font-size: 1.4rem; transition: transform .2s; }
-body.ed .v2 .v2-keypoints[open] summary::after { transform: rotate(45deg); }
-body.ed .v2 .v2-keypoints ul { margin: 0 0 14px; padding-left: 1.1em; color: var(--ed-text); }
+body.ed .v2 .v2-keypoints summary::after { content: " +"; }
+body.ed .v2 .v2-keypoints[open] summary::after { content: " –"; }
+body.ed .v2 .v2-keypoints[open] summary { display: block; text-align: center; }
+body.ed .v2 .v2-keypoints ul { margin: 0 0 16px; text-align: left; padding-left: 1.1em; color: var(--ed-text); }
 body.ed .v2 .v2-keypoints li { margin: 0 0 8px; line-height: 1.5; }
 
 /* Sections : du texte, pas de cadre */
@@ -378,3 +378,9 @@ body.ed .v2 .v2-more summary::-webkit-details-marker { display: none; }
 body.ed .v2 .v2-more summary::after { content: "+"; position: absolute; right: 0; top: 7px; font-size: 1.4rem; color: var(--ed-lime); transition: transform .2s; }
 body.ed .v2 .v2-more[open] summary::after { transform: rotate(45deg); }
 .dlbar.v2 { box-shadow: none; }
+@media (max-width: 560px) {
+  body.ed .v2 .v2-answer__chips { flex-wrap: nowrap; gap: 10px; }
+  body.ed .v2 .v2-answer__chips div { flex: 1 1 0; min-width: 0; }
+  body.ed .v2 .v2-answer__chips b { font-size: 1.05rem; }
+  body.ed .v2 .v2-answer__chips span { font-size: .72rem; }
+}
