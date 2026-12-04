@@ -137,6 +137,21 @@ Pages modifiées le 4/12 (title et meta seulement), à comparer au prochain poin
 | /outils/calculateur-assurance-vie | 338 impressions, 0 clic, position 28,4 |
 | /outils/calculateur-per | 153 impressions, 0 clic, position 55,5 |
 | /guides/pret-etudiant-taux-zero-2026 | 1 699 impressions, 5 clics, position 19,7 |
+| /blog/black-friday-ou-soldes-janvier-quand-acheter | 3 213 impressions, 35 clics, position 7,2 |
+| /blog/retour-remboursement-black-friday-droits | 1 063 impressions, 7 clics, position 5,6 |
+| /blog/paiement-plusieurs-fois-black-friday-nouvelles-regles | 639 impressions, 3 clics, position 7,9 |
+| /actualites/inflation-novembre-2026-2-9-livret-a | 550 impressions, 1 clic, position 8,4 |
+| /actualites/mutuelle-hausse-2027-resilier | 422 impressions, 5 clics, position 5,8 |
+| /blog/carte-bancaire-piratee-achat-en-ligne-que-faire | 261 impressions, 1 clic, position 8 |
+| /blog/acheter-action-anthropic-depuis-la-france | 133 impressions, 0 clic, position 5,7 |
+| /blog/per-versement-avant-31-decembre-2026 | 98 impressions, 0 clic, position 8,1 |
+| /blog/acompte-sur-salaire-comment-faire | 83 impressions, 0 clic, position 6,5 |
+| /actualites/smic-decembre-2026-hausse-1-6-montant-net | page cible des 6 anciennes pages SMIC ; montants officiels et nouveau titre le 4/12 |
+| /actualites/prime-de-noel-2026-versement-15-decembre | maquette article v2 et nouveau titre le 4/12 |
+
+Les 9 pages du milieu (titles revus le 4/12, voir `docs/plan-ctr-conversion.md` 1.4) se comparent à position égale.
+Téléchargements : liens de campagne actifs depuis le 4/12 (`public/site-dlbar.js`). Google Play : Play Console, utm_campaign = emplacement.
+App Store : inactif tant que l'identifiant fournisseur `pt` n'est pas renseigné dans `public/site-dlbar.js`.
 
 Règles changées le 4/12 : titre avec la réponse (date ou montant) et l'année (`docs/charte-editoriale.md`, point 1) ;
 avertissement de `contenu.mjs verifier` sur les titres d'actu sans chiffre ; routines actu et histoire : lire `data/seo-priorites.json`,
@@ -149,3 +164,4 @@ mettre à jour les pages qui ont déjà des impressions, anticiper les sujets da
 | 2026-11-25 | Audit initial | Correction en « dodge » sur Google, Bing, DuckDuckGo et Google Play |
 | 2026-11-25 | Audit Bing Webmaster Tools | IndexNow refusé par Bing (403) : clé changée, soumission après chaque mise en ligne. 15 descriptions raccourcies, hreflang ajouté à 15 pages. Plan backlinks dans docs/backlinks.md |
 | 2026-12-04 | Point Search Console (3 mois, 28 j, 7 j) | Chiffres de départ en section 4. 3 titles et metas revus, règles de titre et priorités des routines mises à jour |
+| 2026-12-04 | Titres, mesure, maquette | 9 titles réécrits, page SMIC aux montants officiels, liens de campagne vers les stores, bannière iOS sur les pages de contenu, maquette article v2 sur la prime de Noël. Indexation demandée : Revolut, Dogecoin, naissance du franc, Enron, SMIC |
