@@ -1,0 +1,79 @@
+{
+  "reseau": "x",
+  "date": "2026-12-05",
+  "posts": [
+    {
+      "id": "2026-12-05-x-1",
+      "heure": "08:30",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 30 ans jour pour jour, le patron de la banque centrale américaine a prononcé deux mots à la télé. Tokyo a perdu 3 % dans la foulée 👇\n\nQue s'est-il passé le 5 décembre 1996 ?\nAlan Greenspan, le patron de la Fed, donne un discours télévisé à l'American Enterprise Institute. Il demande : comment savoir quand l'« exubérance irrationnelle » a fait monter les prix des actifs plus qu'elle ne devrait ?\n\nQuel effet sur les marchés ?\nTokyo, ouverte pendant le discours, ferme en baisse de 3 %, selon Wikipédia. Le lendemain, le Dow Jones perd 144 points dans la première demi-heure, regagne environ les deux tiers de cette baisse et termine à 6 381,94, soit 55,16 points de moins, selon CNN.\n\nAvait-il raison ?\nIl n'a donné ni date ni preuve : il a posé une question. Et la hausse a continué. Le Nasdaq a atteint son sommet de 5 048,62 le 10 mars 2000, plus de trois ans plus tard. Il a ensuite perdu 78 % de sa valeur jusqu'en octobre 2002.\n\nCe que ça veut dire pour toi\n→ Même un banquier central ne sait pas dire quand c'est trop cher. Il a posé la question, pas donné la réponse.\n→ Un marché peut sembler trop haut pendant des années. Crier « bulle » n'est pas un plan.\n→ Ce qui compte, c'est ce que tu peux supporter de voir perdre, et pour combien de temps tu peux attendre.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Ce jour-là",
+        "titre": "Greenspan : 2 mots, Tokyo perd 3 %"
+      },
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irrational_exuberance",
+          "extrait": "The speech was given on December 5, 1996, at the American Enterprise Institute, titled The Challenge of Central Banking in a Democratic Society. Greenspan asked: how do we know when irrational exuberance has unduly escalated asset values. The Tokyo market, which was open during the speech, moved down sharply and closed off 3%."
+        },
+        {
+          "url": "https://money.cnn.com/1996/12/06/markets/marketwrap/index.htm",
+          "extrait": "The Dow closed at 6,381.94, down 55.16 points. The Dow fell 144 points in the first half hour, then recovered about two-thirds of that loss. In a Thursday night speech, the Fed chief flagged irrational exuberance in stocks as a concern."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+          "extrait": "On Friday March 10, 2000, the NASDAQ Composite stock market index peaked at 5,048.62, only to fall 78% from its peak by October 2002, giving up all its gains during the bubble."
+        }
+      ],
+      "calculs": [
+        "Du 5 décembre 1996 au 5 décembre 2026 : 30 ans.",
+        "Du 5 décembre 1996 au 10 mars 2000 : plus de 3 ans."
+      ]
+    },
+    {
+      "id": "2026-12-05-x-2",
+      "heure": "12:30",
+      "rubrique": "quiz",
+      "texte": "Petit quiz.\n\nD'après l'enquête de l'AMF, parmi les victimes d'une arnaque crypto qui ont perdu de l'argent, quelle part n'a rien récupéré ?\n\nA. 21 %\nB. 31 %\nC. 46 %\n\nRéponse ce soir. Pas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/banques/news/arnaques-cryptos-1-francais-sur-4-vise-8-pourcent-perdu-argent-enquete-amf",
+          "extrait": "21 % ont tout récupéré, 31 % une partie, 46 % rien."
+        }
+      ],
+      "calculs": [
+        "Mauvaises réponses du quiz : 21 % et 31 %."
+      ]
+    },
+    {
+      "id": "2026-12-05-x-3",
+      "heure": "16:30",
+      "rubrique": "appli",
+      "texte": "Dans Dodje, l'onglet Patrimoine te montre ta fortune sous forme de courbe, pas d'un chiffre isolé. Comment le lire 👇\n\nQu'est-ce qui compte dans ta fortune ?\nTa fortune brute, c'est tout ce que tu possèdes sur l'île : l'argent liquide, ce que garde ta réserve, et ce que valent tes placements dans les bâtiments.\n\nQu'est-ce que tu vois à l'écran ?\n→ une courbe de ta fortune au fil des jours\n→ trois vues : Actifs (ce que tu possèdes), Revenus (ce qui rentre), Dépenses (ce qui sort)\n→ sous la vue, la fiche du bâtiment que tu as choisi\n\nPourquoi des estimations ?\nLes revenus et les coûts sont des estimations par jour, aux taux du moment. Ce n'est pas un relevé exact : c'est un ordre de grandeur, pour comprendre ce qui te fait grossir.\n\nPourquoi c'est utile ?\nDans la vraie vie, on regarde son solde, pas sa fortune. Deux personnes peuvent avoir le même solde et pourtant des situations très différentes : l'une a tout en liquide, l'autre a aussi des placements qui travaillent pour elle. Voir la courbe te donne le réflexe de regarder ce qui possède de la valeur, pas seulement ce qui dort sur le compte.\n\nEt pour agir ?\nL'onglet se contente de regarder. Pour acheter ou améliorer, « Gérer » t'amène à la fiche du bâtiment.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Écran unique : courbe, puis vues Actifs / Revenus / Dépenses avec la fiche du bâtiment choisi dessous. « Gérer » ouvre la fiche bâtiment du jeu. Patrimoine (fortune brute : liquide + réserve + placements des bâtiments). Revenus et coûts = estimations par jour aux taux actuels. Lecture seule : la gestion (achats, upgrades) reste dans la fiche bâtiment du jeu."
+        }
+      ],
+      "calculs": []
+    },
+    {
+      "id": "2026-12-05-x-4",
+      "heure": "21:00",
+      "rubrique": "reponse-quiz",
+      "texte": "Réponse au quiz de midi : C, 46 %.\n\nSelon l'enquête de l'AMF, parmi ceux qui ont perdu de l'argent dans une arnaque crypto, 46 % n'ont rien récupéré, 31 % une partie et 21 % tout. Avant de virer quoi que ce soit : vérifie la société sur les listes noires de l'AMF.\n\nPas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/banques/news/arnaques-cryptos-1-francais-sur-4-vise-8-pourcent-perdu-argent-enquete-amf",
+          "extrait": "21 % ont tout récupéré, 31 % une partie, 46 % rien."
+        },
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde",
+          "extrait": "Si la société ne figure pas sur les listes noires, vérifiez qu'elle dispose des autorisations nécessaires pour exercer son activité en France."
+        }
+      ],
+      "calculs": []
+    }
+  ]
+}
