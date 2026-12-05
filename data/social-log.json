@@ -429,5 +429,19 @@
       "id": "6b139d96440ea314296229d8",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-05-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-05",
+    "heure": "08:30",
+    "rubrique": "appli",
+    "texte": "Dans l'Arène de Dodje, tu paies pour jouer. Exprès.\n\nL'Arène, c'est la compétition de l'île : chaque semaine, tu composes un deck de 5 vraies entreprises cotées (Apple, LVMH, Airbus…) et tu regardes comment elles se comportent en bourse. Du lundi au vendredi, 5 manches. Le week-end sert à s'inscrire.\n\nLa première inscription est offerte. Ensuite, chaque nouvelle semaine coûte 250 Dodji, la monnaie du jeu. Tu les paies, comme un ticket d'entrée.\n\nAu départ, on reportait ton deck gratuitement d'une semaine sur l'autre. C'était confortable. Et c'était une mauvaise idée :\n→ un deck qu'on ne choisit plus, c'est un deck auquel on ne réfléchit plus\n→ une mise gratuite ne coûte rien, donc elle ne fait rien ressentir\n→ avec un prix, tu te demandes si ça vaut le coup avant de cliquer\n\nC'est exactement le réflexe qu'on voudrait te donner avec de vrais euros : regarder ce que ça coûte avant de se lancer, pas après.\n\nAlors depuis cette semaine, plus de report automatique. Tu choisis tes 5 valeurs, tu choisis un duo pour le premier jour, tu valides, et tu paies. Le duo se change jusqu'au coup d'envoi du dimanche à 18 h.\n\nNous sommes samedi : il te reste jusqu'à demain 18 h pour t'inscrire.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-05T05:47:34.122Z",
+    "buffer": {
+      "id": "6b13a577791eaf0af25628f6",
+      "status": "scheduled"
+    }
   }
 ]
