@@ -269,6 +269,12 @@
       "date": "2026-12-05",
       "title": "Arnaque crypto 2026 : 1 Français sur 4 visé selon l'AMF",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "binance-france-fermeture-comptes-31-decembre-2026",
+      "date": "2026-12-06",
+      "title": "Binance France : comptes fermés le 31 décembre 2026",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

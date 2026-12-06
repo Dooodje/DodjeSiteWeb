@@ -1,0 +1,122 @@
+{
+  "kind": "actu",
+  "slug": "binance-france-fermeture-comptes-31-decembre-2026",
+  "kicker": "Crypto",
+  "title": "Binance France : comptes fermés le 31 décembre 2026",
+  "primaryKeyword": "binance france fermeture",
+  "metaDescription": "Binance France ferme tous ses comptes le 31 décembre 2026. Frais de 10 USDC par mois depuis le 29 novembre. Où transférer tes cryptos et ce que dit le fisc.",
+  "bluf": "Binance France SAS clôture tous les comptes de ses clients français le 31 décembre 2026, faute d'autorisation MiCA. Le dépôt et le trading sont déjà coupés, seul le retrait marche. Depuis le 29 novembre 2026, les actifs restés sur la plateforme paient 0,025 % par mois, avec un minimum de 10 USDC. Transférer tes cryptos vers une plateforme autorisée ou ton propre wallet n'oblige pas à les vendre.",
+  "keyFigures": [
+    { "value": "31 décembre 2026", "label": "clôture de tous les comptes Binance France" },
+    { "value": "10 USDC", "label": "frais minimum par mois sur les actifs restés, depuis le 29 novembre" },
+    { "value": "2 juillet 2026", "label": "radiation de Binance France de la liste des PSAN par l'AMF" },
+    { "value": "31,4 %", "label": "taux d'imposition des plus-values si tu vends en euros" }
+  ],
+  "keyPoints": [
+    "Binance France SAS ferme tous les comptes de ses clients le 31 décembre 2026 : il reste moins de quatre semaines pour sortir tes cryptos.",
+    "La raison : la période de transition vers le règlement européen MiCA a pris fin le 1er juillet 2026, sans autorisation pour Binance France.",
+    "Depuis le 29 novembre 2026, chaque mois coûte 0,025 % des actifs restés sur le compte, avec un minimum de 10 USDC.",
+    "Après le 31 décembre, le compte peut être traité comme inactif, et tes actifs convertis ou transférés par Binance.",
+    "Envoyer tes cryptos vers une plateforme autorisée ou ton wallet n'est pas une vente ; les convertir en euros peut créer une plus-value imposable."
+  ],
+  "sections": [
+    {
+      "h2": "Que se passe-t-il le 31 décembre 2026 chez Binance France ?",
+      "html": "<p><strong>Selon l'annonce relayée sur Binance Square, « tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026 ».</strong> Ce n'est pas une rumeur ni une menace lointaine : la date est fixée, et les fonctions de la plateforme ont déjà été réduites.</p><p>Les services de dépôt et de trading sont suspendus. Tu ne peux plus acheter, vendre ni échanger sur Binance France. Il reste une seule chose possible : retirer ce que tu as. Tu peux aussi fermer ton compte toi-même avant la date, à condition d'avoir d'abord transféré tes actifs.</p><p>Si tu as ouvert un compte Binance il y a deux ou trois ans pour essayer, et que tu l'as un peu oublié, c'est le moment de t'y reconnecter. Vérifie aussi l'adresse mail liée au compte : c'est là qu'arrivent les avis de la plateforme.</p>"
+    },
+    {
+      "h2": "Pourquoi Binance quitte la France ?",
+      "html": "<p><strong>Selon l'AMF, le 1er juillet 2026 a marqué la fin de la période de transition vers MiCA, le règlement européen sur les crypto-actifs, et Binance France n'avait pas obtenu l'autorisation.</strong> Depuis cette date, une plateforme crypto doit être agréée comme PSCA (prestataire de services sur crypto-actifs) pour servir des clients en France.</p><p>L'ancien statut français, celui de PSAN, ne suffit plus. L'AMF a rayé Binance France SAS de la liste des PSAN le 2 juillet 2026, avec ce motif : « Caducité automatique du fait de la fin de période transitoire MiCA ». D'après Cryptonomist, les régulateurs ont demandé une fermeture ordonnée.</p><p>Concrètement, l'enregistrement de Binance France est simplement devenu caduc. Ce n'est pas une sanction pour fraude. Mais le résultat pour toi est le même : la plateforme n'a plus le droit de te garder comme client.</p>"
+    },
+    {
+      "h2": "Combien coûte le fait de laisser tes cryptos sur Binance ?",
+      "html": "<p><strong>Depuis le 29 novembre 2026, d'après Binance Square et Coinhouse, les actifs encore présents paient des frais mensuels de 0,025 %, avec un minimum de 10 USDC.</strong> Le premier prélèvement devait avoir lieu dans les trois jours suivant le 29 novembre.</p><p>Le minimum change tout pour les petits comptes. Sur 1 000 USDC, 0,025 % ne ferait que 0,25 USDC : tu paies donc 10 USDC. Il faut détenir 40 000 USDC pour que le pourcentage dépasse le minimum.</p><table><thead><tr><th>Solde sur le compte</th><th>Frais par mois</th><th>Ce que ça représente</th></tr></thead><tbody><tr><td>200 USDC</td><td>10 USDC</td><td>5 % du solde chaque mois</td></tr><tr><td>1 000 USDC</td><td>10 USDC</td><td>1 % du solde chaque mois</td></tr><tr><td>40 000 USDC</td><td>10 USDC</td><td>le seuil où les 0,025 % rejoignent le minimum</td></tr></tbody></table><p>Autrement dit, plus ton compte est petit, plus la note est salée en proportion. Attendre fin décembre pour retirer 200 USDC peut déjà t'avoir coûté 10 USDC.</p>"
+    },
+    {
+      "h2": "Et après le 31 décembre ?",
+      "html": "<p><strong>Selon le mail de Binance cité sur Binance Square, un compte qui détient encore des actifs pourra être considéré comme inactif, ce qui « peut entraîner la conversion, le transfert ou tout autre traitement » de tes actifs.</strong> Tu ne choisiras donc plus ni le moment, ni la forme.</p><p>Coinhouse le résume de la même façon : la conversion ou le transfert devient une option réservée à la plateforme. Personne n'a détaillé publiquement à quel prix ni vers quelle adresse ces actifs seraient envoyés. On ne sait pas non plus si une conversion forcée en euros déclencherait une plus-value imposable à ton nom. Dans le doute, mieux vaut ne pas laisser la décision à quelqu'un d'autre.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire avant le 31 décembre",
+      "html": "<p><strong>L'AMF indique que, si ta plateforme n'est pas un PSCA autorisé, tu peux transférer tes cryptos vers une plateforme autorisée, vers un wallet que tu contrôles, ou les convertir en euros.</strong> Il n'est pas nécessaire de vendre pour quitter Binance, rappelle Coinhouse.</p><ol><li><strong>Fais l'inventaire.</strong> Connecte-toi et note tout ce qui reste : cryptos, stablecoins, petits soldes de staking ou de « Earn » qu'on oublie facilement.</li><li><strong>Choisis la destination.</strong> Une plateforme qui figure sur la liste blanche de l'AMF, ou un wallet personnel. L'AMF insiste : ne te fie qu'aux sociétés inscrites sur sa liste blanche. Une société qui dit avoir « déposé un dossier » n'est pas autorisée.</li><li><strong>Teste avec un petit montant.</strong> Envoie d'abord une petite somme sur le bon réseau, vérifie qu'elle arrive, puis transfère le reste. Une erreur de réseau peut faire perdre des fonds pour de bon.</li><li><strong>Garde une trace.</strong> Télécharge l'historique de tes opérations Binance avant la clôture. Tu en auras besoin pour ta déclaration d'impôts.</li><li><strong>Ferme ensuite le compte</strong>, une fois qu'il est vide.</li></ol><p>Méfie-toi aussi des messages qui proposent de « t'aider » à récupérer tes fonds Binance. Ne communique jamais tes clés privées, prévient l'AMF : tu risques de tout perdre. Dans Dodje, c'est le rôle de la foreuse : apprendre la crypto sans risquer tes vrais euros.</p>"
+    },
+    {
+      "h2": "Est-ce que je paie des impôts en sortant de Binance ?",
+      "html": "<p><strong>Selon impots.gouv.fr, les plus-values de cession de crypto-actifs réalisées par un particulier sont imposées au prélèvement forfaitaire unique de 31,4 %, mais les échanges crypto contre crypto sans soulte bénéficient d'un sursis d'imposition.</strong> Envoyer tes bitcoins de ton compte Binance vers ton propre wallet ou une autre plateforme, c'est déplacer ton bien, pas le vendre.</p><p>Si tu choisis plutôt de tout convertir en euros, c'est une cession. Deux règles à connaître, toujours selon impots.gouv.fr :</p><ul><li>les cessions sont exonérées si leur total ne dépasse pas 305 € sur l'année ; attention, c'est le prix de vente total qui compte, pas le gain ;</li><li>au-delà, le détail des opérations se déclare sur l'annexe n° 2086, et la plus-value est taxée à 31,4 %, sauf option pour le barème progressif.</li></ul><p>Exemple : tu vends pour 2 000 € de cryptos achetées 1 500 € au total. La plus-value calculée simplement est de 500 €, ce qui ferait environ 157 € d'impôt à 31,4 %. Le calcul officiel tient compte de l'ensemble de ton portefeuille, donc le chiffre réel peut différer. Le guide fiscalité crypto ci-dessous détaille la formule.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "MiCA", "definition": "Règlement européen sur les marchés de crypto-actifs. Il impose un agrément unique aux plateformes qui servent des clients dans l'Union européenne." },
+    { "term": "PSCA", "definition": "Prestataire de services sur crypto-actifs agréé sous MiCA. C'est le statut qui remplace l'ancien enregistrement français PSAN." },
+    { "term": "USDC", "definition": "Un stablecoin, une crypto conçue pour valoir à peu près 1 dollar américain." }
+  ],
+  "faq": [
+    {
+      "question": "Quand Binance France ferme-t-il les comptes ?",
+      "answer": "Tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026. Le dépôt et le trading sont déjà suspendus, seul le retrait fonctionne encore."
+    },
+    {
+      "question": "Pourquoi Binance ferme en France ?",
+      "answer": "La période de transition vers le règlement européen MiCA a pris fin le 1er juillet 2026 et Binance France n'a pas obtenu l'autorisation. L'AMF l'a rayée de la liste des PSAN le 2 juillet 2026."
+    },
+    {
+      "question": "Quels sont les frais si je laisse mes cryptos sur Binance ?",
+      "answer": "Depuis le 29 novembre 2026, les actifs restés sur la plateforme paient 0,025 % par mois, avec un minimum de 10 USDC. Pour un petit compte, c'est donc 10 USDC par mois."
+    },
+    {
+      "question": "Que deviennent mes cryptos sur Binance après le 31 décembre ?",
+      "answer": "Le compte pourra être considéré comme inactif, ce qui peut entraîner la conversion ou le transfert de tes actifs par Binance. Tu perds la main sur le moment et la forme de l'opération."
+    },
+    {
+      "question": "Faut-il vendre ses cryptos pour quitter Binance ?",
+      "answer": "Non. Tu peux les transférer vers une plateforme autorisée par l'AMF ou vers ton propre wallet sans les vendre. Seule une conversion en euros est une cession qui peut être imposable à 31,4 % au-delà de 305 € de ventes dans l'année."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/outils/comparatif-plateformes-crypto", "label": "Comparatif des plateformes crypto en France" },
+    { "href": "/guides/wallet-crypto-guide-france-2026", "label": "Guide wallets crypto en France 2026" },
+    { "href": "/guides/fiscalite-crypto-france-2026", "label": "Fiscalité crypto en France en 2026" },
+    { "href": "/actualites/arnaque-crypto-enquete-amf-2026-un-francais-sur-4", "label": "Arnaque crypto : 1 Français sur 4 visé selon l'AMF" }
+  ],
+  "sources": [
+    {
+      "label": "AMF : Entrée en application du règlement européen MiCA, quelles conséquences pour les détenteurs de cryptos (27 juillet 2026)",
+      "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/entree-en-application-du-reglement-europeen-mica-quelles-consequences-pour-les-detenteurs-de-cryptos",
+      "extrait": "Le 1er juillet 2026 a marqué la fin de la période de transition du régime français vers le régime européen harmonisé MiCA. Si votre plateforme n'est pas un PSCA autorisé : renseignez-vous sur les modalités de cessation d'activité. Vous aurez le temps de transférer vos cryptos vers la plateforme de votre choix autorisée en tant que PSCA, vers un wallet auto-hébergé, ou de les convertir en euros. Ne vous fiez qu'aux sociétés qui figurent sur notre liste blanche. Attention : certaines sociétés affirment avoir déposé un dossier. Ne communiquez jamais vos clés privées."
+    },
+    {
+      "label": "AMF : Liste des PSAN radiés",
+      "url": "https://www.amf-france.org/fr/espace-professionnels/fintech/mes-relations-avec-lamf/prestataire-de-services-sur-crypto-actifs-psca/liste-des-psan-radies",
+      "extrait": "BINANCE France SAS, numéro E2022-037, date de radiation : 02/07/2026 (2 juillet 2026). Motif : Caducité automatique du fait de la fin de période transitoire MiCA."
+    },
+    {
+      "label": "impots.gouv.fr : Comment déclarer les plus ou moins-values sur cessions d'actifs numériques ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
+      "extrait": "Les plus-values réalisées à titre privé sont imposées au prélèvement forfaitaire unique (PFU) de 31,4 %, avec option possible pour le barème progressif. Les opérations d'échange sans soulte d'actifs numériques bénéficient d'un sursis d'imposition. Exonération si le total des cessions n'excède pas 305 € au cours de l'année d'imposition. Le détail des opérations doit être fourni dans une déclaration annexe n° 2086."
+    },
+    {
+      "label": "Binance Square : Binance France clôturera les comptes de ses utilisateurs le 31 décembre",
+      "url": "https://www.binance.com/fr/square/post/386075445897821",
+      "extrait": "Tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026. Dès le 29 novembre, les actifs encore présents sur la plateforme seront soumis à des frais mensuels de 0,025 %, minimum 10 USDC ; le premier prélèvement devrait avoir lieu dans les trois jours suivant le 29 novembre. Nous considérerons votre compte comme inactif. Cela peut entraîner la conversion, le transfert ou tout autre traitement de vos actifs numériques. Les services de dépôt et de trading sont déjà suspendus, seule la fonction de retrait reste disponible."
+    },
+    {
+      "label": "Coinhouse : Binance quitte la France le 31 décembre, que faire ? (6 novembre 2026)",
+      "url": "https://www.coinhouse.com/fr/blog/actualites/binance-cloturera-les-comptes-de-ses-clients-francais-au-31-decembre-quelles-consequences",
+      "extrait": "Binance France annonce la clôture de leurs comptes à compter du 31 décembre 2026. Frais mensuels de 0,025 % des actifs détenus, avec un minimum de 10 USDC. Les comptes détenant encore des actifs pourront être considérés comme inactifs. Licence MiCA obligatoire depuis la fin de la période transitoire le 1er juillet 2026. Il n'est pas nécessaire de vendre ses cryptoactifs pour quitter Binance."
+    },
+    {
+      "label": "Cryptonomist : Clôture du compte Binance France prévue d'ici fin 2026 (7 novembre 2026)",
+      "url": "https://fr.cryptonomist.ch/2026/11/07/fermeture-du-compte-binance-france-0025-mensuel-sur-les-fonds-laisses-a-partir-du-29-novembre/",
+      "extrait": "La fermeture du compte Binance France interviendra d'ici le 31 décembre 2026. À partir du 29 novembre, des frais mensuels seront appliqués : les soldes non retirés paieront 0,025 % par mois, avec un minimum de 10 USDC. Le 2 juillet 2026, l'AMF a radié la société de la liste des PSAN. Les régulateurs ont demandé une fermeture ordonnée conformément aux lignes directrices MiCA."
+    }
+  ],
+  "calculs": [
+    "0,025 % de 1 000 USDC = 0,25 USDC par mois, inférieur au minimum de 10 USDC",
+    "10 USDC / 0,025 % = 40 000 USDC, seuil où les 0,025 % égalent le minimum",
+    "10 USDC / 200 USDC = 5 % du solde par mois",
+    "10 USDC / 1 000 USDC = 1 % du solde par mois",
+    "2 000 € de vente - 1 500 € de prix d'achat = 500 € de plus-value simplifiée",
+    "31,4 % de 500 € = 157 € d'impôt environ",
+    "du 6 décembre au 31 décembre 2026 : moins de quatre semaines (25 jours)"
+  ]
+}
