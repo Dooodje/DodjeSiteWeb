@@ -443,5 +443,47 @@
       "id": "6b13a577791eaf0af25628f6",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-06-x-1",
+    "reseau": "x",
+    "date": "2026-12-06",
+    "heure": "09:00",
+    "rubrique": "ce-jour-la",
+    "texte": "Il y a 13 ans jour pour jour, deux ingénieurs ont lancé une crypto pour se moquer des cryptos. Elle a fini par valoir 85 milliards de dollars.\n\nDogecoin, c'est quoi ?\nUne monnaie lancée le 6 décembre 2013 par Billy Markus (IBM) et Jackson Palmer (Adobe). Ils trouvaient la crypto prise beaucoup trop au sérieux, alors ils ont pris un mème de chien Shiba Inu comme logo, selon la fondation Dogecoin.\n\nQue s'est-il passé ensuite ?\n→ 19 décembre 2013 : près de 300 % en 72 heures, de 0,00026 à 0,00095 $\n→ trois jours plus tard : un krach de 80 %\n→ 25 décembre 2013 : des millions de dogecoins volés\n→ 5 mai 2021 : plus de 85 milliards de dollars de capitalisation\n\nUne bulle, un krach et un braquage en trois semaines. Une blague, mais tout le cycle de la crypto en accéléré.\n\nPourquoi ça compte pour ton argent ?\nParce que le prix d'un dogecoin ne repose sur rien d'autre que l'envie des gens d'en avoir. Contrairement au bitcoin, son nombre n'est pas plafonné : 5 milliards de nouveaux jetons arrivent chaque année.\n\nÀ retenir\n→ Un prix qui monte ne prouve pas qu'une chose a de la valeur.\n→ L'AMF le rappelle : beaucoup de crypto-actifs sont hautement spéculatifs, et ils ne sont pas couverts par la garantie des titres.\n→ N'investis que ce que tu peux perdre sans que ça change ta vie.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-06T05:18:10.310Z",
+    "buffer": {
+      "id": "6b14f0141c202fc1dc574b56",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-06-x-2",
+    "reseau": "x",
+    "date": "2026-12-06",
+    "heure": "13:00",
+    "rubrique": "histoire",
+    "texte": "Un morceau de métal posé au sommet d'un monument, le 6 décembre 1884, valait plus cher que de l'argent. Aujourd'hui, tu l'écrases en canette.\n\nC'était quoi ?\nLe sommet du Washington Monument, à Washington : une pyramide de 100 onces d'aluminium, la plus grosse pièce d'aluminium coulée jusque-là, selon les Archives nationales américaines.\n\nPourquoi de l'aluminium ?\nÀ l'époque, l'aluminium coûtait 1,10 $ l'once. Un métal précieux, au même prix que l'argent, d'après le service des parcs nationaux. Le choisir pour couronner un monument, c'était un exploit comme poser de l'or.\n\nEt le prix ?\nLe chimiste William Frishmuth l'a facturé 225 $, alors que le prix convenu au départ était de 100 $. Avant de l'envoyer, il l'a même exposé chez Tiffany à New York, sans permission.\n\nEt après ?\nCharles Martin Hall a découvert un procédé qui a rendu l'aluminium bon marché et courant. Ce qui était un luxe est devenu ton papier alu.\n\nCe que ça t'apprend\n→ Un prix ne dit pas si une chose est précieuse, il dit si elle est rare à un moment donné.\n→ La rareté peut disparaître d'un coup quand la technique change.\n→ Quand tout le monde s'extasie sur la valeur d'un truc, demande-toi ce qui peut le rendre banal.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-06T05:18:12.268Z",
+    "buffer": {
+      "id": "6b14f014917a597feb8e4a1f",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-06-x-3",
+    "reseau": "x",
+    "date": "2026-12-06",
+    "heure": "19:30",
+    "rubrique": "blague",
+    "texte": "Mon budget « loisirs » en décembre : 40 €.\n\nMon budget « cadeaux, apéros, billets de train, pulls moches pour le Noël de bureau » : 40 € aussi.\n\nC'est le même budget. Je ne l'ai juste pas dit à mon compte.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-06T05:18:12.515Z",
+    "buffer": {
+      "id": "6b14f014b4760ec00e4a5ae3",
+      "status": "scheduled"
+    }
   }
 ]
