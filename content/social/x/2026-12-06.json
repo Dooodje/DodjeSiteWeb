@@ -1,0 +1,60 @@
+{
+  "reseau": "x",
+  "date": "2026-12-06",
+  "posts": [
+    {
+      "id": "2026-12-06-x-1",
+      "heure": "09:00",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 13 ans jour pour jour, deux ingénieurs ont lancé une crypto pour se moquer des cryptos. Elle a fini par valoir 85 milliards de dollars.\n\nDogecoin, c'est quoi ?\nUne monnaie lancée le 6 décembre 2013 par Billy Markus (IBM) et Jackson Palmer (Adobe). Ils trouvaient la crypto prise beaucoup trop au sérieux, alors ils ont pris un mème de chien Shiba Inu comme logo, selon la fondation Dogecoin.\n\nQue s'est-il passé ensuite ?\n→ 19 décembre 2013 : près de 300 % en 72 heures, de 0,00026 à 0,00095 $\n→ trois jours plus tard : un krach de 80 %\n→ 25 décembre 2013 : des millions de dogecoins volés\n→ 5 mai 2021 : plus de 85 milliards de dollars de capitalisation\n\nUne bulle, un krach et un braquage en trois semaines. Une blague, mais tout le cycle de la crypto en accéléré.\n\nPourquoi ça compte pour ton argent ?\nParce que le prix d'un dogecoin ne repose sur rien d'autre que l'envie des gens d'en avoir. Contrairement au bitcoin, son nombre n'est pas plafonné : 5 milliards de nouveaux jetons arrivent chaque année.\n\nÀ retenir\n→ Un prix qui monte ne prouve pas qu'une chose a de la valeur.\n→ L'AMF le rappelle : beaucoup de crypto-actifs sont hautement spéculatifs, et ils ne sont pas couverts par la garantie des titres.\n→ N'investis que ce que tu peux perdre sans que ça change ta vie.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Ce jour-là",
+        "titre": "6 décembre 2013 : Dogecoin, la blague"
+      },
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dogecoin",
+          "extrait": "Dogecoin was officially launched on December 6, 2013. Dogecoin was created by IBM software engineer Billy Markus and Adobe software engineer Jackson Palmer. On December 19, 2013, Dogecoin jumped nearly 300% in value in 72 hours, rising from $0.00026 to $0.00095. Three days later, Dogecoin experienced its first major crash when its price dropped by 80%. On December 25, 2013, the first major theft of Dogecoin occurred when millions of coins were stolen. Supply limit: Unlimited (exactly Ð5 billion enter circulation each year). Reaching a peak market capitalization of over US$85 billion on May 5, 2021."
+        },
+        {
+          "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/",
+          "extrait": "Dogecoin was originally created as a joke in late 2013 by Billy Markus and Jackson Palmer. Both Billy and Jackson thought that cryptocurrency was being taken far too seriously and wasn't much fun. On December 6th, 2013, Dogecoin was launched taking influence from the famous Doge meme."
+        },
+        {
+          "url": "https://www.amf-france.org/fr/actualites-publications/actualites/crypto-actifs-lamf-appuie-lappel-la-prudence-lancee-par-lesma-destination-des-investisseurs",
+          "extrait": "De nombreux crypto-actifs sont hautement spéculatifs et leur prix sujet à des fluctuations soudaines et importantes. Les crypto-actifs ne sont pas couverts par la garantie des titres."
+        }
+      ],
+      "calculs": [
+        "Du 6 décembre 2013 au 6 décembre 2026 : 13 ans.",
+        "Du 19 décembre 2013 : 72 heures, de 0,00026 à 0,00095 $.",
+        "Trois semaines : du 6 au 25 décembre 2013, bulle, krach et vol."
+      ]
+    },
+    {
+      "id": "2026-12-06-x-2",
+      "heure": "13:00",
+      "rubrique": "histoire",
+      "texte": "Un morceau de métal posé au sommet d'un monument, le 6 décembre 1884, valait plus cher que de l'argent. Aujourd'hui, tu l'écrases en canette.\n\nC'était quoi ?\nLe sommet du Washington Monument, à Washington : une pyramide de 100 onces d'aluminium, la plus grosse pièce d'aluminium coulée jusque-là, selon les Archives nationales américaines.\n\nPourquoi de l'aluminium ?\nÀ l'époque, l'aluminium coûtait 1,10 $ l'once. Un métal précieux, au même prix que l'argent, d'après le service des parcs nationaux. Le choisir pour couronner un monument, c'était un exploit comme poser de l'or.\n\nEt le prix ?\nLe chimiste William Frishmuth l'a facturé 225 $, alors que le prix convenu au départ était de 100 $. Avant de l'envoyer, il l'a même exposé chez Tiffany à New York, sans permission.\n\nEt après ?\nCharles Martin Hall a découvert un procédé qui a rendu l'aluminium bon marché et courant. Ce qui était un luxe est devenu ton papier alu.\n\nCe que ça t'apprend\n→ Un prix ne dit pas si une chose est précieuse, il dit si elle est rare à un moment donné.\n→ La rareté peut disparaître d'un coup quand la technique change.\n→ Quand tout le monde s'extasie sur la valeur d'un truc, demande-toi ce qui peut le rendre banal.",
+      "sources": [
+        {
+          "url": "https://www.archives.gov/publications/prologue/2014/summer/aluminum-tip-monument",
+          "extrait": "The aluminum tip was finally put into place during a ceremony on December 6, 1884. It was the largest piece of aluminum cast up to that time, at 8 inches tall and 100 ounces. Frishmuth put it on display at Tiffany's jewelry store in New York City. Frishmuth charged $225.00 for it, higher than the earlier agreed-upon price of $100.00."
+        },
+        {
+          "url": "https://www.nps.gov/articles/000/wamocap.htm",
+          "extrait": "The aluminum tip was finally put into place during a ceremony on December 6, 1884. aluminum was still $1.10 an ounce, the same as the then-prevailing market price of silver, which was considered a precious metal. Frishmuth was a German chemist who had emigrated to the United States. Frishmuth put the tip on display at Tiffany's jewelry store in New York City, without permission. Hall discovered the process for making aluminum cheap and commonplace."
+        }
+      ],
+      "calculs": [
+        "225,00 $ facturés = 225 $ (extrait : « $225.00 »)."
+      ]
+    },
+    {
+      "id": "2026-12-06-x-3",
+      "heure": "19:30",
+      "rubrique": "blague",
+      "texte": "Mon budget « loisirs » en décembre : 40 €.\n\nMon budget « cadeaux, apéros, billets de train, pulls moches pour le Noël de bureau » : 40 € aussi.\n\nC'est le même budget. Je ne l'ai juste pas dit à mon compte."
+    }
+  ]
+}
