@@ -541,5 +541,19 @@
       "id": "6b164089117ae9adccf47878",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-07-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-07",
+    "heure": "08:30",
+    "rubrique": "coulisses",
+    "texte": "En décembre 2025, on a supprimé la moitié de Dodje. En un seul commit.\n\nPlus de 1 800 lignes à la poubelle : le catalogue de cours, le « Dodje Lab » (notre espace de simulations) et l'onglet premium de l'époque. Des mois de boulot, des écrans qu'on avait dessinés, testés, corrigés. Tout marchait techniquement.\n\nOn avait fait l'erreur que font beaucoup de gens qui lancent un produit : quand ça ne marche pas, on ajoute.\n→ Les gens ne reviennent pas ? Allez, un catalogue.\n→ Toujours pas ? Un lab.\n→ Une boutique, alors.\n\nAu bout d'un moment, l'appli était un couteau suisse avec quatre façons d'apprendre et toujours aucune raison de revenir.\n\nChaque onglet en plus, c'est une question de plus pour celui qui ouvre l'appli : « je vais où ? ». Quelqu'un qui hésite déjà à se mettre à la finance n'a pas besoin de choix. Il a besoin qu'on lui montre par où passer.\n\nAlors on a tout vidé, et on est revenus à une seule question : qu'est-ce qui ferait revenir quelqu'un demain, sans qu'il ait à se forcer ?\n\nLa réponse, c'était une île, des bâtiments et des leçons courtes. Mais ça, c'est la suite de l'histoire.\n\nC'est bizarre à dire, mais c'est en supprimant qu'on a enfin vu ce qui manquait.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-07T05:53:00.223Z",
+    "buffer": {
+      "id": "6b1649bd66486dea50a48082",
+      "status": "scheduled"
+    }
   }
 ]
