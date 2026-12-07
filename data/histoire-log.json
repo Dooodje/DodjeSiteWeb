@@ -29,6 +29,12 @@
       "date": "2026-12-04",
       "title": "Dogecoin : la crypto née d'une blague en 2013",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "affaire-madoff-2008-pyramide-de-ponzi",
+      "date": "2026-12-07",
+      "title": "Affaire Madoff : la pyramide à 65 milliards de 2008",
+      "engine": "claude-scheduled"
     }
   ]
 }
