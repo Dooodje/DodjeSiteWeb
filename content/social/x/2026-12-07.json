@@ -1,0 +1,104 @@
+{
+  "reseau": "x",
+  "date": "2026-12-07",
+  "posts": [
+    {
+      "id": "2026-12-07-x-1",
+      "heure": "08:30",
+      "rubrique": "ce-jour-la",
+      "texte": "Il y a 32 ans hier, un comté américain qui gérait 7,5 milliards de dollars se déclarait en faillite. Son trésorier avait parié que les taux resteraient bas.\n\nQui gérait cet argent ?\nRobert Citron, trésorier du comté d'Orange, en Californie. Il plaçait l'argent de la collectivité. Pendant des années, ses placements rapportent en moyenne 9,4 % : les élus l'adorent et personne ne regarde comment il fait.\n\nComment il faisait ?\nIl empruntait en mettant des obligations d'État en garantie, puis rachetait d'autres titres avec cet argent. L'effet de levier atteignait de 158 % à plus de 292 %. Le pari : tant que les taux de la banque centrale restent bas, ça rapporte gros.\n\nQue s'est-il passé ?\nEn février 1994, la Fed relève ses taux. Elle le fait six fois de suite. Les titres perdent de la valeur et les prêteurs réclament du cash : 515 millions de dollars à sortir entre février et mai. En novembre, il n'en reste que 350 millions.\n\nLe 6 décembre 1994, le comté déclare faillite, avec une perte de 1,64 milliard de dollars.\n\nCe que ça veut dire pour toi\n→ Un rendement bien au-dessus des autres cache presque toujours un risque. Ici, il était juste invisible tant que les taux ne bougeaient pas.\n→ Emprunter pour investir (le levier) multiplie les gains, mais aussi les pertes.\n→ Même un trésorier public peut se tromper : plus on est sûr de son pari, plus il faut se demander ce qui se passe s'il rate.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Il y a 32 ans",
+        "titre": "Orange County : 1,64 milliard perdu en 1994"
+      },
+      "sources": [
+        {
+          "url": "https://courses.ems.psu.edu/ebf301/node/570",
+          "extrait": "funds, which totaled about $7.5 billion USD. Beginning in February 1994 the Federal Reserve Board made the first of six consecutive interest rate hikes. Between February and May of that year, the County had to produce $515 million in cash (margin) to cover its position. Cash reserves fell to only $350 million by November 1994. By December 6, 1994, the County declared bankruptcy and lost $1.64 billion. The average return on county investments was a healthy 9.4%."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Citron",
+          "extrait": "Citron leveraged the County Pools to amounts ranging from 158% to over 292%. The county filed for Chapter 9 bankruptcy on December 6, 1994."
+        }
+      ],
+      "calculs": [
+        "2026 - 1994 = 32 ans",
+        "Le 6 décembre 1994 est la veille du 7 décembre : « il y a 32 ans hier »"
+      ]
+    },
+    {
+      "id": "2026-12-07-x-2",
+      "heure": "12:30",
+      "rubrique": "quiz",
+      "texte": "Petit quiz.\n\nUn magasin affiche une promo avec un prix barré. Ce prix barré doit être, selon la loi :\n\nA. Le prix catalogue conseillé par la marque\nB. Le prix le plus bas pratiqué dans les 30 jours avant la promo\nC. Le prix moyen de l'année\n\nRéponse ce soir.",
+      "sources": [
+        {
+          "url": "https://www.inc-conso.fr/content/black-friday-pour-en-profiter-eviter-les-fausses-bonnes-affaires",
+          "extrait": "Depuis le 28 mai 2022, [l'annonce de réduction de prix] doit faire référence au prix le plus bas pratiqué par le professionnel au cours des 30 jours précédents, transposée par l'ordonnance n° 2021/1734 du 22 décembre 2021."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344?lang=fr",
+          "extrait": "Le prix de référence du produit, c'est-à-dire le prix pratiqué pendant au moins 30 jours avant la réduction."
+        }
+      ],
+      "calculs": [
+        "Mauvaises réponses : A (prix catalogue) et C (prix moyen). Bonne réponse : B, prix le plus bas des 30 jours précédents."
+      ]
+    },
+    {
+      "id": "2026-12-07-x-3",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "texte": "Ta prime de partage de la valeur : versée avant le 31 décembre, pas d'impôt ni de CSG. En janvier, elle peut te coûter environ 207 € sur 1 000 €. Ce qu'il faut savoir 👇\n\nQui est concerné ?\nLes salariés d'une entreprise de moins de 50 salariés qui gagnent moins de 3 Smic net annuels, soit 54 070,02 €. La prime n'est jamais obligatoire : c'est ton employeur qui décide.\n\nCombien ça change ?\nJusqu'à 3 000 € par an, ou 6 000 € avec un accord d'intéressement ou de participation. Sur une prime de 1 000 € :\n→ versée en décembre : 1 000 € nets\n→ versée en janvier : CSG-CRDS 97 €, puis environ 110 € d'impôt si tu es à 11 %, soit environ 793 € qui te restent\n\nOrdre de grandeur : ta tranche change le calcul. Pas imposable ? Tu perds juste les 97 € de CSG-CRDS.\n\nPourquoi le 31 décembre ?\nLe régime de faveur s'applique aux primes versées du 1er janvier 2024 au 31 décembre 2026. Le Sénat a voté le 18 novembre de prolonger l'exonération de CSG-CRDS en 2027, mais pas celle d'impôt, et le budget n'est pas bouclé. Rien n'est sûr.\n\nQuoi faire ?\n→ Si une prime est prévue début 2027, demande tôt à ton employeur de la verser en décembre : la paie se boucle souvent vers le 15 ou le 20\n→ Vérifie la ligne « prime de partage de la valeur » sur ta fiche de paie\n→ Sur un plan d'épargne entreprise, tu gardes l'exonération d'impôt, mais l'argent est bloqué au moins 5 ans",
+      "sources": [
+        {
+          "label": "Service Public : qu'est-ce que la prime de partage de la valeur (PPV) ? (vérifié le 1er décembre 2026)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35235",
+          "extrait": "Exonération dans la limite de 3 000 € par année civile, 6 000 € avec intéressement ou participation. Pour une prime versée du 1er janvier 2024 au 31 décembre 2026, exonération d'impôt sur le revenu si l'entreprise comporte moins de 50 salariés au cours des 12 mois précédant le versement de la prime et si la rémunération du salarié est inférieure à 3 fois la valeur annuelle du Smic net (54 070,02 €). La prime peut être versée sur un plan d'épargne entreprise (PEE) ou un PER."
+        },
+        {
+          "label": "Urssaf : la prime de partage de la valeur",
+          "url": "https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/prime-partage-valeur.html",
+          "extrait": "Exonération de cotisations et contributions sociales dans la limite de 3 000 €, portée à 6 000 € avec intéressement ou participation. Du 1er janvier 2024 au 31 décembre 2026, ce régime particulier continue à s'appliquer si l'effectif est inférieur à 50 salariés et la rémunération inférieure à 3 Smic annuels. Elle est aussi exonérée des CSG-CRDS. Vous pouvez verser la ou les primes en une ou plusieurs fois mais dans la limite toutefois d'une fois par trimestre."
+        },
+        {
+          "label": "Meilleurtaux : PPV, le Sénat veut élargir l'exonération en 2027 (3 décembre 2026)",
+          "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/ppv-le-senat-veut-elargir-lexoneration-en-2027.html",
+          "extrait": "L'amendement n° I-217 rectifié, adopté par le Sénat le 18 novembre, prolonge l'exonération de CSG et de CRDS jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés, dans la limite de 3 000 € ou 6 000 €. Le gouvernement a formulé un avis favorable. Le Sénat examine le texte jusqu'au 9 décembre, puis une commission mixte paritaire doit chercher un compromis. Le recours au 49.3 reste possible."
+        },
+        {
+          "label": "MoneyVox : prime Macron, une exonération de CSG-CRDS en 2027 ? (24 novembre 2026)",
+          "url": "https://www.moneyvox.fr/impot/actualites/111386/prime-macron-une-exoneration-de-csg-crds-en-2027-pour-les-salaries-des-entreprises-de-50-salaries-et-plus",
+          "extrait": "L'amendement n° I-217 rectifié, adopté le 18 novembre 2026 sur le projet de loi de finances pour 2027, prolongerait l'exonération de CSG et de CRDS sur la prime de partage de la valeur jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés. Il ne concerne que la CSG et la CRDS, pas l'impôt sur le revenu."
+        },
+        {
+          "label": "Selectra : prime de partage de la valeur, l'exonération s'arrête le 31 décembre",
+          "url": "https://selectra.info/finance/actualites/marche/prime-partage-valeur-exoneration-31-decembre",
+          "extrait": "Versée en décembre, la prime arrive intacte : ni cotisations, ni CSG-CRDS, ni impôt sur le revenu. Versée en janvier, elle subit la CSG-CRDS au taux de 9,70 %, puis s'ajoute au salaire imposable, par exemple pour une tranche à 11 %. Sur un plan d'épargne entreprise, les sommes sont bloquées au moins 5 ans."
+        }
+      ],
+      "calculs": [
+        "Prime de 1 000 € versée en janvier : CSG-CRDS 9,70 % x 1 000 € = 97 €",
+        "Impôt à 11 % x 1 000 € = 110 €",
+        "97 € + 110 € = 207 € ; 1 000 € - 207 € = 793 €"
+      ]
+    },
+    {
+      "id": "2026-12-07-x-4",
+      "heure": "21:00",
+      "rubrique": "reponse-quiz",
+      "texte": "Réponse au quiz de midi : B.\n\nLe prix barré doit être le prix le plus bas pratiqué par le vendeur dans les 30 jours précédant la promo. Pas le prix conseillé, pas une moyenne. Un doute sur une affiche ou un site avant Noël : tu peux le signaler sur SignalConso.",
+      "sources": [
+        {
+          "url": "https://www.inc-conso.fr/content/black-friday-pour-en-profiter-eviter-les-fausses-bonnes-affaires",
+          "extrait": "Depuis le 28 mai 2022, [l'annonce de réduction de prix] doit faire référence au prix le plus bas pratiqué par le professionnel au cours des 30 jours précédents, transposée par l'ordonnance n° 2021/1734 du 22 décembre 2021."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344?lang=fr",
+          "extrait": "Le prix de référence du produit, c'est-à-dire le prix pratiqué pendant au moins 30 jours avant la réduction."
+        }
+      ],
+      "calculs": []
+    }
+  ]
+}
