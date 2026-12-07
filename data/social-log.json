@@ -485,5 +485,61 @@
       "id": "6b14f014b4760ec00e4a5ae3",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-07-x-1",
+    "reseau": "x",
+    "date": "2026-12-07",
+    "heure": "08:30",
+    "rubrique": "ce-jour-la",
+    "texte": "Il y a 32 ans hier, un comté américain qui gérait 7,5 milliards de dollars se déclarait en faillite. Son trésorier avait parié que les taux resteraient bas.\n\nQui gérait cet argent ?\nRobert Citron, trésorier du comté d'Orange, en Californie. Il plaçait l'argent de la collectivité. Pendant des années, ses placements rapportent en moyenne 9,4 % : les élus l'adorent et personne ne regarde comment il fait.\n\nComment il faisait ?\nIl empruntait en mettant des obligations d'État en garantie, puis rachetait d'autres titres avec cet argent. L'effet de levier atteignait de 158 % à plus de 292 %. Le pari : tant que les taux de la banque centrale restent bas, ça rapporte gros.\n\nQue s'est-il passé ?\nEn février 1994, la Fed relève ses taux. Elle le fait six fois de suite. Les titres perdent de la valeur et les prêteurs réclament du cash : 515 millions de dollars à sortir entre février et mai. En novembre, il n'en reste que 350 millions.\n\nLe 6 décembre 1994, le comté déclare faillite, avec une perte de 1,64 milliard de dollars.\n\nCe que ça veut dire pour toi\n→ Un rendement bien au-dessus des autres cache presque toujours un risque. Ici, il était juste invisible tant que les taux ne bougeaient pas.\n→ Emprunter pour investir (le levier) multiplie les gains, mais aussi les pertes.\n→ Même un trésorier public peut se tromper : plus on est sûr de son pari, plus il faut se demander ce qui se passe s'il rate.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-07T05:13:42.945Z",
+    "buffer": {
+      "id": "6b164088117ae9adccf47830",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-07-x-2",
+    "reseau": "x",
+    "date": "2026-12-07",
+    "heure": "12:30",
+    "rubrique": "quiz",
+    "texte": "Petit quiz.\n\nUn magasin affiche une promo avec un prix barré. Ce prix barré doit être, selon la loi :\n\nA. Le prix catalogue conseillé par la marque\nB. Le prix le plus bas pratiqué dans les 30 jours avant la promo\nC. Le prix moyen de l'année\n\nRéponse ce soir.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-07T05:13:44.579Z",
+    "buffer": {
+      "id": "6b164088f99f6face408ecea",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-07-x-3",
+    "reseau": "x",
+    "date": "2026-12-07",
+    "heure": "16:30",
+    "rubrique": "actu",
+    "texte": "Ta prime de partage de la valeur : versée avant le 31 décembre, pas d'impôt ni de CSG. En janvier, elle peut te coûter environ 207 € sur 1 000 €. Ce qu'il faut savoir 👇\n\nQui est concerné ?\nLes salariés d'une entreprise de moins de 50 salariés qui gagnent moins de 3 Smic net annuels, soit 54 070,02 €. La prime n'est jamais obligatoire : c'est ton employeur qui décide.\n\nCombien ça change ?\nJusqu'à 3 000 € par an, ou 6 000 € avec un accord d'intéressement ou de participation. Sur une prime de 1 000 € :\n→ versée en décembre : 1 000 € nets\n→ versée en janvier : CSG-CRDS 97 €, puis environ 110 € d'impôt si tu es à 11 %, soit environ 793 € qui te restent\n\nOrdre de grandeur : ta tranche change le calcul. Pas imposable ? Tu perds juste les 97 € de CSG-CRDS.\n\nPourquoi le 31 décembre ?\nLe régime de faveur s'applique aux primes versées du 1er janvier 2024 au 31 décembre 2026. Le Sénat a voté le 18 novembre de prolonger l'exonération de CSG-CRDS en 2027, mais pas celle d'impôt, et le budget n'est pas bouclé. Rien n'est sûr.\n\nQuoi faire ?\n→ Si une prime est prévue début 2027, demande tôt à ton employeur de la verser en décembre : la paie se boucle souvent vers le 15 ou le 20\n→ Vérifie la ligne « prime de partage de la valeur » sur ta fiche de paie\n→ Sur un plan d'épargne entreprise, tu gardes l'exonération d'impôt, mais l'argent est bloqué au moins 5 ans",
+    "statut": "programme",
+    "envoyeLe": "2026-12-07T05:13:44.820Z",
+    "buffer": {
+      "id": "6b1640883122c3c8cff87bcb",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-07-x-4",
+    "reseau": "x",
+    "date": "2026-12-07",
+    "heure": "21:00",
+    "rubrique": "reponse-quiz",
+    "texte": "Réponse au quiz de midi : B.\n\nLe prix barré doit être le prix le plus bas pratiqué par le vendeur dans les 30 jours précédant la promo. Pas le prix conseillé, pas une moyenne. Un doute sur une affiche ou un site avant Noël : tu peux le signaler sur SignalConso.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-07T05:13:45.036Z",
+    "buffer": {
+      "id": "6b164089117ae9adccf47878",
+      "status": "scheduled"
+    }
   }
 ]
