@@ -275,6 +275,12 @@
       "date": "2026-12-06",
       "title": "Binance France : comptes fermés le 31 décembre 2026",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "prime-macron-2026-exoneree-avant-31-decembre",
+      "date": "2026-12-07",
+      "title": "Prime Macron 2026 : sans impôt si versée avant le 31/12",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

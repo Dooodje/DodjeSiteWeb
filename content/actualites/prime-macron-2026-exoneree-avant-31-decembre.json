@@ -1,0 +1,114 @@
+{
+  "kind": "actu",
+  "slug": "prime-macron-2026-exoneree-avant-31-decembre",
+  "kicker": "Salaire",
+  "title": "Prime Macron 2026 : sans impôt si versée avant le 31/12",
+  "primaryKeyword": "prime macron 2026",
+  "metaDescription": "Prime Macron versée avant le 31 décembre 2026 : 0 € d'impôt et de CSG jusqu'à 3 000 € dans une entreprise de moins de 50 salariés. Exemple chiffré.",
+  "bluf": "Dans une entreprise de moins de 50 salariés, la prime de partage de la valeur (prime Macron) reste exonérée d'impôt sur le revenu et de CSG-CRDS si elle est versée au plus tard le 31 décembre 2026, jusqu'à 3 000 € (6 000 € avec intéressement ou participation). Il faut gagner moins de 3 Smic. Après cette date, la loi actuelle ne prévoit plus ce régime. Le Sénat veut prolonger l'exonération de CSG en 2027, mais rien n'est voté.",
+  "keyFigures": [
+    { "value": "31 décembre 2026", "label": "dernier jour pour une prime sans impôt ni CSG (entreprise de moins de 50 salariés)" },
+    { "value": "3 000 €", "label": "plafond d'exonération par an (6 000 € avec intéressement ou participation)" },
+    { "value": "54 070,02 €", "label": "3 fois le Smic net annuel : le salaire à ne pas dépasser" },
+    { "value": "207 €", "label": "ce que coûterait environ une prime de 1 000 € versée trop tard (tranche à 11 %)" }
+  ],
+  "keyPoints": [
+    "Selon Service Public et l'Urssaf, le régime de faveur des entreprises de moins de 50 salariés s'applique aux primes versées du 1er janvier 2024 au 31 décembre 2026.",
+    "Dans ce régime, la prime échappe aux cotisations, à la CSG-CRDS et à l'impôt sur le revenu, jusqu'à 3 000 € par an (6 000 € avec un accord d'intéressement ou de participation).",
+    "Condition côté salarié : une rémunération inférieure à 3 fois le Smic net annuel, soit 54 070,02 € selon Service Public.",
+    "Le Sénat a adopté le 18 novembre 2026 un amendement qui prolongerait l'exonération de CSG-CRDS en 2027, mais pas celle d'impôt, et le texte n'est pas définitif.",
+    "Si ton employeur prévoit une prime pour le début 2027, tu peux lui demander de l'avancer en décembre : c'est lui qui décide."
+  ],
+  "sections": [
+    {
+      "h2": "Qu'est-ce qui s'arrête le 31 décembre 2026 ?",
+      "html": "<p><strong>Selon l'Urssaf, « du 1er janvier 2024 au 31 décembre 2026, ce régime particulier continue à s'appliquer » pour les entreprises de moins de 50 salariés : la prime y est exonérée de cotisations, de CSG-CRDS et d'impôt sur le revenu.</strong> C'est le dernier morceau de la prime Macron « tout compris » de 2022.</p><p>Depuis le 1er janvier 2024, les entreprises de 50 salariés ou plus n'ont déjà plus ce régime complet. Chez elles, la prime reste exonérée de cotisations, mais elle paie la CSG-CRDS et l'impôt, sauf si elle part sur un plan d'épargne.</p><p>Dans la loi telle qu'elle est écrite aujourd'hui, les petites entreprises basculent dans le même régime au 1er janvier 2027. Une prime versée le 31 décembre et la même versée le 4 janvier n'auront donc pas le même montant net sur ton compte.</p>"
+    },
+    {
+      "h2": "Qui a droit à la prime sans impôt ni CSG ?",
+      "html": "<p><strong>D'après Service Public, il faut deux conditions : une entreprise de moins de 50 salariés sur les 12 mois avant le versement, et une rémunération inférieure à 3 fois le Smic net annuel, soit 54 070,02 €.</strong> Ramené au mois, ça fait environ 4 505,84 € net.</p><p>Autrement dit, la plupart des jeunes salariés d'une TPE ou d'une PME rentrent dans les clous côté salaire. Le vrai filtre, c'est la taille de l'entreprise. Une start-up de 30 personnes, une boulangerie, un cabinet de 12 salariés : oui. Une enseigne de 200 salariés : non.</p><table><thead><tr><th>Ta situation</th><th>Prime versée avant le 31/12/2026</th></tr></thead><tbody><tr><td>Moins de 50 salariés, moins de 3 Smic</td><td>0 cotisation, 0 CSG-CRDS, 0 impôt jusqu'à 3 000 €</td></tr><tr><td>50 salariés ou plus</td><td>0 cotisation, mais CSG-CRDS et impôt</td></tr><tr><td>Plus de 3 Smic</td><td>Impôt, sauf placement sur un PEE ou un PER</td></tr></tbody></table><p>Attention, la prime n'est jamais obligatoire. C'est ton employeur qui décide de la verser, et de son montant.</p>"
+    },
+    {
+      "h2": "Combien tu perds si la prime arrive en janvier ?",
+      "html": "<p><strong>Sur une prime de 1 000 €, la CSG-CRDS au taux de 9,70 % cité par Selectra retirerait 97 €, et l'impôt à 11 % environ 110 € de plus, soit à peu près 207 € de moins.</strong> C'est un ordre de grandeur, pas un calcul au centime : une partie de la CSG est déductible, et ton taux dépend de ta situation.</p><p>Le principe est simple. Versée en décembre, la prime arrive intacte. Versée en janvier, elle passe par la CSG-CRDS, puis s'ajoute à ton salaire imposable.</p><table><thead><tr><th>Prime de 1 000 €</th><th>Versée en décembre 2026</th><th>Versée en janvier 2027 (loi actuelle)</th></tr></thead><tbody><tr><td>CSG-CRDS</td><td>0 €</td><td>97 €</td></tr><tr><td>Impôt (tranche à 11 %)</td><td>0 €</td><td>environ 110 €</td></tr><tr><td>Ce qui te reste</td><td>1 000 €</td><td>environ 793 €</td></tr></tbody></table><p>Si tu n'es pas imposable, la différence se limite à la CSG-CRDS. C'est moins, mais ça reste 97 € sur 1 000 €.</p>"
+    },
+    {
+      "h2": "Le Sénat va-t-il prolonger la prime Macron en 2027 ?",
+      "html": "<p><strong>Selon Meilleurtaux, le Sénat a adopté le 18 novembre 2026 l'amendement n° I-217 rectifié, qui prolongerait l'exonération de CSG et de CRDS jusqu'au 31 décembre 2027 dans les entreprises de moins de 50 salariés.</strong> Le gouvernement y a donné un avis favorable. Mais ce n'est pas encore la loi.</p><p>Deux détails comptent. D'abord, d'après MoneyVox, l'amendement ne parle que de la CSG et de la CRDS, pas de l'impôt sur le revenu. Ensuite, le budget 2027 n'est pas bouclé : le Sénat l'examine jusqu'au 9 décembre 2026, puis une commission mixte paritaire doit trouver un compromis, et le 49.3 reste possible.</p><p>Personne ne sait donc ce qui restera dans le texte final. Le seul régime certain aujourd'hui, c'est celui qui s'arrête le 31 décembre 2026.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire avant le 31 décembre",
+      "html": "<p><strong>Si ta boîte compte moins de 50 salariés et prévoit une prime début 2027, tu peux demander poliment qu'elle soit versée en décembre 2026 : c'est le seul moyen sûr de garder l'exonération d'impôt.</strong> Côté employeur, ça ne coûte pas plus cher, la prime est exonérée de cotisations dans les deux cas.</p><ul><li><strong>Pose la question tôt.</strong> La paie de décembre se boucle souvent vers le 15 ou le 20 du mois.</li><li><strong>Vérifie le trimestre.</strong> Selon l'Urssaf, la prime se verse « en une ou plusieurs fois mais dans la limite toutefois d'une fois par trimestre ». Si une prime a déjà été versée entre octobre et décembre, une deuxième n'est pas toujours possible.</li><li><strong>Regarde ta fiche de paie.</strong> La ligne doit indiquer « prime de partage de la valeur ». Une « prime exceptionnelle » classique, elle, est taxée comme du salaire.</li><li><strong>Pense au plan d'épargne.</strong> D'après Service Public, la prime peut être placée sur un PEE ou un PER d'entreprise. Ça garde l'exonération d'impôt même en janvier, mais l'argent est bloqué au moins 5 ans sur un PEE, selon Selectra.</li></ul><p>Dans Dodje, c'est le même réflexe qu'à l'atelier : ce qui compte, ce n'est pas le brut affiché, c'est ce qui tombe vraiment dans ta poche.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Prime de partage de la valeur (PPV)", "definition": "Nom officiel de la « prime Macron » : une prime facultative que l'employeur verse à ses salariés, avec des exonérations sociales et parfois fiscales." },
+    { "term": "CSG-CRDS", "definition": "Contributions sociales prélevées sur les revenus. Sur les salaires, elles atteignent 9,70 % au total." }
+  ],
+  "faq": [
+    {
+      "question": "Jusqu'à quand la prime Macron est-elle exonérée d'impôt ?",
+      "answer": "Dans une entreprise de moins de 50 salariés, jusqu'au 31 décembre 2026 pour les salariés payés moins de 3 Smic, selon Service Public. Au-delà, la loi actuelle prévoit l'impôt et la CSG-CRDS, sauf placement sur un plan d'épargne."
+    },
+    {
+      "question": "Quel est le montant maximum de la prime Macron en 2026 ?",
+      "answer": "Elle est exonérée jusqu'à 3 000 € par an et par salarié. Le plafond passe à 6 000 € si l'entreprise a un accord d'intéressement ou de participation."
+    },
+    {
+      "question": "La prime Macron est-elle prolongée en 2027 ?",
+      "answer": "Pas encore. Le Sénat a voté le 18 novembre 2026 une prolongation de l'exonération de CSG-CRDS pour les entreprises de moins de 50 salariés, mais le budget 2027 n'est pas définitif et l'amendement ne touche pas à l'impôt sur le revenu."
+    },
+    {
+      "question": "Est-ce que mon employeur est obligé de me verser la prime Macron ?",
+      "answer": "Non. La prime de partage de la valeur est facultative : l'employeur décide s'il la verse, à qui, et pour quel montant, dans les règles fixées par la loi."
+    },
+    {
+      "question": "Comment savoir si ma prime est une prime Macron ?",
+      "answer": "Regarde ta fiche de paie : la ligne doit s'appeler « prime de partage de la valeur ». Une prime exceptionnelle ordinaire est soumise aux cotisations et à l'impôt comme ton salaire."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Comment lire sa fiche de paie" },
+    { "href": "/blog/impots-avant-31-decembre-2026-checklist", "label": "Impôts : 6 choses à faire avant le 31 décembre 2026" },
+    { "href": "/actualites/budget-2027-plf-mesures-particuliers", "label": "Budget 2027 : ce qui change pour tes impôts" },
+    { "href": "/guides/per-vs-pea-2026", "label": "PER ou PEA en 2026" }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : qu'est-ce que la prime de partage de la valeur (PPV) ? (vérifié le 1er décembre 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35235",
+      "extrait": "Exonération dans la limite de 3 000 € par année civile, 6 000 € avec intéressement ou participation. Pour une prime versée du 1er janvier 2024 au 31 décembre 2026, exonération d'impôt sur le revenu si l'entreprise comporte moins de 50 salariés au cours des 12 mois précédant le versement de la prime et si la rémunération du salarié est inférieure à 3 fois la valeur annuelle du Smic net (54 070,02 €). La prime peut être versée sur un plan d'épargne entreprise (PEE) ou un PER."
+    },
+    {
+      "label": "Urssaf : la prime de partage de la valeur",
+      "url": "https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/prime-partage-valeur.html",
+      "extrait": "Exonération de cotisations et contributions sociales dans la limite de 3 000 €, portée à 6 000 € avec intéressement ou participation. Du 1er janvier 2024 au 31 décembre 2026, ce régime particulier continue à s'appliquer si l'effectif est inférieur à 50 salariés et la rémunération inférieure à 3 Smic annuels. Elle est aussi exonérée des CSG-CRDS. Vous pouvez verser la ou les primes en une ou plusieurs fois mais dans la limite toutefois d'une fois par trimestre."
+    },
+    {
+      "label": "Meilleurtaux : PPV, le Sénat veut élargir l'exonération en 2027 (3 décembre 2026)",
+      "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/ppv-le-senat-veut-elargir-lexoneration-en-2027.html",
+      "extrait": "L'amendement n° I-217 rectifié, adopté par le Sénat le 18 novembre, prolonge l'exonération de CSG et de CRDS jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés, dans la limite de 3 000 € ou 6 000 €. Le gouvernement a formulé un avis favorable. Le Sénat examine le texte jusqu'au 9 décembre, puis une commission mixte paritaire doit chercher un compromis. Le recours au 49.3 reste possible."
+    },
+    {
+      "label": "MoneyVox : prime Macron, une exonération de CSG-CRDS en 2027 ? (24 novembre 2026)",
+      "url": "https://www.moneyvox.fr/impot/actualites/111386/prime-macron-une-exoneration-de-csg-crds-en-2027-pour-les-salaries-des-entreprises-de-50-salaries-et-plus",
+      "extrait": "L'amendement n° I-217 rectifié, adopté le 18 novembre 2026 sur le projet de loi de finances pour 2027, prolongerait l'exonération de CSG et de CRDS sur la prime de partage de la valeur jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés. Il ne concerne que la CSG et la CRDS, pas l'impôt sur le revenu."
+    },
+    {
+      "label": "Selectra : prime de partage de la valeur, l'exonération s'arrête le 31 décembre",
+      "url": "https://selectra.info/finance/actualites/marche/prime-partage-valeur-exoneration-31-decembre",
+      "extrait": "Versée en décembre, la prime arrive intacte : ni cotisations, ni CSG-CRDS, ni impôt sur le revenu. Versée en janvier, elle subit la CSG-CRDS au taux de 9,70 %, puis s'ajoute au salaire imposable, par exemple pour une tranche à 11 %. Sur un plan d'épargne entreprise, les sommes sont bloquées au moins 5 ans."
+    }
+  ],
+  "calculs": [
+    "54 070,02 € / 12 = 4 505,84 € net par mois",
+    "1 000 € x 9,70 % = 97 € de CSG-CRDS",
+    "1 000 € x 11 % = 110 € d'impôt",
+    "97 € + 110 € = 207 €",
+    "1 000 € - 207 € = 793 €",
+    "200 salariés, 30 personnes, 12 salariés : exemples d'effectifs",
+    "paie bouclée vers le 15 ou le 20 du mois ; prime versée le 4 janvier : exemples",
+    "prime Macron de 2022",
+    "prime exonérée versée en décembre : 1 000 € x 0 % = 0 € de CSG-CRDS et 0 € d'impôt"
+  ]
+}
