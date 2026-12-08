@@ -281,6 +281,12 @@
       "date": "2026-12-07",
       "title": "Prime Macron 2026 : sans impôt si versée avant le 31/12",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "virement-bancaire-noel-2026-bloque-25-27-decembre",
+      "date": "2026-12-08",
+      "title": "Virement Noël 2026 : bloqué du 25 au 27 décembre",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

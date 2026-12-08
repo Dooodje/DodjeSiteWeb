@@ -1,0 +1,97 @@
+{
+  "kind": "actu",
+  "slug": "virement-bancaire-noel-2026-bloque-25-27-decembre",
+  "kicker": "Banque",
+  "title": "Virement Noël 2026 : bloqué du 25 au 27 décembre",
+  "primaryKeyword": "virement noël 2026",
+  "metaDescription": "Virements classiques bloqués du 25 au 27 décembre 2026 et du 1er au 3 janvier 2027. Envoie avant le 23 ou le 30 décembre, ou passe en instantané.",
+  "bluf": "Les virements classiques ne seront pas traités du vendredi 25 au dimanche 27 décembre 2026, ni du vendredi 1er au dimanche 3 janvier 2027, car les systèmes de règlement de la BCE ferment. Un virement lancé pendant ces jours part le lundi 28 décembre ou le lundi 4 janvier. Pour être tranquille, envoie au plus tard le mercredi 23 ou le mercredi 30 décembre. Le virement instantané et Wero, eux, fonctionnent tous les jours.",
+  "keyFigures": [
+    { "value": "25 au 27 décembre", "label": "virements classiques à l'arrêt (reprise le lundi 28 décembre 2026)" },
+    { "value": "1er au 3 janvier", "label": "deuxième coupure (reprise le lundi 4 janvier 2027)" },
+    { "value": "23 et 30 décembre", "label": "dates conseillées pour envoyer un virement classique à temps" },
+    { "value": "10 secondes", "label": "délai maximum d'un virement instantané, 7j/7, au même prix qu'un classique" }
+  ],
+  "keyPoints": [
+    "Selon la Fédération bancaire française, citée par MoneyVox, les virements classiques sont à l'arrêt du 25 au 27 décembre 2026 et du 1er au 3 janvier 2027.",
+    "Un ordre passé pendant ces jours n'est traité qu'à partir du lundi 28 décembre ou du lundi 4 janvier.",
+    "Pour qu'un virement classique arrive avant Noël ou le Nouvel An, envoie-le au plus tard le mercredi 23 ou le mercredi 30 décembre.",
+    "Le virement instantané arrive en moins de 10 secondes, tous les jours, et coûte le même prix qu'un virement classique, selon la Banque de France.",
+    "Un virement instantané ne s'annule pas : vérifie l'IBAN et le nom du bénéficiaire avant de valider."
+  ],
+  "sections": [
+    {
+      "h2": "Quels jours les virements sont-ils bloqués à Noël 2026 ?",
+      "html": "<p><strong>Les virements classiques ne sont pas traités du vendredi 25 au dimanche 27 décembre 2026, puis du vendredi 1er au dimanche 3 janvier 2027, selon la Fédération bancaire française citée par MoneyVox.</strong> La raison est simple : les systèmes de règlement de la BCE, par lesquels passent ces virements entre banques, sont fermés.</p><p>Sur le calendrier officiel de la BCE, le 25 décembre 2026, le 26 décembre 2026 et le 1er janvier 2027 sont marqués « jour de fermeture TARGET ». Comme ils tombent juste avant un week-end, la coupure dure trois jours d'affilée à chaque fois.</p><table><thead><tr><th>Période</th><th>Virement classique</th><th>Reprise du traitement</th></tr></thead><tbody><tr><td>Du vendredi 25 au dimanche 27 décembre 2026</td><td>Bloqué</td><td>Lundi 28 décembre 2026</td></tr><tr><td>Du vendredi 1er au dimanche 3 janvier 2027</td><td>Bloqué</td><td>Lundi 4 janvier 2027</td></tr></tbody></table>"
+    },
+    {
+      "h2": "Quand envoyer un virement pour qu'il arrive avant Noël ?",
+      "html": "<p><strong>Envoie ton virement classique au plus tard le mercredi 23 décembre 2026 pour Noël, et le mercredi 30 décembre pour le Nouvel An, conseille MoneyVox.</strong> Ajoute à ça les délais de ta propre banque : certaines traitent les ordres passés le soir seulement le lendemain.</p><p>Exemple concret. Tu dois rembourser 200 € à ta coloc pour le cadeau commun. Si tu lances le virement classique le jeudi 24 décembre au soir, il risque de ne partir que le lundi 28 décembre, soit 4 jours plus tard. Ta coloc fait ses courses de Noël sans l'argent.</p><p>Même logique pour ce que tu attends : un remboursement, une vente sur un site d'occasion, un virement de tes parents. Si l'argent part pendant la coupure, il arrive après.</p>"
+    },
+    {
+      "h2": "Le virement instantané marche-t-il pendant les fêtes ?",
+      "html": "<p><strong>Oui : selon la Banque de France, le virement instantané arrive en moins de 10 secondes, 24 heures sur 24 et 7 jours sur 7, jours fériés compris.</strong> MoneyVox précise que « les virements instantanés et Wero ne sont pas concernés par ces fermetures ».</p><p>Il ne coûte plus rien de plus. Depuis le 9 janvier 2025, la Banque de France rappelle qu'« une tarification identique doit être appliquée entre les virements classiques et les virements instantanés ». Si ton virement classique est gratuit, l'instantané l'est aussi.</p><p>Les virements entre deux comptes de la même banque ne sont pas touchés non plus. Passer de ton livret à ton compte courant reste possible le 25 décembre.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire cette semaine",
+      "html": "<p><strong>Le plus simple : vérifier dès maintenant que l'instantané est activé dans ton appli, et noter les dates du 23 et du 30 décembre.</strong> Depuis le 9 octobre 2025, chaque banque doit permettre d'envoyer des virements instantanés, d'après la Banque de France.</p><ul><li>Regarde le plafond de l'instantané dans ton appli. Depuis le 9 octobre 2025, chaque banque fixe librement ce montant maximal, et tu peux souvent le modifier.</li><li>Ajoute tes proches comme bénéficiaires avant les fêtes. L'ajout d'un bénéficiaire demande parfois un délai de sécurité.</li><li>Si tu reçois de l'argent pour Noël, préviens l'expéditeur des dates de coupure.</li></ul><p>Dans Dodje, c'est le rôle de la réserve : savoir quand l'argent bouge, et quand il ne bouge pas, évite les découverts de fin d'année.</p>"
+    },
+    {
+      "h2": "Instantané : le piège à éviter pendant les fêtes",
+      "html": "<p><strong>Un virement instantané ne se rattrape pas : la Banque de France rappelle que « les ordres exécutés sont irrévocables ».</strong> Une erreur d'IBAN, et l'argent est parti en 10 secondes.</p><p>Ta banque doit te proposer la vérification du bénéficiaire : elle compare le nom que tu tapes avec celui du titulaire de l'IBAN. Si l'appli affiche une alerte de non-concordance, arrête-toi.</p><p>Les fêtes sont aussi la saison des faux conseillers bancaires et des fausses ventes entre particuliers. Un inconnu qui insiste pour un instantané « tout de suite, avant Noël », c'est un signal d'alerte. Une vraie banque ne te demande jamais de faire un virement pour « sécuriser » ton compte.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Virement classique (SEPA)", "definition": "Virement entre banques qui passe par les systèmes de règlement européens. Il n'est traité que les jours ouvrés de ces systèmes." },
+    { "term": "Virement instantané", "definition": "Virement crédité en moins de 10 secondes, tous les jours, au même prix qu'un virement classique, mais impossible à annuler une fois validé." }
+  ],
+  "faq": [
+    {
+      "question": "Les virements passent-ils le 25 décembre 2026 ?",
+      "answer": "Pas les virements classiques : ils sont bloqués du vendredi 25 au dimanche 27 décembre 2026 et repartent le lundi 28 décembre. Le virement instantané et Wero fonctionnent normalement."
+    },
+    {
+      "question": "Quand faire un virement pour qu'il arrive avant Noël 2026 ?",
+      "answer": "Au plus tard le mercredi 23 décembre 2026 pour un virement classique, en tenant compte des délais de ta banque. Sinon, utilise le virement instantané."
+    },
+    {
+      "question": "Les virements fonctionnent-ils le 1er janvier 2027 ?",
+      "answer": "Les virements classiques sont à l'arrêt du vendredi 1er au dimanche 3 janvier 2027, avec une reprise le lundi 4 janvier. Pour qu'un virement arrive avant le Nouvel An, envoie-le au plus tard le mercredi 30 décembre."
+    },
+    {
+      "question": "Le virement instantané est-il payant ?",
+      "answer": "Non, plus depuis le 9 janvier 2025 : la banque doit facturer le même prix qu'un virement classique, selon la Banque de France. Si ton virement classique est gratuit, l'instantané aussi."
+    },
+    {
+      "question": "Un virement entre mes deux comptes est-il bloqué à Noël ?",
+      "answer": "Non, si les deux comptes sont dans la même banque. Seuls les virements classiques entre banques différentes sont touchés par la coupure."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/blog/methode-des-enveloppes-budget-noel", "label": "Méthode des enveloppes : un budget qui tient jusqu'à Noël" },
+    { "href": "/actualites/frais-bancaires-2027-hausse-changer-de-banque", "label": "Frais bancaires 2027 : les hausses et comment les refuser" },
+    { "href": "/guides/top-5-neobanques-france-2026", "label": "Top 5 néobanques notées /10" },
+    { "href": "/blog/faux-tracfin-arnaque-recuperation-de-fonds", "label": "Faux Tracfin : l'arnaque à la récupération de fonds" }
+  ],
+  "sources": [
+    {
+      "label": "MoneyVox : les virements bancaires classiques seront bloqués à Noël et au Nouvel An (2 décembre 2026)",
+      "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an",
+      "extrait": "La Fédération bancaire française, dans une communication du lundi 30 novembre, rappelle les fermetures des systèmes de règlement de la BCE : du vendredi 25 au dimanche 27 décembre 2026 inclus ; du vendredi 1er au dimanche 3 janvier 2027 inclus. Celui-ci ne sera traité qu'à partir du lundi 28 décembre ou du lundi 4 janvier, selon la période concernée. Envoyer au plus tard le mercredi 23 décembre ou le mercredi 30 décembre. Les virements instantanés et Wero ne sont pas concernés par ces fermetures. Disponibles 24 heures sur 24 et 7 jours sur 7, y compris les jours fériés, sans surcoût par rapport à un virement classique depuis le 9 janvier 2025."
+    },
+    {
+      "label": "BCE : jours ouvrés et jours de fermeture TARGET",
+      "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.fr.html",
+      "extrait": "Fermé le samedi, le dimanche et les jours fériés. Noël 25.12.2026*, Lendemain de Noël 26.12.2026*, Nouvel An 1.01.2027*. * Jour de fermeture TARGET."
+    },
+    {
+      "label": "Banque de France : le virement SEPA instantané",
+      "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/le-virement-sepa-instantane",
+      "extrait": "Le virement instantané est crédité en moins de 10 secondes, 24 heures sur 24 et 7 jours sur 7. Une tarification identique doit être appliquée entre les virements classiques et les virements instantanés (depuis le 9 janvier 2025). Depuis le 9 octobre 2025, les établissements doivent permettre l'émission de virements instantanés et proposer la vérification du bénéficiaire ; chaque établissement financier est libre de définir un montant maximal. Les ordres exécutés sont irrévocables."
+    }
+  ],
+  "calculs": [
+    "Exemple : virement classique de 200 € lancé le jeudi 24 décembre 2026 au soir, traité le lundi 28 décembre 2026, soit 4 jours plus tard (28 - 24 = 4).",
+    "Coupure de 3 jours à chaque fois : du 25 au 27 décembre (25, 26, 27) et du 1er au 3 janvier (1, 2, 3)."
+  ]
+}
