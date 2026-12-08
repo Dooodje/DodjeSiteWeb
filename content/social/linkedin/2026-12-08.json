@@ -1,0 +1,43 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-08",
+  "posts": [
+    {
+      "id": "2026-12-08-li-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Ta prime de janvier peut te coûter environ 200 € de plus qu'une prime versée en décembre. Voici pourquoi.\n\nOn parle de la prime de partage de la valeur, souvent appelée PPV. Jusqu'à 3 000 € par an (6 000 € avec intéressement ou participation), et jusqu'au 31 décembre 2026, elle est exonérée de cotisations, de CSG-CRDS et d'impôt sur le revenu dans les entreprises de moins de 50 salariés.\n\nLes deux conditions, selon Service Public :\n→ ton entreprise compte moins de 50 salariés\n→ tu gagnes moins de 3 Smic net annuel, soit 54 070,02 €\n\nAprès cette date, la loi actuelle ne prévoit plus ce régime. Sur une prime de 1 000 € :\n→ versée en décembre : 1 000 € dans ta poche\n→ versée en janvier : 97 € de CSG-CRDS (9,70 %), puis environ 110 € d'impôt si tu es à 11 %\n→ il te reste environ 793 €\n\nC'est un ordre de grandeur, pas un calcul au centime. Si tu n'es pas imposable, la différence se limite à la CSG.\n\nLe Sénat a bien voté, le 18 novembre, un amendement qui prolongerait l'exonération de CSG en 2027. Mais seulement la CSG, pas l'impôt, et le budget n'est pas bouclé. Aujourd'hui, la seule date sûre, c'est le 31 décembre.\n\nCe que tu peux faire :\n→ si ton employeur prévoit une prime début 2027, demande gentiment si elle peut partir en décembre. C'est lui qui décide, la prime n'est jamais obligatoire\n→ la paie de décembre se boucle souvent vers le 15 ou le 20, donc ne traîne pas\n→ la prime se verse au maximum une fois par trimestre, selon l'Urssaf\n\nCôté employeur, la prime reste exonérée de cotisations dans les deux cas. La demande ne lui coûte donc rien de plus. Mais elle peut te rapporter un bon plat de pâtes pour tout le mois de janvier.",
+      "visuel": {
+        "kicker": "Prime de partage",
+        "titre": "Versée en décembre : 1 000 €. En janvier : 793 €"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35235",
+          "extrait": "Exonération dans la limite de 3 000 € par année civile, 6 000 € avec intéressement ou participation. Pour une prime versée du 1er janvier 2024 au 31 décembre 2026, exonération d'impôt sur le revenu si l'entreprise comporte moins de 50 salariés au cours des 12 mois précédant le versement de la prime et si la rémunération du salarié est inférieure à 3 fois la valeur annuelle du Smic net (54 070,02 €)."
+        },
+        {
+          "url": "https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/prime-partage-valeur.html",
+          "extrait": "Exonération de cotisations et contributions sociales dans la limite de 3 000 €, portée à 6 000 € avec intéressement ou participation. Du 1er janvier 2024 au 31 décembre 2026, ce régime particulier continue à s'appliquer si l'effectif est inférieur à 50 salariés et la rémunération inférieure à 3 Smic annuels. Elle est aussi exonérée des CSG-CRDS. Vous pouvez verser la ou les primes en une ou plusieurs fois mais dans la limite toutefois d'une fois par trimestre."
+        },
+        {
+          "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/ppv-le-senat-veut-elargir-lexoneration-en-2027.html",
+          "extrait": "L'amendement n° I-217 rectifié, adopté par le Sénat le 18 novembre, prolonge l'exonération de CSG et de CRDS jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés, dans la limite de 3 000 € ou 6 000 €. Le gouvernement a formulé un avis favorable. Le Sénat examine le texte jusqu'au 9 décembre, puis une commission mixte paritaire doit chercher un compromis. Le recours au 49.3 reste possible."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/prime-partage-valeur-exoneration-31-decembre",
+          "extrait": "Versée en décembre, la prime arrive intacte : ni cotisations, ni CSG-CRDS, ni impôt sur le revenu. Versée en janvier, elle subit la CSG-CRDS au taux de 9,70 %, puis s'ajoute au salaire imposable, par exemple pour une tranche à 11 %."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 9,70 % = 97 € de CSG-CRDS",
+        "1 000 € x 11 % = 110 € d'impôt",
+        "97 € + 110 € = 207 €",
+        "1 000 € - 207 € = 793 €",
+        "207 € arrondi à environ 200 €",
+        "paie bouclée vers le 15 ou le 20 du mois : exemple",
+        "prime exonérée versée en décembre : 1 000 € x 0 % = 0 € de CSG-CRDS et 0 € d'impôt"
+      ]
+    }
+  ]
+}
