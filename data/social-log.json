@@ -611,5 +611,19 @@
       "id": "6b1791f3fefd84487b4584bb",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-08-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-08",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Ta prime de janvier peut te coûter environ 200 € de plus qu'une prime versée en décembre. Voici pourquoi.\n\nOn parle de la prime de partage de la valeur, souvent appelée PPV. Jusqu'à 3 000 € par an (6 000 € avec intéressement ou participation), et jusqu'au 31 décembre 2026, elle est exonérée de cotisations, de CSG-CRDS et d'impôt sur le revenu dans les entreprises de moins de 50 salariés.\n\nLes deux conditions, selon Service Public :\n→ ton entreprise compte moins de 50 salariés\n→ tu gagnes moins de 3 Smic net annuel, soit 54 070,02 €\n\nAprès cette date, la loi actuelle ne prévoit plus ce régime. Sur une prime de 1 000 € :\n→ versée en décembre : 1 000 € dans ta poche\n→ versée en janvier : 97 € de CSG-CRDS (9,70 %), puis environ 110 € d'impôt si tu es à 11 %\n→ il te reste environ 793 €\n\nC'est un ordre de grandeur, pas un calcul au centime. Si tu n'es pas imposable, la différence se limite à la CSG.\n\nLe Sénat a bien voté, le 18 novembre, un amendement qui prolongerait l'exonération de CSG en 2027. Mais seulement la CSG, pas l'impôt, et le budget n'est pas bouclé. Aujourd'hui, la seule date sûre, c'est le 31 décembre.\n\nCe que tu peux faire :\n→ si ton employeur prévoit une prime début 2027, demande gentiment si elle peut partir en décembre. C'est lui qui décide, la prime n'est jamais obligatoire\n→ la paie de décembre se boucle souvent vers le 15 ou le 20, donc ne traîne pas\n→ la prime se verse au maximum une fois par trimestre, selon l'Urssaf\n\nCôté employeur, la prime reste exonérée de cotisations dans les deux cas. La demande ne lui coûte donc rien de plus. Mais elle peut te rapporter un bon plat de pâtes pour tout le mois de janvier.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-08T05:47:22.396Z",
+    "buffer": {
+      "id": "6b1799ebeec48920d0ebd5c3",
+      "status": "scheduled"
+    }
   }
 ]
