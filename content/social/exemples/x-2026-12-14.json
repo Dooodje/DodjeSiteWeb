@@ -1,0 +1,92 @@
+{
+  "reseau": "x",
+  "date": "2026-12-14",
+  "posts": [
+    {
+      "id": "2026-12-14-x-1",
+      "heure": "08:00",
+      "rubrique": "guide",
+      "texte": "Un virement classique envoyé le 24 décembre au soir arrive le lundi 28. Celui du 31 décembre, le lundi 4 janvier. Les dates à noter si tu dois payer ta part du cadeau commun.\n\nLes systèmes de règlement de la BCE ferment du vendredi 25 au dimanche 27 décembre, puis du vendredi 1er au dimanche 3 janvier. Un ordre passé pendant la coupure attend le lundi suivant.\n\n→ pour Noël : envoie au plus tard le mercredi 23 décembre\n→ pour le Nouvel An : au plus tard le mercredi 30 décembre\n→ et ajoute les délais de ta propre banque\n\nLe plan B, c'est le virement instantané (ou Wero) : moins de 10 secondes, jours fériés compris, et pas plus cher qu'un classique depuis le 9 janvier 2025.\n\nSeul piège : un instantané ne s'annule pas. Vérifie l'IBAN et le nom du bénéficiaire avant de valider. Et si un inconnu te presse de payer « en instantané avant Noël », c'est le signal d'une arnaque.",
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an",
+          "extrait": "La Fédération bancaire française, dans une communication du lundi 30 novembre, rappelle les fermetures des systèmes de règlement de la BCE : du vendredi 25 au dimanche 27 décembre 2026 inclus ; du vendredi 1er au dimanche 3 janvier 2027 inclus. Celui-ci ne sera traité qu'à partir du lundi 28 décembre ou du lundi 4 janvier, selon la période concernée. Envoyer au plus tard le mercredi 23 décembre ou le mercredi 30 décembre. Les virements instantanés et Wero ne sont pas concernés par ces fermetures. Disponibles 24 heures sur 24 et 7 jours sur 7, y compris les jours fériés, sans surcoût par rapport à un virement classique depuis le 9 janvier 2025."
+        },
+        {
+          "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/le-virement-sepa-instantane",
+          "extrait": "Le virement instantané est crédité en moins de 10 secondes, 24 heures sur 24 et 7 jours sur 7. Une tarification identique doit être appliquée entre les virements classiques et les virements instantanés (depuis le 9 janvier 2025). Depuis le 9 octobre 2025, les établissements doivent permettre l'émission de virements instantanés et proposer la vérification du bénéficiaire ; chaque établissement financier est libre de définir un montant maximal. Les ordres exécutés sont irrévocables."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Ton placement perd 50 %, puis regagne 50 %. Tu n'es pas revenu à zéro.\n\n1 000 € → 500 € → 750 €.\n\nLa hausse s'applique sur 500 €, pas sur 1 000 €. Pour effacer une chute de moitié, il faut +100 %.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "-50 % puis +50 % = 750 € sur 1 000 €"
+      },
+      "calculs": [
+        "1 000 € - 50 % = 500 €",
+        "500 € x 50 % = 250 €",
+        "500 € + 250 € = 750 €",
+        "1 000 € - 750 € = 250 €",
+        "100 / 90 = 1,111 : +11,1 % après -10 %",
+        "100 / 80 = 1,25 : +25 % après -20 %",
+        "100 / 50 = 2 : +100 % après -50 %"
+      ]
+    },
+    {
+      "id": "2026-12-14-x-3",
+      "heure": "18:00",
+      "rubrique": "calendrier",
+      "texte": "Les dates argent de ta semaine, du 14 au 20 décembre.\n\nMardi 15 : la prime de Noël part pour les personnes au RSA, à l'ASS ou à l'AER. 152,45 € pour une personne seule au RSA, versés sans démarche par la CAF, la MSA ou France Travail. Selon ta banque, compte jusqu'à 8 jours ouvrés.\n\nMardi 15 aussi : dernier jour pour qu'un dépôt sur ton Livret A rapporte dès le 16. Un dépôt le 16 attend le 1er janvier.\n\nÀ garder en tête pour la fin du mois : le chèque énergie 2026 se demande jusqu'au 31 décembre si tu ne l'as pas reçu. De 48 à 277 € selon tes revenus.",
+      "visuel": {
+        "kicker": "Ta semaine",
+        "titre": "15 déc. : prime de Noël. 31 déc. : chèque énergie."
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026, pour les personnes qui ont bénéficié du RSA, de l'ASS ou de l'AER. Elle concerne environ 2,3 millions de ménages aux revenus modestes. Le versement de la prime de Noël 2026 est conditionné à la publication d'un décret ministériel. ASS ou AER : le montant est fixe et s'élève à 152,45 €. La prime de Noël n'est pas imposable."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "Bénéficiaires du RSA en métropole et en Outre-mer (sauf Mayotte) : personne seule 152,45 € ; couple sans enfant 228,68 € ; couple avec 2 enfants 320,15 €."
+        },
+        {
+          "url": "https://money.wizbii.com/advices/prime-de-noel-2026-date-versement",
+          "extrait": "Le versement sera effectué automatiquement par la Caf, la MSA ou France Travail, selon l'allocation perçue. Les personnes percevant uniquement des aides au logement, des allocations familiales ou la prime d'activité ne sont donc pas éligibles à cette aide. Une seule prime de Noël est versée par foyer. Il faudra parfois patienter jusqu'à 8 jours ouvrés pour recevoir l'argent."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant. Retrait du 1er au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885",
+          "extrait": "Le montant des chèques énergie varie de 48 à 277 €, en fonction des revenus et de la composition du foyer fiscal. Vous pourrez demander cette aide financière jusqu'au 31 décembre 2026. Aucune administration ne vous demandera vos coordonnées bancaires pour vous permettre de bénéficier du dispositif."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Tu comptes verser sur ton Livret A ce mois-ci ? Fais-le avant le 15 décembre inclus.\n\nUn dépôt du 1er au 15 rapporte dès le 16. Un dépôt le 16 attend le 1er janvier : une quinzaine perdue, 0,71 € sur 1 000 €.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant. Retrait du 1er au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/facileco/specificites-livret-a-interets",
+          "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les quinzaines commencent donc le 1er et le 16 de chaque mois. Les dépôts effectués pendant une quinzaine ne portent intérêt qu'à la date de la quinzaine suivante."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 1,7 % = 17 € par an, divisé par 24 quinzaines = 0,708 €, soit 0,71 €."
+      ]
+    }
+  ]
+}

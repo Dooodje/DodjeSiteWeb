@@ -5,89 +5,109 @@ Elle complète `docs/charte-editoriale.md` (tutoiement, phrases courtes, zéro p
 
 Exemples validés : `content/social/exemples/`. Relis-les avant d'écrire.
 
+> Refonte du 8 décembre 2026. Les premiers posts automatiques étaient justes, mais ils ne faisaient réagir personne :
+> trop longs, tous coulés dans le même moule, des quiz de culture générale, des blagues sans valeur, un lien sous chaque post.
+> Nouvelle règle : **chaque post apporte quelque chose de concret**. Le volume reste le même, la forme change.
+
+## La règle d'or : chaque post a une valeur
+
+Après avoir lu le post, sans cliquer nulle part, le lecteur repart avec au moins un de ces éléments :
+- **une date** à noter (date limite, versement, jour où les virements sont bloqués) ;
+- **un montant ou un calcul** qui le concerne ;
+- **une démarche** : quoi faire, où, comment ;
+- **un piège** à éviter (arnaque, frais, erreur courante) ;
+- **une idée reçue** corrigée, chiffres à l'appui.
+
+Le test avant d'envoyer : *est-ce que quelqu'un l'enregistrerait, ou l'enverrait à un pote en disant « regarde ça » ?* Si non, on n'envoie pas.
+
+Ce qui n'existe plus : les quiz, les réponses aux quiz, les blagues, les questions au public (« et toi ? »), les présentations de l'appli comme une fiche produit. Le contrôle refuse ces rubriques, et tout post sans chiffre, sans date et sans action.
+
 ## La marque
 
 - **Dodje**, toujours avec un j et une majuscule. Google corrige « dodje » en « dodge » : chaque mention bien écrite aide.
 - Jamais « cherche Dodje sur le store » (ça tombe sur Dodge). Toujours un lien direct : `https://dodje.fr/...`, ou les stores :
   - App Store : `https://apps.apple.com/fr/app/dodje-finance-jeux-le%C3%A7ons/id6743447215`
   - Google Play : `https://play.google.com/store/apps/details?id=xyz.dodje.app&hl=fr`
-- L'univers : une île à développer, la monnaie Dodji, des leçons courtes. Les bâtiments : l'atelier (le travail), le moulin (l'épargne), la réserve (la banque, avec des frais chaque semaine), le phare (la bourse, les dividendes), l'agence (l'immobilier, les loyers), la foreuse (la crypto), l'Arène (compétition chaque semaine, à partir du niveau 5).
-- Le produit arrive à la fin, jamais dans l'accroche. Pas plus d'un post sur trois qui parle de l'appli, mais l'appli revient chaque semaine : nouveautés, fonctionnalités, histoire du projet (voir « L'appli Dodje comme source » dans les routines).
+- L'univers : une île à développer, la monnaie Dodji, des leçons courtes. Les bâtiments : l'atelier (le travail), le moulin (l'épargne), la réserve (la banque, avec des frais chaque semaine), le phare (la bourse, les dividendes), l'agence (l'immobilier, les loyers), la foreuse (la crypto), l'Arène (compétition chaque semaine, à partir du niveau 5 : un deck de 5 vraies entreprises cotées, 5 manches du lundi au vendredi).
+- Le produit arrive à la fin, jamais dans l'accroche, et seulement s'il éclaire la leçon (« dans Dodje, c'est le rôle du moulin »).
+- **Plus de commentaire automatique** sous les posts, plus de « www.dodje.fr » ajouté en bas. Un lien n'apparaît que quand il apporte quelque chose (l'article complet, le simulateur), 3 fois par semaine au plus sur X, 2 sur LinkedIn.
+- Les liens partent avec des marqueurs de campagne (`utm_source`, `ct` pour l'App Store, `referrer` pour Google Play), ajoutés à l'envoi : écris le lien propre, sans paramètre.
 
-## Le commentaire Dodje (automatique)
+## Casser le moule
 
-Sous **chaque** post part le commentaire « Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr » (`commentaire` dans `data/social-config.json`).
-Sur X, c'est une réponse au post (en fin de fil s'il y a un fil). Sur LinkedIn, Buffer gratuit refuse le premier commentaire : la phrase est ajoutée en dernière ligne du post (`"premierCommentaire": false`) ; avec une offre Buffer payante, passer à `true` pour en faire un vrai premier commentaire. Il est ajouté à l'envoi : ne l'écris pas dans le texte.
-
-## Varier, toujours
-
-- **Jamais deux fois la même rubrique dans la journée** (le contrôle bloque, sauf un quiz et sa réponse).
-- **Long et court en alternance** : un guide détaillé, puis un quiz, puis une blague, puis une histoire.
-- **L'actualité** : ce dont la France parle aujourd'hui autour de l'argent, expliqué simplement et en détail (qui est concerné, combien, quand, quoi faire).
-- **Ce jour-là** (`ce-jour-la`) : un événement de l'histoire de l'argent qui a eu lieu **à la date du jour** (krach, faillite, création d'une monnaie, invention, scandale, record). On va dans le détail : le contexte, les chiffres, les personnages, ce qui s'est passé ensuite, et la leçon pour l'argent d'aujourd'hui. Cherche « <jour> <mois> » + bourse, krach, banque, monnaie, faillite ; croise 2 sources.
-- **Les quiz** marchent très bien : 3 choix, une réponse plus tard dans la journée ou le lendemain, avec l'explication.
-- **Les blagues** (`blague`), de temps en temps : un post court, juste drôle, sur l'argent au quotidien (le compte le 25 du mois, les abonnements oubliés, le « je commence à épargner lundi »). Pas de leçon, pas de produit, pas de moquerie envers quelqu'un. Ses montants peuvent être inventés (le contrôle ne les vérifie pas) mais restent vraisemblables, et une blague n'affirme jamais un fait faux. Si ça ne fait pas sourire en le relisant, on n'envoie pas.
-- **Les liens vers les articles, occasionnellement** : 3 par semaine maximum sur X, 2 sur LinkedIn (le contrôle compte sur 7 jours). Le post doit se suffire à lui-même ; le commentaire renvoie déjà vers dodje.fr.
+Les lecteurs reconnaissent un gabarit au troisième post et arrêtent de lire. LinkedIn réduit aussi la portée des posts répétitifs qu'il juge écrits par une IA.
+- **Le court est la règle** sur X : 280 caractères maximum, sauf 2 posts longs par jour au plus (1 500 caractères maximum).
+- **Interdit** (le contrôle bloque) : « 👇 », « jour pour jour », « Qui est concerné ? », « Ce qu'il faut savoir », « Ce que ça veut dire pour toi », « Ce qu'il faut retenir », « en 2 minutes », « Le saviez-vous », « et toi ? ».
+- **2 intertitres en question au maximum** par post. Écris des paragraphes qui s'enchaînent, pas un formulaire « Qui ? Combien ? Quand ? ».
+- **Change d'ouverture à chaque post** : un chiffre, une scène vécue (« Le 24 au soir, tu rembourses ta coloc… »), une phrase que tout le monde répète, une date. Jamais deux posts de la semaine qui démarrent pareil.
+- « Pas un conseil en investissement. » seulement quand le post parle de bourse, de crypto ou de l'Arène. Pas sur un Livret A.
+- 2 emojis maximum (souvent aucun), 1 point d'exclamation maximum.
 
 ## La voix
 
 Le pote qui s'y connaît, pas le prof ni le banquier, ni le « growth hacker ».
 - On part d'une situation que le lecteur vit (« ton salaire a fondu le 12 du mois ») ou d'une idée reçue qu'il répète.
-- Un peu drôle, par le décalage et la chute (« Sur Google, on se bat encore contre un pick-up »), jamais par des blagues forcées ou des emojis.
+- Un peu drôle, par le décalage et la chute (« Sur Google, on se bat encore contre un pick-up »), jamais par des blagues forcées ou des emojis. L'humour sert la leçon, il ne la remplace pas.
 - Jamais moqueur envers le lecteur. On peut être irrévérencieux envers les systèmes, pas envers les gens.
 - Les réseaux de Dodje ne font pas de politique, ne commentent pas les drames, n'encouragent jamais à acheter ou vendre quoi que ce soit.
+- Priorité à la France : les aides, les impôts, les banques, les prix d'ici. Une histoire étrangère n'est racontée que si sa leçon te sert directement.
 
-## X (@DodjeApp, compte Premium)
+## X (@DodjeApp, compte Premium) : 4 posts par jour
 
-Le compte est Premium : les posts peuvent être longs (le contrôle accepte jusqu'à 4 000 caractères, `"premium": true` dans `data/social-config.json`).
-**On en profite pour être vraiment utile** : un post long Dodje, c'est un mini-guide que le lecteur enregistre ou partage à un pote.
+Les créneaux et la grille sont dans `data/social-config.json` (`creneaux`, `grille`) :
 
-- 3 à 4 posts par jour, au moins 2 h d'écart, entre 07:00 et 22:00. Créneaux qui marchent : 08:00-08:30, 12:15-12:45, 18:00-18:30, 21:00.
-- **Au moins 2 posts longs par jour** (plus de 280 caractères, idéalement 600 à 1 500), plus 1 ou 2 courts (quiz, question, coulisses).
-- **L'accroche** : le premier paragraphe (220 caractères maximum) est tout ce qu'on voit avant « Afficher plus ». Il promet un bénéfice clair : « Ce qu'il faut savoir pour ne pas stresser devant ton compte », « Explication en 2 minutes ».
-- **La structure d'un post long** : des intertitres courts qui sont les questions que le lecteur se pose (« Qui la touche ? », « Combien ? », « Pourquoi elle n'est pas là le 15 ? »), des listes avec « → », des paragraphes de 1 à 3 phrases, une ligne vide entre chaque bloc.
-- **Utile, ça veut dire** : des montants, des dates, qui a droit à quoi, quoi faire et quand, l'erreur à éviter. Le lecteur doit pouvoir agir ou comprendre sans cliquer nulle part.
-- Une fin qui sert : « Ce qu'il faut retenir », le prochain rendez-vous daté, ou le lien vers l'article complet. Jamais un résumé de ce qu'on vient de lire.
-- 3 emojis maximum (souvent un seul, « 👇 » après l'accroche), 1 hashtag maximum (souvent aucun), 2 points d'exclamation maximum.
-- **Liens dans le texte : 1 par jour et 3 par semaine maximum**, en fin de post. Sur un post long, X n'affiche pas d'aperçu du lien : le post doit se suffire à lui-même.
-- Un **visuel** (`visuel`) sur 1 post par jour environ : le chiffre du jour ou le titre d'une histoire.
-- Le **fil** (`fil`) reste possible, mais le post long le remplace presque toujours.
+| Créneau | Rubrique | Ce que le lecteur y gagne | Longueur |
+|---|---|---|---|
+| 08:00 | `guide` (ou `actu`) | Une actu ou une échéance expliquée : qui, combien, quand, quoi faire | long permis |
+| 12:30 | `calcul` | Un chiffre ou un calcul qui surprend, en visuel | court (280) |
+| 18:00 | le rendez-vous du jour (ci-dessous) | Un format qu'on attend chaque semaine | long permis |
+| 21:00 | `reflexe` | Une astuce à appliquer tout de suite | court (280) |
 
-Rubriques X :
-| Rubrique | Ce que c'est | Exemple d'accroche |
+Les rendez-vous de 18:00 :
+| Jour | Rubrique | Ce que c'est |
 |---|---|---|
-| `actu` | Ce qui change cette semaine pour l'argent des 18-35 ans | « La prime de Noël tombe le 15 décembre. » |
-| `guide` | Le mode d'emploi pratique d'un sujet du moment (post long) : qui, combien, quand, quoi faire | « Prime de Noël : ce qu'il faut savoir pour ne pas stresser devant ton compte 👇 » |
-| `pedagogie` | Une notion expliquée avec un exemple chiffré (post long) | « Ton Livret A te rapporte de l'argent. Et pourtant, tu t'appauvris. » |
-| `ce-jour-la` | Ce qui s'est passé à la date du jour dans l'histoire de l'argent, en détail (post long) | « Il y a 25 ans jour pour jour, la 7e entreprise des États-Unis faisait faillite. » |
-| `blague` | Un post court juste pour rire, sur l'argent au quotidien | « Mon compte le 25 du mois : mode avion. » |
-| `idee-recue` | Une phrase que tout le monde répète, démontée | « « Changer de tranche fait baisser ton salaire. » Non. » |
-| `quiz` | Une question à 3 choix, réponse plus tard dans la journée ou le lendemain | « Petit quiz. » |
-| `reponse-quiz` | La réponse, avec l'explication en une phrase | « Réponse au quiz de ce matin : C. » |
-| `chiffre` | Un chiffre qui surprend, sourcé, et ce qu'il veut dire pour toi | « 1 000 € sur un Livret A... » |
-| `histoire` | Une histoire de l'argent (souvent en fil) | « Il y a 25 ans jour pour jour... » |
-| `article` | Relais d'un article de dodje.fr (occasionnel), avec le cœur de l'info dans le post | « Prime de Noël : virement à partir du... » |
-| `coulisses` | La vie de la startup, en une anecdote | « Problème du jour : ... » |
-| `appli` | Une fonction du jeu, montrée par ce qu'elle fait comprendre | « Dans Dodje, ta banque te prend des frais. Exprès. » |
-| `question` | Une vraie question au public, simple à répondre | « Ton premier salaire, tu en as fait quoi ? » |
+| Lundi | `calendrier` | Les dates argent de la semaine : versements (CAF, primes, retraites), dates limites, jours fériés et virements bloqués, impôts. En visuel (obligatoire), avec la liste dans le texte. |
+| Mardi | `idee-recue` | Une phrase que tout le monde répète, démontée avec un chiffre. |
+| Mercredi | `arene-deck` | Le deck Dodje de la semaine : 5 entreprises cotées autour d'un thème (le luxe, l'aérien, ce que tu achètes à Noël…). Ce que fait chacune, et la notion qu'elles illustrent (secteur, dividende, risque, devise). Jamais « achète » : c'est un jeu. |
+| Jeudi | `coulisses` | Une anecdote vraie de la startup, et la leçon d'argent qu'on en a tirée. |
+| Vendredi | `arene-resultat` | Le résultat de la semaine pour le deck du mercredi (champ `suite`), à partir des cours de clôture sourcés : qui a monté, qui a baissé, pourquoi, et ce que ça apprend. Lien vers l'Arène de l'appli permis. |
+| Samedi | `ce-jour-la` | Un événement de l'histoire de l'argent à cette date, en détail. Priorité à l'histoire française et européenne. |
+| Dimanche | `recap` | Les 3 infos argent de la semaine à garder, avec leur date ou leur montant. |
 
-## LinkedIn (page Dodje)
+Règles X :
+- **L'accroche** (le premier paragraphe d'un post long, 220 caractères maximum) promet un bénéfice concret, sans « 👇 ».
+- `calcul` : 1 visuel obligatoire (`kicker` + `titre`, le chiffre doit se lire sur l'image), et le texte donne le calcul en 2 ou 3 lignes.
+- `reflexe` : une action précise, datée si possible (« Ton virement du 24 partira le 28 : envoie-le le 23 »).
+- **Liens dans le texte : 1 par jour et 3 par semaine maximum**, en fin de post.
+- Le **fil** (`fil`) reste possible, mais rarement.
 
-- 1 à 2 posts par jour du lundi au samedi, rien le dimanche. **300 à 2 200 caractères**, idéalement 800 à 1 300.
-- **Première ligne de 140 caractères maximum** : c'est tout ce qu'on voit avant « voir plus ». Elle doit donner envie de cliquer.
-- Paragraphes d'une à trois phrases, une ligne vide entre chaque. Les listes avec « → » marchent bien.
-- Le ton du « build in public » : « on » (l'équipe) ou « je » (le fondateur), et le lecteur est tutoyé. Ce qu'on a essayé, ce qui a raté, ce qu'on a appris, avec des chiffres vrais.
+Autres rubriques permises en remplacement, si l'actualité le justifie : `actu`, `pedagogie`, `histoire`, `chiffre`, `article`.
+
+## LinkedIn (page Dodje) : 1 à 2 posts par jour, du lundi au samedi
+
+| Jour | Rubriques |
+|---|---|
+| Lundi | `coulisses`, `guide` |
+| Mardi | `idee-recue` |
+| Mercredi | `guide` |
+| Jeudi | `coulisses`, `calcul` |
+| Vendredi | `histoire` |
+| Samedi | `ce-jour-la` |
+
+- **Jamais le même sujet que X dans la même semaine** (le contrôle compare les deux réseaux sur 7 jours). LinkedIn n'est pas la copie longue de X : il a ses propres sujets.
+- `coulisses` est le cœur de la page : ce qu'on a essayé, ce qui a raté, ce qu'on a appris, avec des chiffres vrais, et une leçon d'argent ou d'entrepreneuriat que le lecteur peut réutiliser.
+- **300 à 2 200 caractères**, idéalement 800 à 1 300. **Première ligne de 140 caractères maximum** : c'est tout ce qu'on voit avant « voir plus ».
+- Paragraphes d'une à trois phrases, une ligne vide entre chaque. Les listes avec « → » marchent bien, mais pas dans tous les posts.
 - Zéro jargon LinkedIn : pas de « ravi de vous annoncer », « synergie », « écosystème », « leçons que j'ai apprises », pas de question finale du genre « et vous ? ».
-- 3 emojis maximum, 3 hashtags maximum (en fin de post, facultatif).
-- Dès qu'on parle de bourse, de crypto ou de placement : terminer par « Pas un conseil en investissement. »
-
-Rubriques LinkedIn : `coulisses` (build in public), `appli` (comment le jeu enseigne), `guide` (le mode d'emploi d'un sujet du moment), `ce-jour-la` (l'histoire de la date du jour, en détail), `blague` (rare, une observation drôle de fondateur), `pedagogie` (une notion expliquée avec un exemple chiffré), `actu` (ce qui change, angle « ce que ça veut dire »), `histoire` (une histoire de l'argent et sa leçon), `article` (relais d'un article, avec l'essentiel dans le post), `chiffre`.
+- 2 emojis maximum, 3 hashtags maximum (en fin de post, facultatif).
+- Dès qu'on parle de bourse, de crypto ou de l'Arène : terminer par « Pas un conseil en investissement. »
 
 ## Les faits
 
 - Comme pour les articles : **chaque chiffre du post doit se trouver dans l'extrait d'une source (`sources`) ou dans un calcul déclaré (`calculs`)**. Le contrôle bloque sinon.
-- `actu`, `chiffre` et `histoire` ont au moins une source en `https://`. Le plus simple : reprendre les sources des articles de `content/actualites/` et `content/histoire/`, déjà vérifiées.
-- Pour les coulisses et l'appli, une source `"url": "interne"` est permise, avec l'extrait du document interne (docs du site, historique de l'appli). N'invente jamais un chiffre d'utilisateurs, de téléchargements ou d'avis : si tu ne l'as pas lu, tu ne l'écris pas.
+- `actu`, `guide`, `chiffre`, `histoire`, `ce-jour-la`, `calendrier` et `arene-resultat` ont au moins une source en `https://`. Le plus simple : reprendre les sources des articles de `content/actualites/` et `content/histoire/`, déjà vérifiées.
+- `arene-resultat` : les cours de clôture viennent d'une page de cotation (Boursorama, Euronext, Zonebourse…) avec l'extrait qui contient les chiffres ; les variations sont dans `calculs`.
+- Pour les coulisses, une source `"url": "interne"` est permise, avec l'extrait du document interne (docs du site, historique de l'appli). N'invente jamais un chiffre d'utilisateurs, de téléchargements ou d'avis : si tu ne l'as pas lu, tu ne l'écris pas.
 - Une mesure pas encore votée est présentée comme telle. Une histoire distingue le prouvé de la légende.
 
 ## Format d'un fichier
@@ -97,21 +117,20 @@ Rubriques LinkedIn : `coulisses` (build in public), `appli` (comment le jeu ense
 ```json
 {
   "reseau": "x",
-  "date": "2026-12-01",
+  "date": "2026-12-14",
   "posts": [
     {
-      "id": "2026-12-01-x-1",
-      "heure": "08:15",
-      "rubrique": "chiffre",
+      "id": "2026-12-14-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
       "texte": "...",
-      "fil": ["post 2", "post 3"],
-      "visuel": { "kicker": "Le chiffre", "titre": "Livret A : 1,7 %. Les prix : +2,9 %." },
+      "visuel": { "kicker": "Le calcul", "titre": "-50 % puis +50 % = -25 %" },
       "sources": [{ "url": "https://www.insee.fr/...", "extrait": "phrases exactes avec les chiffres" }],
-      "calculs": ["1,7 % de 1 000 € = 17 €"]
+      "calculs": ["1 000 € - 50 % = 500 € ; 500 € + 50 % = 750 €"]
     }
   ]
 }
 ```
 
-`fil` (X seulement), `visuel`, `sources` et `calculs` sont facultatifs selon la rubrique. `suite` (facultatif) : l'id d'un post dont celui-ci est la suite (le contrôle des doublons ne les compare pas entre eux ; un quiz et sa réponse sont exemptés d'office). `heure` est l'heure de Paris.
+`fil` (X seulement), `visuel`, `sources` et `calculs` sont facultatifs selon la rubrique (`visuel` est obligatoire pour `calcul` et `calendrier`). `suite` (facultatif) : l'id d'un post dont celui-ci est la suite (le résultat de l'Arène reprend le deck ; le contrôle des doublons ne les compare pas entre eux). `heure` est l'heure de Paris.
 Le `visuel` est une image aux couleurs du site (carte noire, Boky, dodje.fr), créée au déploiement : `kicker` en 24 caractères maximum, `titre` en 70 caractères maximum.

@@ -13,6 +13,14 @@
   }
 
   var rubrique = (location.pathname.split('/')[1] || 'site').replace(/\.html$/, '').slice(0, 30) || 'site';
+  // Visite venue d'un post X ou LinkedIn (?utm_source=x|linkedin, ajouté à l'envoi par scripts/social-buffer.mjs) :
+  // la source suit le visiteur de page en page (le temps de l'onglet, rien d'autre n'est gardé) et passe en tête du marqueur des stores.
+  var source = '';
+  try {
+    var s = new URLSearchParams(location.search).get('utm_source');
+    if (s && /^[a-z0-9-]{1,20}$/i.test(s)) sessionStorage.setItem('dodje-source', s.toLowerCase());
+    source = sessionStorage.getItem('dodje-source') || '';
+  } catch (e) { /* stockage indisponible : pas de source */ }
   function placement(a) {
     if (a.closest('.topnav')) return 'haut';
     if (a.closest('.dlbar')) return 'barre';
@@ -25,7 +33,7 @@
   function tag(a) {
     var href = a.getAttribute('href') || '';
     var where = placement(a);
-    var ct = (rubrique + '-' + where).slice(0, 40);
+    var ct = ((source ? source + '-' : '') + rubrique + '-' + where).slice(0, 40);
     try {
       var u = new URL(href, location.href);
       if (u.hostname === 'apps.apple.com') {
@@ -33,7 +41,7 @@
         if (APPLE_PT) u.searchParams.set('pt', APPLE_PT);
         u.searchParams.set('mt', '8');
       } else if (u.hostname === 'play.google.com') {
-        u.searchParams.set('referrer', 'utm_source=dodje.fr&utm_medium=' + rubrique + '&utm_campaign=' + where);
+        u.searchParams.set('referrer', 'utm_source=' + (source || 'dodje.fr') + '&utm_medium=' + rubrique + '&utm_campaign=' + where);
       } else {
         return;
       }

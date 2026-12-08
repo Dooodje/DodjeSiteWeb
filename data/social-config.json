@@ -1,89 +1,42 @@
 {
-  "_aide": "actif=false arrête l'envoi vers Buffer. mode=brouillon : les posts arrivent en brouillon dans Buffer, tu valides. mode=auto : ils sont programmés et partent seuls. Voir docs/social-suivi.md. premium=true (X) : posts longs jusqu'à 4 000 caractères. commentaire : posté sous chaque post (LinkedIn : premier commentaire ; X : réponse au post). liensParSemaine : liens dans le texte des posts, sur 7 jours glissants. linkedin.premierCommentaire=false : Buffer gratuit refuse le premier commentaire LinkedIn, la phrase est ajoutée en dernière ligne du post (true avec une offre Buffer payante). minParJour : nombre minimum de posts par jour hors réponse au quiz (un post par rubrique de la grille, jamais plusieurs sujets fusionnés dans un post).",
-  "commentaire": "Le jeu gratuit pour enfin comprendre l'argent www.dodje.fr",
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=auto : les posts sont programmés et partent seuls (mode=brouillon : ils arrivent en brouillon dans Buffer). Voir docs/social-suivi.md. Chaque post apporte une valeur concrète (date, montant, calcul, démarche, piège, idée reçue corrigée) : pas de quiz, pas de blague, pas de question au public. grille : une rubrique = un post, dans l'ordre des créneaux (creneaux). longsMaxParJour : posts de plus de 280 caractères sur X (le court est la règle). liensParSemaine : liens dans le texte des posts, sur 7 jours glissants. utm : les liens vers dodje.fr partent avec ?utm_source=<réseau>&utm_medium=social&utm_campaign=<rubrique>, et le site reporte la source sur les liens des stores. Plus de commentaire automatique sous les posts (clé commentaire absente).",
+  "utm": true,
   "x": {
     "actif": true,
     "mode": "auto",
     "premium": true,
     "maxParJour": 4,
-    "minParJour": 3,
-    "longsParJour": 2,
+    "minParJour": 4,
+    "longsMaxParJour": 2,
     "lienParJour": 1,
+    "liensParSemaine": 3,
+    "creneaux": ["08:00", "12:30", "18:00", "21:00"],
     "grille": {
-      "lundi": [
-        "ce-jour-la",
-        "actu",
-        "quiz",
-        "reponse-quiz"
-      ],
-      "mardi": [
-        "ce-jour-la",
-        "guide",
-        "appli",
-        "blague"
-      ],
-      "mercredi": [
-        "ce-jour-la",
-        "actu",
-        "quiz",
-        "reponse-quiz"
-      ],
-      "jeudi": [
-        "ce-jour-la",
-        "guide",
-        "idee-recue",
-        "coulisses"
-      ],
-      "vendredi": [
-        "ce-jour-la",
-        "actu",
-        "pedagogie",
-        "blague"
-      ],
-      "samedi": [
-        "ce-jour-la",
-        "appli",
-        "quiz",
-        "reponse-quiz"
-      ],
-      "dimanche": [
-        "ce-jour-la",
-        "histoire",
-        "blague"
-      ]
-    },
-    "liensParSemaine": 3
+      "lundi": ["guide", "calcul", "calendrier", "reflexe"],
+      "mardi": ["guide", "calcul", "idee-recue", "reflexe"],
+      "mercredi": ["guide", "calcul", "arene-deck", "reflexe"],
+      "jeudi": ["guide", "calcul", "coulisses", "reflexe"],
+      "vendredi": ["guide", "calcul", "arene-resultat", "reflexe"],
+      "samedi": ["guide", "calcul", "ce-jour-la", "reflexe"],
+      "dimanche": ["guide", "calcul", "recap", "reflexe"]
+    }
   },
   "linkedin": {
     "actif": true,
     "mode": "auto",
     "maxParJour": 2,
     "minParJour": 1,
-    "grille": {
-      "lundi": [
-        "ce-jour-la",
-        "coulisses"
-      ],
-      "mardi": [
-        "guide"
-      ],
-      "mercredi": [
-        "ce-jour-la",
-        "appli"
-      ],
-      "jeudi": [
-        "pedagogie"
-      ],
-      "vendredi": [
-        "ce-jour-la",
-        "coulisses"
-      ],
-      "samedi": [
-        "appli"
-      ],
-      "dimanche": []
-    },
+    "lienParJour": 1,
     "liensParSemaine": 2,
-    "premierCommentaire": false
+    "creneaux": ["08:30", "12:30"],
+    "grille": {
+      "lundi": ["coulisses", "guide"],
+      "mardi": ["idee-recue"],
+      "mercredi": ["guide"],
+      "jeudi": ["coulisses", "calcul"],
+      "vendredi": ["histoire"],
+      "samedi": ["ce-jour-la"],
+      "dimanche": []
+    }
   }
 }

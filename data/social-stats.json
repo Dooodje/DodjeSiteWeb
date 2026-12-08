@@ -1,0 +1,4 @@
+{
+  "_aide": "Une ligne par post mesuré, remplie chaque lundi (voir docs/social-suivi.md). id = celui de data/social-log.json. interactions = j'aime + réponses + republications + enregistrements. clics = clics sur le lien. Les tâches planifiées lisent ce fichier (node scripts/social.mjs sujets) pour refaire plus de ce qui marche.",
+  "posts": []
+}

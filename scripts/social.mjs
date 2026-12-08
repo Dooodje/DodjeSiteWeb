@@ -19,29 +19,38 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 export const rootDir = path.resolve(__dirname, '..')
 export const CONFIG_PATH = 'data/social-config.json'
 export const LOG_PATH = 'data/social-log.json'
+export const STATS_PATH = 'data/social-stats.json'
 
 export const RESEAUX = {
   x: {
     label: 'X',
     max: 280, // caractères pondérés (lien = 23, emoji = 2) ; compte Premium : maxPremium
-    maxPremium: 4000, // X Premium accepte 25 000, mais au-delà de 4 000 plus personne ne lit
+    maxPremium: 1500, // le court est la règle : un post long reste un mini-guide, pas un dossier
     accroche: 220, // premier paragraphe d'un post long : visible avant « Afficher plus »
-    emojis: 3,
+    emojis: 2,
     hashtags: 1,
-    exclamations: 2,
-    rubriques: ['actu', 'guide', 'pedagogie', 'ce-jour-la', 'idee-recue', 'quiz', 'reponse-quiz', 'chiffre', 'histoire', 'article', 'coulisses', 'appli', 'question', 'blague']
+    exclamations: 1,
+    rubriques: ['guide', 'actu', 'calcul', 'reflexe', 'calendrier', 'idee-recue', 'arene-deck', 'arene-resultat', 'coulisses', 'ce-jour-la', 'recap', 'pedagogie', 'histoire', 'chiffre', 'article'],
+    courts: ['calcul', 'reflexe'] // 280 caractères maximum, même avec Premium
   },
   linkedin: {
     label: 'LinkedIn',
     min: 300,
     max: 2200,
     accroche: 140, // première ligne, visible avant « voir plus »
-    emojis: 3,
+    emojis: 2,
     hashtags: 3,
-    exclamations: 2,
-    rubriques: ['coulisses', 'appli', 'pedagogie', 'guide', 'actu', 'ce-jour-la', 'histoire', 'article', 'chiffre', 'blague']
+    exclamations: 1,
+    rubriques: ['coulisses', 'guide', 'actu', 'calcul', 'idee-recue', 'pedagogie', 'histoire', 'ce-jour-la', 'arene-resultat', 'chiffre', 'article'],
+    courts: []
   }
 }
+
+// Rubriques qui demandent un visuel (le chiffre ou le calendrier doit se voir dans le fil).
+export const AVEC_VISUEL = ['calcul', 'calendrier']
+
+// La valeur d'un post : au moins un chiffre sourcé, une date ou une action concrète.
+const ACTION_RE = /\b(avant le|jusqu'au|à partir du|dès le|demande|vérifie|note|fais|envoie|compare|regarde|garde|signale|ouvre|active|désactive|programme|déclare|résilie|relis)\b/i
 
 const SITE_HOSTS = ['dodje.fr', 'www.dodje.fr']
 export const LIENS_OK = [
@@ -56,7 +65,11 @@ export const BANNED_SOCIAL = [
   'ce que les riches', 'les riches ne veulent pas', '🚀', 'en tant que', 'voici pourquoi 👇', 'abonne-toi',
   'like et partage', 'lien en bio', 'cliquez', 'découvrez', 'je suis ravi', 'ravi de vous annoncer', 'fier de vous annoncer',
   'humble', 'leçons que j\'ai apprises', 'agilité', 'synergie', 'disruptif', 'disruption', 'écosystème', 'résilience',
-  'au final,', 'bref,', 'et vous ?', 'qu\'en pensez-vous', 'vous'
+  'au final,', 'bref,', 'et vous ?', 'qu\'en pensez-vous', 'vous',
+  // Le moule des premiers posts automatiques : on le casse.
+  '👇', 'ce que ça veut dire pour toi', 'jour pour jour', 'qui est concerné', 'ce qu\'il faut savoir', 'en 2 minutes',
+  'petit quiz', 'le saviez-vous', 'tu savais que', 'réponse ce soir', 'réponse demain', 'et toi ?', 'dis-moi en commentaire',
+  'ce qu\'il faut retenir'
 ]
 
 // Conseil personnalisé, promesse de gain : interdit (on explique, le lecteur décide).
@@ -82,7 +95,7 @@ export const SENSIBLE = [
   /\b(élection|candidat|présidentielle|législatives|vote(z|r) pour)\b/i
 ]
 
-const CRYPTO_BOURSE = /\b(crypto|bitcoin|btc|ethereum|bourse|etf|trading|cac 40|s&p|nasdaq|investir|investissement|placement)\b/i
+const CRYPTO_BOURSE = /\b(crypto|bitcoin|btc|ethereum|bourse|etf|trading|cac 40|s&p|nasdaq|dow jones)\b/i
 export const MENTION_CONSEIL = 'Pas un conseil en investissement.'
 
 /* ------------------------------------------------------------------ fichiers */
@@ -161,12 +174,17 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   if (!/^\d{2}:\d{2}$/.test(post.heure || '')) err.push('heure au format HH:MM (heure de Paris)')
   if (!R.rubriques.includes(post.rubrique)) err.push(`rubrique inconnue (${R.rubriques.join(', ')})`)
   if (!t) err.push('texte vide')
-  // La réponse au quiz est toujours un post court à part : collée en tête d'un post long, elle fond plusieurs posts en un seul.
-  const dejaParti = log.some((x) => x.id === post.id && ['brouillon', 'programme'].includes(x.statut))
-  if (post.rubrique !== 'reponse-quiz' && !dejaParti && /r[ée]ponse (au|du) quiz/i.test(t)) err.push('la réponse au quiz est un post court à part (rubrique reponse-quiz), jamais collée dans un autre post')
+
+  // La valeur : le lecteur repart avec un chiffre, une date ou une action. Sinon le post ne part pas.
+  if (t && !factsIn(t.replace(URL_RE, '')).length && !ACTION_RE.test(t)) err.push('aucune valeur concrète : ajoute un montant, une date, un calcul ou une action à faire')
+  if (AVEC_VISUEL.includes(post.rubrique) && !post.visuel) err.push(`rubrique ${post.rubrique} : visuel obligatoire (kicker + titre)`)
+  // Le formulaire « Qui ? Combien ? Quand ? » à chaque post : 2 intertitres en question maximum.
+  const intertitres = t.split('\n').filter((l) => /^[^\n]{2,60}\?\s*$/.test(l.trim())).length
+  if (intertitres > 2) err.push(`${intertitres} intertitres en question : 2 maximum, écris des paragraphes plutôt qu'un formulaire`)
 
   // Longueur
   if (reseau === 'x') {
+    if ((R.courts || []).includes(post.rubrique) && longueurX(t0) > R.max) err.push(`rubrique ${post.rubrique} : post court, ${longueurX(t0)}/${R.max} caractères`)
     const max = config().x?.premium ? R.maxPremium : R.max
     ;[t0, ...fil].forEach((part, i) => {
       const n = longueurX(part)
@@ -207,7 +225,7 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   for (const re of CONSEIL) if (re.test(t)) err.push(`conseil d'investissement ou promesse de gain : « ${t.match(re)[0]} »`)
   for (const re of SENSIBLE) if (re.test(t)) err.push(`sujet sensible : « ${t.match(re)[0]} »`)
   if (CRYPTO_BOURSE.test(t) && reseau === 'linkedin' && !t.includes(MENTION_CONSEIL)) err.push(`placement évoqué : termine par « ${MENTION_CONSEIL} »`)
-  if (/\b(crypto|bitcoin|btc|ethereum)\b/i.test(t) && reseau === 'x' && !/pas un conseil/i.test(t)) err.push('crypto évoquée : ajoute « Pas un conseil en investissement. » (ou « pas un conseil »)')
+  if ((/\b(crypto|bitcoin|btc|ethereum)\b/i.test(t) || /^arene-/.test(post.rubrique)) && reseau === 'x' && !/pas un conseil/i.test(t)) err.push('crypto ou Arène : ajoute « Pas un conseil en investissement. » (ou « pas un conseil »)')
 
   // Liens : uniquement dodje.fr et les stores (jamais « cherche Dodje sur le store », qui tombe sur Dodge)
   for (const u of liens(t)) if (!LIENS_OK.some((re) => re.test(u))) err.push(`lien non autorisé : ${u}`)
@@ -215,9 +233,8 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   if (liens(t).length > 1) err.push('un seul lien par post')
 
   // Faits : chaque chiffre vient d'une source ou d'un calcul
-  // Une blague peut inventer ses montants (« Moi le 1er du mois : je vais épargner 200 € »), ce ne sont pas des faits.
-  if (post.rubrique !== 'blague') for (const f of chiffresNonSources(t, post)) err.push(`chiffre sans source : « ${f} » (ajoute l'extrait dans sources ou le calcul dans calculs)`)
-  const besoinSource = ['actu', 'chiffre', 'histoire', 'ce-jour-la'].includes(post.rubrique)
+  for (const f of chiffresNonSources(t, post)) err.push(`chiffre sans source : « ${f} » (ajoute l'extrait dans sources ou le calcul dans calculs)`)
+  const besoinSource = ['actu', 'guide', 'chiffre', 'histoire', 'ce-jour-la', 'calendrier', 'arene-resultat'].includes(post.rubrique)
   if (besoinSource && !(post.sources || []).some((s) => /^https:\/\//.test(s.url || '') && (s.extrait || '').length > 20)) err.push('rubrique factuelle : au moins une source (url + extrait)')
   for (const s of post.sources || []) {
     if (!s.extrait) err.push(`source sans extrait : ${s.url}`)
@@ -233,11 +250,17 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
 
   // Doublons : avec le journal (60 jours) et avec les autres posts du même fichier
   const depuis = Date.now() - 60 * 864e5
+  const semaine = Date.now() - 7 * 864e5
   for (const old of log) {
     if (old.id === post.id) continue
-    if (old.reseau && old.reseau !== reseau) continue // le même sujet peut passer sur X et sur LinkedIn
-    // Un quiz et sa réponse reprennent forcément les mêmes mots (et un post peut annoncer la suite d'un autre : champ « suite »)
-    if (old.rubrique === 'quiz' || ['reponse-quiz', 'quiz'].includes(post.rubrique) || post.suite === old.id) continue
+    if (['retire', 'erreur', 'expire'].includes(old.statut)) continue
+    // Un post peut annoncer ou reprendre un autre (champ « suite » : le résultat de l'Arène reprend le deck)
+    if (post.suite === old.id) continue
+    // X et LinkedIn ne traitent pas le même sujet la même semaine : chaque réseau a sa valeur propre.
+    if (old.reseau && old.reseau !== reseau) {
+      if (new Date(old.date).getTime() >= semaine && overlap(old.texte, t0) >= 0.5) err.push(`même sujet que ${old.id} sur ${RESEAUX[old.reseau]?.label || old.reseau} cette semaine : choisis un autre sujet`)
+      continue
+    }
     if (new Date(old.date).getTime() < depuis) continue
     const o = overlap(old.texte, t0)
     if (o >= 0.6) err.push(`trop proche d'un post du ${old.date} (${old.id}) : ${Math.round(o * 100)} % de mots communs`)
@@ -246,7 +269,7 @@ export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}
   }
   for (const other of autres) {
     if (other === post) continue
-    if ([other.rubrique, post.rubrique].some((r) => ['quiz', 'reponse-quiz'].includes(r)) || post.suite === other.id || other.suite === post.id) continue
+    if (post.suite === other.id || other.suite === post.id) continue
     if (overlap(other.texte || '', t0) >= 0.6) err.push(`trop proche du post ${other.id} du même jour`)
   }
   return { texte: t0, fil, err, warn }
@@ -262,25 +285,24 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   if (!path.basename(rel, '.json').endsWith(data.date || '§')) errs.push('le nom du fichier doit être la date (AAAA-MM-JJ.json)')
   const cfg = config()[reseau] || {}
   const posts = data.posts || []
-  // La réponse à un quiz est un petit post en plus : elle ne compte pas dans le plafond du jour.
-  const comptes = posts.filter((x) => x.rubrique !== 'reponse-quiz').length
-  if (comptes > (cfg.maxParJour ?? 4)) errs.push(`${comptes} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json), réponse au quiz non comptée`)
+  const comptes = posts.length
+  if (comptes > (cfg.maxParJour ?? 4)) errs.push(`${comptes} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json)`)
   const min = cfg.minParJour ?? 1
-  if (comptes < min) errs.push(`${comptes} post(s) hors réponse au quiz : ${min} minimum par jour (data/social-config.json), un post par rubrique de la grille, jamais plusieurs sujets dans un même post`)
+  if (comptes < min) errs.push(`${comptes} post(s) : ${min} minimum par jour (data/social-config.json), un post par rubrique de la grille, jamais plusieurs sujets dans un même post`)
   const avecLien = posts.filter((x) => liens([x.texte, ...(x.fil || [])].join(' ')).length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
   if (cfg.liensParSemaine != null && data.date) {
-    // 6 jours précédents + ce fichier : les liens vers les articles restent occasionnels (le commentaire porte déjà dodje.fr).
+    // 6 jours précédents + ce fichier : les liens vers les articles restent occasionnels.
     const debut = new Date(new Date(`${data.date}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
     const ids = new Set(posts.map((x) => x.id))
     const avant = log.filter((x) => x.reseau === reseau && x.date >= debut && x.date < data.date && !ids.has(x.id) && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
-    if (avant + avecLien > cfg.liensParSemaine) errs.push(`${avant + avecLien} posts avec lien sur 7 jours : ${cfg.liensParSemaine} maximum (enlève le lien, le commentaire renvoie déjà vers dodje.fr)`)
+    if (avant + avecLien > cfg.liensParSemaine) errs.push(`${avant + avecLien} posts avec lien sur 7 jours : ${cfg.liensParSemaine} maximum (enlève le lien : le post doit se suffire à lui-même)`)
   }
-  if (reseau === 'x' && cfg.premium && cfg.longsParJour) {
+  if (reseau === 'x' && cfg.longsMaxParJour != null) {
     const longs = posts.filter((x) => longueurX(cleanText(x.texte || '')) > 280).length
-    if (longs < Math.min(cfg.longsParJour, posts.length)) errs.push(`${longs} post(s) long(s) : ${cfg.longsParJour} attendus par jour (posts utiles de plus de 280 caractères)`)
+    if (longs > cfg.longsMaxParJour) errs.push(`${longs} posts longs : ${cfg.longsMaxParJour} maximum par jour, le court est la règle (280 caractères)`)
   }
-  const vus = posts.map((x) => x.rubrique).filter((r) => r !== 'reponse-quiz')
+  const vus = posts.map((x) => x.rubrique)
   for (const r of new Set(vus)) if (vus.filter((v) => v === r).length > 1) errs.push(`rubrique « ${r} » deux fois dans la journée : varie`)
   const ids = new Set()
   const heures = posts.map((x) => x.heure).sort()
@@ -313,24 +335,47 @@ function sujets(reseau) {
     .sort((a, b) => b.date.localeCompare(a.date))
   console.log(`Aujourd'hui : ${parisWeekday(today)} ${today} (Paris). Fichier attendu : content/social/${reseau}/${today}.json`)
   if (fs.existsSync(p(`content/social/${reseau}/${today}.json`))) {
-    const deja = (readJson(`content/social/${reseau}/${today}.json`).posts || []).filter((x) => x.rubrique !== 'reponse-quiz').length
+    const deja = (readJson(`content/social/${reseau}/${today}.json`).posts || []).length
     const min = config()[reseau]?.minParJour ?? 1
     if (deja >= min) console.log('⚠ Le fichier du jour existe déjà : arrête-toi.')
     else console.log(`⚠ Le fichier du jour existe déjà mais n'a que ${deja} post(s) sur ${min} minimum : complète-le. Ne touche pas aux posts déjà là, ajoute les rubriques manquantes de la grille avec de nouveaux id, à des heures encore à venir.`)
   }
-  const grille = config()[reseau]?.grille?.[parisWeekday(today)]
-  if (grille) console.log(`Grille du jour : ${grille.join(', ')}`)
   const cfg = config()[reseau] || {}
+  const grille = cfg.grille?.[parisWeekday(today)]
+  if (grille) console.log(`Grille du jour : ${grille.map((r, i) => (cfg.creneaux?.[i] ? `${cfg.creneaux[i]} ${r}` : r)).join(', ')}`)
+  // L'Arène : le résultat du vendredi reprend le deck publié plus tôt dans la semaine (champ « suite »).
+  if (grille?.includes('arene-resultat')) {
+    const deck = journal().filter((x) => x.rubrique === 'arene-deck' && x.date >= new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)).pop()
+    console.log(deck ? `Deck de l'Arène de la semaine (${deck.id}, mets "suite": "${deck.id}") : « ${String(deck.texte).replace(/\n+/g, ' ').slice(0, 400)} »` : 'Pas de deck de l\'Arène publié cette semaine : remplace arene-resultat par un guide.')
+  }
   if (cfg.liensParSemaine != null) {
     const debut = new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
     const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
     console.log(`Liens vers dodje.fr encore permis aujourd'hui : ${Math.max(0, Math.min(cfg.lienParJour ?? 1, cfg.liensParSemaine - pris))} (${pris}/${cfg.liensParSemaine} sur les 6 derniers jours)`)
   }
-  // Quiz de la veille sans réponse : la réponse ouvre la journée, dans un post court à part (rubrique reponse-quiz).
-  const hier = new Date(new Date(`${today}T12:00:00Z`).getTime() - 864e5).toISOString().slice(0, 10)
-  const ouverts = log.filter((x) => x.rubrique === 'quiz' && x.date >= hier && x.date < today && ['brouillon', 'programme'].includes(x.statut))
-    .filter((q) => !log.some((r) => r.rubrique === 'reponse-quiz' && (r.date > q.date || (r.date === q.date && r.heure > q.heure))))
-  for (const q of ouverts) console.log(`⚠ Quiz du ${q.date} à ${q.heure} sans réponse : donne la réponse ce matin dans un post court à part (premier post, rubrique reponse-quiz), jamais collée dans un autre post. Le quiz : « ${String(q.texte).replace(/\n+/g, ' ').slice(0, 160)}... »`)
+  // Ce qui a marché : data/social-stats.json, rempli chaque lundi (voir docs/social-suivi.md).
+  const stats = readJson(STATS_PATH, { posts: [] }).posts.filter((s) => s.reseau === reseau && (s.vues || s.interactions || s.clics))
+  if (stats.length) {
+    const score = (s) => (s.interactions || 0) + 3 * (s.clics || 0)
+    const top = [...stats].sort((a, b) => score(b) - score(a)).slice(0, 5)
+    const parRubrique = {}
+    for (const s of stats) {
+      const r = (parRubrique[s.rubrique || '?'] ||= { n: 0, score: 0 })
+      r.n++
+      r.score += score(s)
+    }
+    console.log(`\nCe qui a le plus marché (data/social-stats.json, ${stats.length} posts mesurés) : refais plus de ça.`)
+    for (const s of top) console.log(`  ${s.id} [${s.rubrique}] ${s.vues ?? '?'} vues, ${s.interactions ?? '?'} interactions, ${s.clics ?? '?'} clics`)
+    console.log(`  Moyenne par rubrique : ${Object.entries(parRubrique).sort((a, b) => b[1].score / b[1].n - a[1].score / a[1].n).map(([r, v]) => `${r} ${Math.round(v.score / v.n)}`).join(', ')}`)
+  }
+  // L'autre réseau : ses sujets de la semaine sont pris (le contrôle refuse un même sujet sur X et LinkedIn la même semaine).
+  const autre = reseau === 'x' ? 'linkedin' : 'x'
+  const debutSemaine = new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
+  const pris = journal().filter((x) => x.reseau === autre && x.date >= debutSemaine && ['brouillon', 'programme'].includes(x.statut))
+  if (pris.length) {
+    console.log(`\nSujets déjà traités sur ${RESEAUX[autre].label} cette semaine (à ne pas reprendre) :`)
+    for (const x of pris) console.log(`  ${x.date} [${x.rubrique}] ${String(x.texte).split('\n')[0].slice(0, 110)}`)
+  }
   console.log(`\nArticles du site des 14 derniers jours (${articles.length}) :`)
   for (const a of articles) console.log(`  ${relayes.has(a.href) ? '  déjà relayé ' : '→ à relayer   '} ${a.date.slice(0, 10)}  https://dodje.fr${a.href}  ${a.title}`)
   console.log(`\nDerniers posts ${RESEAUX[reseau].label} (${recents.length}) :`)

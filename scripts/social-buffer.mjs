@@ -112,7 +112,7 @@ const DELETE = `mutation($input: DeletePostInput!) {
 }`
 
 // Passage en mode auto : chaque brouillon encore à venir est supprimé de Buffer et recréé programmé, à la même heure,
-// avec le contenu actuel du fichier (commentaire Dodje compris). Un brouillon déjà supprimé à la main n'est pas recréé.
+// avec le contenu actuel du fichier. Un brouillon déjà supprimé à la main n'est pas recréé.
 async function promouvoir(reseau, log, cache, echecs) {
   let n = 0
   for (const entry of log.filter((x) => x.reseau === reseau && x.statut === 'brouillon' && x.buffer?.id)) {
@@ -140,7 +140,7 @@ async function promouvoir(reseau, log, cache, echecs) {
       delete entry.erreurProgrammation
       const d = (await gql(DELETE, { input: { id: ancien } })).deletePost
       if (d?.message && !d.id && !/not found/i.test(d.message)) console.log(`! ${entry.id} : programmé, mais l'ancien brouillon n'a pas pu être supprimé (${d.message})`)
-      console.log(`✓ ${entry.id} programmé (${entry.date} ${entry.heure}), avec le commentaire`)
+      console.log(`✓ ${entry.id} programmé (${entry.date} ${entry.heure})`)
       n++
     } catch (e) {
       console.log(`✗ ${entry.id} : ${String(e.message).slice(0, 300)}`)
@@ -160,10 +160,42 @@ function carteLien(url) {
   return { url, title: meta.title, description: meta.description, thumbnail: { url: `${SITE}/img/articles/${m[2].replace(/\.html$/, '')}-16x9.png` } }
 }
 
+// Marqueurs de campagne, ajoutés à l'envoi (le fichier garde des liens propres, que le contrôle compare) :
+// dodje.fr reçoit utm_source/utm_medium/utm_campaign, et le site reporte la source sur ses liens des stores ;
+// les stores reçoivent directement leur marqueur (ct pour l'App Store, referrer pour Google Play).
+export function marquer(url, reseau, rubrique) {
+  try {
+    const u = new URL(url)
+    const campagne = String(rubrique || 'post').slice(0, 30)
+    if (/(^|\.)dodje\.fr$/.test(u.hostname)) {
+      u.searchParams.set('utm_source', reseau)
+      u.searchParams.set('utm_medium', 'social')
+      u.searchParams.set('utm_campaign', campagne)
+    } else if (u.hostname === 'apps.apple.com') {
+      u.searchParams.set('ct', `${reseau}-${campagne}`.slice(0, 40))
+      u.searchParams.set('mt', '8')
+    } else if (u.hostname === 'play.google.com') {
+      u.searchParams.set('referrer', `utm_source=${reseau}&utm_medium=social&utm_campaign=${campagne}`)
+    } else return url
+    return u.toString()
+  } catch {
+    return url
+  }
+}
+const marquerTexte = (texte, reseau, rubrique) => {
+  let out = String(texte)
+  for (const u of liens(out)) out = out.replace(u, marquer(u, reseau, rubrique))
+  return out
+}
+
 // Entrée de createPost pour un post (exportée pour les essais).
 export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image }) {
   const cfg = config()
-  // Buffer gratuit refuse le premier commentaire LinkedIn : la phrase va alors en dernière ligne du post.
+  if (cfg.utm) {
+    texte = marquerTexte(texte, reseau, post.rubrique)
+    post = { ...post, fil: (post.fil || []).map((t) => marquerTexte(t, reseau, post.rubrique)) }
+  }
+  // Ancien réglage (retiré le 8 décembre 2026) : une phrase Dodje sous chaque post, si la clé commentaire revient.
   const commentaireDansTexte = reseau === 'linkedin' && cfg.commentaire && cfg.linkedin?.premierCommentaire === false
   if (commentaireDansTexte) texte = `${texte}\n\n${cfg.commentaire}`
   const input = {
@@ -236,7 +268,7 @@ async function envoyer({ essai }) {
         refus++
         continue
       }
-      let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && x.rubrique !== 'reponse-quiz' && ['brouillon', 'programme'].includes(x.statut)).length
+      let place = (c.maxParJour ?? 4) - log.filter((x) => x.reseau === reseau && x.date === res.date && ['brouillon', 'programme'].includes(x.statut)).length
       for (const { post, texte, err } of res.posts) {
         if (deja.has(post.id)) continue
         // Erreur sur un post : lui seul reste de côté (pas de journal, il repartira une fois corrigé).
@@ -245,7 +277,7 @@ async function envoyer({ essai }) {
           refus++
           continue
         }
-        if (place <= 0 && post.rubrique !== 'reponse-quiz') { console.log(`- ${post.id} : plafond du jour atteint`); continue }
+        if (place <= 0) { console.log(`- ${post.id} : plafond du jour atteint`); continue }
         if (new Date(parisToIso(res.date, post.heure)).getTime() < Date.now() + 10 * 60e3) {
           console.log(`- ${post.id} : heure passée (${post.heure}), pas envoyé`)
           if (!essai) log.push(entree(reseau, res.date, post, texte, 'expire'))
@@ -270,7 +302,7 @@ async function envoyer({ essai }) {
           entry.buffer = { id: r.post.id, status: r.post.status }
           console.log(`✓ ${post.id} envoyé à Buffer (${r.post.status}, ${post.heure})`)
           envoyes++
-          if (post.rubrique !== 'reponse-quiz') place--
+          place--
         } catch (e) {
           entry.statut = 'erreur'
           entry.erreur = String(e.message).slice(0, 300)
