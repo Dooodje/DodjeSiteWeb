@@ -555,5 +555,61 @@
       "id": "6b1649bd66486dea50a48082",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-08-x-1",
+    "reseau": "x",
+    "date": "2026-12-08",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Ton virement du 24 décembre risque de dormir jusqu'au 28. Les dates à noter pour ne pas payer tes cadeaux en retard 👇\n\nPourquoi ça bloque ?\nLes virements classiques passent par les systèmes de règlement de la BCE. Ils sont fermés du vendredi 25 au dimanche 27 décembre, puis du vendredi 1er au dimanche 3 janvier.\n\nQu'est-ce qui se passe si tu envoies pendant la coupure ?\nTon ordre n'est traité que le lundi 28 décembre, ou le lundi 4 janvier. Exemple : un remboursement à ta coloc pour le cadeau commun, lancé le 24 au soir, c'est 4 jours d'attente.\n\nLes dates limites\n→ Pour Noël : au plus tard le mercredi 23 décembre\n→ Pour le Nouvel An : au plus tard le mercredi 30 décembre\n→ Et ajoute les délais de ta propre banque\n\nLe plan B\nLe virement instantané arrive en moins de 10 secondes, 24 h sur 24, jours fériés compris. Wero aussi. Et depuis le 9 janvier 2025, il ne coûte pas plus cher qu'un classique.\n\nLe piège de l'instantané\nIl ne s'annule pas : les ordres exécutés sont irrévocables. Vérifie l'IBAN et le nom du bénéficiaire. Et si un inconnu te presse de faire un instantané « avant Noël », c'est le signal d'alerte.\n\nÀ faire cette semaine\n→ Note le 23 et le 30 décembre\n→ Regarde le plafond de ton instantané dans ton appli\n→ Ajoute tes proches comme bénéficiaires avant les fêtes\n\nLe détail : https://dodje.fr/actualites/virement-bancaire-noel-2026-bloque-25-27-decembre",
+    "statut": "programme",
+    "envoyeLe": "2026-12-08T05:13:20.761Z",
+    "buffer": {
+      "id": "6b1791f1633bd0885bb5a89d",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-08-x-2",
+    "reseau": "x",
+    "date": "2026-12-08",
+    "heure": "12:30",
+    "rubrique": "ce-jour-la",
+    "texte": "Il y a 33 ans jour pour jour, trois pays ont décidé de supprimer presque toutes leurs taxes à la frontière. Ça a changé le prix de ce que tu achètes, sans que tu le saches.\n\nQu'est-ce qui s'est passé le 8 décembre 1993 ?\nLe président américain Bill Clinton signe l'ALENA (NAFTA en anglais), l'accord de libre-échange entre les États-Unis, le Canada et le Mexique. Il supprime presque tous les droits de douane et restrictions commerciales entre les trois pays.\n\nC'était gros comment ?\nL'accord entre en vigueur le 1er janvier 1994 et crée la plus grande zone de libre-échange du monde, environ 360 millions de personnes, selon la presse de l'époque. Les droits de douane tombent progressivement, sur 15 ans.\n\nC'est quoi, un droit de douane ?\nUne taxe payée quand un produit passe la frontière. Elle s'ajoute au prix : le fabricant la paie, puis la répercute souvent sur celui qui achète. La supprimer, c'est en théorie rendre le produit moins cher.\n\nPourquoi ça a fait polémique ?\nRoss Perot, qui s'y opposait, avait prévenu : un « giant sucking sound », un bruit d'aspiration géant, celui des emplois américains qui partent au Mexique. Ses opposants disaient l'inverse : plus d'échanges, plus de choix et des prix plus bas.\n\nCe que ça veut dire pour toi\n→ Le prix d'un produit n'est pas que le coût de fabrication : les taxes et les frontières pèsent dedans.\n→ Un accord commercial fait des gagnants et des perdants. Rarement tout le monde pareil.\n→ Quand on te dit « ça fera baisser les prix », demande qui y gagne, et dans combien de temps : ici, 15 ans.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-08T05:13:21.409Z",
+    "buffer": {
+      "id": "6b1791f2ca111b1e873240c2",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-08-x-3",
+    "reseau": "x",
+    "date": "2026-12-08",
+    "heure": "16:30",
+    "rubrique": "appli",
+    "texte": "Dans Dodje, ta banque te prend des frais. Exprès.\n\nLa réserve, sur l'île, stocke tes Dodji au-delà de ton plafond. Mais chaque semaine, elle prélève des frais. Comme la vraie vie.\n\nRésultat : tu comprends en jouant pourquoi laisser dormir de l'argent quelque part n'est jamais gratuit. Et tu vois vite ce que ça te coûte.\n\nC'est gratuit, et on y apprend en jouant.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-08T05:13:22.703Z",
+    "buffer": {
+      "id": "6b1791f2ca111b1e873240e8",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-08-x-4",
+    "reseau": "x",
+    "date": "2026-12-08",
+    "heure": "20:45",
+    "rubrique": "blague",
+    "texte": "Moi en novembre : « Cette année, je fais mes cadeaux de Noël à l'avance, sans stress. »\n\nMoi le 8 décembre : un onglet « idées cadeaux » ouvert depuis 3 semaines, zéro cadeau, et un virement qui ne partira pas avant le 28.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-08T05:13:22.925Z",
+    "buffer": {
+      "id": "6b1791f3fefd84487b4584bb",
+      "status": "scheduled"
+    }
   }
 ]
