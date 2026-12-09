@@ -681,5 +681,19 @@
       "id": "6b18e3889deff8d778ecf40c",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-09-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-09",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "En 2025, 1,8 million de foyers avaient droit au chèque énergie sans le recevoir. Tu as 22 jours pour réclamer le tien.\n\nL'envoi automatique repérait les bénéficiaires grâce à la taxe d'habitation. Depuis qu'elle a disparu, le croisement des fichiers rate du monde. Surtout si tu as déménagé ou changé de contrat d'électricité.\n\nLa condition : un revenu fiscal de référence inférieur à 11 000 € par unité de consommation. Tu le trouves sur ton avis d'imposition. Pour une personne seule, c'est 11 000 € sur l'année : un temps partiel, une alternance ou un début de carrière peuvent passer sous la barre sans que tu le saches.\n\nLe montant va de 48 à 277 €, selon ton revenu et ton foyer. Un exemple : une personne seule à 9 000 € de revenu fiscal touche 48 €.\n\nPour faire la demande avant le 31 décembre, sur chequeenergie.gouv.fr ou par courrier :\n→ ta pièce d'identité\n→ ton avis d'imposition 2025 (revenus 2024)\n→ une attestation de contrat d'électricité à ton nom, de moins de trois mois\n\nL'attestation se télécharge en général dans ton espace client. Ne t'y prends pas le 31 au soir : une attestation trop ancienne et la demande peut être refusée.\n\nAttention aux SMS qui te demandent ta carte pour « débloquer » ton chèque. Aucune administration ne te demande tes coordonnées bancaires.\n\nLe barème complet est ici : https://dodje.fr/actualites/cheque-energie-2026-demande-31-decembre",
+    "statut": "programme",
+    "envoyeLe": "2026-12-09T05:47:40.046Z",
+    "buffer": {
+      "id": "6b18eb7cee4647a4ea6124e8",
+      "status": "scheduled"
+    }
   }
 ]
