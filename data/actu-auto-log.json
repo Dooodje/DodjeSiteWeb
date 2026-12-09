@@ -287,6 +287,12 @@
       "date": "2026-12-08",
       "title": "Virement Noël 2026 : bloqué du 25 au 27 décembre",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "pvt-australie-2027-120-jours-deuxieme-annee",
+      "date": "2026-12-09",
+      "title": "PVT Australie 2027 : 120 jours pour un 2e visa dès mars",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
