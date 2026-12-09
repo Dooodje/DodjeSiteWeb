@@ -35,6 +35,12 @@
       "date": "2026-12-07",
       "title": "Affaire Madoff : la pyramide à 65 milliards de 2008",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "krach-de-1929-jeudi-noir-wall-street",
+      "date": "2026-12-09",
+      "title": "Krach de 1929 : -89 % en bourse, 25 ans pour revenir",
+      "engine": "claude-scheduled"
     }
   ]
 }
