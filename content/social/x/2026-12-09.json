@@ -1,0 +1,87 @@
+{
+  "reseau": "x",
+  "date": "2026-12-09",
+  "posts": [
+    {
+      "id": "2026-12-09-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Si tu pars en PVT Australie, la 2e année change au 1er mars 2027 : 120 jours de travail régional, contre 88 aujourd'hui.\n\nEt tu ne demandes plus ton visa directement : tu t'inscris (25 AUD, perdus si tu n'es pas tiré au sort), puis tu attends une invitation. Premier tirage le 18 janvier 2027.\n\nLa parade : finir tes 88 jours et déposer ta demande avant le 28 février 2027. L'ancienne règle s'applique, sans tirage. Les jours déjà travaillés comptent de toute façon dans les 120.\n\nSi tu as 40 jours, il t'en reste 48, soit environ 10 semaines à 5 jours. La marge est mince : garde tes fiches de paie.\n\nhttps://dodje.fr/actualites/pvt-australie-2027-120-jours-deuxieme-annee",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19145",
+          "extrait": "Le gouvernement australien a annoncé le 17 novembre 2026 des mesures plus restrictives pour le PVT. 2e PVT : la durée de travail régional passe de 88 jours (3 mois) à 120 jours (4 mois) à partir du 1er mars 2027 ; les jours travaillés avant cette date comptent. Jusqu'au 28 février 2027, anciennes règles si les 88 jours sont terminés et la demande déposée."
+        },
+        {
+          "url": "https://pvtistes.net/regles-pvt-australie/",
+          "extrait": "À partir du 1er décembre 2026, il faut s'inscrire puis recevoir une invitation tirée au sort pour demander une 2e ou 3e année. Les frais d'inscription sont de 25 $AU (et ne sont pas remboursables, même si vous n'êtes pas sélectionné). Premières invitations le lundi 18 janvier 2027, puis le 15 février 2027, ensuite chaque mois. 88 jours de travail éligible, portés à 120 jours à partir du 1er mars 2027. 12 mois maximum après l'invitation pour déposer la demande de visa."
+        },
+        {
+          "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news?fs=e",
+          "extrait": "Pre-application registration for second and third Working Holiday Maker visas opens 1 December 2026, and the first invitation round is planned for mid-January 2027. From 1 March 2027, applicants must receive an invitation before they can apply. Until 28 February 2027, you can apply directly under transitional arrangements. The average processing time is expected to be around three months. Condition 8547 limits you to a maximum period of 6 months' work with any one employer."
+        }
+      ],
+      "calculs": [
+        "88 - 40 = 48 jours restants",
+        "48 jours / 5 jours par semaine = 9,6 semaines, soit environ 10 semaines"
+      ]
+    },
+    {
+      "id": "2026-12-09-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Binance France prélève 0,025 % par mois sur les actifs restés sur ton compte, minimum 10 USDC.\n\nSur 500 USDC : 0,125, donc le minimum joue. Tu paies 10, soit 2 % par mois.\n\nLes comptes ferment le 31 décembre 2026.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "10 USDC sur 500 USDC = 2 % par mois"
+      },
+      "sources": [
+        {
+          "url": "https://www.binance.com/fr/square/post/386075445897821",
+          "extrait": "Tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026. Dès le 29 novembre, les actifs encore présents sur la plateforme seront soumis à des frais mensuels de 0,025 %, minimum 10 USDC ; le premier prélèvement devrait avoir lieu dans les trois jours suivant le 29 novembre. Nous considérerons votre compte comme inactif. Cela peut entraîner la conversion, le transfert ou tout autre traitement de vos actifs numériques. Les services de dépôt et de trading sont déjà suspendus, seule la fonction de retrait reste disponible."
+        }
+      ],
+      "calculs": [
+        "taux mensuel 0.025 % des actifs, minimum 10 USDC (source Binance)",
+        "500 x 0,025 % = 0,125 USDC, donc le minimum de 10 USDC s'applique",
+        "10 / 500 = 0,02, soit 2 % par mois",
+        "10 / 0,00025 = 40 000 USDC : seuil au-delà duquel 0,025 % dépasse 10 USDC"
+      ]
+    },
+    {
+      "id": "2026-12-09-x-3",
+      "heure": "18:00",
+      "rubrique": "actu",
+      "texte": "Tes titres-restaurant paient tous tes courses alimentaires, pâtes et riz compris, mais seulement jusqu'au 31 décembre 2026.\n\nLe Sénat a voté le 19 novembre 2026, par 344 voix contre 0, une prolongation en 2027 puis une règle définitive au 1er janvier 2028. Ce n'est pas encore une loi : une commission mixte paritaire doit trancher avant la fin de l'année.\n\nEn attendant, le plafond reste de 25 € par jour. Et un titre millésimé 2026 reste utilisable jusqu'à fin février 2027.\n\nSi tu as 150 € de titres en stock, ça fait 6 passages en caisse à 25 €.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18011",
+          "extrait": "Titres-restaurant : la liste dérogatoire des produits est maintenue jusqu'au 31 décembre 2026. Ce régime est rétabli à compter du 23 janvier 2025. Les titres-restaurant peuvent être utilisés jusqu'au 31 décembre 2026 pour l'achat de tout produit alimentaire."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/economie/le-senat-vote-la-perennisation-de-lutilisation-des-titres-restaurant-pour-lachat-des-produits-alimentaires",
+          "extrait": "Le Sénat a adopté à l'unanimité (344 contre 0) ce 19 novembre la proposition de loi, qui vise à reconduire une nouvelle fois en 2027 cet assouplissement et le pérenniser au 1er janvier 2028. Une commission mixte paritaire programmée avant la fin de l'année. Des produits bruts, comme des pâtes, du riz ou encore des viandes crues. Les sénateurs ont retiré l'autorisation générale d'utilisation des titres-restaurant les dimanches et les jours fériés. La dématérialisation obligatoire des titres-restaurant en 2028. Le Sénat a également refusé d'étendre la validité des titres à trois ans."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/titres-restaurant-courses-31-decembre-supermarche",
+          "extrait": "La dérogation qui permet de les payer en titres-restaurant s'arrête le 31 décembre 2026. Le plafond de 25 € par jour figure à l'article R. 3262-10 du code du travail. En décembre, vous pourrez en dépenser 25 € par jour au plus, hors dimanches et 25 décembre. Un titre-restaurant millésimé 2026 reste utilisable jusqu'à fin février 2027. La loi de 2025 a été publiée le 22 janvier 2025, environ trois semaines après l'expiration."
+        }
+      ],
+      "calculs": [
+        "15 titres de 10 € = 150 € ; 150 € / 25 € par jour = 6 jours de passage en caisse minimum"
+      ]
+    },
+    {
+      "id": "2026-12-09-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un compte Binance France avec quelques actifs dessus ? Avant le 31 décembre 2026, transfère-les vers une plateforme agréée ou un wallet à toi. Pas besoin de vendre pour partir : tu évites 10 USDC de frais par mois.",
+      "sources": [
+        {
+          "url": "https://www.binance.com/fr/square/post/386075445897821",
+          "extrait": "Tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026. Les actifs encore présents sur la plateforme seront soumis à des frais mensuels de 0,025 %, minimum 10 USDC."
+        }
+      ]
+    }
+  ]
+}
