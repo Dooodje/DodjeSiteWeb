@@ -625,5 +625,61 @@
       "id": "6b1799ebeec48920d0ebd5c3",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-09-x-1",
+    "reseau": "x",
+    "date": "2026-12-09",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Si tu pars en PVT Australie, la 2e année change au 1er mars 2027 : 120 jours de travail régional, contre 88 aujourd'hui.\n\nEt tu ne demandes plus ton visa directement : tu t'inscris (25 AUD, perdus si tu n'es pas tiré au sort), puis tu attends une invitation. Premier tirage le 18 janvier 2027.\n\nLa parade : finir tes 88 jours et déposer ta demande avant le 28 février 2027. L'ancienne règle s'applique, sans tirage. Les jours déjà travaillés comptent de toute façon dans les 120.\n\nSi tu as 40 jours, il t'en reste 48, soit environ 10 semaines à 5 jours. La marge est mince : garde tes fiches de paie.\n\nhttps://dodje.fr/actualites/pvt-australie-2027-120-jours-deuxieme-annee",
+    "statut": "programme",
+    "envoyeLe": "2026-12-09T05:13:42.767Z",
+    "buffer": {
+      "id": "6b18e38794ff62185642abad",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-09-x-2",
+    "reseau": "x",
+    "date": "2026-12-09",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Binance France prélève 0,025 % par mois sur les actifs restés sur ton compte, minimum 10 USDC.\n\nSur 500 USDC : 0,125, donc le minimum joue. Tu paies 10, soit 2 % par mois.\n\nLes comptes ferment le 31 décembre 2026.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-09T05:13:43.157Z",
+    "buffer": {
+      "id": "6b18e388ee4647a4ea5ddd49",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-09-x-3",
+    "reseau": "x",
+    "date": "2026-12-09",
+    "heure": "18:00",
+    "rubrique": "actu",
+    "texte": "Tes titres-restaurant paient tous tes courses alimentaires, pâtes et riz compris, mais seulement jusqu'au 31 décembre 2026.\n\nLe Sénat a voté le 19 novembre 2026, par 344 voix contre 0, une prolongation en 2027 puis une règle définitive au 1er janvier 2028. Ce n'est pas encore une loi : une commission mixte paritaire doit trancher avant la fin de l'année.\n\nEn attendant, le plafond reste de 25 € par jour. Et un titre millésimé 2026 reste utilisable jusqu'à fin février 2027.\n\nSi tu as 150 € de titres en stock, ça fait 6 passages en caisse à 25 €.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-09T05:13:44.199Z",
+    "buffer": {
+      "id": "6b18e388e1411cd0877bac80",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-09-x-4",
+    "reseau": "x",
+    "date": "2026-12-09",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Un compte Binance France avec quelques actifs dessus ? Avant le 31 décembre 2026, transfère-les vers une plateforme agréée ou un wallet à toi. Pas besoin de vendre pour partir : tu évites 10 USDC de frais par mois.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-09T05:13:44.493Z",
+    "buffer": {
+      "id": "6b18e3889deff8d778ecf40c",
+      "status": "scheduled"
+    }
   }
 ]
