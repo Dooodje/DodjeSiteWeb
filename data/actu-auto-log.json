@@ -293,6 +293,12 @@
       "date": "2026-12-09",
       "title": "PVT Australie 2027 : 120 jours pour un 2e visa dès mars",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "pass-navigo-2027-prix-93-40-euros-1er-janvier",
+      "date": "2026-12-10",
+      "title": "Pass Navigo 2027 : 93,40 € par mois au 1er janvier",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
