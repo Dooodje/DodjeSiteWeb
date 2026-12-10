@@ -751,5 +751,33 @@
       "id": "6b1a34e1563a660e279c8238",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-10-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-10",
+    "heure": "08:30",
+    "rubrique": "coulisses",
+    "texte": "Dans Dodje, tu peux avoir tout l'argent du jeu, ton phare reste au niveau 1 tant que tu n'as pas fait les leçons.\n\nC'est le cauchemar de tout jeu éducatif : les joueurs trouvent le moyen le plus rapide de gagner des pièces, le répètent en boucle et zappent la partie où on apprend. Un mois plus tard, super score, zéro connaissance. L'appli a gagné des minutes d'écran et perdu sa raison d'exister.\n\nAlors on a accroché la progression à ce que tu sais vraiment. Chaque bâtiment est relié à un chapitre de leçons :\n→ niveau 2 : au moins 6 modules du chapitre finis\n→ niveau 3 : le dernier module du chapitre fini\n→ niveau 4 : 100 % du chapitre\n\nOn a beaucoup hésité, parce qu'un verrou, ça frustre. Mais c'est une frustration qui te dit exactement quoi faire pour avancer, ce qui vaut mieux qu'une frustration qui tombe de nulle part.\n\nCe que tu peux reprendre pour ton propre projet : avant de lancer un indicateur, demande-toi quel est le raccourci le plus rapide pour le faire monter. Si ce raccourci existe, ton indicateur mesure autre chose que ce que tu crois.\n\nLe nôtre ne compte plus les pièces gagnées. Il compte les chapitres terminés.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:47:41.707Z",
+    "buffer": {
+      "id": "6b1a3cfe263843d08b42c194",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-10-li-2",
+    "reseau": "linkedin",
+    "date": "2026-12-10",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "L'inflation est à 2,9 %. Ton panier de fruits et légumes, lui, a pris 9,4 %.\n\nLes 2,9 % de l'Insee sont une moyenne de tout ce qu'on achète : énergie, vêtements, services, alimentation. Mais les produits frais ne font pas la moyenne. Sur un an, ils montent de 9,4 % (8 % le mois précédent).\n\nLe calcul pour ton budget : 50 € de fruits et légumes par mois il y a un an, c'est environ 54,70 € aujourd'hui. 4,70 € de plus par mois, 56,40 € sur l'année, sans avoir rien changé à tes habitudes.\n\nPourquoi ça compte : une hausse de salaire de 2,9 % ne compense pas ça si tu manges surtout frais et que tu cuisines. Ton inflation à toi dépend de ce que tu achètes.\n\nCe que tu peux faire cette semaine :\n→ relis tes tickets de novembre et note la part des produits frais\n→ remplace une partie du hors saison par du de saison ou du surgelé\n→ retiens le 11 décembre à 8h45 : l'Insee publie le chiffre définitif de novembre",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:47:42.922Z",
+    "buffer": {
+      "id": "6b1a3cff263843d08b42c195",
+      "status": "scheduled"
+    }
   }
 ]
