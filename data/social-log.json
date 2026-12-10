@@ -695,5 +695,61 @@
       "id": "6b18eb7cee4647a4ea6124e8",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-10-x-1",
+    "reseau": "x",
+    "date": "2026-12-10",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Le Navigo mois passe de 90,80 € à 93,40 € au 1er janvier. L'annuel franchit pour la première fois les 1 000 € : 1 027,40 €.\n\nLa hausse de 2,8 % a été votée mercredi 9 décembre par Île-de-France Mobilités. Elle suit une règle fixée avec l'État : inflation + 1 % chaque année, jusqu'en 2031.\n\n→ Navigo mois : 2,60 € de plus, soit 31,20 € sur l'année\n→ ticket métro-train-RER : 2,60 € au lieu de 2,55 €\n→ ton employeur te rembourse au moins 50 % : il te reste 46,70 € à payer\n\nAvec Liberté+ à 2,10 € le trajet, le forfait mois ne devient rentable qu'à partir de 45 trajets. À 40 trajets dans le mois, tu paies 84 € au lieu de 93,40 €. L'annuel, lui, vaut 11 mois payés pour 12, si tu prends les transports toute l'année.\n\nAvant le 1er janvier : compte tes trajets de novembre et vérifie que le remboursement apparaît bien sur ta fiche de paie.\n\nLe détail : https://dodje.fr/actualites/pass-navigo-2027-prix-93-40-euros-1er-janvier",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:13:03.723Z",
+    "buffer": {
+      "id": "6b1a34e0eaf8fcd7aca6cec2",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-10-x-2",
+    "reseau": "x",
+    "date": "2026-12-10",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "-89 % en bourse : pour revenir à zéro, il ne faut pas +89 %.\n\nLe Dow Jones passe de 381,17 (3 sept. 1929) à 41,22 (été 1932). 1 000 $ deviennent 108 $. Pour les retrouver, il faut +825 %. Le sommet revient en novembre 1954.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:13:04.279Z",
+    "buffer": {
+      "id": "6b1a34e1ea9a707d39458547",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-10-x-3",
+    "reseau": "x",
+    "date": "2026-12-10",
+    "heure": "18:00",
+    "rubrique": "coulisses",
+    "texte": "Une leçon par mois, même excellente, tu l'as oubliée avant la suivante. C'est en faisant ce calcul qu'on a changé Dodje.\n\nTrois minutes par jour pendant un an : 365 x 3 = 1 095 minutes, soit plus de 18 heures de formation financière. Étalées dans le temps, ce qui marche bien mieux pour retenir qu'un week-end intensif.\n\nAlors on a arrêté de chercher des leçons plus longues. Une seule question : comment faire revenir les gens demain ? Des leçons qui tiennent dans un trajet de métro, une série de jours, un cadeau quotidien, un jeu quotidien.\n\nC'est la même logique pour ton épargne : 3 € par jour, ça fait 1 095 € en un an. Le montant compte moins que la régularité, et le plus dur est de commencer demain matin, pas de trouver la grosse somme.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:13:05.284Z",
+    "buffer": {
+      "id": "6b1a34e1563a660e279c8237",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-10-x-4",
+    "reseau": "x",
+    "date": "2026-12-10",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Un retrait de ton Livret A pour les cadeaux de Noël ? Attends le 16 décembre.\n\nRetiré du 1er au 15, ton solde est arrêté au 30 novembre : tu perds la quinzaine, 0,71 € sur 1 000 €. Retiré à partir du 16, il rapporte jusqu'au 15.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-10T05:13:05.489Z",
+    "buffer": {
+      "id": "6b1a34e1563a660e279c8238",
+      "status": "scheduled"
+    }
   }
 ]
