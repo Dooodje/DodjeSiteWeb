@@ -1,0 +1,95 @@
+{
+  "reseau": "x",
+  "date": "2026-12-10",
+  "posts": [
+    {
+      "id": "2026-12-10-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Le Navigo mois passe de 90,80 € à 93,40 € au 1er janvier. L'annuel franchit pour la première fois les 1 000 € : 1 027,40 €.\n\nLa hausse de 2,8 % a été votée mercredi 9 décembre par Île-de-France Mobilités. Elle suit une règle fixée avec l'État : inflation + 1 % chaque année, jusqu'en 2031.\n\n→ Navigo mois : 2,60 € de plus, soit 31,20 € sur l'année\n→ ticket métro-train-RER : 2,60 € au lieu de 2,55 €\n→ ton employeur te rembourse au moins 50 % : il te reste 46,70 € à payer\n\nAvec Liberté+ à 2,10 € le trajet, le forfait mois ne devient rentable qu'à partir de 45 trajets. À 40 trajets dans le mois, tu paies 84 € au lieu de 93,40 €. L'annuel, lui, vaut 11 mois payés pour 12, si tu prends les transports toute l'année.\n\nAvant le 1er janvier : compte tes trajets de novembre et vérifie que le remboursement apparaît bien sur ta fiche de paie.\n\nLe détail : https://dodje.fr/actualites/pass-navigo-2027-prix-93-40-euros-1er-janvier",
+      "sources": [
+        {
+          "url": "https://presse.iledefrance-mobilites.fr/des-nouveaux-tarifs-en-2027-pour-continuer-a-investir-sur-le-reseau/?lang=fr",
+          "extrait": "Conformément à l'accord signé en 2023 avec l'Etat, la hausse des tarifs 2027 est plafonnée à « l'inflation + 1 % », soit 2,8 % pour l'année 2027, depuis 2024 et jusqu'en 2031. Remboursement employeur compris entre 50% et 75 %. Le passe Navigo est à 93,40 € par mois. Il revient au salarié entre 46,70 € et 23,35 €. Navigo Liberté + reste 20 % moins cher par trajet. Ticket métro-train-RER 2,60 €. Trajet métro-train-RER 2,10 €. Navigo Annuel 1 027,40 €."
+        },
+        {
+          "url": "https://www.iledefrance-mobilites.fr/tarifs-titre-de-transport-en-commun-2026",
+          "extrait": "Ticket Métro-Train-RER à l'unité (plein tarif) : 2,55 €. Navigo Mois toutes zones : 90,80 €. Navigo Annuel toutes zones : 998,80 €."
+        },
+        {
+          "url": "https://fr.headtopics.com/news/le-de-france-mobilites-vote-la-hausse-des-tarifs-de-90597456",
+          "extrait": "Île-de-France Mobilités a officiellement voté ce mercredi les nouveaux tarifs qui entreront en vigueur en 2027, le pass Navigo annuel qui dépasse désormais la barre symbolique des 1.000 euros. En 2027, son tarif est de 1.027,40 euros. Article du mercredi 9 décembre 2026."
+        }
+      ],
+      "calculs": [
+        "Hausse du Navigo mois : 93,40 - 90,80 = 2,60 € par mois, soit 2,60 x 12 = 31,20 € par an.",
+        "Navigo annuel = 11 mois : 11 x 93,40 = 1 027,40 €, au-dessus de 1 000 € de 27,40 €.",
+        "Seuil Liberté+ : 93,40 / 2,10 = 44,5, donc le Navigo mois est rentable à partir de 45 trajets.",
+        "40 trajets x 2,10 = 84 € ; 93,40 - 84 = 9,40 € d'économie.",
+        "Salarié remboursé à 50 % : 93,40 / 2 = 46,70 €."
+      ]
+    },
+    {
+      "id": "2026-12-10-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "-89 % en bourse : pour revenir à zéro, il ne faut pas +89 %.\n\nLe Dow Jones passe de 381,17 (3 sept. 1929) à 41,22 (été 1932). 1 000 $ deviennent 108 $. Pour les retrouver, il faut +825 %. Le sommet revient en novembre 1954.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "-89 % : il faut +825 % pour revenir"
+      },
+      "sources": [
+        {
+          "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+          "extrait": "The Dow Jones Industrial Average increased six-fold from sixty-three in August 1921 to 381 in September 1929. As shown in the figure, the index peaked on September 3, 1929, closing at 381.17. Purchasers put down a fraction of the price, typically 10 percent, and borrowed the rest. On Black Monday, October 28, 1929, the Dow declined nearly 13 percent. On the following day, Black Tuesday, the market dropped nearly 12 percent. The slide continued through the summer of 1932, when the Dow closed at 41.22, its lowest value of the twentieth century, 89 percent below its peak. The Dow did not return to its pre-crash heights until November 1954. By the fall of 1930 economic recovery appeared imminent."
+        },
+        {
+          "url": "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+          "extrait": "October 24, 1929: Ticker tape runs four hours later than normal at a volume of 12.9 million shares. A pool of bankers acts to stem the drop by putting more money into the market. October 29, 1929: Over 16 million shares of stock are sold, setting a record. September 3, 1929: the Dow Jones Industrial Average closes at 381.17."
+        }
+      ],
+      "calculs": [
+        "41,22 / 381,17 = 0,108 : le Dow Jones perd environ 89 %.",
+        "1 000 $ x 0,108 = environ 108 $.",
+        "381,17 / 41,22 = 9,25 : il faut multiplier par environ 9,2, soit environ +825 %.",
+        "De septembre 1929 à novembre 1954 : 25 ans."
+      ]
+    },
+    {
+      "id": "2026-12-10-x-3",
+      "heure": "18:00",
+      "rubrique": "coulisses",
+      "texte": "Une leçon par mois, même excellente, tu l'as oubliée avant la suivante. C'est en faisant ce calcul qu'on a changé Dodje.\n\nTrois minutes par jour pendant un an : 365 x 3 = 1 095 minutes, soit plus de 18 heures de formation financière. Étalées dans le temps, ce qui marche bien mieux pour retenir qu'un week-end intensif.\n\nAlors on a arrêté de chercher des leçons plus longues. Une seule question : comment faire revenir les gens demain ? Des leçons qui tiennent dans un trajet de métro, une série de jours, un cadeau quotidien, un jeu quotidien.\n\nC'est la même logique pour ton épargne : 3 € par jour, ça fait 1 095 € en un an. Le montant compte moins que la régularité, et le plus dur est de commencer demain matin, pas de trouver la grosse somme.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Une leçon par mois, même excellente, ça change rien à la vie de quelqu'un. Tu l'as oubliée avant la suivante. Trois minutes par jour, par contre, pendant un an, ça fait 365 fois 3 minutes. Plus de 18 heures de formation financière. Étalées dans le temps, ce qui marche beaucoup mieux pour retenir que la même chose en un week-end intensif. On s'est posé une seule question : comment on fait revenir les gens demain ? Les leçons sont courtes : elles doivent tenir dans un trajet de métro ou une pause café. Une série de jours, un cadeau quotidien, un jeu quotidien."
+        }
+      ],
+      "calculs": [
+        "365 x 3 = 1 095 minutes ; 1 095 / 60 = 18,25 heures.",
+        "3 € x 365 = 1 095 €."
+      ]
+    },
+    {
+      "id": "2026-12-10-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un retrait de ton Livret A pour les cadeaux de Noël ? Attends le 16 décembre.\n\nRetiré du 1er au 15, ton solde est arrêté au 30 novembre : tu perds la quinzaine, 0,71 € sur 1 000 €. Retiré à partir du 16, il rapporte jusqu'au 15.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Retrait du 1er au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15. Le taux d'intérêt annuel du livret A est de 1,7 %."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/facileco/specificites-livret-a-interets",
+          "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les quinzaines commencent donc le 1er et le 16 de chaque mois. Les dépôts effectués pendant une quinzaine ne portent intérêt qu'à la date de la quinzaine suivante. Par exemple, pour un dépôt fait entre le 1er et le 15, la date de valeur sera le 16. Pour un dépôt fait entre le 16 et la fin du mois, la date de valeur sera le 1er du mois suivant."
+        }
+      ],
+      "calculs": [
+        "Une année : 12 mois x 2 quinzaines = 24 quinzaines.",
+        "1 000 € x 1,7 % / 24 = 0,71 €."
+      ]
+    }
+  ]
+}
