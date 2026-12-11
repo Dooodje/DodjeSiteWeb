@@ -41,6 +41,12 @@
       "date": "2026-12-09",
       "title": "Krach de 1929 : -89 % en bourse, 25 ans pour revenir",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "systeme-de-law-1720-john-law-banqueroute",
+      "date": "2026-12-11",
+      "title": "Système de Law : de 500 à 10 000 livres, puis la ruine",
+      "engine": "claude-scheduled"
     }
   ]
 }

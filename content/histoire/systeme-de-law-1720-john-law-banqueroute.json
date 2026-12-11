@@ -1,0 +1,116 @@
+{
+  "kind": "histoire",
+  "slug": "systeme-de-law-1720-john-law-banqueroute",
+  "kicker": "Bulles et krachs",
+  "title": "Système de Law : de 500 à 10 000 livres, puis la ruine",
+  "primaryKeyword": "système de law",
+  "metaDescription": "En 1720, l'action de John Law passe de 500 à 10 000 livres, puis s'effondre. L'histoire de la première grande bulle française, et sa leçon pour ton argent.",
+  "eventDate": "1720-05-21",
+  "bluf": "Le système de Law, c'est le pari de l'Écossais John Law pour sauver les finances de la France entre 1716 et 1720 : une banque qui imprime des billets et une compagnie coloniale cotée. Son action, émise à 500 livres, s'échange jusqu'à 10 000 livres en janvier 1720. En mai 1720, tout s'écroule. En septembre 1721, l'action est retombée à 500 livres.",
+  "keyFigures": [
+    { "value": "2 milliards", "label": "de livres : la dette de la France à la mort de Louis XIV, selon La finance pour tous" },
+    { "value": "x20", "label": "la hausse de l'action, de 500 à 10 000 livres entre 1719 et janvier 1720" },
+    { "value": "-90 %", "label": "la chute de l'action entre janvier et décembre 1720" },
+    { "value": "15 morts", "label": "environ, dans la bousculade de la rue Vivienne le 17 juillet 1720" }
+  ],
+  "keyPoints": [
+    "En 1715, la France de Louis XIV est ruinée : plus de 2 milliards de livres de dette et 800 000 livres dans les caisses.",
+    "Le 2 mai 1716, John Law ouvre la Banque générale, qui émet du papier-monnaie. Elle devient Banque royale fin 1718.",
+    "Sa Compagnie des Indes promet les richesses de la Louisiane : son action passe de 500 à 10 000 livres en janvier 1720.",
+    "La Banque royale imprime des billets pour soutenir le cours. Quand la confiance casse, en mai 1720, tout s'effondre.",
+    "Law fuit la France en décembre 1720 et meurt à Venise en 1729. Les Français garderont longtemps une grande méfiance envers les banques."
+  ],
+  "sections": [
+    {
+      "h2": "Pourquoi la France a écouté un joueur écossais ?",
+      "html": "<p><strong>Parce qu'en 1715, à la mort de Louis XIV, l'État doit plus de 2 milliards de livres et n'a presque plus rien en caisse, selon La finance pour tous.</strong> Le Régent, Philippe d'Orléans, cherche une idée. N'importe laquelle.</p><p>D'après Hérodote, le seul remboursement annuel de la dette atteint 165 millions de livres. Il reste 800 000 livres de trésorerie. Autrement dit, la France est en faillite et tout le monde le sait.</p><p>Arrive John Law, né à Édimbourg en 1671. Le personnage a du relief. En 1694, il tue un homme en duel à Londres, s'évade et part sur les routes d'Europe. Il vit du jeu, calcule mieux que tout le monde aux cartes et développe une idée neuve pour l'époque : la richesse d'un pays, ce n'est pas l'or qu'il garde dans ses coffres, c'est l'argent qui circule. Remplace les pièces par du papier, prête plus facilement, et l'économie repart.</p>"
+    },
+    {
+      "h2": "Comment le système de Law a démarré en 1716 ?",
+      "html": "<p><strong>Le 2 mai 1716, un édit autorise Law à ouvrir la Banque générale, une banque privée qui émet des billets échangeables contre de l'or, raconte Hérodote.</strong> Son capital : six millions de livres, en 1 200 actions de 5 000 livres.</p><p>Au début, ça marche. Les billets sont pratiques, l'argent circule, le commerce reprend. Le Régent est conquis. Par un édit du 4 décembre 1718, la banque devient Banque royale, effective au 1er janvier 1719 selon La finance pour tous. Désormais, c'est l'État qui garantit les billets.</p><p>En parallèle, Law crée en 1717 la Compagnie d'Occident, qui reçoit le monopole du commerce avec la Louisiane. Elle absorbe ensuite d'autres compagnies et devient la Compagnie des Indes. Le plan est malin sur le papier : les Français échangent leurs titres de dette publique contre des actions de la compagnie. L'État ne doit plus rien à personne, et les épargnants deviennent actionnaires d'un empire colonial.</p>"
+    },
+    {
+      "h2": "Comment l'action est passée de 500 à 10 000 livres ?",
+      "html": "<p><strong>Émise à 500 livres en 1719, l'action de la Compagnie des Indes s'échange à 10 000 livres en janvier 1720, selon Hérodote : vingt fois plus en quelques mois.</strong></p><p>La promesse fait rêver : de l'or et des richesses infinies le long du Mississippi. La réalité est plus modeste. En 1718, la Louisiane compte seulement 700 Européens, d'après Wikipedia. Peu importe : à Paris, personne n'y est allé voir.</p><p>Les investisseurs se précipitent rue Quincampoix, dans le quartier des Halles, où les actions se négocient en pleine rue. Valets, nobles et marchands se bousculent. Chaque nouvelle émission d'actions est plus chère que la précédente : 550 livres, puis 1 000 livres, puis 5 000 livres, détaille l'économiste François Velde pour la Fed de Chicago. Le 5 janvier 1720, Law devient contrôleur général des finances. Il dirige à la fois la banque, la compagnie et le budget de l'État. Un seul homme tient toute la machine.</p><p>La légende ajoute qu'un bossu de la rue Quincampoix louait son dos comme pupitre aux spéculateurs pressés. Impossible de dire si c'est vrai. Mais la rue est restée dans la culture populaire, jusqu'au roman Le Bossu de Paul Féval, en 1857.</p>"
+    },
+    {
+      "h2": "Pourquoi tout s'est effondré en 1720 ?",
+      "html": "<p><strong>Parce que les billets servaient à acheter des actions, et que les actions ne valaient que la confiance dans les billets : le jour où les gens ont voulu de l'or, il n'y en avait pas assez.</strong></p><p>Pour soutenir le cours, la Banque royale imprime. Le 30 décembre 1719, elle a déjà émis 620 millions de livres de billets, selon Hérodote. Le 5 mars 1720, Law fixe le prix de l'action à 9 000 livres et la rend échangeable contre des billets. Résultat : chaque vendeur d'actions repart avec du papier tout neuf, qui fait monter les prix de tout le reste.</p><p>Les plus malins sentent le vent tourner et réclament de l'or contre leurs billets. Le 21 mai 1720, un arrêt réduit d'un coup la valeur des actions et des billets. Il est annulé dès le 27 mai, raconte François Velde, mais le mal est fait. Plus personne ne croit au papier.</p><p>Le 17 juillet 1720, devant les guichets de la Banque royale, rue Vivienne, la foule veut récupérer son argent. La bousculade fait une quinzaine de morts, selon La finance pour tous. Le cours, lui, plonge : 2 000 livres en septembre 1720, 1 000 en décembre, d'après Wikipedia.</p>"
+    },
+    {
+      "h2": "Qu'est devenu John Law ?",
+      "html": "<p><strong>Renvoyé le 29 mai 1720, Law quitte la France en décembre 1720, presque sans un sou, et meurt à Venise le 21 mars 1729.</strong></p><p>Les sources ne s'accordent pas sur le jour exact de sa fuite : le 9 décembre selon Vikidia, une arrivée à Bruxelles le 22 décembre selon Wikipedia. Il finira sa vie comme il l'avait commencée, en jouant.</p><p>Pour les épargnants, le bilan est rude. Ceux qui avaient acheté au sommet, à 10 000 livres, ne récupèrent presque rien. En septembre 1721, l'action est retombée à 500 livres, son prix de départ. Il y a eu aussi des gagnants : ceux qui avaient vendu à temps, ou qui avaient remboursé leurs dettes avec des billets dévalués. C'est l'un des premiers grands transferts de richesse par la spéculation.</p>"
+    },
+    {
+      "h2": "Qu'est-ce que le système de Law a laissé derrière lui ?",
+      "html": "<p><strong>Une méfiance durable des Français envers l'État et les banques, et la toute première Bourse de Paris, créée par un arrêt du 24 septembre 1724.</strong></p><p>La faillite a marqué les esprits pour longtemps, rappelle La finance pour tous. Pour remettre de l'ordre dans le désordre de la rue Quincampoix, l'État crée une bourse officielle, avec ses règles et ses agents de change. Paris devient le centre financier du pays.</p><p>Et l'idée de Law ? Elle n'était pas folle. Aujourd'hui, tout l'argent que tu utilises est du papier ou des chiffres sur un écran, garantis par une banque centrale. La différence, c'est que la Banque centrale européenne a des règles et n'est pas aussi l'actionnaire d'une société coloniale. Law avait mis la même personne aux commandes de la monnaie, de la dette et de la bourse. Sans garde-fou, l'imprimante a tourné jusqu'à casser.</p><p>Le schéma ressemble beaucoup à la <a href=\"/histoire/tulipomanie-1637-premiere-bulle-speculative\">tulipomanie</a> un siècle plus tôt, et annonce le <a href=\"/histoire/krach-de-1929-jeudi-noir-wall-street\">jeudi noir de Wall Street</a>. Sur l'île de Dodje, c'est au phare que tu apprends à reconnaître ce moment où une action ne parle plus de l'entreprise, mais seulement de son prix.</p>"
+    }
+  ],
+  "lesson": "Quand tout le monde achète une action parce qu'elle monte, et pas parce que l'entreprise gagne de l'argent, prends du recul. Diversifie, n'investis que ce que tu peux laisser longtemps, et méfie-toi d'un système où la même personne fixe les règles et vend le produit.",
+  "definitions": [
+    { "term": "Système de Law", "definition": "Le montage financier de John Law entre 1716 et 1720 : une banque qui émet du papier-monnaie et une compagnie coloniale dont les actions remplacent la dette de l'État." },
+    { "term": "Livre tournois", "definition": "L'unité de compte de la monnaie française sous l'Ancien Régime." },
+    { "term": "Papier-monnaie", "definition": "Des billets qui servent de monnaie à la place des pièces d'or ou d'argent. Leur valeur repose sur la confiance dans celui qui les émet." }
+  ],
+  "faq": [
+    { "question": "C'est quoi le système de Law ?", "answer": "C'est le plan de l'Écossais John Law pour sauver les finances de la France entre 1716 et 1720. Il reposait sur une banque qui émettait des billets et sur la Compagnie des Indes, dont les actions servaient à rembourser la dette de l'État." },
+    { "question": "Pourquoi le système de Law a fait faillite ?", "answer": "La Banque royale a imprimé trop de billets pour soutenir le cours des actions. Quand les épargnants ont voulu échanger leurs billets contre de l'or, en mai 1720, la confiance s'est effondrée et le cours avec." },
+    { "question": "Combien valait l'action de la Compagnie des Indes ?", "answer": "Émise à 500 livres en 1719, elle s'échangeait à 10 000 livres en janvier 1720, selon Hérodote. Elle retombe à 1 000 livres en décembre 1720, puis à 500 livres en septembre 1721." },
+    { "question": "Qu'est-il arrivé à John Law ?", "answer": "Renvoyé en mai 1720, il quitte la France en décembre 1720 pour Bruxelles. Il meurt à Venise le 21 mars 1729." },
+    { "question": "Que s'est-il passé rue Quincampoix ?", "answer": "C'est la rue de Paris où se négociaient les actions de la Compagnie des Indes en 1719 et 1720. La foule de spéculateurs y était telle que l'État a ensuite créé une bourse officielle, en 1724." }
+  ],
+  "internalLinks": [
+    { "href": "/histoire/tulipomanie-1637-premiere-bulle-speculative", "label": "Tulipomanie : la première bulle" },
+    { "href": "/histoire/krach-de-1929-jeudi-noir-wall-street", "label": "Le jeudi noir de Wall Street" },
+    { "href": "/guides/comprendre-la-bourse", "label": "Comprendre la bourse sans jargon" },
+    { "href": "/actualites/bulle-ia-2026-valorisations-investissements-risques", "label": "Bulle de l'IA en 2026 ?" }
+  ],
+  "calculs": [
+    "10 000 livres / 500 livres = 20, soit une action multipliée par 20 (x20).",
+    "De 10 000 livres en janvier 1720 à 1 000 livres en décembre 1720 : (1 000 - 10 000) / 10 000 = -90 %.",
+    "Une quinzaine de morts = environ 15 morts.",
+    "2,000 livres (notation anglaise) = 2 000 livres ; 1,000 livres = 1 000 livres."
+  ],
+  "sources": [
+    {
+      "label": "Hérodote, « 2 mai 1716 - 26 janvier 1721 : le Système de Law »",
+      "url": "https://www.herodote.net/2_mai_1716_26_janvier_1721-evenement-17160502.php",
+      "extrait": "La charge annuelle de remboursement de la dette atteint 165 millions de livres. Dans les caisses, il ne reste que 800 000 livres de trésorerie. Le 2 mai 1716, en dépit de l'hostilité des financiers un édit autorise John Law, avec un capital de six millions de livres réparties en 1 200 actions de 5 000 livres. Par un édit du 4 décembre 1718, elle devient par ailleurs Banque royale. Les mères s'échangent à 5000 livres en septembre 1719 et même 10.000 livres en janvier 1720. Le 30 décembre 1719, la Banque royale a déjà émis des billets pour un montant virtuel de 620 millions de livres. Le 5 janvier 1720, Law devient contrôleur général des finances. Law fixe le 5 mars 1720 le prix des actions de la Compagnie à 9 000 livres."
+    },
+    {
+      "label": "La finance pour tous (IEFP), « 17 juillet 1720 : la bousculade de la rue Vivienne et la chute du Système de Law »",
+      "url": "https://www.lafinancepourtous.com/decryptages/finance-et-societe/il-etait-une-fois-leconomie/17-juillet-1720-la-bousculade-de-la-rue-vivienne-et-la-chute-du-systeme-de-law/",
+      "extrait": "La dette publique française s'élève à plus de 2 milliards de livres. En 1717, Law crée la Compagnie d'Occident. La Banque devient Banque Royale officiellement à partir du 1er janvier 1719. D'une valeur nominale de 500 livres, le cours des actions de la Compagnie dépasse la barre des 9 000 livres. Law est nommé contrôleur général des Finances en janvier 1720. Le 17 juillet 1720, un mouvement de foule rue Vivienne provoque la mort d'une quinzaine de personnes. Bourse instituée par l'arrêt du 24 septembre 1724."
+    },
+    {
+      "label": "François Velde, « Government Equity and Money: John Law's System in 1720 France », Federal Reserve Bank of Chicago (WP 2003-31)",
+      "url": "https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf",
+      "extrait": "200,000 shares at 500L each, payable in government bonds (billets d'Etat) at face value. 50,000 at 550L each in cash. 50,000 at 1,000L each in cash. 300,000 at 5,000L each in cash. The price of the Company's share peaked, at the beginning of 1720. Law devalued both the shares and the notes by roughly equal amounts. On May 27 the devaluation of May 21 was rescinded."
+    },
+    {
+      "label": "Wikipedia (en), « Mississippi Company »",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_Company",
+      "extrait": "In 1718, there were only 700 Europeans in Louisiana. The market price of company shares eventually reached the peak of 10,000 livres. By September 1720 the price of shares in the company had fallen to 2,000 livres and to 1,000 by December. By September 1721 share prices had dropped to 500 livres, where they had been at the beginning."
+    },
+    {
+      "label": "Wikipedia (en), « John Law (economist) »",
+      "url": "https://en.wikipedia.org/wiki/John_Law_(economist)",
+      "extrait": "Born: 21 April 1671, Edinburgh. On 9 April 1694, John Law fought a duel with another British dandy, Edward Wilson, in Bloomsbury Square, London. The Regent then appointed Law as Controller-General of Finances on 5 January 1720. On 29 May 1720, Law was dismissed as Comptroller-General of Finances. Law moved to Brussels on 22 December 1720 in impoverished circumstances. Died: 21 March 1729, Venice."
+    },
+    {
+      "label": "Vikidia, « Système de Law »",
+      "url": "https://fr.vikidia.org/wiki/Syst%C3%A8me_de_Law",
+      "extrait": "La Banque générale, renommée par la suite Banque royale, est fondée en 1716 ; elle s'installe rue Quincampoix. Le 9 décembre 1720, Law s'enfuit à Bruxelles. Il n'a plus un sou vaillant. Law meurt à Venise en 1729. Dans Le Bossu de Paul Féval, en 1857, le héros Henri de Lagardère apparaît rue Quincampoix."
+    },
+    {
+      "label": "Lycée Kléber, fiche « Le système de Law »",
+      "url": "https://lycee-kleber.com.fr/wp-content/uploads/2019/02/systeme law.pdf",
+      "extrait": "Á la mort de Louis XIV, en 1715, les caisses de l'Etat sont vides. La solution séduit le Régent qui autorise en 1716 l'ouverture de la Banque générale qui deviendra Banque Royale en 1718. En mai 1720 le système s'écroule, les détenteurs de billets et d'actions sont ruinés. Cette faillite entraînera une grande méfiance vis à vis de l'Etat et des banques."
+    },
+    {
+      "label": "Citéco, « Première émission de papier-monnaie en France »",
+      "url": "https://citeco.fr/10000-years-history-economics/great-discoveries/first-paper-money-issuance-in-france",
+      "extrait": "In 1716, the Banque Générale established by John Law issued on a larger scale paper money against gold, with the guarantee of the regent Philippe d'Orléans from 1718. In particular by the Scottish banker Law, who went bankrupt in 1720. Rue Quincampoix in 1720 at the time of the system of John Law (1671-1729)."
+    }
+  ]
+}
