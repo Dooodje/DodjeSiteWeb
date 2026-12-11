@@ -1,0 +1,98 @@
+{
+  "reseau": "x",
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "id": "2026-12-11-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Euro numérique : accord européen dans la nuit du 9 au 10 décembre. Émission visée en 2029, plafond autour de 3 000 € par personne, 0 € d'intérêts.\n\nCe n'est pas encore une loi : le texte doit être formellement approuvé. La BCE vise un pilote au second semestre 2027, puis une première émission en 2029. Les commerces auraient 18 mois pour l'accepter en caisse.\n\nPayer et recevoir serait gratuit, mais ton solde ne rapporterait rien, comme un billet. Au-delà du plafond, l'excédent part vers ton compte bancaire. Exemple : 2 500 € dans ton portefeuille, ton salaire de 1 800 € arrive, 500 € entrent et 1 300 € vont sur ton compte.\n\nAucune démarche avant 2029. Si quelqu'un te propose d'ouvrir ton compte euro numérique aujourd'hui, c'est une arnaque. Le même accord oblige aussi les commerces à accepter les billets et pièces.",
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "extrait": "Council and Parliament secure agreement on digital euro and cash safeguards (10 December 2026). The text must now be finalised and formally endorsed by both the Council and the European Parliament. It will be for the ECB itself to decide on the timeline for the digital euro's first issuance. A pilot exercise is expected to take place in 2027. Businesses will have 18 months to start accepting it at physical points of sale. Basic services free for consumers; interchange and merchant service charges will be capped. The overall holding limit may be adjusted every two years. Shops and businesses in the EU must accept euro notes and coins, with few exceptions; 'no cash' signs will be banned."
+        },
+        {
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.fr.html",
+          "extrait": "Les particuliers pourraient utiliser gratuitement l'euro numérique dans les magasins, sur Internet ou entre eux. L'euro numérique coexisterait avec les espèces, sans s'y substituer. Dans le cas de paiements hors ligne, seul le payeur et le bénéficiaire connaîtraient les détails de la transaction. L'exercice devrait débuter au second semestre 2027 et durera 12 mois. Une première émission potentielle de l'euro numérique en 2029. Comme pour les espèces, aucun intérêt ne serait payé sur les avoirs. La BCE a testé des limites allant jusqu'à 3 000 euros par personne. Coûts de développement estimés à 1,3 milliard d'euros, coûts d'exploitation d'environ 320 millions d'euros par an."
+        },
+        {
+          "url": "https://www.boursorama.com/bourse/actualites/les-institutions-de-l-ue-s-accordent-sur-un-cadre-juridique-pour-l-euro-numerique-41b0b4abc22efa50d17d7b6c31e06e76",
+          "extrait": "La BCE avait déclaré qu'elle comptait être prête à émettre l'euro numérique en 2029. La limite serait plafonnée à environ 3.000 € par personne. Les entreprises disposeront d'un délai de 18 mois à compter de la première mise à disposition. Un projet pilote était attendu en 2027."
+        }
+      ],
+      "calculs": [
+        "Plafond 3 000 € - solde 2 500 € = 500 € qui restent en euros numériques ; salaire 1 800 € - 500 € = 1 300 € vers le compte bancaire lié",
+        "3 000 € à 0 % d'intérêt pendant 1 an = 0 €",
+        "Émission en 2029 + 18 mois = acceptation obligatoire en caisse en 2030 au plus tôt"
+      ]
+    },
+    {
+      "id": "2026-12-11-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "« 5 % par mois, c'est que 5 %. » Sur 12 mois, 1 000 € deviennent 1 796 €.\n\n1 000 × 1,05, douze fois de suite : près de 80 % de gain en un an. L'AMF le range parmi ses signaux d'alerte : des rendements très élevés promis à coup sûr.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "5 % par mois = +80 % en un an"
+      },
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde",
+          "extrait": "Si la société ne figure pas sur les listes noires, vérifiez qu'elle dispose des autorisations nécessaires pour exercer son activité en France. I-SCAN donne accès aux listes noires de plus de 150 régulateurs. Signaux d'alerte : vous ne connaissez pas la personne qui vous contacte, on vous promet des rendements très élevés et sans risque, vous devez décider rapidement, virement vers un RIB à l'étranger. Test de risque d'arnaque sur protectepargne.amf-france.org."
+        }
+      ],
+      "calculs": [
+        "1 000 € placés à 5 % par mois pendant 12 mois : 1 000 × 1,05^12 = 1 795,86 €, soit environ 1 796 € et près de 80 % de gain en un an"
+      ]
+    },
+    {
+      "id": "2026-12-11-x-3",
+      "heure": "18:00",
+      "rubrique": "histoire",
+      "texte": "Le 11 décembre 2008, Bernard Madoff est arrêté à New York. La veille, il a avoué à ses proches que son fonds était « une gigantesque pyramide de Ponzi » : il payait les anciens clients avec l'argent des nouveaux.\n\nSes relevés affichaient environ 10 % par an, sans à-coups. Un analyste avait pourtant alerté la SEC dès 2000 : seulement 3 mois de baisse, contre 26 pour le marché. Six alertes sérieuses entre 1992 et 2008, rien n'a bougé.\n\nLe réflexe à garder : un rendement trop régulier doit te faire douter, pas te rassurer. En 2024, les victimes avaient récupéré 93,71 % de leurs pertes, après 16 ans de procédures.",
+      "sources": [
+        {
+          "url": "https://justice.gov/archive/usao/nys/pressreleases/December08/madoffarrestpr.pdf",
+          "extrait": "MADOFF, the founder of Bernard L. Madoff Investment Securities LLC and former Chairman of the NASDAQ Stock Market, was charged with one count of securities fraud. On December 10, 2008, MADOFF informed the Senior Employees, in substance, that his investment advisory business was a fraud. He was finished, it's all just one big lie, basically, a giant Ponzi scheme. MADOFF also stated that he estimated the losses from this fraud to be at least approximately $50 billion. He had approximately $200-300 million left, and planned to use that money to make payments to certain selected employees, family, and friends. Provided executions since its inception in 1960."
+        },
+        {
+          "url": "https://SEC.gov/files/oig-509-exec-summary.pdf",
+          "extrait": "The SEC received six substantive complaints that raised significant red flags concerning Madoff's hedge fund operations between June 1992 and December 2008 when Madoff confessed. The OIG investigation found the SEC conducted two investigations and three examinations. In May 2000, Harry Markopolos provided the SEC's Boston District Office a complaint. In March 2001, Markopolos provided the BDO with a second complaint, showing only three down months versus the market's 26 down months. In October 2005, Markopolos provided a third version. MARHedge: reported losses of no more than 55 basis points in just four of the past 139 consecutive months."
+        },
+        {
+          "url": "https://www.justice.gov/archives/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery",
+          "extrait": "MVF has paid over $4.3 billion from forfeited funds to 40,930 victims in 127 countries. With this distribution, over 40,000 victims in the Madoff scheme will have recovered 93.71% of their fraud losses. Monday, December 30, 2024."
+        }
+      ],
+      "calculs": [
+        "Arrestation en 2008, aujourd'hui 2026 : 2026 - 2008 = 18 ans.",
+        "Né en 1938, arrêté en 2008 : 2008 - 1938 = 70 ans.",
+        "Environ 10 % de 1 000 € = environ 100 € par an.",
+        "55 points de base = 0,55 %.",
+        "Confiscation de 170 799 000 000 dollars = environ 170,8 milliards de dollars.",
+        "Fils Mark mort le 11 décembre 2010, deuxième anniversaire de l'arrestation du 11 décembre 2008 : 2 ans.",
+        "De décembre 2008 à fin 2024 : 16 ans de procédures.",
+        "Mort le 14 avril 2021 (date de l'article de PBS « died in a federal prison early Wednesday »).",
+        "« just four of the past 139 consecutive months » = 4 mois de pertes sur 139 mois.",
+        "« only three down months » = 3 mois de baisse, contre 26 pour le marché."
+      ]
+    },
+    {
+      "id": "2026-12-11-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Avant d'envoyer de l'argent à une plateforme de placement, vérifie-la sur la liste noire de l'AMF et sur I-SCAN, qui couvre plus de 150 régulateurs. Cinq minutes ce week-end, avant le virement.\n\nSeuls 9 % des candidats à l'achat le font, selon l'enquête de l'AMF.",
+      "sources": [
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde",
+          "extrait": "Si la société ne figure pas sur les listes noires, vérifiez qu'elle dispose des autorisations nécessaires pour exercer son activité en France. I-SCAN donne accès aux listes noires de plus de 150 régulateurs. Signaux d'alerte : vous ne connaissez pas la personne qui vous contacte, on vous promet des rendements très élevés et sans risque, vous devez décider rapidement, virement vers un RIB à l'étranger. Test de risque d'arnaque sur protectepargne.amf-france.org."
+        },
+        {
+          "url": "https://www.jechange.fr/banques/news/arnaques-cryptos-1-francais-sur-4-vise-8-pourcent-perdu-argent-enquete-amf",
+          "extrait": "66 % ignorent qu'on peut vérifier, 9 % l'ont fait."
+        }
+      ]
+    }
+  ]
+}
