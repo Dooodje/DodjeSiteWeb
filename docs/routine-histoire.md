@@ -13,7 +13,7 @@ Objectif : **3 histoires par semaine** sur l'histoire de l'économie, de la bour
 1. `node scripts/contenu.mjs sujets histoire` : ce qui est déjà publié.
 2. Ouvre `data/histoire-calendrier.json`.
    - **Priorité 1** : un sujet dont l'`anniversaire` (MM-JJ) tombe dans les 5 prochains jours. L'angle « il y a X ans, jour pour jour » marche très bien sur Google Discover.
-   - **Priorité 2** : le premier sujet de la liste qui n'est pas encore publié. Entre deux sujets, préfère celui que les gens cherchent par son nom (« krach de 1929 », « Lehman Brothers », « bulle internet ») : la rubrique ne fait que 100 impressions par mois (relevé du 4/12/2026), Google n'y trouve pas encore de demande.
+   - **Priorité 2** : le premier sujet de la liste qui n'est pas encore publié. Entre deux sujets, préfère celui que les gens cherchent par son nom (« krach de 1929 », « Lehman Brothers », « bulle internet ») : la rubrique fait environ 360 impressions sur 28 jours (relevé du 11/12/2026, `data/seo-priorites.json`), concentrées sur les sujets cherchés par leur nom (corralito : position 5, CTR 2,2 %, le meilleur des articles des routines).
    - Titre : commence par le nom que les gens tapent (« Corralito », « Tulipomanie »), puis la date et le fait marquant. Le seul clic de la rubrique est venu de « corralito », publié 4 jours avant l'anniversaire.
    - Tu peux aussi choisir un sujet hors liste s'il est lié à l'actualité de la semaine (un krach qui rappelle 1929, une nouvelle bulle...). Ajoute-le alors à la liste avec `"publie": true`.
 3. Une fois publié, passe `"publie": true` sur le sujet dans `data/histoire-calendrier.json`.
@@ -23,6 +23,7 @@ Objectif : **3 histoires par semaine** sur l'histoire de l'économie, de la bour
 - 3 à 6 sources sérieuses : Banque de France (fiches « Mot de l'actu », ABC de l'économie), Citéco, BnF/Gallica, INSEE, AMF, BCE, Fed, BIS, FMI, encyclopédies (Universalis, Wikipedia pour croiser les dates), livres d'histoire économique connus.
 - Croise chaque date et chaque chiffre sur au moins 2 sources quand c'est possible. Si les sources divergent, dis-le (« entre 2 000 et 3 000 florins selon les récits »).
 - Sépare clairement le prouvé de la légende (comme le marin et son bulbe de tulipe).
+- Pour chaque section, au moins une source de référence quand elle existe (Banque de France, Citéco, BnF/Gallica, INSEE, Fed, BCE) : les moteurs IA citent plus volontiers une page qui s'appuie sur une institution. Wikipedia et Vikidia servent à croiser, pas à fonder.
 - Recopie dans chaque `extrait` les phrases avec les chiffres et les dates que tu utilises (120 mots maximum par extrait).
 
 ## 4. Écrire

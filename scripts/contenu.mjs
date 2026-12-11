@@ -389,22 +389,73 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
       warnings.push(`même sujet que ${p.href} (« ${p.title} ») ? Voir « Sujet déjà traité » dans docs/routine-actu.md avant de publier`)
     }
   }
+
+  // Séries récurrentes (data/seo-priorites.json) : un sujet qui revient chaque mois ou chaque année garde UNE URL.
+  // Une nouvelle page par mois repart de zéro sur Google ; la même URL mise à jour garde sa position et ses liens.
+  if (kind === 'actu' && !exists) {
+    const serie = seriesFor(a)
+    if (serie && serie.slug !== a.slug) {
+      errors.push(`sujet de la série « ${serie.sujet} » : mets à jour /actualites/${serie.slug} (content/actualites/${serie.slug}.json, même slug, "update": true) au lieu de créer une page (docs/routine-actu.md, point 2)`)
+    }
+  }
   return { errors, warnings }
+}
+
+const normKw = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
+
+// Série récurrente dont relève l'article (mot-clé principal ou titre), si sa page existe en JSON.
+export function seriesFor(a) {
+  const series = readJson('data/seo-priorites.json', {}).seriesRecurrentes || []
+  const hay = ` ${normKw(`${a.primaryKeyword} ${a.title}`)} `
+  return series.find((s) => s.slug && fs.existsSync(path.join(rootDir, 'content/actualites', `${s.slug}.json`)) &&
+    (s.motsCles || []).some((k) => hay.includes(` ${normKw(k)} `))) || null
 }
 
 /* ------------------------------------------------------------------ rendu */
 
 export const imageUrl = (slug, key = '16x9') => `/img/articles/${slug}-${key}.png`
 
+// Articles voisins dans le temps, même rubrique (actu ou histoire) : le précédent et le suivant.
+// Chaque article reçoit ainsi au moins deux liens internes (de ses deux voisins) en plus du hub,
+// et le dernier publié est lié dès sa sortie par celui d'avant (voir relinkAll, lancé à chaque publication).
+export function sequenceNeighbours(kind, slug, pages) {
+  const dir = KINDS[kind].dir
+  const self = `/${dir}/${slug}`
+  const seq = pages
+    .filter((p) => p.href.startsWith(`/${dir}/`) && p.date)
+    .sort((x, y) => x.date.localeCompare(y.date) || x.href.localeCompare(y.href))
+  const i = seq.findIndex((p) => p.href === self)
+  if (i === -1) return { older: seq[seq.length - 1] || null, newer: null }
+  return { older: seq[i - 1] || null, newer: seq[i + 1] || null }
+}
+
 function relatedLinks(kind, a, pages) {
   const taken = new Set([`/${KINDS[kind].dir}/${a.slug}`, ...a.internalLinks.map((l) => l.href)])
   const subject = `${a.title} ${a.primaryKeyword} ${a.kicker}`
-  return pages
+  const topical = pages
     .filter((p) => !taken.has(p.href) && /^\/(actualites|histoire|blog|guides)\//.test(p.href))
     .map((p) => ({ ...p, score: overlap(subject, p.title) }))
     .filter((p) => p.score >= 0.25)
     .sort((x, y) => y.score - x.score || (y.href.startsWith(`/${KINDS[kind].dir}/`) ? 1 : 0) - (x.href.startsWith(`/${KINDS[kind].dir}/`) ? 1 : 0))
+  // Pas assez de pages proches : on complète avec les voisins de la même rubrique (jamais de bloc vide).
+  const { older, newer } = sequenceNeighbours(kind, a.slug, pages)
+  return [...topical, newer, older]
+    .filter((p, i, arr) => p && !taken.has(p.href) && arr.findIndex((q) => q && q.href === p.href) === i)
     .slice(0, 3)
+}
+
+// Fil d'Ariane (données structurées) : Google l'affiche à la place de l'URL dans les résultats.
+function breadcrumbLd(kind, a) {
+  const cfg = KINDS[kind]
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Dodje', item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: cfg.label, item: `${SITE}/${cfg.dir}` },
+      { '@type': 'ListItem', position: 3, name: a.title, item: `${SITE}/${cfg.dir}/${a.slug}` }
+    ]
+  }
 }
 
 export function renderArticle(kind, a, { published, modified, pages = [] } = {}) {
@@ -481,7 +532,8 @@ export function renderArticle(kind, a, { published, modified, pages = [] } = {})
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/dodje-apple-touch.png">
     <link rel="stylesheet" href="../styles.css">
     <script type="application/ld+json">${json(ld)}</script>
-    <script type="application/ld+json">${json(faqLd)}</script>${a.design === 'v2' ? `
+    <script type="application/ld+json">${json(faqLd)}</script>
+    <script type="application/ld+json">${json(breadcrumbLd(kind, a))}</script>${a.design === 'v2' ? `
     <script src="/editorial-v2.js" defer></script>` : ''}
 </head>
 <body>
@@ -574,6 +626,11 @@ function articleV2(kind, a, { published, modifiedIso, minutes, related, pages })
   const next = [...related, ...a.internalLinks.map((l) => byHref.get(l.href) || null).filter((p) => p && /^\/(actualites|histoire|blog|guides)\//.test(p.href))]
     .filter((p, i, arr) => arr.findIndex((q) => q.href === p.href) === i).slice(0, 3)
   const cardImg = (href) => `/img/articles/${href.split('/').pop()}-1x1.png`
+  // Précédent et suivant de la même rubrique, en lien texte s'ils ne sont pas déjà dans les cartes.
+  const { older, newer } = sequenceNeighbours(kind, a.slug, pages)
+  const seq = [[older, 'prev', `${kind === 'histoire' ? 'Histoire' : 'Actu'} précédente`], [newer, 'next', `${kind === 'histoire' ? 'Histoire' : 'Actu'} suivante`]]
+    .filter(([p]) => p && !next.some((q) => q.href === p.href) && !a.internalLinks.some((l) => l.href === p.href))
+    .map(([p, rel, label]) => ({ p, rel, label }))
   const quiz = a.quiz ? `
             <aside class="v2-block v2-quiz ed-quiz" data-reveal>
                 <p class="v2-tag">Mini-quiz</p>
@@ -632,7 +689,7 @@ ${appCardV2()}${next.length ? `
                 <div class="v2-next__grid">
                     ${next.map((p) => `<a class="v2-card" href="${p.href}"><img src="${cardImg(p.href)}" alt="" width="1200" height="675" loading="lazy" decoding="async"><span>${e(p.title)}</span></a>`).join('\n                    ')}
                 </div>
-                <p class="v2-next__all"><a href="/${cfg.dir}">${cfg.back}</a>${a.internalLinks.filter((l) => !next.some((p) => p.href === l.href)).map((l) => `<a href="${e(l.href)}">${e(l.label)}</a>`).join('')}</p>
+                <p class="v2-next__all"><a href="/${cfg.dir}">${cfg.back}</a>${a.internalLinks.filter((l) => !next.some((p) => p.href === l.href)).map((l) => `<a href="${e(l.href)}">${e(l.label)}</a>`).join('')}${seq.map((s) => `<a href="${s.p.href}" rel="${s.rel}">${s.label} : ${e(s.p.title)}</a>`).join('')}</p>
             </nav>
 ` : ''}
             <details class="v2-more">
@@ -720,6 +777,33 @@ export function renderAllHubs() {
   renderHomeLatest()
 }
 
+// Maillage : re-rend chaque article JSON publié avec l'inventaire du jour (pages proches, précédent, suivant).
+// Les dates de publication et de mise à jour sont reprises de la page en ligne : seul le maillage change,
+// jamais le fond ni dateModified. Lancé à chaque publication et au déploiement (`contenu.mjs hubs`).
+export async function relinkAll() {
+  const { applyChrome } = await import('./site-chrome.mjs')
+  const pages = [...listPages('actualites'), ...listPages('histoire'), ...listPages('blog'), ...listPages('guides')]
+  const links = new Set(inventory().map((p) => p.href))
+  let changed = 0
+  for (const [kind, cfg] of Object.entries(KINDS)) {
+    if (kind === 'blog') continue
+    const dir = path.join(rootDir, 'content', cfg.dir)
+    if (!fs.existsSync(dir)) continue
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      let a
+      try { a = normalize(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), links) } catch { continue }
+      const rel = `${cfg.dir}/${a.slug}.html`
+      const prev = read(rel)
+      const published = prev?.match(/article:published_time" content="([^"]+)"/)?.[1]
+      if (!published) continue
+      const modified = prev.match(/article:modified_time" content="([^"]+)"/)?.[1] || published
+      const html = applyChrome(renderArticle(kind, a, { published, modified, pages }), rel)
+      if (html !== prev) { writeFile(rel, html); changed++ }
+    }
+  }
+  return changed
+}
+
 /* ------------------------------------------------------------------ publication */
 
 export function loadArticle(file) {
@@ -760,6 +844,9 @@ export function publish(file, { now = new Date() } = {}) {
     log.published.push({ slug: a.slug, date: published.slice(0, 10), title: a.title, engine: 'claude-scheduled' })
     writeFile(cfg.log, JSON.stringify(log, null, 2) + '\n')
     renderAllHubs()
+    return relinkAll()
+  }).then((relinked) => {
+    if (relinked > 1) console.log(`✓ Maillage : ${relinked - 1} autre(s) article(s) relié(s)`)
     console.log(`✓ Publié : ${rel} (${SITE}/${cfg.dir}/${a.slug})`)
     return { ok: true, rel, url: `${SITE}/${cfg.dir}/${a.slug}` }
   })
@@ -781,7 +868,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       process.exit(res.ok ? 0 : 1)
     } else if (cmd === 'hubs') {
       renderAllHubs()
-      console.log('✓ Hubs et accueil à jour.')
+      const relinked = await relinkAll()
+      console.log(`✓ Hubs et accueil à jour, maillage : ${relinked} article(s) re-rendu(s).`)
     } else if (cmd === 'sujets') {
       const kinds = arg ? [arg] : ['actu', 'histoire']
       for (const k of kinds) for (const p of sortedPages(k)) console.log(`${p.date.slice(0, 10) || '????-??-??'}  ${p.href}  ${p.title}`)

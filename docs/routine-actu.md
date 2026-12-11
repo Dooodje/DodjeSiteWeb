@@ -16,7 +16,11 @@ Tu travailles seul : personne ne relit avant publication. Le contrôle (`scripts
 
 ## 2. Choisir LE sujet
 
-**D'abord, lis `data/seo-priorites.json`** (relevé Search Console). Ordre de priorité :
+**D'abord, lis `data/seo-priorites.json`** (relevé Search Console). Si son champ `releve` a plus de 14 jours, continue quand même mais signale-le dans ton compte rendu.
+
+**Séries récurrentes (`seriesRecurrentes`).** Inflation, SMIC, prime de Noël, chèque énergie, virements de Noël, Pass Navigo… : un sujet qui revient chaque mois ou chaque année garde **une seule URL**. Tu mets à jour la page de la série (même slug, `"update": true`, nouveau titre avec le nouveau chiffre et la nouvelle date), tu ne crées jamais « inflation-decembre-2026 » à côté d'« inflation-novembre-2026 ». La garde refuse une nouvelle page sur un sujet de série. Une nouvelle page repart de zéro sur Google ; la même URL mise à jour garde sa position, ses liens et ses impressions. Si tu lances un sujet qui reviendra (calendrier CAF, taux du Livret A…), choisis un slug durable sans mois (ex. `calendrier-versement-caf-rsa-2027`) et signale-le dans ton compte rendu pour l'ajouter aux séries.
+
+Ordre de priorité :
 1. **Mettre à jour une page qui a déjà des impressions** (`pagesAvecImpressions`) quand un fait nouveau et officiel la rend incomplète ou dépassée (chiffre définitif de l'Insee, décret SMIC, taux publié). Une page qui a déjà une position sur Google remonte plus vite qu'une page neuve. Page avec un fichier `content/actualites/<slug>.json` : même slug, `"update": true`. Page sans fichier JSON : ne la réécris pas, signale-la dans ton compte rendu.
 2. **Anticiper** : un sujet de `calendrierRecherche` dont la fenêtre `publierEntre` est ouverte. Les pages Black Friday publiées 8 jours avant l'événement sont montées en première page (positions 5 à 10) et ont fait 75 % des impressions du site fin novembre. Un sujet que les gens chercheront dans 3 à 15 jours vaut plus qu'un fait d'hier.
 3. Sinon, l'actu du jour, comme ci-dessous.

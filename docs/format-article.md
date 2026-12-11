@@ -38,4 +38,6 @@ Ce que le script fait à la publication :
 - page HTML dans le design éditorial, titre « … | Dodje », auteur Dodje Solutions, données structurées (NewsArticle ou Article, FAQPage), image (créée au déploiement) ;
 - carte en tête du hub (`/actualites` ou `/histoire`) (rien n'est ajouté sur l'accueil : son contenu visible ne change jamais) ;
 - entrée dans le journal (`data/actu-auto-log.json` ou `data/histoire-log.json`), repris par le sitemap, le sitemap Google News (actus), le flux RSS et llms.txt au déploiement ;
+- maillage : le bloc « À lire ensuite » prend les pages les plus proches du sujet, complétées par l'actu (ou l'histoire) précédente et suivante. À chaque publication et à chaque déploiement, tous les articles JSON sont re-rendus avec l'inventaire du jour (sans changer leur fond ni leur date de mise à jour) : un nouvel article est lié dès sa sortie par celui d'avant ;
+- données structurées : NewsArticle ou Article (avec `citation` = tes sources), FAQPage et BreadcrumbList (Dodje › rubrique › article) ;
 - au déploiement : IndexNow (Bing, Yandex, Seznam...) reçoit les nouvelles URL.

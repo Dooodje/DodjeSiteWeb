@@ -7,10 +7,22 @@
   "metaDescription": "Pass Navigo 2027 : 93,40 € par mois et 1 027,40 € par an au 1er janvier. Ticket à 2,60 €, Liberté+ ou forfait : le calcul pour payer moins.",
   "bluf": "Au 1er janvier 2027, le passe Navigo mois toutes zones passe de 90,80 € à 93,40 €, soit 2,60 € de plus. L'annuel passe de 998,80 € à 1 027,40 €, le ticket métro-train-RER de 2,55 € à 2,60 €. La hausse de 2,8 % a été votée le mercredi 9 décembre 2026 par Île-de-France Mobilités. Salarié, ton employeur doit t'en rembourser au moins 50 %.",
   "keyFigures": [
-    { "value": "93,40 €", "label": "Navigo mois toutes zones au 1er janvier 2027 (90,80 € en 2026)" },
-    { "value": "1 027,40 €", "label": "Navigo annuel toutes zones, le prix de 11 mois" },
-    { "value": "2,60 €", "label": "ticket métro-train-RER à l'unité (2,55 € en 2026)" },
-    { "value": "46,70 €", "label": "ce que paie un salarié remboursé à 50 % pour un Navigo mois" }
+    {
+      "value": "93,40 €",
+      "label": "Navigo mois toutes zones au 1er janvier 2027 (90,80 € en 2026)"
+    },
+    {
+      "value": "1 027,40 €",
+      "label": "Navigo annuel toutes zones, le prix de 11 mois"
+    },
+    {
+      "value": "2,60 €",
+      "label": "ticket métro-train-RER à l'unité (2,55 € en 2026)"
+    },
+    {
+      "value": "46,70 €",
+      "label": "ce que paie un salarié remboursé à 50 % pour un Navigo mois"
+    }
   ],
   "keyPoints": [
     "Selon Île-de-France Mobilités, le Navigo mois toutes zones coûte 93,40 € au 1er janvier 2027, contre 90,80 € en 2026.",
@@ -26,7 +38,7 @@
     },
     {
       "h2": "Pourquoi le Navigo augmente encore en 2027 ?",
-      "html": "<p><strong>La hausse suit une règle fixée en 2023 avec l'État : les tarifs ne peuvent pas monter plus vite que « l'inflation + 1 % », soit 2,8 % pour 2027, d'après Île-de-France Mobilités.</strong> Cette règle s'applique chaque année depuis 2024 et jusqu'en 2031. Autrement dit, tant que les prix montent, le Navigo suivra, avec un point en plus.</p><p>Île-de-France Mobilités avance un autre chiffre : le « vrai prix » du passe mensuel serait de 283 €. La différence est payée par les entreprises et les collectivités. C'est l'argument de l'autorité pour justifier la hausse. Ça ne change rien à ce qui sort de ton compte le mois prochain.</p>"
+      "html": "<p><strong>La hausse suit une règle fixée en 2023 avec l'État. Les tarifs ne peuvent pas monter plus vite que « l'inflation + 1 % », soit 2,8 % pour 2027, d'après Île-de-France Mobilités.</strong> Cette règle s'applique chaque année depuis 2024 et jusqu'en 2031. Autrement dit, tant que les prix montent, le Navigo suivra, avec un point en plus.</p><p>Île-de-France Mobilités avance un autre chiffre : le « vrai prix » du passe mensuel serait de 283 €. La différence est payée par les entreprises et les collectivités. C'est l'argument de l'autorité pour justifier la hausse. Ça ne change rien à ce qui sort de ton compte le mois prochain.</p>"
     },
     {
       "h2": "Navigo mois ou Liberté+ : lequel est le moins cher pour toi ?",
@@ -34,7 +46,7 @@
     },
     {
       "h2": "Le Navigo annuel vaut-il le coup en 2027 ?",
-      "html": "<p><strong>Oui si tu prends les transports toute l'année : le Navigo annuel à 1 027,40 € coûte exactement 11 mois de Navigo mois, selon les tarifs d'Île-de-France Mobilités.</strong> Douze Navigo mois achetés séparément reviennent à 1 120,80 €. L'annuel te fait gagner 93,40 €, un mois offert.</p><p>Il perd son intérêt si tu pars plusieurs semaines l'été, si tu passes en télétravail ou si tu risques de déménager hors d'Île-de-France. Dans ce cas, le Navigo mois, que tu peux sauter un mois sur deux, laisse plus de souplesse.</p><p>Salarié remboursé à 50 %, ton annuel te revient à 513,70 € sur l'année. Service Public précise que l'employeur rembourse un abonnement annuel chaque mois, pendant sa période d'utilisation.</p>"
+      "html": "<p><strong>Oui si tu prends les transports toute l'année. Le Navigo annuel à 1 027,40 € coûte exactement 11 mois de Navigo mois, selon les tarifs d'Île-de-France Mobilités.</strong> Douze Navigo mois achetés séparément reviennent à 1 120,80 €. L'annuel te fait gagner 93,40 €, un mois offert.</p><p>Il perd son intérêt si tu pars plusieurs semaines l'été, si tu passes en télétravail ou si tu risques de déménager hors d'Île-de-France. Dans ce cas, le Navigo mois, que tu peux sauter un mois sur deux, laisse plus de souplesse.</p><p>Salarié remboursé à 50 %, ton annuel te revient à 513,70 € sur l'année. Service Public précise que l'employeur rembourse un abonnement annuel chaque mois, pendant sa période d'utilisation.</p>"
     },
     {
       "h2": "Ce que tu peux faire avant le 1er janvier 2027",
@@ -46,21 +58,54 @@
     }
   ],
   "definitions": [
-    { "term": "Navigo Liberté+", "definition": "Formule sans abonnement : tu valides ta carte Navigo et tu paies chaque trajet le mois suivant, par prélèvement, moins cher qu'un ticket." },
-    { "term": "Forfait toutes zones", "definition": "Le Navigo mois, semaine et annuel est au même prix pour toute l'Île-de-France, quelle que soit la distance." }
+    {
+      "term": "Navigo Liberté+",
+      "definition": "Formule sans abonnement : tu valides ta carte Navigo et tu paies chaque trajet le mois suivant, par prélèvement, moins cher qu'un ticket."
+    },
+    {
+      "term": "Forfait toutes zones",
+      "definition": "Le Navigo mois, semaine et annuel est au même prix pour toute l'Île-de-France, quelle que soit la distance."
+    }
   ],
   "faq": [
-    { "question": "Quel est le prix du pass Navigo en 2027 ?", "answer": "Le Navigo mois toutes zones coûte 93,40 € à partir du 1er janvier 2027, contre 90,80 € en 2026. L'annuel passe à 1 027,40 € et le Navigo semaine à 33,40 €, selon Île-de-France Mobilités." },
-    { "question": "C'est quand l'augmentation du pass Navigo ?", "answer": "Les nouveaux tarifs s'appliquent au 1er janvier 2027. Ils ont été votés par le conseil d'administration d'Île-de-France Mobilités le mercredi 9 décembre 2026." },
-    { "question": "Combien coûte le ticket de métro en 2027 ?", "answer": "Le ticket métro-train-RER passe de 2,55 € à 2,60 €, et le ticket bus-tram de 2,05 € à 2,10 €. Avec Navigo Liberté+, un trajet en métro coûte 2,10 €." },
-    { "question": "Combien mon employeur doit-il rembourser sur mon Navigo ?", "answer": "Au moins 50 % du prix de l'abonnement, selon Service Public. Pour un Navigo mois à 93,40 €, il te reste 46,70 € à payer." },
-    { "question": "Le Navigo annuel est-il moins cher que le mensuel ?", "answer": "Oui : l'annuel à 1 027,40 € correspond à 11 mois de Navigo mois. Sur douze mois, tu gagnes 93,40 € si tu utilises les transports toute l'année." }
+    {
+      "question": "Quel est le prix du pass Navigo en 2027 ?",
+      "answer": "Le Navigo mois toutes zones coûte 93,40 € à partir du 1er janvier 2027, contre 90,80 € en 2026. L'annuel passe à 1 027,40 € et le Navigo semaine à 33,40 €, selon Île-de-France Mobilités."
+    },
+    {
+      "question": "C'est quand l'augmentation du pass Navigo ?",
+      "answer": "Les nouveaux tarifs s'appliquent au 1er janvier 2027. Ils ont été votés par le conseil d'administration d'Île-de-France Mobilités le mercredi 9 décembre 2026."
+    },
+    {
+      "question": "Combien coûte le ticket de métro en 2027 ?",
+      "answer": "Le ticket métro-train-RER passe de 2,55 € à 2,60 €, et le ticket bus-tram de 2,05 € à 2,10 €. Avec Navigo Liberté+, un trajet en métro coûte 2,10 €."
+    },
+    {
+      "question": "Combien mon employeur doit-il rembourser sur mon Navigo ?",
+      "answer": "Au moins 50 % du prix de l'abonnement, selon Service Public. Pour un Navigo mois à 93,40 €, il te reste 46,70 € à payer."
+    },
+    {
+      "question": "Le Navigo annuel est-il moins cher que le mensuel ?",
+      "answer": "Oui : l'annuel à 1 027,40 € correspond à 11 mois de Navigo mois. Sur douze mois, tu gagnes 93,40 € si tu utilises les transports toute l'année."
+    }
   ],
   "internalLinks": [
-    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" },
-    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Lire sa fiche de paie : où trouver le remboursement transport" },
-    { "href": "/actualites/ce-qui-change-1er-janvier-2027-argent", "label": "Ce qui change au 1er janvier 2027 pour ton argent" },
-    { "href": "/guides/etudiants-france-2026", "label": "Finance étudiant en France" }
+    {
+      "href": "/guides/faire-son-budget",
+      "label": "Faire son budget sans se mentir"
+    },
+    {
+      "href": "/guides/lire-fiche-de-paie-2026",
+      "label": "Lire sa fiche de paie : où trouver le remboursement transport"
+    },
+    {
+      "href": "/actualites/ce-qui-change-1er-janvier-2027-argent",
+      "label": "Ce qui change au 1er janvier 2027 pour ton argent"
+    },
+    {
+      "href": "/guides/etudiants-france-2026",
+      "label": "Finance étudiant en France"
+    }
   ],
   "sources": [
     {
@@ -99,5 +144,6 @@
     "Annuel remboursé à 50 % : 1 027,40 / 2 = 513,70 €.",
     "Hausse pour un salarié remboursé à 50 % : 2,60 / 2 = 1,30 € par mois.",
     "Imagine R : 404,10 - 393,30 = 10,80 €."
-  ]
+  ],
+  "update": true
 }

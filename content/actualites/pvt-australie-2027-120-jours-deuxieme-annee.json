@@ -5,7 +5,7 @@
   "title": "PVT Australie 2027 : 120 jours pour un 2e visa dès mars",
   "primaryKeyword": "pvt australie 2027",
   "metaDescription": "PVT Australie : 120 jours de travail régional pour une 2e année dès le 1er mars 2027, contre 88. Tirage au sort, dates et calcul pour finir à temps.",
-  "bluf": "À partir du 1er mars 2027, il faudra 120 jours de travail régional en Australie pour obtenir un 2e PVT, contre 88 jours aujourd'hui, selon Service Public. Il faudra aussi être tiré au sort : l'inscription est ouverte depuis le 1er décembre 2026 et coûte 25 AUD. Les premières invitations partent le 18 janvier 2027. Si tu finis tes 88 jours et déposes ta demande avant le 28 février 2027, l'ancienne règle s'applique.",
+  "bluf": "À partir du 1er mars 2027, il faudra 120 jours de travail régional en Australie pour obtenir un 2e PVT. C'est 88 jours aujourd'hui, selon Service Public. Il faudra aussi être tiré au sort : l'inscription est ouverte depuis le 1er décembre 2026 et coûte 25 AUD. Les premières invitations partent le 18 janvier 2027. Si tu finis tes 88 jours et déposes ta demande avant le 28 février 2027, l'ancienne règle s'applique.",
   "keyFigures": [
     {
       "value": "120 jours",
@@ -34,7 +34,7 @@
   "sections": [
     {
       "h2": "Qu'est-ce qui change pour le PVT Australie en 2027 ?",
-      "html": "<p><strong>Pour décrocher un 2e PVT, il faudra avoir travaillé 120 jours en zone régionale à partir du 1er mars 2027, contre 88 jours aujourd'hui, selon Service Public.</strong> Le gouvernement australien a annoncé ces règles le 17 novembre 2026. Elles visent les Français de 18 à 35 ans qui font un premier PVT et veulent rester une année de plus.</p><p>La deuxième nouveauté pèse autant. Même avec tes jours validés, tu ne pourras plus déposer ta demande directement. Il faudra d'abord t'inscrire, puis recevoir une invitation tirée au sort. Le ministère australien de l'Intérieur l'écrit clairement : à partir du 1er mars 2027, les candidats doivent recevoir une invitation avant de pouvoir faire leur demande.</p><p>Le 3e PVT garde sa condition de 179 jours de travail, soit 6 mois. Mais il passe lui aussi par le tirage au sort.</p>"
+      "html": "<p><strong>Pour décrocher un 2e PVT, il faudra avoir travaillé 120 jours en zone régionale à partir du 1er mars 2027. Aujourd'hui, 88 jours suffisent, selon Service Public.</strong> Le gouvernement australien a annoncé ces règles le 17 novembre 2026. Elles visent les Français de 18 à 35 ans qui font un premier PVT et veulent rester une année de plus.</p><p>La deuxième nouveauté pèse autant. Même avec tes jours validés, tu ne pourras plus déposer ta demande directement. Il faudra d'abord t'inscrire, puis recevoir une invitation tirée au sort. Le ministère australien de l'Intérieur l'écrit clairement : à partir du 1er mars 2027, les candidats doivent recevoir une invitation avant de pouvoir faire leur demande.</p><p>Le 3e PVT garde sa condition de 179 jours de travail, soit 6 mois. Mais il passe lui aussi par le tirage au sort.</p>"
     },
     {
       "h2": "Comment marche le tirage au sort, et combien il coûte ?",
@@ -54,7 +54,7 @@
     },
     {
       "h2": "Pourquoi l'Australie serre-t-elle la vis ?",
-      "html": "<p><strong>Le gouvernement australien a choisi de limiter le nombre de 2e et 3e PVT, avec moins de places et un tirage au sort, selon Service Public.</strong> Les invitations sont présentées comme une garantie de travail régional pour l'année suivante.</p><p>Les raisons précises ne sont pas détaillées dans les textes officiels qu'on a consultés. On sait seulement ce que ça change pour toi : moins de places, plus de jours, et une part de hasard. Les règles du premier PVT, elles, ne bougent pas.</p>"
+      "html": "<p><strong>Le gouvernement australien a choisi de limiter le nombre de 2e et 3e PVT. Il y aura moins de places et un tirage au sort, selon Service Public.</strong> Les invitations sont présentées comme une garantie de travail régional pour l'année suivante.</p><p>Les raisons précises ne sont pas détaillées dans les textes officiels qu'on a consultés. On sait seulement ce que ça change pour toi : moins de places, plus de jours, et une part de hasard. Les règles du premier PVT, elles, ne bougent pas.</p>"
     }
   ],
   "faq": [
@@ -131,10 +131,20 @@
   "quiz": {
     "question": "Combien de jours de travail régional faudra-t-il pour un 2e PVT Australie après le 1er mars 2027 ?",
     "answers": [
-      { "text": "88 jours", "correct": false },
-      { "text": "120 jours", "correct": true },
-      { "text": "179 jours", "correct": false }
+      {
+        "text": "88 jours",
+        "correct": false
+      },
+      {
+        "text": "120 jours",
+        "correct": true
+      },
+      {
+        "text": "179 jours",
+        "correct": false
+      }
     ],
     "explanation": "Selon Service Public, on passe de 88 à 120 jours le 1er mars 2027. Les 179 jours concernent le 3e PVT."
-  }
+  },
+  "update": true
 }
