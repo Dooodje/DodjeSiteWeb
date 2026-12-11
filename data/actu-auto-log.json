@@ -299,6 +299,12 @@
       "date": "2026-12-10",
       "title": "Pass Navigo 2027 : 93,40 € par mois au 1er janvier",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "euro-numerique-2029-plafond-3000-euros-accord",
+      "date": "2026-12-11",
+      "title": "Euro numérique : lancé en 2029, plafond vers 3 000 €",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
