@@ -779,5 +779,61 @@
       "id": "6b1a3cff263843d08b42c195",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-11-x-1",
+    "reseau": "x",
+    "date": "2026-12-11",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Euro numérique : accord européen dans la nuit du 9 au 10 décembre. Émission visée en 2029, plafond autour de 3 000 € par personne, 0 € d'intérêts.\n\nCe n'est pas encore une loi : le texte doit être formellement approuvé. La BCE vise un pilote au second semestre 2027, puis une première émission en 2029. Les commerces auraient 18 mois pour l'accepter en caisse.\n\nPayer et recevoir serait gratuit, mais ton solde ne rapporterait rien, comme un billet. Au-delà du plafond, l'excédent part vers ton compte bancaire. Exemple : 2 500 € dans ton portefeuille, ton salaire de 1 800 € arrive, 500 € entrent et 1 300 € vont sur ton compte.\n\nAucune démarche avant 2029. Si quelqu'un te propose d'ouvrir ton compte euro numérique aujourd'hui, c'est une arnaque. Le même accord oblige aussi les commerces à accepter les billets et pièces.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-11T05:13:03.758Z",
+    "buffer": {
+      "id": "6b1b866004d05f6a736f7b52",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-11-x-2",
+    "reseau": "x",
+    "date": "2026-12-11",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "« 5 % par mois, c'est que 5 %. » Sur 12 mois, 1 000 € deviennent 1 796 €.\n\n1 000 × 1,05, douze fois de suite : près de 80 % de gain en un an. L'AMF le range parmi ses signaux d'alerte : des rendements très élevés promis à coup sûr.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-11T05:13:04.574Z",
+    "buffer": {
+      "id": "6b1b8661661563a3c285a849",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-11-x-3",
+    "reseau": "x",
+    "date": "2026-12-11",
+    "heure": "18:00",
+    "rubrique": "histoire",
+    "texte": "Le 11 décembre 2008, Bernard Madoff est arrêté à New York. La veille, il a avoué à ses proches que son fonds était « une gigantesque pyramide de Ponzi » : il payait les anciens clients avec l'argent des nouveaux.\n\nSes relevés affichaient environ 10 % par an, sans à-coups. Un analyste avait pourtant alerté la SEC dès 2000 : seulement 3 mois de baisse, contre 26 pour le marché. Six alertes sérieuses entre 1992 et 2008, rien n'a bougé.\n\nLe réflexe à garder : un rendement trop régulier doit te faire douter, pas te rassurer. En 2024, les victimes avaient récupéré 93,71 % de leurs pertes, après 16 ans de procédures.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-11T05:13:05.840Z",
+    "buffer": {
+      "id": "6b1b86618bef3245b359b3f8",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-11-x-4",
+    "reseau": "x",
+    "date": "2026-12-11",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Avant d'envoyer de l'argent à une plateforme de placement, vérifie-la sur la liste noire de l'AMF et sur I-SCAN, qui couvre plus de 150 régulateurs. Cinq minutes ce week-end, avant le virement.\n\nSeuls 9 % des candidats à l'achat le font, selon l'enquête de l'AMF.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-11T05:13:06.092Z",
+    "buffer": {
+      "id": "6b1b8662f8a960ad80ebc2ed",
+      "status": "scheduled"
+    }
   }
 ]
