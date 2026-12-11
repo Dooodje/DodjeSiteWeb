@@ -835,5 +835,19 @@
       "id": "6b1b8662f8a960ad80ebc2ed",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-11-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-11",
+    "heure": "08:30",
+    "rubrique": "histoire",
+    "texte": "85 dévaluations en 23 ans. Voilà l'état de la monnaie française quand le franc est né, début décembre 1360.\n\nLe truc était simple et malhonnête. Quand le roi manquait d'argent, il faisait refrapper les pièces avec moins d'or dedans, en gardant la même valeur affichée. Il empochait la différence. Les marchands, eux, montaient leurs prix. De l'inflation, version médiévale.\n\nPuis le roi Jean II le Bon est capturé par les Anglais à Poitiers. Pour sortir, il doit payer une rançon d'environ 3 millions, soit 12,5 tonnes d'or selon Hérodote. Sauf que personne n'a confiance dans sa monnaie.\n\nAlors, le 5 décembre 1360, à Compiègne, il fait le contraire de ses prédécesseurs : une pièce de 3,885 grammes d'or à 24 carats, qui vaut exactement une livre tournois, et qui doit devenir la seule monnaie du royaume. Le franc à cheval.\n\nIl a tenu 642 ans, jusqu'à l'euro en 2002.\n\nLa leçon vaut pour ton argent comme pour ton projet : une dette se paie d'abord avec de la confiance. On ne la retrouve pas en trichant sur ce qu'on promet, mais en promettant moins et en le tenant à chaque fois.\n\nEt côté épargne, c'est le même mécanisme que celui du roi, en plus lent : si ton argent rapporte moins que l'inflation, sa valeur recule chaque année. Ce soir, compare le taux de ton livret à l'inflation du moment.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-11T05:47:38.065Z",
+    "buffer": {
+      "id": "6b1b8e7b623bb285404c55db",
+      "status": "scheduled"
+    }
   }
 ]
