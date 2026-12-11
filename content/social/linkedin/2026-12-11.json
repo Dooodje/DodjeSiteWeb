@@ -1,0 +1,38 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "id": "2026-12-11-li-1",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "texte": "85 dévaluations en 23 ans. Voilà l'état de la monnaie française quand le franc est né, début décembre 1360.\n\nLe truc était simple et malhonnête. Quand le roi manquait d'argent, il faisait refrapper les pièces avec moins d'or dedans, en gardant la même valeur affichée. Il empochait la différence. Les marchands, eux, montaient leurs prix. De l'inflation, version médiévale.\n\nPuis le roi Jean II le Bon est capturé par les Anglais à Poitiers. Pour sortir, il doit payer une rançon d'environ 3 millions, soit 12,5 tonnes d'or selon Hérodote. Sauf que personne n'a confiance dans sa monnaie.\n\nAlors, le 5 décembre 1360, à Compiègne, il fait le contraire de ses prédécesseurs : une pièce de 3,885 grammes d'or à 24 carats, qui vaut exactement une livre tournois, et qui doit devenir la seule monnaie du royaume. Le franc à cheval.\n\nIl a tenu 642 ans, jusqu'à l'euro en 2002.\n\nLa leçon vaut pour ton argent comme pour ton projet : une dette se paie d'abord avec de la confiance. On ne la retrouve pas en trichant sur ce qu'on promet, mais en promettant moins et en le tenant à chaque fois.\n\nEt côté épargne, c'est le même mécanisme que celui du roi, en plus lent : si ton argent rapporte moins que l'inflation, sa valeur recule chaque année. Ce soir, compare le taux de ton livret à l'inflation du moment.",
+      "visuel": {
+        "kicker": "Histoire",
+        "titre": "Le franc : né pour payer une rançon"
+      },
+      "sources": [
+        {
+          "url": "https://www.herodote.net/histoire/evenement.php?jour=13601205",
+          "extrait": "Le 5 décembre 1360, à Compiègne, le roi Jean II crée le franc, de même valeur que la livre tournois. Fait prisonnier à Poitiers, le roi doit payer une rançon d'environ 3 millions de livres tournois, soit 12,5 tonnes d'or."
+        },
+        {
+          "url": "https://www.napoleon.org/histoire-des-2-empires/articles/histoire-du-franc-quelques-points-de-repere",
+          "extrait": "C'est le 5 décembre 1360 qu'une ordonnance de Jean II Le Bon créa le « premier » franc, représentant le roi à cheval, un denier d'or (3,885 grammes de 24 carats), frappé pour payer la rançon du roi, prisonnier du roi d'Angleterre Edouard III."
+        },
+        {
+          "url": "https://www.connexionfrance.com/magazine/did-you-know-the-franc-was-created-to-pay-off-the-english/410382",
+          "extrait": "The existing currency had been devalued 85 times from 1337 to 1360. Jean le Bon announced changes at Compiègne on December 5, 1360."
+        },
+        {
+          "url": "https://www.universalis.fr/encyclopedie/monnaie-metallique-en-france-reperes-chronologiques/",
+          "extrait": "1360 : le « franc à cheval », dont la face représente Jean II le Bon, est créé après la libération du roi par les Anglais ; premier franc français, il est en or et vaut une livre tournois. 1er janvier 2002 : mise en circulation de l'euro métallique. 17 février 2002 : fin du cours légal du franc."
+        }
+      ],
+      "calculs": [
+        "1337 à 1360 : 1360 - 1337 = 23 ans",
+        "2002 - 1360 = 642 ans"
+      ]
+    }
+  ]
+}
