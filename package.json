@@ -9,6 +9,8 @@
     "preview": "vite preview",
     "validate:seo": "node scripts/validate-seo.mjs",
     "audit:seo": "node scripts/seo-audit.mjs",
+    "seo:hebdo": "node scripts/seo-hebdo.mjs",
+    "seo:hebdo:rapide": "node scripts/seo-hebdo.mjs --rapide",
     "indexnow": "node scripts/indexnow.mjs submit --all",
     "audit:bing": "node scripts/bing-audit.mjs",
     "new-article": "node scripts/new-article.mjs",

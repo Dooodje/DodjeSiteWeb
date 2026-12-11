@@ -1,0 +1,28 @@
+{
+  "_lisezmoi": "Mots-clés suivis par l'audit hebdomadaire (scripts/seo-hebdo.mjs). « page » = la seule page qui doit porter l'intention (une requête = une page). « graines » = requêtes dont l'audit relève les suggestions Google chaque semaine pour repérer de nouvelles demandes. Plan : docs/plan-seo-geo.md, partie 2.",
+  "marque": ["dodje", "dodje app", "dodje finance"],
+  "cibles": [
+    { "intention": "jeu pour apprendre la finance", "requetes": ["jeu pour apprendre la finance", "jeu éducatif finance", "apprendre la finance en jouant", "jeu de finance en ligne", "jeu simulation finance"], "page": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026" },
+    { "intention": "application éducation financière", "requetes": ["application éducation financière", "application pour apprendre la finance", "app éducation financière"], "page": "/guides/meilleures-apps-education-financiere-2026" },
+    { "intention": "application pour apprendre la bourse", "requetes": ["application pour apprendre la bourse", "meilleure application pour apprendre la bourse", "apprendre la bourse application", "application pour apprendre à investir en bourse"], "page": "/guides/apprendre-a-investir" },
+    { "intention": "apprendre la bourse débutant", "requetes": ["apprendre la bourse pour débutant", "apprendre la bourse gratuitement", "investir en bourse débutant"], "page": "/guides/investir-en-bourse-france-debutant" },
+    { "intention": "apprendre la finance", "requetes": ["apprendre la finance", "apprendre la finance personnelle", "apprendre la finance en autodidacte", "apprendre la finance en ligne"], "page": "/guides/apprendre-la-finance" },
+    { "intention": "éducation financière jeunes", "requetes": ["éducation financière jeunes", "éducation financière enfant", "éducation financière collège"], "page": "/guides/etudiants-france-2026" }
+  ],
+  "graines": [
+    "jeu pour apprendre la finance",
+    "application pour apprendre la bourse",
+    "apprendre la bourse",
+    "apprendre à investir",
+    "apprendre la finance",
+    "éducation financière",
+    "jeu finance",
+    "application finance",
+    "comprendre la bourse",
+    "comprendre la crypto",
+    "livret a",
+    "smic net",
+    "prime de noël",
+    "soldes janvier"
+  ]
+}

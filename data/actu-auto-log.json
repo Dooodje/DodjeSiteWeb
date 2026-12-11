@@ -219,7 +219,7 @@
     {
       "slug": "ticket-restaurant-supermarche-2027-senat",
       "date": "2026-11-29",
-      "title": "Ticket restaurant supermarché 2027 : le Sénat vote la suite",
+      "title": "Ticket restaurant supermarché 2027 : le Sénat dit oui",
       "engine": "claude-scheduled"
     },
     {
@@ -231,19 +231,19 @@
     {
       "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
       "date": "2026-12-02",
-      "title": "Livret A : verser avant le 15 décembre 2026, retirer après",
+      "title": "Livret A : verser avant le 15/12/2026, retirer après",
       "engine": "claude-scheduled"
     },
     {
       "slug": "prelevement-a-la-source-2027-moduler-avant-6-decembre",
       "date": "2026-12-03",
-      "title": "Prélèvement à la source 2027 : remodule avant le 6 décembre",
+      "title": "Prélèvement à la source 2027 : ton taux modulé expire",
       "engine": "claude-scheduled"
     },
     {
       "slug": "revolut-banque-francaise-fgdr-2-decembre-2026",
       "date": "2026-12-04",
-      "title": "Revolut banque française : ce qui change le 2 décembre 2026",
+      "title": "Revolut banque française : 100 000 € garantis en France",
       "engine": "claude-scheduled"
     },
     {

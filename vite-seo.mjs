@@ -29,7 +29,6 @@ const ENTITY_BLUF =
 const GEO_HEAD = `
     <meta name="geo.region" content="FR">
     <meta name="geo.placename" content="France">
-    <meta name="ICBM" content="47.9029, 1.9093">
     <meta name="content-language" content="fr-FR">
     <link rel="alternate" hreflang="fr-FR" href="SITE_URL">
     <link rel="alternate" hreflang="fr" href="SITE_URL">

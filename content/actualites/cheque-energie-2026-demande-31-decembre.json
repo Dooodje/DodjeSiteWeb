@@ -5,7 +5,7 @@
   "title": "Chèque énergie 2026 : demande avant le 31 décembre",
   "primaryKeyword": "chèque énergie 2026 demande",
   "metaDescription": "Chèque énergie 2026 pas reçu ? Tu peux encore le demander jusqu'au 31 décembre 2026, selon Service Public. De 48 à 277 €, sous 11 000 € de revenu par part.",
-  "bluf": "Si tu as droit au chèque énergie 2026 mais que tu ne l'as pas reçu, tu peux encore le demander jusqu'au 31 décembre 2026, en ligne ou par courrier, selon Service Public. Le montant va de 48 à 277 € selon tes revenus et ton foyer. La condition : un revenu fiscal de référence inférieur à 11 000 € par unité de consommation.",
+  "bluf": "Tu as droit au chèque énergie 2026 mais tu ne l'as pas reçu ? Selon Service Public, tu peux encore le demander jusqu'au 31 décembre 2026, en ligne ou par courrier. Le montant va de 48 à 277 € selon tes revenus et ton foyer. La condition : un revenu fiscal de référence inférieur à 11 000 € par unité de consommation.",
   "keyFigures": [
     { "value": "31 décembre 2026", "label": "date limite pour demander le chèque énergie 2026" },
     { "value": "48 à 277 €", "label": "montant selon tes revenus et ton foyer" },
@@ -22,7 +22,7 @@
   "sections": [
     {
       "h2": "Jusqu'à quand peux-tu demander le chèque énergie 2026 ?",
-      "html": "<p><strong>Tu as jusqu'au 31 décembre 2026 pour demander le chèque énergie 2026, selon Service Public, si tu y as droit et qu'il n'est pas arrivé tout seul.</strong> Il te reste donc 30 jours à compter du 1er décembre.</p><p>Les chèques sont partis automatiquement à partir du 1er avril 2026. D'après MoneyVox, 4,5 millions de chèques ont été envoyés en avril et mai. Mais l'envoi automatique rate du monde. Le Médiateur national de l'énergie estime que 1,8 million de foyers éligibles n'ont rien reçu en 2025, selon Hello Watt.</p><p>Pourquoi ces oubliés ? L'administration repérait les bénéficiaires grâce à la taxe d'habitation. Depuis sa suppression, le croisement des fichiers marche moins bien. Si tu as emménagé ou changé de contrat d'électricité en 2026, ne compte pas sur l'envoi automatique : vérifie toi-même.</p>"
+      "html": "<p><strong>Tu as jusqu'au 31 décembre 2026 pour demander le chèque énergie 2026, selon Service Public.</strong> C'est pour toi si tu y as droit et qu'il n'est pas arrivé tout seul. Il te reste donc 30 jours à compter du 1er décembre.</p><p>Les chèques sont partis automatiquement à partir du 1er avril 2026. D'après MoneyVox, 4,5 millions de chèques ont été envoyés en avril et mai. Mais l'envoi automatique rate du monde. Le Médiateur national de l'énergie estime que 1,8 million de foyers éligibles n'ont rien reçu en 2025, selon Hello Watt.</p><p>Pourquoi ces oubliés ? L'administration repérait les bénéficiaires grâce à la taxe d'habitation. Depuis sa suppression, le croisement des fichiers marche moins bien. Si tu as emménagé ou changé de contrat d'électricité en 2026, ne compte pas sur l'envoi automatique : vérifie toi-même.</p>"
     },
     {
       "h2": "As-tu droit au chèque énergie ?",
@@ -34,7 +34,7 @@
     },
     {
       "h2": "Deux exemples chiffrés",
-      "html": "<p><strong>Une personne seule avec 9 000 € de revenu fiscal de référence touche 48 €, et un couple avec un enfant à 12 000 € touche 176 €.</strong> Voici le calcul.</p><ul><li>Léa vit seule, 1 UC. Son revenu fiscal de référence est de 9 000 €, donc 9 000 € par UC. Elle tombe dans la tranche de 7 850 à 11 000 € : son chèque vaut 48 €.</li><li>Samir et Julie ont un enfant, soit 1,8 UC. Leur revenu fiscal de référence est de 12 000 €. Divisé par 1,8, ça fait 6 666,67 € par UC. Tranche de 5 700 à 6 800 €, foyer entre 1 et 2 UC : leur chèque vaut 176 €.</li></ul><p>Tu vois l'effet du foyer : avec plus de revenus au total, Samir et Julie touchent plus que Léa, parce que leur revenu est partagé entre trois personnes.</p>"
+      "html": "<p><strong>Une personne seule avec 9 000 € de revenu fiscal de référence touche 48 €, et un couple avec un enfant à 12 000 € touche 176 €.</strong> Voici le calcul.</p><ul><li>Léa vit seule, 1 UC. Son revenu fiscal de référence est de 9 000 €, donc 9 000 € par UC. Elle tombe dans la tranche de 7 850 à 11 000 € : son chèque vaut 48 €.</li><li>Samir et Julie ont un enfant, soit 1,8 UC. Leur revenu fiscal de référence est de 12 000 €. Divisé par 1,8, ça fait 6 666,67 € par UC. Tranche de 5 700 à 6 800 €, foyer entre 1 et 2 UC : leur chèque vaut 176 €.</li></ul><p>Tu vois l'effet du foyer : Samir et Julie ont plus de revenus au total, mais touchent plus que Léa. Leur revenu est partagé entre trois personnes.</p>"
     },
     {
       "h2": "Comment faire la demande avant le 31 décembre ?",
@@ -46,7 +46,7 @@
     },
     {
       "h2": "Et le chèque énergie 2027 ?",
-      "html": "<p><strong>Le chèque 2026 se réclame jusqu'au 31 décembre, quel que soit le sort du budget 2027, rappelle Selectra.</strong> Pour l'an prochain, le gouvernement a annoncé le 22 septembre un envoi en janvier 2027, mais ce calendrier n'est pas inscrit dans le projet de loi.</p><p>Le budget 2027 n'est pas encore adopté. Selon Selectra, le Sénat vote l'ensemble du texte le mercredi 9 décembre, et le délai de 70 jours fixé par la Constitution expire le jeudi 17 décembre. Un amendement qui ajoutait 2 milliards d'euros pour tripler l'enveloppe du chèque a perdu sa base après le rejet du texte à l'Assemblée. Rien n'est donc acquis pour 2027.</p>"
+      "html": "<p><strong>Le chèque 2026 se réclame jusqu'au 31 décembre, quel que soit le sort du budget 2027, rappelle Selectra.</strong> Pour l'an prochain, le gouvernement a annoncé le 22 septembre un envoi en janvier 2027. Mais ce calendrier n'est pas inscrit dans le projet de loi.</p><p>Le budget 2027 n'est pas encore adopté. Selon Selectra, le Sénat vote l'ensemble du texte le mercredi 9 décembre. Le délai de 70 jours fixé par la Constitution expire le jeudi 17 décembre. Un amendement qui ajoutait 2 milliards d'euros pour tripler l'enveloppe du chèque a perdu sa base après le rejet du texte à l'Assemblée. Rien n'est donc acquis pour 2027.</p>"
     }
   ],
   "faq": [

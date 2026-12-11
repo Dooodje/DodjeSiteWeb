@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-08",
+      "scores": {
+        "Indexabilité": 86,
+        "Contenu": 22,
+        "GEO": 53,
+        "Cannibalisation": 78,
+        "Mots-clés": 97,
+        "Performance": null,
+        "Funnel": 82,
+        "Search Console": null,
+        "global": 70
+      },
+      "constats": 236,
+      "urls": 166,
+      "indexees": null,
+      "impressions28j": null,
+      "clics28j": null,
+      "motsCles": null
+    }
+  ]
+}

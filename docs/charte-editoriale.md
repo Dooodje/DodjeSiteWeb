@@ -9,7 +9,7 @@ Un ou une 18-35 ans en France qui veut comprendre l'argent sans se sentir bête.
 ## La voix
 
 - **Tutoiement, toujours.** Jamais « vous ».
-- **Phrases courtes.** Une idée par phrase. Si une phrase fait plus de 25 mots, coupe-la.
+- **Phrases courtes.** Une idée par phrase. Si une phrase fait plus de 25 mots, coupe-la. La garde refuse toute phrase de plus de 25 mots (chapô, à retenir, sections, FAQ, leçon ; les tableaux ne comptent pas) et cite le début de chacune. Pour couper : sors l'attribution (« selon … ») dans une phrase à part, remplace « , et » ou « : » par un point, ou fais deux phrases de la condition et de la conséquence.
 - **Concret avant abstrait.** Un exemple chiffré vaut mieux qu'une définition. « Sur 1 000 €, ça fait 35 € » plutôt que « une part minime ».
 - **Le ton d'un pote qui s'y connaît**, pas d'un prof ni d'un banquier. On peut sourire (« Ironie de l'histoire : ces stries venaient d'un virus »), jamais se moquer du lecteur.
 - **Honnête sur ce qu'on ne sait pas.** « Personne ne sait exactement pourquoi » est une bonne phrase.
@@ -29,12 +29,12 @@ Refusé automatiquement par la garde :
 
 ## La structure qui marche (Google, Discover et moteurs IA)
 
-1. **Titre (30 à 62 caractères)** : le mot-clé principal au début, un chiffre ou une date si possible. Il doit donner envie de cliquer sans mentir. « | Dodje » est ajouté tout seul.
+1. **Titre (30 à 55 caractères, contrôlé par la garde)** : le mot-clé principal au début, un chiffre ou une date si possible. Il doit donner envie de cliquer sans mentir. « | Dodje » est ajouté tout seul.
    Ce que montre la Search Console (relevé du 4/12/2026) :
    - les gens cherchent **une date ou un montant** (« cyber monday date », « quel est le montant du smic net », « black friday 2027 date ») ;
    - le titre doit donc **contenir la réponse** : « Prime de Noël 2026 : versée le 15 décembre », « SMIC net 2027 : 1 5xx € par mois » ;
    - mets **l'année** dans le titre de toute page datée ;
-   - évite les fins vagues sans information (« ce qui change vraiment », « ce que ça change pour toi ») : remplace-les par le chiffre ou la date ;
+   - pas de fin vague sans information (« ce qui change », « ce que ça change pour toi », « la suite », « ce qu'il faut savoir », « tout savoir », « le point ») : la garde la refuse, remplace-la par le chiffre ou la date ;
    - la meta description commence par la réponse (date, montant), puis dit ce que la page apporte en plus (exemple chiffré, démarche).
    - **55 caractères maximum** (« | Dodje » en plus) et la réponse dans les 45 premiers : au-delà, Google mobile coupe ;
    - modèles (détail et exemples dans `docs/plan-ctr-conversion.md`, partie 1.3) :

@@ -8,6 +8,7 @@ node scripts/contenu.mjs verifier content/histoire/mon-article.json   # contrôl
 node scripts/contenu.mjs publier  content/histoire/mon-article.json   # crée la page, met à jour les hubs et le journal (jamais l'accueil)
 node scripts/contenu.mjs sujets histoire                              # ce qui est déjà publié
 node scripts/contenu.mjs liens                                        # pages internes qu'on peut lier
+node scripts/contenu.mjs perimees                                     # actus dont la date limite du titre est passée
 ```
 
 | Champ | Obligatoire | Règle |
@@ -15,7 +16,7 @@ node scripts/contenu.mjs liens                                        # pages in
 | `kind` | oui | `"actu"` ou `"histoire"` |
 | `slug` | oui | 3 à 12 mots, minuscules, sans accents, tirets. Contient le mot-clé. Ne change plus jamais une fois publié. |
 | `kicker` | oui | Rubrique courte (32 caractères max) : « Impôts », « Épargne », « Bulles et krachs », « Crypto »... |
-| `title` | oui | 30 à 62 caractères, mot-clé au début. Sans « \| Dodje » (ajouté automatiquement). |
+| `title` | oui | 30 à 55 caractères, mot-clé au début, la réponse (date, montant) dedans. Sans « \| Dodje » (ajouté automatiquement). Fin vague refusée (« ce qui change », « la suite »...). |
 | `primaryKeyword` | oui | La requête Google visée (« tulipomanie », « prime de noël 2026 »). |
 | `metaDescription` | oui | 110 à 158 caractères, donne la réponse et un chiffre, finit par un point. |
 | `bluf` | oui | Chapô « En bref », 25 à 80 mots, répond à la question avec le chiffre clé et la date. |
@@ -31,7 +32,7 @@ node scripts/contenu.mjs liens                                        # pages in
 | `eventDate` | non | Histoire : date de l'événement (AAAA-MM-JJ). |
 | `update` | non | `true` pour republier une page existante (même slug) en gardant sa date de publication. |
 
-Longueur : 650 à 1 600 mots pour une actu, 800 à 2 000 pour une histoire.
+Longueur : 650 à 1 600 mots pour une actu, 800 à 2 000 pour une histoire. Aucune phrase de plus de 25 mots (la garde la refuse).
 
 Ce que le script fait à la publication :
 - page HTML dans le design éditorial, titre « … | Dodje », auteur Dodje Solutions, données structurées (NewsArticle ou Article, FAQPage), image (créée au déploiement) ;

@@ -6,7 +6,7 @@
   "title": "SMIC décembre 2026 : 1 501,94 € net par mois",
   "primaryKeyword": "smic net décembre 2026",
   "metaDescription": "SMIC au 1er décembre 2026 : 1 501,94 € net et 1 897,35 € brut par mois, 12,51 € brut de l'heure selon le décret. Ce que ça donne sur ta paie.",
-  "bluf": "Depuis le 1er décembre 2026, le SMIC est de 12,51 € brut de l'heure, soit 1 897,35 € brut et 1 501,94 € net par mois à temps plein, selon le décret du 25 novembre 2026 et Service Public. C'est 24 € net de plus par mois. La hausse apparaît sur ta paie de fin décembre.",
+  "bluf": "Depuis le 1er décembre 2026, le SMIC est de 1 501,94 € net par mois à temps plein, soit 1 897,35 € brut. C'est 12,51 € brut de l'heure, selon le décret du 25 novembre 2026 et Service Public. C'est 24 € net de plus par mois. La hausse apparaît sur ta paie de fin décembre.",
   "keyFigures": [
     { "value": "1 501,94 €", "label": "SMIC net mensuel à temps plein (35 h)" },
     { "value": "1 897,35 €", "label": "SMIC brut mensuel à temps plein" },
@@ -31,15 +31,15 @@
     },
     {
       "h2": "SMIC à 16 et 17 ans, temps partiel : combien ?",
-      "html": "<p><strong>À 17 ans, le SMIC horaire brut est de 11,26 €, et de 10,01 € à 16 ans, selon Service Public.</strong> Ce SMIC minoré concerne les salariés de moins de 18 ans qui ont moins de 6 mois de pratique dans leur métier. Au-delà, c'est le SMIC normal.</p><p>À temps partiel, le SMIC se calcule à l'heure. Exemple : avec un contrat de 24 heures par semaine, fréquent dans la restauration ou le commerce, tu travailles 104 heures par mois. Ça fait 12,51 € x 104 heures, soit 1 301,04 € brut par mois.</p><p>Pour les apprentis et les contrats de professionnalisation, le salaire minimum est un pourcentage du SMIC qui dépend de ton âge et de ton année de contrat. Vérifie ton contrat.</p>"
+      "html": "<p><strong>À 17 ans, le SMIC horaire brut est de 11,26 €, et de 10,01 € à 16 ans, selon Service Public.</strong> Ce SMIC minoré concerne les salariés de moins de 18 ans qui ont moins de 6 mois de pratique dans leur métier. Au-delà, c'est le SMIC normal.</p><p>À temps partiel, le SMIC se calcule à l'heure. Exemple : avec un contrat de 24 heures par semaine, fréquent dans la restauration ou le commerce, tu travailles 104 heures par mois. Ça fait 12,51 € x 104 heures, soit 1 301,04 € brut par mois.</p><p>Pour les apprentis et les contrats de professionnalisation, le salaire minimum est un pourcentage du SMIC. Il dépend de ton âge et de ton année de contrat. Vérifie ton contrat.</p>"
     },
     {
       "h2": "Pourquoi le SMIC augmente en décembre et pas en janvier ?",
-      "html": "<p><strong>Le gouvernement a avancé d'un mois la hausse annuelle du SMIC et y a ajouté un coup de pouce de 0,6 %, selon La finance pour tous.</strong> D'habitude, le SMIC est revalorisé le 1er janvier.</p><p>Le décret l'explique : la hausse de 1,6 % applique en avance la formule de revalorisation annuelle, calculée sur l'inflation attendue pour la fin d'année, et ajoute un coup de pouce. Sans cette décision, le SMIC aurait augmenté de près de 1 % au 1er janvier 2027, selon La finance pour tous.</p><p>C'est la troisième hausse de l'année. Au total, le SMIC a été revalorisé de 5,19 % en 2026. Pour comparer avec les prix, lis notre article sur l'<a href=\"/actualites/inflation-novembre-2026-2-9-livret-a\">inflation de novembre 2026</a>.</p>"
+      "html": "<p><strong>Le gouvernement a avancé d'un mois la hausse annuelle du SMIC, selon La finance pour tous.</strong> Il y a ajouté un coup de pouce de 0,6 %. D'habitude, le SMIC est revalorisé le 1er janvier.</p><p>Le décret l'explique : la hausse de 1,6 % applique en avance la formule de revalorisation annuelle, plus un coup de pouce. Cette formule est calculée sur l'inflation attendue pour la fin d'année. Sans cette décision, le SMIC aurait augmenté de près de 1 % au 1er janvier 2027, selon La finance pour tous.</p><p>C'est la troisième hausse de l'année. Au total, le SMIC a été revalorisé de 5,19 % en 2026. Pour comparer avec les prix, lis notre article sur l'<a href=\"/actualites/inflation-novembre-2026-2-9-livret-a\">inflation de novembre 2026</a>.</p>"
     },
     {
       "h2": "Si tu gagnes un peu plus que le SMIC, ton salaire augmente-t-il ?",
-      "html": "<p><strong>Non, pas automatiquement : seuls les salaires sous le nouveau SMIC doivent être relevés.</strong> C'est une erreur fréquente de croire que tout le monde touche +1,6 %.</p><p>Ton salaire ne bouge que si ta branche renégocie ses minimums ou si ton employeur décide une hausse. En revanche, si ta convention collective prévoit un salaire plus bas que le SMIC pour ton poste, ton employeur doit quand même te verser au moins le SMIC.</p>"
+      "html": "<p><strong>Non, pas automatiquement : seuls les salaires sous le nouveau SMIC doivent être relevés.</strong> C'est une erreur fréquente de croire que tout le monde touche +1,6 %.</p><p>Ton salaire ne bouge que si ta branche renégocie ses minimums ou si ton employeur décide une hausse. Et si ta convention collective prévoit un salaire plus bas que le SMIC pour ton poste ? Ton employeur doit quand même te verser au moins le SMIC.</p>"
     },
     {
       "h2": "Ce que tu peux faire dès maintenant",

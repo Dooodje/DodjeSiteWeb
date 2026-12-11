@@ -5,7 +5,7 @@
   "title": "Arnaque crypto 2026 : 1 Français sur 4 visé selon l'AMF",
   "primaryKeyword": "arnaque crypto",
   "metaDescription": "Arnaque crypto : 1 Français sur 4 a déjà été visé et 8 % piégés, selon l'AMF le 2 décembre 2026. Perte moyenne 5 668 €. Les signaux et les vérifications.",
-  "bluf": "Selon une enquête de l'AMF publiée le 2 décembre 2026, un Français sur quatre a déjà été confronté à une tentative d'arnaque liée aux cryptos, et 8 % en ont été victimes. Chez les détenteurs actuels, c'est 24 %. D'après JeChange, la perte moyenne atteint 5 668 € et 57 % des victimes ont moins de 35 ans.",
+  "bluf": "Un Français sur quatre a déjà été visé par une arnaque liée aux cryptos, selon une enquête de l'AMF publiée le 2 décembre 2026. Et 8 % en ont été victimes. Chez les détenteurs actuels, c'est 24 %. D'après JeChange, la perte moyenne atteint 5 668 € et 57 % des victimes ont moins de 35 ans.",
   "keyFigures": [
     { "value": "1 sur 4", "label": "Français déjà visés par une arnaque crypto, selon l'AMF" },
     { "value": "8 %", "label": "des Français en ont été victimes" },
@@ -22,11 +22,11 @@
   "sections": [
     {
       "h2": "Que dit l'enquête de l'AMF du 2 décembre 2026 ?",
-      "html": "<p><strong>Selon l'Autorité des marchés financiers, un Français sur quatre a déjà été confronté à une tentative d'escroquerie liée aux crypto-actifs, et 8 % en ont effectivement été victimes.</strong> L'enquête a été publiée le 2 décembre 2026. Elle a été réalisée par l'institut Audirep auprès de 9 197 personnes de 18 ans et plus, du 16 juin au 3 juillet 2026, d'après JeChange.</p><p>Le chiffre précis est 23 % de Français visés : 15 % ont évité le piège à temps, 8 % sont tombés dedans. Chez ceux qui détiennent des cryptos aujourd'hui, c'est pire : 24 % disent avoir été victimes, selon l'AMF.</p><p>Le contexte compte. Selon l'AMF, 12 % des Français détiennent actuellement des crypto-actifs, contre 9 % en 2023. Et 26 % des Français n'en ont pas mais envisagent d'en acheter. Autant de cibles potentielles pour les escrocs.</p>"
+      "html": "<p><strong>Selon l'Autorité des marchés financiers, un Français sur quatre a déjà été visé par une escroquerie liée aux crypto-actifs. Et 8 % en ont été victimes.</strong> L'enquête a été publiée le 2 décembre 2026. D'après JeChange, l'institut Audirep a interrogé 9 197 personnes de 18 ans et plus, du 16 juin au 3 juillet 2026.</p><p>Le chiffre précis est 23 % de Français visés : 15 % ont évité le piège à temps, 8 % sont tombés dedans. Chez ceux qui détiennent des cryptos aujourd'hui, c'est pire : 24 % disent avoir été victimes, selon l'AMF.</p><p>Le contexte compte. Selon l'AMF, 12 % des Français détiennent actuellement des crypto-actifs, contre 9 % en 2023. Et 26 % des Français n'en ont pas mais envisagent d'en acheter. Autant de cibles potentielles pour les escrocs.</p>"
     },
     {
       "h2": "Combien perdent les victimes ?",
-      "html": "<p><strong>D'après JeChange, qui reprend l'enquête de l'AMF, la perte moyenne d'une victime est de 5 668 €, et de 6 946 € chez les détenteurs actuels de cryptos.</strong> Parmi toutes les personnes visées, 31 % ont perdu de l'argent.</p><ul><li>56 % des victimes ont perdu moins de 1 000 € ;</li><li>25 % ont perdu entre 1 000 et 10 000 € ;</li><li>13 % ont perdu plus de 10 000 €.</li></ul><p>Le plus dur vient après. Toujours selon JeChange, 21 % des victimes ont tout récupéré, 31 % une partie, et 46 % rien du tout. Autrement dit, près d'une victime sur deux ne revoit jamais son argent.</p><p>Et beaucoup baissent les bras : 30 % des personnes visées n'entreprennent aucune démarche. Chez les 65 ans et plus, c'est 64 %.</p>"
+      "html": "<p><strong>Une victime perd en moyenne 5 668 €, d'après JeChange qui reprend l'enquête de l'AMF. Chez les détenteurs actuels de cryptos, c'est 6 946 €.</strong> Parmi toutes les personnes visées, 31 % ont perdu de l'argent.</p><ul><li>56 % des victimes ont perdu moins de 1 000 € ;</li><li>25 % ont perdu entre 1 000 et 10 000 € ;</li><li>13 % ont perdu plus de 10 000 €.</li></ul><p>Le plus dur vient après. Toujours selon JeChange, 21 % des victimes ont tout récupéré, 31 % une partie, et 46 % rien du tout. Autrement dit, près d'une victime sur deux ne revoit jamais son argent.</p><p>Et beaucoup baissent les bras : 30 % des personnes visées n'entreprennent aucune démarche. Chez les 65 ans et plus, c'est 64 %.</p>"
     },
     {
       "h2": "Qui se fait piéger ? Plutôt toi que tes parents",

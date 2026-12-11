@@ -1,0 +1,4489 @@
+{
+  "date": "2026-12-08",
+  "site": "https://dodje.fr",
+  "scores": {
+    "Indexabilité": 86,
+    "Contenu": 22,
+    "GEO": 53,
+    "Cannibalisation": 78,
+    "Mots-clés": 97,
+    "Performance": null,
+    "Funnel": 82,
+    "Search Console": null,
+    "global": 70
+  },
+  "actions": [
+    {
+      "theme": "Funnel",
+      "code": "apple-pt",
+      "sev": "critique",
+      "qui": "toi",
+      "action": "Copier le « pt » depuis App Store Connect > Analytics > Sources > Générer un lien de campagne, puis le coller dans public/site-dlbar.js (APPLE_PT)",
+      "poids": 10,
+      "urls": [
+        "/site-dlbar.js"
+      ],
+      "exemples": [
+        "identifiant fournisseur App Store (pt) vide : Apple ignore les marqueurs de campagne, aucun téléchargement n'est attribué au site"
+      ]
+    },
+    {
+      "theme": "Contenu",
+      "code": "mince",
+      "sev": "important",
+      "qui": "routine",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "poids": 188,
+      "urls": [
+        "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+        "/actualites/dpe-2026-logements-passoires-thermiques",
+        "/actualites/fonds-euros-assurance-vie-2026",
+        "/guides/application-education-financiere",
+        "/guides/apprendre-a-gerer-son-argent",
+        "/guides/apprendre-a-investir",
+        "/guides/apprendre-la-finance",
+        "/guides/apprendre-la-finance-en-jouant-etudes",
+        "/guides/assurance-vie-debutant-france-2026",
+        "/guides/classements-finance-france-2026",
+        "/guides/comprendre-la-bourse",
+        "/guides/comprendre-la-crypto",
+        "/guides/dodje-vs-capito",
+        "/guides/duolingo-de-la-finance",
+        "/guides/equipe-editoriale",
+        "/guides/etudiants-france-2026",
+        "/guides/faire-son-budget",
+        "/guides/investir-en-bourse-france-debutant",
+        "/guides/investissement-debutant",
+        "/guides/meilleures-apps-education-financiere-2026",
+        "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+        "/guides/prix-metre-carre-investissement-locatif-france-2026",
+        "/guides/quiz-quel-pea-choisir-2026",
+        "/guides/quiz-quel-statut-entreprise-2026",
+        "/guides/top-5-cex-france-2026",
+        "/guides/top-5-courtiers-bourse-2026",
+        "/guides/top-5-livrets-epargne-2026",
+        "/guides/top-5-neobanques-france-2026",
+        "/outils/calculateur-allocation-chomage",
+        "/outils/calculateur-budget-mensuel",
+        "/outils/calculateur-capacite-emprunt",
+        "/outils/calculateur-frais-bourse",
+        "/outils/calculateur-impot-revenu",
+        "/outils/calculateur-interets-composes",
+        "/outils/calculateur-livret-a",
+        "/outils/calculateur-micro-entreprise",
+        "/outils/calculateur-pret-consommation",
+        "/outils/calculateur-pret-immobilier",
+        "/outils/calculateur-rendement-locatif",
+        "/outils/comparatif-enveloppes-fiscales-2026",
+        "/outils/credit-immobilier",
+        "/outils/crypto",
+        "/outils/epargne",
+        "/outils/investissement",
+        "/outils/salaire-3000-brut-en-net",
+        "/outils/salaire-et-travail",
+        "/outils/simulateur-projection-patrimoine-2026"
+      ],
+      "exemples": [
+        "503 mots lisibles (seuil 600)",
+        "477 mots lisibles (seuil 600)",
+        "505 mots lisibles (seuil 600)"
+      ]
+    },
+    {
+      "theme": "Cannibalisation",
+      "code": "cannibalisation",
+      "sev": "important",
+      "qui": "toi",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "poids": 22,
+      "urls": [
+        "/guides/application-education-financiere",
+        "/guides/dodje-vs-capito",
+        "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+        "/guides/application-education-financiere",
+        "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+        "/actualites/ce-qui-change-1er-decembre-2026-argent",
+        "/actualites/anthropic-introduction-bourse-ipo-ant",
+        "/blog/black-friday-2026-date-calendrier",
+        "/blog/black-friday-2026-date-calendrier",
+        "/blog/black-friday-ou-soldes-janvier-quand-acheter",
+        "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+        "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+        "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+        "/actualites/ce-qui-change-1er-decembre-2026-argent",
+        "/blog/black-friday-vraie-promo-regle-30-jours",
+        "/blog/black-friday-vraie-promo-regle-30-jours"
+      ],
+      "exemples": [
+        "/guides/application-education-financiere et /guides/meilleures-apps-education-financiere-2026 visent le même sujet (100 %, mots : app, education, financiere)",
+        "/guides/dodje-vs-capito et /guides/meilleures-apps-education-financiere-2026 visent le même sujet (100 %, mots : app, education, financiere)",
+        "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026 et /blog/paiement-plusieurs-fois-black-friday-nouvelles-regles visent le même sujet (75 %, mots : credit, regle, nouvelle)"
+      ]
+    },
+    {
+      "theme": "GEO",
+      "code": "source-officielle",
+      "sev": "important",
+      "qui": "routine",
+      "action": "Citer et lier la source officielle (service-public, impots.gouv, INSEE...)",
+      "poids": 12,
+      "urls": [
+        "/actualites/fonds-euros-assurance-vie-2026",
+        "/actualites/heures-creuses-1er-decembre-2026-nouveaux-horaires",
+        "/actualites/taux-credit-immobilier-octobre-2026"
+      ],
+      "exemples": [
+        "aucun lien vers une source officielle",
+        "aucun lien vers une source officielle",
+        "aucun lien vers une source officielle"
+      ]
+    },
+    {
+      "theme": "GEO",
+      "code": "entite-orleans",
+      "sev": "important",
+      "qui": "code",
+      "action": "Retirer la ville de la description de l'entité (demande du 8/12/2026)",
+      "poids": 8,
+      "urls": [
+        "/",
+        "/faq"
+      ],
+      "exemples": [
+        "la page mentionne Orléans (hors pages légales)",
+        "la page mentionne Orléans (hors pages légales)"
+      ]
+    },
+    {
+      "theme": "Funnel",
+      "code": "marquage",
+      "sev": "important",
+      "qui": "code",
+      "action": "Charger /site-dlbar.js dans le <head> (aucun effet visuel)",
+      "poids": 4,
+      "urls": [
+        "/"
+      ],
+      "exemples": [
+        "liens stores sans marqueurs de campagne (site-dlbar.js absent)"
+      ]
+    },
+    {
+      "theme": "Funnel",
+      "code": "audience",
+      "sev": "important",
+      "qui": "toi",
+      "action": "Choisir un outil sans cookie exempté de consentement (Matomo configuré CNIL, Plausible ou Umami) ; les événements store_view et store_click sont déjà émis",
+      "poids": 4,
+      "urls": [
+        "/"
+      ],
+      "exemples": [
+        "aucun outil de mesure d'audience : vues, clics stores et pages qui convertissent sont invisibles"
+      ]
+    },
+    {
+      "theme": "Search Console",
+      "code": "gsc-acces",
+      "sev": "important",
+      "qui": "toi",
+      "action": "Créer un compte de service, l'ajouter en « Restreint » dans la Search Console et coller son JSON dans le secret GSC_SERVICE_ACCOUNT (docs/plan-seo-geo.md, 6.3)",
+      "poids": 4,
+      "urls": [],
+      "exemples": [
+        "l'audit n'a pas accès à la Search Console : état d'indexation réel, requêtes et positions inconnus"
+      ]
+    },
+    {
+      "theme": "Contenu",
+      "code": "titre-annee",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "poids": 64,
+      "urls": [
+        "/guides/applications-gestion-finances-personnelles-2026",
+        "/guides/assurance-vie-debutant-france-2026",
+        "/guides/classements-finance-france-2026",
+        "/guides/combien-epargner-par-mois-france-2026",
+        "/guides/comprendre-la-crypto",
+        "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+        "/guides/donnees-finance-france",
+        "/guides/etf-debutant-france-2026",
+        "/guides/etudiants-france-2026",
+        "/guides/fiscalite-crypto-france-2026",
+        "/guides/garant-locataire-etudiant-2026",
+        "/guides/glossaire-finance-investissement-2026",
+        "/guides/jeu-educatif-finance",
+        "/guides/lire-fiche-de-paie-2026",
+        "/guides/meilleures-apps-budget-2026",
+        "/guides/meilleures-apps-education-financiere-2026",
+        "/guides/meilleurs-etf-pea-2026",
+        "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+        "/guides/pea-vs-cto-complet-2026",
+        "/guides/per-vs-pea-2026",
+        "/guides/premier-achat-immobilier-france-2026",
+        "/guides/premiers-pas-crypto-france",
+        "/guides/pret-etudiant-taux-zero-2026",
+        "/guides/prix-metre-carre-investissement-locatif-france-2026",
+        "/guides/quiz-quel-pea-choisir-2026",
+        "/guides/quiz-quel-statut-entreprise-2026",
+        "/guides/staking-crypto-france-2026",
+        "/guides/top-5-cex-france-2026",
+        "/guides/top-5-courtiers-bourse-2026",
+        "/guides/top-5-dex-2026",
+        "/guides/top-5-livrets-epargne-2026",
+        "/guides/top-5-neobanques-france-2026",
+        "/guides/top-5-outils-finance-2026",
+        "/guides/wallet-crypto-guide-france-2026",
+        "/outils/calculateur-allocation-chomage",
+        "/outils/calculateur-assurance-vie",
+        "/outils/calculateur-budget-mensuel",
+        "/outils/calculateur-capacite-emprunt",
+        "/outils/calculateur-dca-etf",
+        "/outils/calculateur-impot-revenu",
+        "/outils/calculateur-inflation",
+        "/outils/calculateur-lep",
+        "/outils/calculateur-livret-a",
+        "/outils/calculateur-micro-entreprise",
+        "/outils/calculateur-per",
+        "/outils/calculateur-pret-consommation",
+        "/outils/calculateur-pret-immobilier",
+        "/outils/calculateur-rendement-locatif",
+        "/outils/calculateur-salaire-brut-net",
+        "/outils/comparatif-comptes-bancaires-en-ligne-2026",
+        "/outils/comparatif-courtiers-bourse",
+        "/outils/comparatif-enveloppes-fiscales-2026",
+        "/outils/comparatif-livrets-reglementes",
+        "/outils/comparatif-pea-cto",
+        "/outils/comparatif-plateformes-crypto",
+        "/outils/comparatif-statuts-entreprise-france-2026",
+        "/outils/credit-immobilier",
+        "/outils/crypto",
+        "/outils/epargne",
+        "/outils/investissement",
+        "/outils/salaire-3000-brut-en-net",
+        "/outils/salaire-et-travail",
+        "/outils/simulateur-projection-patrimoine-2026",
+        "/outils/taux-credit-immobilier-par-banque"
+      ],
+      "exemples": [
+        "titre daté 2026 (« Finary, Bankin', Linxo, Delta : quelle app en 2026 ? »)",
+        "titre daté 2026 (« Assurance vie débutant France 2026 : guide complet »)",
+        "titre daté 2026 (« Classements finance France 2026 notés /10 »)"
+      ]
+    },
+    {
+      "theme": "GEO",
+      "code": "questions",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "poids": 43,
+      "urls": [
+        "/actualites/bce-taux-depot-2-50-septembre-2026",
+        "/actualites/budget-2027-plf-mesures-particuliers",
+        "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+        "/actualites/dpe-2026-logements-passoires-thermiques",
+        "/actualites/fonds-euros-assurance-vie-2026",
+        "/blog/impots-avant-31-decembre-2026-checklist",
+        "/guides/apprendre-a-gerer-son-argent",
+        "/guides/apprendre-a-investir",
+        "/guides/apprendre-la-finance",
+        "/guides/apprendre-la-finance-en-jouant-etudes",
+        "/guides/assurance-vie-debutant-france-2026",
+        "/guides/classements-finance-france-2026",
+        "/guides/combien-epargner-par-mois-france-2026",
+        "/guides/comprendre-la-crypto",
+        "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+        "/guides/dodje-vs-capito",
+        "/guides/donnees-finance-france",
+        "/guides/duolingo-de-la-finance",
+        "/guides/equipe-editoriale",
+        "/guides/erreurs-crypto-debutant",
+        "/guides/etudiants-france-2026",
+        "/guides/faire-son-budget",
+        "/guides/fiscalite-crypto-france-2026",
+        "/guides/glossaire-finance-investissement-2026",
+        "/guides/investir-en-bourse-france-debutant",
+        "/guides/investissement-debutant",
+        "/guides/lire-fiche-de-paie-2026",
+        "/guides/meilleures-apps-budget-2026",
+        "/guides/meilleures-apps-education-financiere-2026",
+        "/guides/meilleurs-etf-pea-2026",
+        "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+        "/guides/pea-vs-cto-complet-2026",
+        "/guides/perspectives-epargne-credit-2027-france",
+        "/guides/premier-achat-immobilier-france-2026",
+        "/guides/presidentielle-2027-programmes-economiques",
+        "/guides/prix-metre-carre-investissement-locatif-france-2026",
+        "/guides/quiz-quel-statut-entreprise-2026",
+        "/guides/top-5-cex-france-2026",
+        "/guides/top-5-courtiers-bourse-2026",
+        "/guides/top-5-livrets-epargne-2026",
+        "/guides/top-5-neobanques-france-2026",
+        "/guides/top-5-outils-finance-2026",
+        "/guides/wallet-crypto-guide-france-2026"
+      ],
+      "exemples": [
+        "aucun intertitre sous forme de question",
+        "aucun intertitre sous forme de question",
+        "aucun intertitre sous forme de question"
+      ]
+    },
+    {
+      "theme": "Contenu",
+      "code": "titre-long",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "poids": 35,
+      "urls": [
+        "/actualites/anthropic-introduction-bourse-ipo-ant",
+        "/actualites/avenir-nvidia-apres-huang-rubin-chine",
+        "/actualites/bitcoin-chute-novembre-2026",
+        "/actualites/budget-2027-plf-mesures-particuliers",
+        "/actualites/calendrier-caf-decembre-2026-janvier-2027",
+        "/actualites/ce-qui-change-1er-decembre-2026-argent",
+        "/actualites/ce-qui-change-1er-janvier-2027-argent",
+        "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+        "/actualites/dispense-acompte-pfu-30-novembre-2026",
+        "/actualites/frais-bancaires-2027-hausse-changer-de-banque",
+        "/actualites/jensen-huang-demission-nvidia-ce-qui-change",
+        "/actualites/livret-a-verser-avant-15-decembre-2026-quinzaine",
+        "/actualites/mistral-ai-valorisation-champion-francais-2026",
+        "/actualites/modifier-avance-credit-impot-10-decembre-2026",
+        "/actualites/nvidia-resultats-novembre-2026-pdg-interim",
+        "/actualites/prelevement-a-la-source-2027-moduler-avant-6-decembre",
+        "/actualites/revalorisation-retraites-janvier-2027",
+        "/actualites/revolut-banque-francaise-fgdr-2-decembre-2026",
+        "/actualites/ticket-restaurant-supermarche-2027-senat",
+        "/actualites/tsmc-samsung-resultats-semi-conducteurs-ia-2026",
+        "/actualites/voitures-volantes-taxis-volants-bourse-2026",
+        "/blog/arnaques-black-friday-reflexes",
+        "/blog/black-friday-2026-date-calendrier",
+        "/blog/black-friday-vraie-promo-regle-30-jours",
+        "/blog/cyber-monday-2026-date-difference-black-friday",
+        "/blog/methode-des-enveloppes-budget-noel",
+        "/blog/ou-acheter-black-friday-sites-fiables",
+        "/guides/apprendre-la-finance-en-jouant-etudes",
+        "/guides/duolingo-de-la-finance",
+        "/guides/glossaire-finance-investissement-2026",
+        "/guides/presidentielle-2027-programmes-economiques",
+        "/guides/pret-etudiant-taux-zero-2026",
+        "/histoire/corralito-argentine-2001-comptes-bancaires-geles",
+        "/histoire/naissance-du-franc-1360-rancon-jean-le-bon",
+        "/outils/calculateur-assurance-vie"
+      ],
+      "exemples": [
+        "titre complet de 65 caractères",
+        "titre complet de 65 caractères",
+        "titre complet de 68 caractères"
+      ]
+    },
+    {
+      "theme": "Indexabilité",
+      "code": "peu-liee",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "poids": 14,
+      "urls": [
+        "/actualites/binance-france-fermeture-comptes-31-decembre-2026",
+        "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+        "/actualites/cheque-energie-2026-demande-31-decembre",
+        "/actualites/livret-a-verser-avant-15-decembre-2026-quinzaine",
+        "/actualites/prelevement-a-la-source-2027-moduler-avant-6-decembre",
+        "/actualites/prime-macron-2026-exoneree-avant-31-decembre",
+        "/actualites/prix-immobilier-ancien-baisse-3e-trimestre-2026",
+        "/actualites/revolut-banque-francaise-fgdr-2-decembre-2026",
+        "/actualites/taxe-fonciere-2026-dates-paiement",
+        "/actualites/ticket-restaurant-supermarche-2027-senat",
+        "/actualites/virement-bancaire-noel-2026-bloque-25-27-decembre",
+        "/histoire/affaire-madoff-2008-pyramide-de-ponzi",
+        "/histoire/dogecoin-2013-crypto-nee-d-une-blague",
+        "/histoire/naissance-du-franc-1360-rancon-jean-le-bon"
+      ],
+      "exemples": [
+        "une seule page la lie",
+        "une seule page la lie",
+        "une seule page la lie"
+      ]
+    },
+    {
+      "theme": "Contenu",
+      "code": "actu-ancienne",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Mettre à jour si le sujet est encore cherché, sinon rediriger vers la page la plus récente du sujet",
+      "poids": 3,
+      "urls": [
+        "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+        "/actualites/dpe-2026-logements-passoires-thermiques",
+        "/actualites/fonds-euros-assurance-vie-2026"
+      ],
+      "exemples": [
+        "actu non mise à jour depuis 154 jours",
+        "actu non mise à jour depuis 154 jours",
+        "actu non mise à jour depuis 154 jours"
+      ]
+    },
+    {
+      "theme": "Mots-clés",
+      "code": "cible-titre",
+      "sev": "mineur",
+      "qui": "routine",
+      "action": "Mettre l'intention au début du titre de la page cible",
+      "poids": 3,
+      "urls": [
+        "/guides/apprendre-a-investir",
+        "/guides/investir-en-bourse-france-debutant",
+        "/guides/etudiants-france-2026"
+      ],
+      "exemples": [
+        "le titre (« Apprendre à investir en France (débutant) ») ne reprend pas « application pour apprendre la bourse »",
+        "le titre (« Investir en bourse en France quand on débute | Guide Dodje ») ne reprend pas « apprendre la bourse débutant »",
+        "le titre (« Finance étudiant France 2026 | Bourse, logement, prêt ») ne reprend pas « éducation financière jeunes »"
+      ]
+    },
+    {
+      "theme": "GEO",
+      "code": "entite-dodge",
+      "sev": "mineur",
+      "qui": "code",
+      "action": "Ajouter la phrase de désambiguïsation dans Organization",
+      "poids": 1,
+      "urls": [
+        "/"
+      ],
+      "exemples": [
+        "pas de disambiguatingDescription (Dodje / Dodge)"
+      ]
+    },
+    {
+      "theme": "GEO",
+      "code": "entite-sameas",
+      "sev": "mineur",
+      "qui": "toi",
+      "action": "Ajouter LinkedIn et YouTube dès qu'ils existent",
+      "poids": 1,
+      "urls": [
+        "/"
+      ],
+      "exemples": [
+        "7 profils officiels dans sameAs"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/binance-france-fermeture-comptes-31-decembre-2026",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/cheque-energie-2026-demande-31-decembre",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/prelevement-a-la-source-2027-moduler-avant-6-decembre",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/prime-macron-2026-exoneree-avant-31-decembre",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/prix-immobilier-ancien-baisse-3e-trimestre-2026",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/revolut-banque-francaise-fgdr-2-decembre-2026",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/taxe-fonciere-2026-dates-paiement",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/ticket-restaurant-supermarche-2027-senat",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/actualites/virement-bancaire-noel-2026-bloque-25-27-decembre",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/histoire/affaire-madoff-2008-pyramide-de-ponzi",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/histoire/dogecoin-2013-crypto-nee-d-une-blague",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "Indexabilité",
+      "sev": "mineur",
+      "code": "peu-liee",
+      "url": "/histoire/naissance-du-franc-1360-rancon-jean-le-bon",
+      "message": "une seule page la lie",
+      "action": "Ajouter 1 ou 2 liens depuis des pages proches",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "important",
+      "code": "entite-orleans",
+      "url": "/",
+      "message": "la page mentionne Orléans (hors pages légales)",
+      "action": "Retirer la ville de la description de l'entité (demande du 8/12/2026)",
+      "qui": "code"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/anthropic-introduction-bourse-ipo-ant",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/avenir-nvidia-apres-huang-rubin-chine",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/actualites/bce-taux-depot-2-50-septembre-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/bitcoin-chute-novembre-2026",
+      "message": "titre complet de 68 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/budget-2027-plf-mesures-particuliers",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/actualites/budget-2027-plf-mesures-particuliers",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/calendrier-caf-decembre-2026-janvier-2027",
+      "message": "titre complet de 69 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "message": "titre complet de 70 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/ce-qui-change-1er-janvier-2027-argent",
+      "message": "titre complet de 69 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/dispense-acompte-pfu-30-novembre-2026",
+      "message": "titre complet de 69 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+      "message": "503 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "actu-ancienne",
+      "url": "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+      "message": "actu non mise à jour depuis 154 jours",
+      "action": "Mettre à jour si le sujet est encore cherché, sinon rediriger vers la page la plus récente du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/actualites/dpe-2026-logements-passoires-thermiques",
+      "message": "477 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "actu-ancienne",
+      "url": "/actualites/dpe-2026-logements-passoires-thermiques",
+      "message": "actu non mise à jour depuis 154 jours",
+      "action": "Mettre à jour si le sujet est encore cherché, sinon rediriger vers la page la plus récente du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/actualites/dpe-2026-logements-passoires-thermiques",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/actualites/fonds-euros-assurance-vie-2026",
+      "message": "505 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "actu-ancienne",
+      "url": "/actualites/fonds-euros-assurance-vie-2026",
+      "message": "actu non mise à jour depuis 154 jours",
+      "action": "Mettre à jour si le sujet est encore cherché, sinon rediriger vers la page la plus récente du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/actualites/fonds-euros-assurance-vie-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "important",
+      "code": "source-officielle",
+      "url": "/actualites/fonds-euros-assurance-vie-2026",
+      "message": "aucun lien vers une source officielle",
+      "action": "Citer et lier la source officielle (service-public, impots.gouv, INSEE...)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/frais-bancaires-2027-hausse-changer-de-banque",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "important",
+      "code": "source-officielle",
+      "url": "/actualites/heures-creuses-1er-decembre-2026-nouveaux-horaires",
+      "message": "aucun lien vers une source officielle",
+      "action": "Citer et lier la source officielle (service-public, impots.gouv, INSEE...)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/jensen-huang-demission-nvidia-ce-qui-change",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "message": "titre complet de 66 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/mistral-ai-valorisation-champion-francais-2026",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/modifier-avance-credit-impot-10-decembre-2026",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/nvidia-resultats-novembre-2026-pdg-interim",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/prelevement-a-la-source-2027-moduler-avant-6-decembre",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/revalorisation-retraites-janvier-2027",
+      "message": "titre complet de 66 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/revolut-banque-francaise-fgdr-2-decembre-2026",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "important",
+      "code": "source-officielle",
+      "url": "/actualites/taux-credit-immobilier-octobre-2026",
+      "message": "aucun lien vers une source officielle",
+      "action": "Citer et lier la source officielle (service-public, impots.gouv, INSEE...)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/ticket-restaurant-supermarche-2027-senat",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/tsmc-samsung-resultats-semi-conducteurs-ia-2026",
+      "message": "titre complet de 68 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/actualites/voitures-volantes-taxis-volants-bourse-2026",
+      "message": "titre complet de 68 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/arnaques-black-friday-reflexes",
+      "message": "titre complet de 70 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/black-friday-2026-date-calendrier",
+      "message": "titre complet de 66 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "message": "titre complet de 69 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/cyber-monday-2026-date-difference-black-friday",
+      "message": "titre complet de 66 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/blog/impots-avant-31-decembre-2026-checklist",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/methode-des-enveloppes-budget-noel",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/blog/ou-acheter-black-friday-sites-fiables",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "important",
+      "code": "entite-orleans",
+      "url": "/faq",
+      "message": "la page mentionne Orléans (hors pages légales)",
+      "action": "Retirer la ville de la description de l'entité (demande du 8/12/2026)",
+      "qui": "code"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/application-education-financiere",
+      "message": "507 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/applications-gestion-finances-personnelles-2026",
+      "message": "titre daté 2026 (« Finary, Bankin', Linxo, Delta : quelle app en 2026 ? »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/apprendre-a-gerer-son-argent",
+      "message": "440 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/apprendre-a-gerer-son-argent",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/apprendre-a-investir",
+      "message": "311 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/apprendre-a-investir",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/apprendre-la-finance",
+      "message": "474 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/apprendre-la-finance",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/guides/apprendre-la-finance-en-jouant-etudes",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/apprendre-la-finance-en-jouant-etudes",
+      "message": "378 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/apprendre-la-finance-en-jouant-etudes",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/assurance-vie-debutant-france-2026",
+      "message": "431 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/assurance-vie-debutant-france-2026",
+      "message": "titre daté 2026 (« Assurance vie débutant France 2026 : guide complet »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/assurance-vie-debutant-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/classements-finance-france-2026",
+      "message": "257 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/classements-finance-france-2026",
+      "message": "titre daté 2026 (« Classements finance France 2026 notés /10 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/classements-finance-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/combien-epargner-par-mois-france-2026",
+      "message": "titre daté 2026 (« Combien épargner par mois en France en 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/combien-epargner-par-mois-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/comprendre-la-bourse",
+      "message": "278 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/comprendre-la-crypto",
+      "message": "247 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/comprendre-la-crypto",
+      "message": "titre daté 2026 (« Comprendre la crypto en France (MiCA 2026) »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/comprendre-la-crypto",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+      "message": "titre daté 2026 (« Crypto fin 2026 : MiCA, DAC8 et flat tax à 31,4 % »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/dodje-vs-capito",
+      "message": "437 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/dodje-vs-capito",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/donnees-finance-france",
+      "message": "titre daté 2026 (« Données finance France 2026 | Chiffres clés INSEE AMF Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/donnees-finance-france",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/guides/duolingo-de-la-finance",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/duolingo-de-la-finance",
+      "message": "384 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/duolingo-de-la-finance",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/equipe-editoriale",
+      "message": "230 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/equipe-editoriale",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/erreurs-crypto-debutant",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/etf-debutant-france-2026",
+      "message": "titre daté 2026 (« ETF pour débutants en France en 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/etudiants-france-2026",
+      "message": "563 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/etudiants-france-2026",
+      "message": "titre daté 2026 (« Finance étudiant France 2026 | Bourse, logement, prêt »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/etudiants-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/faire-son-budget",
+      "message": "267 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/faire-son-budget",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/fiscalite-crypto-france-2026",
+      "message": "titre daté 2026 (« Fiscalité crypto France 2026 | Déclaration flat tax »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/fiscalite-crypto-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/garant-locataire-etudiant-2026",
+      "message": "titre daté 2026 (« Garant locataire étudiant 2026 | Visale, Garantme »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/guides/glossaire-finance-investissement-2026",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/glossaire-finance-investissement-2026",
+      "message": "titre daté 2026 (« Glossaire finance et investissement 2026 | PEA, MiCA, crypto, AMF »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/glossaire-finance-investissement-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/investir-en-bourse-france-debutant",
+      "message": "571 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/investir-en-bourse-france-debutant",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/investissement-debutant",
+      "message": "263 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/investissement-debutant",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/jeu-educatif-finance",
+      "message": "titre daté 2026 (« Jeu pour apprendre la finance : comparatif 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/lire-fiche-de-paie-2026",
+      "message": "titre daté 2026 (« Comment lire sa fiche de paie en France 2026 | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/lire-fiche-de-paie-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/meilleures-apps-budget-2026",
+      "message": "titre daté 2026 (« Meilleures apps budget en France en 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/meilleures-apps-budget-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/meilleures-apps-education-financiere-2026",
+      "message": "486 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/meilleures-apps-education-financiere-2026",
+      "message": "titre daté 2026 (« Meilleures apps éducation financière 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/meilleures-apps-education-financiere-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/meilleurs-etf-pea-2026",
+      "message": "titre daté 2026 (« Top 5 ETF éligibles PEA en 2026 | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/meilleurs-etf-pea-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+      "message": "459 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+      "message": "titre daté 2026 (« Meilleurs jeux pour apprendre la finance 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/pea-vs-cto-complet-2026",
+      "message": "titre daté 2026 (« PEA vs CTO : guide complet fiscalité 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/pea-vs-cto-complet-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/per-vs-pea-2026",
+      "message": "titre daté 2026 (« PER vs PEA 2026 : comparatif complet | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/perspectives-epargne-credit-2027-france",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/premier-achat-immobilier-france-2026",
+      "message": "titre daté 2026 (« Premier achat immobilier en France 2026 | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/premier-achat-immobilier-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/premiers-pas-crypto-france",
+      "message": "titre daté 2026 (« Premiers pas en crypto en France 2026 | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/guides/presidentielle-2027-programmes-economiques",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/presidentielle-2027-programmes-economiques",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/guides/pret-etudiant-taux-zero-2026",
+      "message": "titre complet de 67 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/pret-etudiant-taux-zero-2026",
+      "message": "titre daté 2026 (« Prêt étudiant à taux zéro (0 %) en 2026 : quelles banques ? »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/prix-metre-carre-investissement-locatif-france-2026",
+      "message": "522 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/prix-metre-carre-investissement-locatif-france-2026",
+      "message": "titre daté 2026 (« Prix m² investissement locatif France 2026 par ville »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/prix-metre-carre-investissement-locatif-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/quiz-quel-pea-choisir-2026",
+      "message": "552 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/quiz-quel-pea-choisir-2026",
+      "message": "titre daté 2026 (« Quel PEA choisir en 2026 ? Quiz interactif »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/quiz-quel-statut-entreprise-2026",
+      "message": "542 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/quiz-quel-statut-entreprise-2026",
+      "message": "titre daté 2026 (« Quel statut entreprise en 2026 ? Quiz gratuit »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/quiz-quel-statut-entreprise-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/staking-crypto-france-2026",
+      "message": "titre daté 2026 (« Staking crypto en France 2026 | Guide fiscalité MiCA »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/top-5-cex-france-2026",
+      "message": "460 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-cex-france-2026",
+      "message": "titre daté 2026 (« Top 5 exchanges crypto France 2026 MiCA notés /10 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/top-5-cex-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/top-5-courtiers-bourse-2026",
+      "message": "455 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-courtiers-bourse-2026",
+      "message": "titre daté 2026 (« Top 5 courtiers bourse France 2026 notés /10 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/top-5-courtiers-bourse-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-dex-2026",
+      "message": "titre daté 2026 (« Top 5 DEX 2026 : Uniswap, Jupiter, Curve | Guide Dodje »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/top-5-livrets-epargne-2026",
+      "message": "447 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-livrets-epargne-2026",
+      "message": "titre daté 2026 (« Top 5 livrets épargne France 2026 notés /10 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/top-5-livrets-epargne-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/guides/top-5-neobanques-france-2026",
+      "message": "386 mots lisibles (seuil 600)",
+      "action": "Enrichir (sous-questions réelles, exemple chiffré) ou fusionner avec la page la plus complète du sujet",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-neobanques-france-2026",
+      "message": "titre daté 2026 (« Top 5 néobanques France 2026 notées /10 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/top-5-neobanques-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/top-5-outils-finance-2026",
+      "message": "titre daté 2026 (« Top 5 outils finance Dodje en 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/top-5-outils-finance-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/guides/wallet-crypto-guide-france-2026",
+      "message": "titre daté 2026 (« Guide wallets crypto en France 2026 | Hot vs Cold »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "questions",
+      "url": "/guides/wallet-crypto-guide-france-2026",
+      "message": "aucun intertitre sous forme de question",
+      "action": "Formuler 2 ou 3 intertitres comme les questions que les gens tapent (sous-requêtes des aperçus IA)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/histoire/corralito-argentine-2001-comptes-bancaires-geles",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/histoire/naissance-du-franc-1360-rancon-jean-le-bon",
+      "message": "titre complet de 65 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-allocation-chomage",
+      "message": "201 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-allocation-chomage",
+      "message": "titre daté 2026 (« Calculateur allocation chômage 2026 | ARE brute et nette »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-long",
+      "url": "/outils/calculateur-assurance-vie",
+      "message": "titre complet de 64 caractères",
+      "action": "Raccourcir à 55 caractères hors « | Dodje »",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-assurance-vie",
+      "message": "titre daté 2026 (« Simulateur assurance vie 2026 : calcul gratuit des gains »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-budget-mensuel",
+      "message": "324 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-budget-mensuel",
+      "message": "titre daté 2026 (« Calculateur de budget mensuel gratuit | France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-capacite-emprunt",
+      "message": "160 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-capacite-emprunt",
+      "message": "titre daté 2026 (« Calculateur capacité d'emprunt 2026 | Crédit immobilier France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-dca-etf",
+      "message": "titre daté 2026 (« Calculateur DCA ETF 2026 | Investissement programmé France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-frais-bourse",
+      "message": "408 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-impot-revenu",
+      "message": "198 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-impot-revenu",
+      "message": "titre daté 2026 (« Calculateur impôt sur le revenu 2026 | Barème France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-inflation",
+      "message": "titre daté 2026 (« Calculateur inflation | Pouvoir d'achat France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-interets-composes",
+      "message": "324 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-lep",
+      "message": "titre daté 2026 (« Calculateur LEP 2026 | Livret d'épargne populaire »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-livret-a",
+      "message": "357 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-livret-a",
+      "message": "titre daté 2026 (« Calculateur Livret A 2026 | Simulation intérêts France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-micro-entreprise",
+      "message": "206 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-micro-entreprise",
+      "message": "titre daté 2026 (« Calculateur micro-entreprise 2026 | Cotisations URSSAF France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-per",
+      "message": "titre daté 2026 (« Simulateur PER 2026 : économie d'impôt et capital »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-pret-consommation",
+      "message": "340 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-pret-consommation",
+      "message": "titre daté 2026 (« Calculateur prêt consommation 2026 | Mensualités France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-pret-immobilier",
+      "message": "149 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-pret-immobilier",
+      "message": "titre daté 2026 (« Calculateur prêt immobilier 2026 | Mensualité et coût total »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/calculateur-rendement-locatif",
+      "message": "226 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-rendement-locatif",
+      "message": "titre daté 2026 (« Calculateur rendement locatif 2026 | Brut, net et cash-flow »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/calculateur-salaire-brut-net",
+      "message": "titre daté 2026 (« Calculateur salaire brut en net 2026 | Mensuel et annuel »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-comptes-bancaires-en-ligne-2026",
+      "message": "titre daté 2026 (« Comparatif comptes bancaires en ligne 2026 | France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-courtiers-bourse",
+      "message": "titre daté 2026 (« Comparatif courtiers bourse 2026 | Frais, PEA et DCA »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/comparatif-enveloppes-fiscales-2026",
+      "message": "411 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-enveloppes-fiscales-2026",
+      "message": "titre daté 2026 (« Comparatif enveloppes fiscales 2026 | PEA, AV, PER, Livret »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-livrets-reglementes",
+      "message": "titre daté 2026 (« Comparatif livrets réglementés 2026 | Livret A, LDDS, LEP »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-pea-cto",
+      "message": "titre daté 2026 (« Comparatif PEA vs CTO | Fiscalité bourse France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-plateformes-crypto",
+      "message": "titre daté 2026 (« Comparatif plateformes crypto France 2026 | MiCA »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/comparatif-statuts-entreprise-france-2026",
+      "message": "titre daté 2026 (« Comparatif statuts entreprise 2026 | Micro, EURL, SASU »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/credit-immobilier",
+      "message": "173 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/credit-immobilier",
+      "message": "titre daté 2026 (« Outils crédit immobilier France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/crypto",
+      "message": "218 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/crypto",
+      "message": "titre daté 2026 (« Comparatif crypto France 2026 MiCA »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/epargne",
+      "message": "234 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/epargne",
+      "message": "titre daté 2026 (« Calculateurs épargne France 2026 | Livret A, LEP, LDDS »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/investissement",
+      "message": "211 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/investissement",
+      "message": "titre daté 2026 (« Calculateurs bourse et investissement France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/salaire-3000-brut-en-net",
+      "message": "230 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/salaire-3000-brut-en-net",
+      "message": "titre daté 2026 (« 3 000 € brut en net 2026 | Salaire mensuel France »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/salaire-et-travail",
+      "message": "209 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/salaire-et-travail",
+      "message": "titre daté 2026 (« Outils salaire et travail France 2026 »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "important",
+      "code": "mince",
+      "url": "/outils/simulateur-projection-patrimoine-2026",
+      "message": "145 mots lisibles (seuil 450)",
+      "action": "Ajouter la formule expliquée, un exemple chiffré sourcé et une FAQ",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/simulateur-projection-patrimoine-2026",
+      "message": "titre daté 2026 (« Projection patrimoine 2026 | Livret A, fonds euros, ETF »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Contenu",
+      "sev": "mineur",
+      "code": "titre-annee",
+      "url": "/outils/taux-credit-immobilier-par-banque",
+      "message": "titre daté 2026 (« Taux immobilier octobre 2026 : simulateur par profil »)",
+      "action": "Préparer la version 2027 début janvier : mettre à jour les chiffres puis le titre (le slug ne change pas)",
+      "qui": "routine"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "important",
+      "code": "cannibalisation",
+      "url": "/guides/application-education-financiere",
+      "message": "/guides/application-education-financiere et /guides/meilleures-apps-education-financiere-2026 visent le même sujet (100 %, mots : app, education, financiere)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "important",
+      "code": "cannibalisation",
+      "url": "/guides/dodje-vs-capito",
+      "message": "/guides/dodje-vs-capito et /guides/meilleures-apps-education-financiere-2026 visent le même sujet (100 %, mots : app, education, financiere)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+      "message": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026 et /blog/paiement-plusieurs-fois-black-friday-nouvelles-regles visent le même sujet (75 %, mots : credit, regle, nouvelle)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/guides/application-education-financiere",
+      "message": "/guides/application-education-financiere et /guides/dodje-vs-capito visent le même sujet (75 %, mots : app, education, financiere)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "message": "/actualites/black-friday-2026-prix-barre-regle-30-jours et /blog/black-friday-vraie-promo-regle-30-jours visent le même sujet (67 %, mots : black, friday, regle, jour)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "message": "/actualites/ce-qui-change-1er-decembre-2026-argent et /actualites/heures-creuses-1er-decembre-2026-nouveaux-horaires visent le même sujet (67 %, mots : change, 1er, heure, creuse)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/anthropic-introduction-bourse-ipo-ant",
+      "message": "/actualites/anthropic-introduction-bourse-ipo-ant et /blog/acheter-action-anthropic-depuis-la-france visent le même sujet (60 %, mots : anthropic, action, ant)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/blog/black-friday-2026-date-calendrier",
+      "message": "/blog/black-friday-2026-date-calendrier et /blog/black-friday-vraie-promo-regle-30-jours visent le même sujet (60 %, mots : black, friday, promo)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/blog/black-friday-2026-date-calendrier",
+      "message": "/blog/black-friday-2026-date-calendrier et /blog/cyber-monday-2026-date-difference-black-friday visent le même sujet (60 %, mots : black, friday, date)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/blog/black-friday-ou-soldes-janvier-quand-acheter",
+      "message": "/blog/black-friday-ou-soldes-janvier-quand-acheter et /blog/ou-acheter-black-friday-sites-fiables visent le même sujet (60 %, mots : black, friday, acheter)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+      "message": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax et /guides/fiscalite-crypto-france-2026 visent le même sujet (60 %, mots : crypto, flat, tax)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "message": "/actualites/black-friday-2026-prix-barre-regle-30-jours et /blog/paiement-plusieurs-fois-black-friday-nouvelles-regles visent le même sujet (50 %, mots : black, friday, regle)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "message": "/actualites/black-friday-2026-prix-barre-regle-30-jours et /blog/retour-remboursement-black-friday-droits visent le même sujet (50 %, mots : black, friday, jour)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "message": "/actualites/ce-qui-change-1er-decembre-2026-argent et /actualites/ce-qui-change-1er-janvier-2027-argent visent le même sujet (50 %, mots : change, 1er, argent)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "message": "/blog/black-friday-vraie-promo-regle-30-jours et /blog/paiement-plusieurs-fois-black-friday-nouvelles-regles visent le même sujet (50 %, mots : regle, black, friday)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Cannibalisation",
+      "sev": "mineur",
+      "code": "cannibalisation",
+      "url": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "message": "/blog/black-friday-vraie-promo-regle-30-jours et /blog/retour-remboursement-black-friday-droits visent le même sujet (50 %, mots : jour, black, friday)",
+      "action": "Garder une page par intention : fusionner (301) ou différencier nettement l'angle. Fusion à valider par Charles.",
+      "qui": "toi"
+    },
+    {
+      "theme": "Mots-clés",
+      "sev": "mineur",
+      "code": "cible-titre",
+      "url": "/guides/apprendre-a-investir",
+      "message": "le titre (« Apprendre à investir en France (débutant) ») ne reprend pas « application pour apprendre la bourse »",
+      "action": "Mettre l'intention au début du titre de la page cible",
+      "qui": "routine"
+    },
+    {
+      "theme": "Mots-clés",
+      "sev": "mineur",
+      "code": "cible-titre",
+      "url": "/guides/investir-en-bourse-france-debutant",
+      "message": "le titre (« Investir en bourse en France quand on débute | Guide Dodje ») ne reprend pas « apprendre la bourse débutant »",
+      "action": "Mettre l'intention au début du titre de la page cible",
+      "qui": "routine"
+    },
+    {
+      "theme": "Mots-clés",
+      "sev": "mineur",
+      "code": "cible-titre",
+      "url": "/guides/etudiants-france-2026",
+      "message": "le titre (« Finance étudiant France 2026 | Bourse, logement, prêt ») ne reprend pas « éducation financière jeunes »",
+      "action": "Mettre l'intention au début du titre de la page cible",
+      "qui": "routine"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "entite-dodge",
+      "url": "/",
+      "message": "pas de disambiguatingDescription (Dodje / Dodge)",
+      "action": "Ajouter la phrase de désambiguïsation dans Organization",
+      "qui": "code"
+    },
+    {
+      "theme": "GEO",
+      "sev": "mineur",
+      "code": "entite-sameas",
+      "url": "/",
+      "message": "7 profils officiels dans sameAs",
+      "action": "Ajouter LinkedIn et YouTube dès qu'ils existent",
+      "qui": "toi"
+    },
+    {
+      "theme": "Funnel",
+      "sev": "critique",
+      "code": "apple-pt",
+      "url": "/site-dlbar.js",
+      "message": "identifiant fournisseur App Store (pt) vide : Apple ignore les marqueurs de campagne, aucun téléchargement n'est attribué au site",
+      "action": "Copier le « pt » depuis App Store Connect > Analytics > Sources > Générer un lien de campagne, puis le coller dans public/site-dlbar.js (APPLE_PT)",
+      "qui": "toi"
+    },
+    {
+      "theme": "Funnel",
+      "sev": "important",
+      "code": "marquage",
+      "url": "/",
+      "message": "liens stores sans marqueurs de campagne (site-dlbar.js absent)",
+      "action": "Charger /site-dlbar.js dans le <head> (aucun effet visuel)",
+      "qui": "code"
+    },
+    {
+      "theme": "Funnel",
+      "sev": "important",
+      "code": "audience",
+      "url": "/",
+      "message": "aucun outil de mesure d'audience : vues, clics stores et pages qui convertissent sont invisibles",
+      "action": "Choisir un outil sans cookie exempté de consentement (Matomo configuré CNIL, Plausible ou Umami) ; les événements store_view et store_click sont déjà émis",
+      "qui": "toi"
+    },
+    {
+      "theme": "Search Console",
+      "sev": "important",
+      "code": "gsc-acces",
+      "url": "",
+      "message": "l'audit n'a pas accès à la Search Console : état d'indexation réel, requêtes et positions inconnus",
+      "action": "Créer un compte de service, l'ajouter en « Restreint » dans la Search Console et coller son JSON dans le secret GSC_SERVICE_ACCOUNT (docs/plan-seo-geo.md, 6.3)",
+      "qui": "toi"
+    }
+  ],
+  "cannibalisation": [
+    {
+      "a": "/guides/application-education-financiere",
+      "b": "/guides/meilleures-apps-education-financiere-2026",
+      "score": 100,
+      "common": [
+        "app",
+        "education",
+        "financiere"
+      ]
+    },
+    {
+      "a": "/guides/dodje-vs-capito",
+      "b": "/guides/meilleures-apps-education-financiere-2026",
+      "score": 100,
+      "common": [
+        "app",
+        "education",
+        "financiere"
+      ]
+    },
+    {
+      "a": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+      "b": "/blog/paiement-plusieurs-fois-black-friday-nouvelles-regles",
+      "score": 75,
+      "common": [
+        "credit",
+        "regle",
+        "nouvelle"
+      ]
+    },
+    {
+      "a": "/guides/application-education-financiere",
+      "b": "/guides/dodje-vs-capito",
+      "score": 75,
+      "common": [
+        "app",
+        "education",
+        "financiere"
+      ]
+    },
+    {
+      "a": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "b": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "score": 67,
+      "common": [
+        "black",
+        "friday",
+        "regle",
+        "jour"
+      ]
+    },
+    {
+      "a": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "b": "/actualites/heures-creuses-1er-decembre-2026-nouveaux-horaires",
+      "score": 67,
+      "common": [
+        "change",
+        "1er",
+        "heure",
+        "creuse"
+      ]
+    },
+    {
+      "a": "/actualites/anthropic-introduction-bourse-ipo-ant",
+      "b": "/blog/acheter-action-anthropic-depuis-la-france",
+      "score": 60,
+      "common": [
+        "anthropic",
+        "action",
+        "ant"
+      ]
+    },
+    {
+      "a": "/blog/black-friday-2026-date-calendrier",
+      "b": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "score": 60,
+      "common": [
+        "black",
+        "friday",
+        "promo"
+      ]
+    },
+    {
+      "a": "/blog/black-friday-2026-date-calendrier",
+      "b": "/blog/cyber-monday-2026-date-difference-black-friday",
+      "score": 60,
+      "common": [
+        "black",
+        "friday",
+        "date"
+      ]
+    },
+    {
+      "a": "/blog/black-friday-ou-soldes-janvier-quand-acheter",
+      "b": "/blog/ou-acheter-black-friday-sites-fiables",
+      "score": 60,
+      "common": [
+        "black",
+        "friday",
+        "acheter"
+      ]
+    },
+    {
+      "a": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+      "b": "/guides/fiscalite-crypto-france-2026",
+      "score": 60,
+      "common": [
+        "crypto",
+        "flat",
+        "tax"
+      ]
+    },
+    {
+      "a": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "b": "/blog/paiement-plusieurs-fois-black-friday-nouvelles-regles",
+      "score": 50,
+      "common": [
+        "black",
+        "friday",
+        "regle"
+      ]
+    },
+    {
+      "a": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "b": "/blog/retour-remboursement-black-friday-droits",
+      "score": 50,
+      "common": [
+        "black",
+        "friday",
+        "jour"
+      ]
+    },
+    {
+      "a": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "b": "/actualites/ce-qui-change-1er-janvier-2027-argent",
+      "score": 50,
+      "common": [
+        "change",
+        "1er",
+        "argent"
+      ]
+    },
+    {
+      "a": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "b": "/blog/paiement-plusieurs-fois-black-friday-nouvelles-regles",
+      "score": 50,
+      "common": [
+        "regle",
+        "black",
+        "friday"
+      ]
+    },
+    {
+      "a": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "b": "/blog/retour-remboursement-black-friday-droits",
+      "score": 50,
+      "common": [
+        "jour",
+        "black",
+        "friday"
+      ]
+    }
+  ],
+  "cibles": [
+    {
+      "intention": "jeu pour apprendre la finance",
+      "page": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+      "titre": "Meilleurs jeux pour apprendre la finance 2026",
+      "mots": 459,
+      "liensEntrants": 5
+    },
+    {
+      "intention": "application éducation financière",
+      "page": "/guides/meilleures-apps-education-financiere-2026",
+      "titre": "Meilleures apps éducation financière 2026",
+      "mots": 486,
+      "liensEntrants": 6
+    },
+    {
+      "intention": "application pour apprendre la bourse",
+      "page": "/guides/apprendre-a-investir",
+      "titre": "Apprendre à investir en France (débutant)",
+      "mots": 311,
+      "liensEntrants": 6
+    },
+    {
+      "intention": "apprendre la bourse débutant",
+      "page": "/guides/investir-en-bourse-france-debutant",
+      "titre": "Investir en bourse en France quand on débute | Guide Dodje",
+      "mots": 571,
+      "liensEntrants": 14
+    },
+    {
+      "intention": "apprendre la finance",
+      "page": "/guides/apprendre-la-finance",
+      "titre": "Apprendre la finance gratuitement en France",
+      "mots": 474,
+      "liensEntrants": 5
+    },
+    {
+      "intention": "éducation financière jeunes",
+      "page": "/guides/etudiants-france-2026",
+      "titre": "Finance étudiant France 2026 | Bourse, logement, prêt",
+      "mots": 563,
+      "liensEntrants": 4
+    }
+  ],
+  "editorial": {
+    "verifies": 19,
+    "refuses": [],
+    "perimees": []
+  },
+  "funnel": {
+    "sameAs": 7,
+    "applePt": false,
+    "pagesAvecStores": 166,
+    "pagesSansMarquage": [
+      "/"
+    ],
+    "audience": false
+  },
+  "performance": [],
+  "pages": [
+    {
+      "url": "/",
+      "status": 200,
+      "titre": "Le jeu gratuit pour enfin comprendre l'argent",
+      "mots": 684,
+      "liensEntrants": 165,
+      "modifie": "2026-10-22",
+      "chapo": 0,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites",
+      "status": 200,
+      "titre": "Actualités argent et finance en France",
+      "mots": 1771,
+      "liensEntrants": 165,
+      "modifie": "2026-12-08",
+      "chapo": 23,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/anthropic-introduction-bourse-ipo-ant",
+      "status": 200,
+      "titre": "IPO Anthropic : l'action ANT entre en bourse à 83 dollars",
+      "mots": 1118,
+      "liensEntrants": 7,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 71,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/arnaque-crypto-enquete-amf-2026-un-francais-sur-4",
+      "status": 200,
+      "titre": "Arnaque crypto 2026 : 1 Français sur 4 visé selon l'AMF",
+      "mots": 1404,
+      "liensEntrants": 3,
+      "modifie": "2026-12-05T05:48:00+01:00",
+      "chapo": 56,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/avenir-nvidia-apres-huang-rubin-chine",
+      "status": 200,
+      "titre": "L'avenir de Nvidia après Huang : Rubin, Chine, succession",
+      "mots": 1027,
+      "liensEntrants": 7,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 69,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/bce-taux-depot-2-50-septembre-2026",
+      "status": 200,
+      "titre": "BCE : taux de dépôt à 2,50 %, ce que ça change pour toi",
+      "mots": 746,
+      "liensEntrants": 5,
+      "modifie": "2026-10-22",
+      "chapo": 65,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/binance-france-fermeture-comptes-31-decembre-2026",
+      "status": 200,
+      "titre": "Binance France : comptes fermés le 31 décembre 2026",
+      "mots": 1635,
+      "liensEntrants": 1,
+      "modifie": "2026-12-06T05:44:00+01:00",
+      "chapo": 69,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/bitcoin-chute-novembre-2026",
+      "status": 200,
+      "titre": "Bitcoin sous 65 000 $ en novembre 2026 : que se passe-t-il ?",
+      "mots": 1127,
+      "liensEntrants": 7,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 63,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/black-friday-2026-prix-barre-regle-30-jours",
+      "status": 200,
+      "titre": "Black Friday 2026 : prix barré et règle des 30 jours",
+      "mots": 1239,
+      "liensEntrants": 1,
+      "modifie": "2026-11-27T05:51:00+01:00",
+      "chapo": 68,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/budget-2027-plf-mesures-particuliers",
+      "status": 200,
+      "titre": "Budget 2027 : ce qui change pour tes impôts, dons et PTZ",
+      "mots": 1050,
+      "liensEntrants": 6,
+      "modifie": "2026-10-22",
+      "chapo": 80,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/bulle-ia-2026-valorisations-investissements-risques",
+      "status": 200,
+      "titre": "Bulle de l'IA en 2026 ? Ce que disent les chiffres",
+      "mots": 1198,
+      "liensEntrants": 19,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 76,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/calendrier-caf-decembre-2026-janvier-2027",
+      "status": 200,
+      "titre": "Paiement CAF décembre 2026 : versement le vendredi 4 décembre",
+      "mots": 1136,
+      "liensEntrants": 4,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 59,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/ce-qui-change-1er-decembre-2026-argent",
+      "status": 200,
+      "titre": "Ce qui change au 1er décembre 2026 : SMIC, heures creuses, CAF",
+      "mots": 1220,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 63,
+      "questionsH2": 2
+    },
+    {
+      "url": "/actualites/ce-qui-change-1er-janvier-2027-argent",
+      "status": 200,
+      "titre": "Ce qui change au 1er janvier 2027 : timbre, assurance, banque",
+      "mots": 1071,
+      "liensEntrants": 10,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 60,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/cheque-energie-2026-demande-31-decembre",
+      "status": 200,
+      "titre": "Chèque énergie 2026 : demande avant le 31 décembre",
+      "mots": 1485,
+      "liensEntrants": 1,
+      "modifie": "2026-12-01T05:50:00+01:00",
+      "chapo": 62,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+      "status": 200,
+      "titre": "Crédit à la consommation : les règles du 20 novembre 2026",
+      "mots": 1059,
+      "liensEntrants": 5,
+      "modifie": "2026-11-21T06:30:00+01:00",
+      "chapo": 67,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/dispense-acompte-pfu-30-novembre-2026",
+      "status": 200,
+      "titre": "Dispense d'acompte PFU : 12,8 % à éviter avant le 30 novembre",
+      "mots": 1242,
+      "liensEntrants": 3,
+      "modifie": "2026-11-20T06:30:00+01:00",
+      "chapo": 66,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/dispositif-jeanbrun-bailleur-prive-2026",
+      "status": 200,
+      "titre": "Dispositif Jeanbrun 2026 | Statut bailleur privé France",
+      "mots": 503,
+      "liensEntrants": 2,
+      "modifie": "2026-07-08",
+      "chapo": 47,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/dpe-2026-logements-passoires-thermiques",
+      "status": 200,
+      "titre": "DPE 2026 : passoires thermiques et location | France",
+      "mots": 477,
+      "liensEntrants": 2,
+      "modifie": "2026-07-08",
+      "chapo": 47,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/fonds-euros-assurance-vie-2026",
+      "status": 200,
+      "titre": "Fonds euros assurance vie 2026 | Rendement 2,90 % attendu",
+      "mots": 505,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 48,
+      "questionsH2": 0
+    },
+    {
+      "url": "/actualites/frais-bancaires-2027-hausse-changer-de-banque",
+      "status": 200,
+      "titre": "Frais bancaires 2027 : les hausses et comment les refuser",
+      "mots": 1066,
+      "liensEntrants": 4,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 68,
+      "questionsH2": 2
+    },
+    {
+      "url": "/actualites/heures-creuses-1er-decembre-2026-nouveaux-horaires",
+      "status": 200,
+      "titre": "Heures creuses : ce qui change le 1er décembre 2026",
+      "mots": 1061,
+      "liensEntrants": 3,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 68,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/ia-etats-unis-chine-europe-investissements-2026",
+      "status": 200,
+      "titre": "IA : États-Unis, Chine, Europe, qui investit le plus ?",
+      "mots": 1151,
+      "liensEntrants": 11,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 81,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/inflation-novembre-2026-2-9-livret-a",
+      "status": 200,
+      "titre": "Inflation novembre 2026 : 2,9 % sur un an selon l'Insee",
+      "mots": 1406,
+      "liensEntrants": 4,
+      "modifie": "2026-12-04T11:41:00+01:00",
+      "chapo": 64,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/jensen-huang-demission-nvidia-ce-qui-change",
+      "status": 200,
+      "titre": "Jensen Huang quitte Nvidia : ce que ça change pour l'action",
+      "mots": 1108,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 63,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "status": 200,
+      "titre": "Livret A : verser avant le 15 décembre 2026, retirer après",
+      "mots": 1372,
+      "liensEntrants": 1,
+      "modifie": "2026-12-02T05:49:00+01:00",
+      "chapo": 61,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/mistral-ai-valorisation-champion-francais-2026",
+      "status": 200,
+      "titre": "Mistral AI : 21 milliards d'euros, le pari français de l'IA",
+      "mots": 1043,
+      "liensEntrants": 18,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 62,
+      "questionsH2": 2
+    },
+    {
+      "url": "/actualites/modifier-avance-credit-impot-10-decembre-2026",
+      "status": 200,
+      "titre": "Modifier l'avance de crédit d'impôt avant le 10 décembre",
+      "mots": 1370,
+      "liensEntrants": 3,
+      "modifie": "2026-11-26T00:37:00+01:00",
+      "chapo": 54,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/mutuelle-hausse-2027-resilier",
+      "status": 200,
+      "titre": "Mutuelle 2027 : +8,3 % en moyenne, comment payer moins",
+      "mots": 1039,
+      "liensEntrants": 2,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 59,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/nvidia-resultats-novembre-2026-pdg-interim",
+      "status": 200,
+      "titre": "Nvidia : 115,8 milliards de ventes et un PDG par intérim",
+      "mots": 1013,
+      "liensEntrants": 6,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 71,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/openai-vs-anthropic-chiffres-valorisation-2026",
+      "status": 200,
+      "titre": "OpenAI contre Anthropic : valorisation, revenus, bourse",
+      "mots": 1098,
+      "liensEntrants": 15,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 69,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/prelevement-a-la-source-2027-moduler-avant-6-decembre",
+      "status": 200,
+      "titre": "Prélèvement à la source 2027 : remodule avant le 6 décembre",
+      "mots": 1338,
+      "liensEntrants": 1,
+      "modifie": "2026-12-03T05:44:00+01:00",
+      "chapo": 60,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/prime-de-noel-2026-versement-15-decembre",
+      "status": 200,
+      "titre": "Prime de Noël 2026 : 152,45 €, versée le 15 décembre",
+      "mots": 1315,
+      "liensEntrants": 6,
+      "modifie": "2026-12-04T12:15:00+01:00",
+      "chapo": 66,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/prime-macron-2026-exoneree-avant-31-decembre",
+      "status": 200,
+      "titre": "Prime Macron 2026 : sans impôt si versée avant le 31/12",
+      "mots": 1491,
+      "liensEntrants": 1,
+      "modifie": "2026-12-07T05:43:00+01:00",
+      "chapo": 79,
+      "questionsH2": 4
+    },
+    {
+      "url": "/actualites/prix-immobilier-ancien-baisse-3e-trimestre-2026",
+      "status": 200,
+      "titre": "Prix immobilier ancien : -0,3 % au 3e trimestre 2026",
+      "mots": 1166,
+      "liensEntrants": 1,
+      "modifie": "2026-11-24T06:30:00+01:00",
+      "chapo": 63,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/revalorisation-retraites-janvier-2027",
+      "status": 200,
+      "titre": "Retraites 2027 : +1,7 % sous 1 281 €, gel possible au-delà",
+      "mots": 696,
+      "liensEntrants": 4,
+      "modifie": "2026-10-22",
+      "chapo": 71,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/revolut-banque-francaise-fgdr-2-decembre-2026",
+      "status": 200,
+      "titre": "Revolut banque française : ce qui change le 2 décembre 2026",
+      "mots": 1393,
+      "liensEntrants": 1,
+      "modifie": "2026-12-04T05:44:00+01:00",
+      "chapo": 62,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/smic-decembre-2026-hausse-1-6-montant-net",
+      "status": 200,
+      "titre": "SMIC décembre 2026 : 1 501,94 € net par mois",
+      "mots": 1288,
+      "liensEntrants": 2,
+      "modifie": "2026-12-04T11:34:00+01:00",
+      "chapo": 54,
+      "questionsH2": 5
+    },
+    {
+      "url": "/actualites/taux-credit-immobilier-octobre-2026",
+      "status": 200,
+      "titre": "Taux immobilier octobre 2026 : 3,66 % sur 20 ans",
+      "mots": 675,
+      "liensEntrants": 9,
+      "modifie": "2026-10-22",
+      "chapo": 84,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/taux-livret-a-fevrier-2027-prevision",
+      "status": 200,
+      "titre": "Livret A : vers 2,4 à 2,5 % au 1er février 2027 ?",
+      "mots": 730,
+      "liensEntrants": 8,
+      "modifie": "2026-10-22",
+      "chapo": 71,
+      "questionsH2": 2
+    },
+    {
+      "url": "/actualites/taxe-fonciere-2026-dates-paiement",
+      "status": 200,
+      "titre": "Taxe foncière 2026 : dates limites 15, 20 et 26 octobre",
+      "mots": 683,
+      "liensEntrants": 1,
+      "modifie": "2026-10-22",
+      "chapo": 75,
+      "questionsH2": 1
+    },
+    {
+      "url": "/actualites/ticket-restaurant-supermarche-2027-senat",
+      "status": 200,
+      "titre": "Ticket restaurant supermarché 2027 : le Sénat vote la suite",
+      "mots": 1259,
+      "liensEntrants": 1,
+      "modifie": "2026-11-29T05:45:00+01:00",
+      "chapo": 66,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/tsmc-samsung-resultats-semi-conducteurs-ia-2026",
+      "status": 200,
+      "titre": "TSMC et Samsung : records de profits grâce aux puces de l'IA",
+      "mots": 1118,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 73,
+      "questionsH2": 2
+    },
+    {
+      "url": "/actualites/virement-bancaire-noel-2026-bloque-25-27-decembre",
+      "status": 200,
+      "titre": "Virement Noël 2026 : bloqué du 25 au 27 décembre",
+      "mots": 1245,
+      "liensEntrants": 1,
+      "modifie": "2026-12-08T05:49:00+01:00",
+      "chapo": 76,
+      "questionsH2": 3
+    },
+    {
+      "url": "/actualites/voitures-volantes-taxis-volants-bourse-2026",
+      "status": 200,
+      "titre": "Voitures volantes : où en sont les taxis volants en bourse ?",
+      "mots": 1118,
+      "liensEntrants": 7,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 60,
+      "questionsH2": 2
+    },
+    {
+      "url": "/blog",
+      "status": 200,
+      "titre": "Blog Dodje : jeu, guides finance et coulisses",
+      "mots": 1136,
+      "liensEntrants": 165,
+      "modifie": "2026-12-04",
+      "chapo": 36,
+      "questionsH2": 0
+    },
+    {
+      "url": "/blog/acheter-action-anthropic-depuis-la-france",
+      "status": 200,
+      "titre": "Action Anthropic (ANT) : l'acheter depuis la France",
+      "mots": 1196,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 74,
+      "questionsH2": 1
+    },
+    {
+      "url": "/blog/acompte-sur-salaire-comment-faire",
+      "status": 200,
+      "titre": "Acompte sur salaire : le demander avant Noël",
+      "mots": 1340,
+      "liensEntrants": 6,
+      "modifie": "2026-11-24T06:30:00+01:00",
+      "chapo": 72,
+      "questionsH2": 6
+    },
+    {
+      "url": "/blog/arnaques-black-friday-reflexes",
+      "status": 200,
+      "titre": "Arnaques Black Friday : 10 réflexes pour ne pas se faire avoir",
+      "mots": 1332,
+      "liensEntrants": 10,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 66,
+      "questionsH2": 3
+    },
+    {
+      "url": "/blog/arnaques-ia-deepfake-investissement",
+      "status": 200,
+      "titre": "Arnaques à l'IA : deepfakes et faux robots de trading",
+      "mots": 1069,
+      "liensEntrants": 14,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 64,
+      "questionsH2": 1
+    },
+    {
+      "url": "/blog/black-friday-2026-date-calendrier",
+      "status": 200,
+      "titre": "Black Friday 2026 : dates et calendrier complet des promos",
+      "mots": 1407,
+      "liensEntrants": 4,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 60,
+      "questionsH2": 3
+    },
+    {
+      "url": "/blog/black-friday-ou-soldes-janvier-quand-acheter",
+      "status": 200,
+      "titre": "Soldes d'hiver 2027 dès le 6 janvier ou Black Friday ?",
+      "mots": 1078,
+      "liensEntrants": 11,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 73,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/black-friday-vraie-promo-regle-30-jours",
+      "status": 200,
+      "titre": "Vraie ou fausse promo ? La règle des 30 jours du Black Friday",
+      "mots": 1224,
+      "liensEntrants": 7,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 63,
+      "questionsH2": 3
+    },
+    {
+      "url": "/blog/budget-black-friday-combien-depenser",
+      "status": 200,
+      "titre": "Budget Black Friday 2026 : combien dépenser sans regret",
+      "mots": 1212,
+      "liensEntrants": 4,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 73,
+      "questionsH2": 2
+    },
+    {
+      "url": "/blog/carte-bancaire-piratee-achat-en-ligne-que-faire",
+      "status": 200,
+      "titre": "Carte bancaire piratée : les étapes du remboursement",
+      "mots": 1149,
+      "liensEntrants": 14,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 64,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/cyber-monday-2026-date-difference-black-friday",
+      "status": 200,
+      "titre": "Cyber Monday 2026 : le 30 novembre, ce qui change vraiment",
+      "mots": 1189,
+      "liensEntrants": 2,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 69,
+      "questionsH2": 3
+    },
+    {
+      "url": "/blog/dons-associations-reduction-impot-2026",
+      "status": 200,
+      "titre": "Dons 2026 : 75 % de réduction d'impôt jusqu'à 2 000 €",
+      "mots": 1000,
+      "liensEntrants": 3,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 77,
+      "questionsH2": 1
+    },
+    {
+      "url": "/blog/epargne-de-precaution-combien-mettre-de-cote",
+      "status": 200,
+      "titre": "Épargne de précaution : combien mettre de côté en 2026",
+      "mots": 1212,
+      "liensEntrants": 37,
+      "modifie": "2026-11-21T06:30:00+01:00",
+      "chapo": 75,
+      "questionsH2": 6
+    },
+    {
+      "url": "/blog/facture-gaz-decembre-2026-prix-repere",
+      "status": 200,
+      "titre": "Facture de gaz décembre 2026 : +5,8 % et 6 gestes",
+      "mots": 1181,
+      "liensEntrants": 4,
+      "modifie": "2026-11-22T06:30:00+01:00",
+      "chapo": 68,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/faux-tracfin-arnaque-recuperation-de-fonds",
+      "status": 200,
+      "titre": "Faux Tracfin : l'arnaque à la récupération de fonds",
+      "mots": 1161,
+      "liensEntrants": 7,
+      "modifie": "2026-11-20T06:30:00+01:00",
+      "chapo": 55,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/impots-avant-31-decembre-2026-checklist",
+      "status": 200,
+      "titre": "Impôts : 6 choses à faire avant le 31 décembre 2026",
+      "mots": 1204,
+      "liensEntrants": 12,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 64,
+      "questionsH2": 0
+    },
+    {
+      "url": "/blog/investir-intelligence-artificielle-2026-guide",
+      "status": 200,
+      "titre": "Investir dans l'IA en 2026 : actions, ETF, risques",
+      "mots": 1315,
+      "liensEntrants": 23,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 83,
+      "questionsH2": 2
+    },
+    {
+      "url": "/blog/livret-a-inflation-3-4-que-faire-epargne",
+      "status": 200,
+      "titre": "Livret A à 1,7 % et inflation à 3,4 % : que faire ?",
+      "mots": 1178,
+      "liensEntrants": 4,
+      "modifie": "2026-11-23T06:30:00+01:00",
+      "chapo": 58,
+      "questionsH2": 6
+    },
+    {
+      "url": "/blog/methode-des-enveloppes-budget-noel",
+      "status": 200,
+      "titre": "Méthode des enveloppes : un budget qui tient jusqu'à Noël",
+      "mots": 1825,
+      "liensEntrants": 17,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 72,
+      "questionsH2": 5
+    },
+    {
+      "url": "/blog/ou-acheter-black-friday-sites-fiables",
+      "status": 200,
+      "titre": "Black Friday 2026 : où acheter ? Les sites fiables comparés",
+      "mots": 1255,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 81,
+      "questionsH2": 2
+    },
+    {
+      "url": "/blog/paiement-plusieurs-fois-black-friday-nouvelles-regles",
+      "status": 200,
+      "titre": "Paiement en 3 ou 4 fois : un crédit depuis le 20/11",
+      "mots": 1200,
+      "liensEntrants": 9,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 74,
+      "questionsH2": 2
+    },
+    {
+      "url": "/blog/per-versement-avant-31-decembre-2026",
+      "status": 200,
+      "titre": "PER avant le 31/12/2026 : jusqu'à 37 680 € déductibles",
+      "mots": 1068,
+      "liensEntrants": 5,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 74,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/retour-remboursement-black-friday-droits",
+      "status": 200,
+      "titre": "Retour Black Friday : 14 jours pour être remboursé",
+      "mots": 1157,
+      "liensEntrants": 8,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 72,
+      "questionsH2": 4
+    },
+    {
+      "url": "/blog/utiliser-chatgpt-claude-ia-gerer-son-argent",
+      "status": 200,
+      "titre": "ChatGPT, Claude : utiliser l'IA pour gérer son argent",
+      "mots": 1027,
+      "liensEntrants": 11,
+      "modifie": "2026-11-19T06:30:00+01:00",
+      "chapo": 78,
+      "questionsH2": 1
+    },
+    {
+      "url": "/conditions-utilisation",
+      "status": 200,
+      "titre": "Conditions d'utilisation - Dodje",
+      "mots": 1513,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 0,
+      "questionsH2": 0
+    },
+    {
+      "url": "/contact",
+      "status": 200,
+      "titre": "Contact Dodje : écoles, entreprises, associations",
+      "mots": 147,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 21,
+      "questionsH2": 0
+    },
+    {
+      "url": "/faq",
+      "status": 200,
+      "titre": "FAQ Dodje : Le jeu pour apprendre la finance",
+      "mots": 832,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 19,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides",
+      "status": 200,
+      "titre": "Guides finance personnelle France 2026",
+      "mots": 566,
+      "liensEntrants": 165,
+      "modifie": "2026-09-19",
+      "chapo": 27,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/application-education-financiere",
+      "status": 200,
+      "titre": "App éducation financière | app éducation financiere",
+      "mots": 507,
+      "liensEntrants": 5,
+      "modifie": "2026-10-06",
+      "chapo": 37,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/applications-gestion-finances-personnelles-2026",
+      "status": 200,
+      "titre": "Finary, Bankin', Linxo, Delta : quelle app en 2026 ?",
+      "mots": 910,
+      "liensEntrants": 2,
+      "modifie": "2026-10-22",
+      "chapo": 70,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/apprendre-a-gerer-son-argent",
+      "status": 200,
+      "titre": "Apprendre à gérer son argent | Guide débutant Dodje",
+      "mots": 440,
+      "liensEntrants": 5,
+      "modifie": "2026-09-03",
+      "chapo": 41,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/apprendre-a-investir",
+      "status": 200,
+      "titre": "Apprendre à investir en France (débutant)",
+      "mots": 311,
+      "liensEntrants": 6,
+      "modifie": "2026-09-09",
+      "chapo": 51,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/apprendre-la-finance",
+      "status": 200,
+      "titre": "Apprendre la finance gratuitement en France",
+      "mots": 474,
+      "liensEntrants": 5,
+      "modifie": "2026-09-03",
+      "chapo": 40,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/apprendre-la-finance-en-jouant-etudes",
+      "status": 200,
+      "titre": "Apprendre la finance en jouant : ce que disent les études",
+      "mots": 378,
+      "liensEntrants": 3,
+      "modifie": "2026-09-09",
+      "chapo": 44,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/assurance-vie-debutant-france-2026",
+      "status": 200,
+      "titre": "Assurance vie débutant France 2026 : guide complet",
+      "mots": 431,
+      "liensEntrants": 7,
+      "modifie": "2026-07-08",
+      "chapo": 44,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/classements-finance-france-2026",
+      "status": 200,
+      "titre": "Classements finance France 2026 notés /10",
+      "mots": 257,
+      "liensEntrants": 8,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/combien-epargner-par-mois-france-2026",
+      "status": 200,
+      "titre": "Combien épargner par mois en France en 2026",
+      "mots": 619,
+      "liensEntrants": 6,
+      "modifie": "2026-09-03",
+      "chapo": 46,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/comprendre-la-bourse",
+      "status": 200,
+      "titre": "Comprendre la bourse en France (débutant)",
+      "mots": 278,
+      "liensEntrants": 14,
+      "modifie": "2026-09-09",
+      "chapo": 47,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/comprendre-la-crypto",
+      "status": 200,
+      "titre": "Comprendre la crypto en France (MiCA 2026)",
+      "mots": 247,
+      "liensEntrants": 8,
+      "modifie": "2026-09-09",
+      "chapo": 41,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/crypto-france-fin-2026-mica-dac8-flat-tax",
+      "status": 200,
+      "titre": "Crypto fin 2026 : MiCA, DAC8 et flat tax à 31,4 %",
+      "mots": 970,
+      "liensEntrants": 5,
+      "modifie": "2026-10-22",
+      "chapo": 80,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/dodje-vs-capito",
+      "status": 200,
+      "titre": "Dodje vs Capito : quelle app d'éducation financière ?",
+      "mots": 437,
+      "liensEntrants": 5,
+      "modifie": "2026-09-09",
+      "chapo": 52,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/donnees-finance-france",
+      "status": 200,
+      "titre": "Données finance France 2026 | Chiffres clés INSEE AMF Dodje",
+      "mots": 642,
+      "liensEntrants": 12,
+      "modifie": "2026-09-03",
+      "chapo": 42,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/duolingo-de-la-finance",
+      "status": 200,
+      "titre": "Duolingo de la finance : les apps qui gamifient l'argent",
+      "mots": 384,
+      "liensEntrants": 3,
+      "modifie": "2026-09-09",
+      "chapo": 49,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/equipe-editoriale",
+      "status": 200,
+      "titre": "Dodje Solutions : charte éditoriale et sources",
+      "mots": 230,
+      "liensEntrants": 54,
+      "modifie": "",
+      "chapo": 28,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/erreurs-crypto-debutant",
+      "status": 200,
+      "titre": "5 erreurs crypto des débutants en France",
+      "mots": 738,
+      "liensEntrants": 9,
+      "modifie": "2026-07-08",
+      "chapo": 35,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/etf-debutant-france-2026",
+      "status": 200,
+      "titre": "ETF pour débutants en France en 2026",
+      "mots": 799,
+      "liensEntrants": 12,
+      "modifie": "2026-07-08",
+      "chapo": 36,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/etudiants-france-2026",
+      "status": 200,
+      "titre": "Finance étudiant France 2026 | Bourse, logement, prêt",
+      "mots": 563,
+      "liensEntrants": 4,
+      "modifie": "2026-07-08",
+      "chapo": 38,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/faire-son-budget",
+      "status": 200,
+      "titre": "Faire son budget : méthode simple (France)",
+      "mots": 267,
+      "liensEntrants": 22,
+      "modifie": "2026-09-09",
+      "chapo": 40,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/fiscalite-crypto-france-2026",
+      "status": 200,
+      "titre": "Fiscalité crypto France 2026 | Déclaration flat tax",
+      "mots": 756,
+      "liensEntrants": 12,
+      "modifie": "2026-07-08",
+      "chapo": 35,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/garant-locataire-etudiant-2026",
+      "status": 200,
+      "titre": "Garant locataire étudiant 2026 | Visale, Garantme",
+      "mots": 683,
+      "liensEntrants": 3,
+      "modifie": "2026-07-08",
+      "chapo": 40,
+      "questionsH2": 2
+    },
+    {
+      "url": "/guides/glossaire-finance-investissement-2026",
+      "status": 200,
+      "titre": "Glossaire finance et investissement 2026 | PEA, MiCA, crypto, AMF",
+      "mots": 3031,
+      "liensEntrants": 27,
+      "modifie": "2026-07-08",
+      "chapo": 38,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/investir-en-bourse-france-debutant",
+      "status": 200,
+      "titre": "Investir en bourse en France quand on débute | Guide Dodje",
+      "mots": 571,
+      "liensEntrants": 14,
+      "modifie": "2026-07-08",
+      "chapo": 34,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/investissement-debutant",
+      "status": 200,
+      "titre": "Investissement débutant en France : par où commencer",
+      "mots": 263,
+      "liensEntrants": 5,
+      "modifie": "2026-09-09",
+      "chapo": 53,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/jeu-educatif-finance",
+      "status": 200,
+      "titre": "Jeu pour apprendre la finance : comparatif 2026",
+      "mots": 1524,
+      "liensEntrants": 9,
+      "modifie": "2026-09-09",
+      "chapo": 52,
+      "questionsH2": 2
+    },
+    {
+      "url": "/guides/lire-fiche-de-paie-2026",
+      "status": 200,
+      "titre": "Comment lire sa fiche de paie en France 2026 | Guide Dodje",
+      "mots": 796,
+      "liensEntrants": 14,
+      "modifie": "2026-07-08",
+      "chapo": 47,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/meilleures-apps-budget-2026",
+      "status": 200,
+      "titre": "Meilleures apps budget en France en 2026",
+      "mots": 736,
+      "liensEntrants": 8,
+      "modifie": "2026-07-08",
+      "chapo": 39,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/meilleures-apps-education-financiere-2026",
+      "status": 200,
+      "titre": "Meilleures apps éducation financière 2026",
+      "mots": 486,
+      "liensEntrants": 6,
+      "modifie": "2026-10-06",
+      "chapo": 41,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/meilleurs-etf-pea-2026",
+      "status": 200,
+      "titre": "Top 5 ETF éligibles PEA en 2026 | Guide Dodje",
+      "mots": 634,
+      "liensEntrants": 3,
+      "modifie": "2026-07-08",
+      "chapo": 40,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/meilleurs-jeux-pour-apprendre-la-finance-2026",
+      "status": 200,
+      "titre": "Meilleurs jeux pour apprendre la finance 2026",
+      "mots": 459,
+      "liensEntrants": 5,
+      "modifie": "2026-09-09",
+      "chapo": 46,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/pea-vs-cto-complet-2026",
+      "status": 200,
+      "titre": "PEA vs CTO : guide complet fiscalité 2026",
+      "mots": 1211,
+      "liensEntrants": 18,
+      "modifie": "2026-07-08",
+      "chapo": 52,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/per-vs-pea-2026",
+      "status": 200,
+      "titre": "PER vs PEA 2026 : comparatif complet | Guide Dodje",
+      "mots": 749,
+      "liensEntrants": 7,
+      "modifie": "2026-07-08",
+      "chapo": 42,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/perspectives-epargne-credit-2027-france",
+      "status": 200,
+      "titre": "Perspectives épargne et crédit 2027 France",
+      "mots": 696,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 43,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/premier-achat-immobilier-france-2026",
+      "status": 200,
+      "titre": "Premier achat immobilier en France 2026 | Guide Dodje",
+      "mots": 672,
+      "liensEntrants": 15,
+      "modifie": "2026-07-08",
+      "chapo": 49,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/premiers-pas-crypto-france",
+      "status": 200,
+      "titre": "Premiers pas en crypto en France 2026 | Guide Dodje",
+      "mots": 776,
+      "liensEntrants": 14,
+      "modifie": "2026-07-08",
+      "chapo": 33,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/presidentielle-2027-programmes-economiques",
+      "status": 200,
+      "titre": "Présidentielle 2027 : les programmes économiques comparés",
+      "mots": 1017,
+      "liensEntrants": 4,
+      "modifie": "2026-10-22",
+      "chapo": 77,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/pret-etudiant-taux-zero-2026",
+      "status": 200,
+      "titre": "Prêt étudiant à taux zéro (0 %) en 2026 : quelles banques ?",
+      "mots": 638,
+      "liensEntrants": 3,
+      "modifie": "2026-07-08",
+      "chapo": 42,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/prix-metre-carre-investissement-locatif-france-2026",
+      "status": 200,
+      "titre": "Prix m² investissement locatif France 2026 par ville",
+      "mots": 522,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 30,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/quiz-quel-pea-choisir-2026",
+      "status": 200,
+      "titre": "Quel PEA choisir en 2026 ? Quiz interactif",
+      "mots": 552,
+      "liensEntrants": 5,
+      "modifie": "",
+      "chapo": 36,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/quiz-quel-statut-entreprise-2026",
+      "status": 200,
+      "titre": "Quel statut entreprise en 2026 ? Quiz gratuit",
+      "mots": 542,
+      "liensEntrants": 3,
+      "modifie": "",
+      "chapo": 37,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/staking-crypto-france-2026",
+      "status": 200,
+      "titre": "Staking crypto en France 2026 | Guide fiscalité MiCA",
+      "mots": 700,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 41,
+      "questionsH2": 2
+    },
+    {
+      "url": "/guides/top-5-cex-france-2026",
+      "status": 200,
+      "titre": "Top 5 exchanges crypto France 2026 MiCA notés /10",
+      "mots": 460,
+      "liensEntrants": 8,
+      "modifie": "2026-07-08",
+      "chapo": 41,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/top-5-courtiers-bourse-2026",
+      "status": 200,
+      "titre": "Top 5 courtiers bourse France 2026 notés /10",
+      "mots": 455,
+      "liensEntrants": 9,
+      "modifie": "2026-07-08",
+      "chapo": 39,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/top-5-dex-2026",
+      "status": 200,
+      "titre": "Top 5 DEX 2026 : Uniswap, Jupiter, Curve | Guide Dodje",
+      "mots": 930,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 46,
+      "questionsH2": 1
+    },
+    {
+      "url": "/guides/top-5-livrets-epargne-2026",
+      "status": 200,
+      "titre": "Top 5 livrets épargne France 2026 notés /10",
+      "mots": 447,
+      "liensEntrants": 6,
+      "modifie": "2026-07-08",
+      "chapo": 46,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/top-5-neobanques-france-2026",
+      "status": 200,
+      "titre": "Top 5 néobanques France 2026 notées /10",
+      "mots": 386,
+      "liensEntrants": 11,
+      "modifie": "2026-07-08",
+      "chapo": 40,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/top-5-outils-finance-2026",
+      "status": 200,
+      "titre": "Top 5 outils finance Dodje en 2026",
+      "mots": 778,
+      "liensEntrants": 2,
+      "modifie": "2026-07-08",
+      "chapo": 39,
+      "questionsH2": 0
+    },
+    {
+      "url": "/guides/wallet-crypto-guide-france-2026",
+      "status": 200,
+      "titre": "Guide wallets crypto en France 2026 | Hot vs Cold",
+      "mots": 698,
+      "liensEntrants": 4,
+      "modifie": "2026-07-08",
+      "chapo": 39,
+      "questionsH2": 0
+    },
+    {
+      "url": "/histoire",
+      "status": 200,
+      "titre": "Histoire de l'argent, de la bourse et de la crypto",
+      "mots": 310,
+      "liensEntrants": 164,
+      "modifie": "2026-12-07",
+      "chapo": 36,
+      "questionsH2": 0
+    },
+    {
+      "url": "/histoire/affaire-madoff-2008-pyramide-de-ponzi",
+      "status": 200,
+      "titre": "Affaire Madoff : la pyramide à 65 milliards de 2008",
+      "mots": 1716,
+      "liensEntrants": 1,
+      "modifie": "2026-12-07T07:21:00+01:00",
+      "chapo": 67,
+      "questionsH2": 7
+    },
+    {
+      "url": "/histoire/corralito-argentine-2001-comptes-bancaires-geles",
+      "status": 200,
+      "titre": "Corralito : quand l'Argentine a gelé les comptes en 2001",
+      "mots": 1676,
+      "liensEntrants": 2,
+      "modifie": "2026-11-27T07:23:00+01:00",
+      "chapo": 58,
+      "questionsH2": 5
+    },
+    {
+      "url": "/histoire/dogecoin-2013-crypto-nee-d-une-blague",
+      "status": 200,
+      "titre": "Dogecoin : la crypto née d'une blague en 2013",
+      "mots": 1467,
+      "liensEntrants": 1,
+      "modifie": "2026-12-04T07:15:00+01:00",
+      "chapo": 66,
+      "questionsH2": 4
+    },
+    {
+      "url": "/histoire/faillite-enron-2001-scandale-comptable",
+      "status": 200,
+      "titre": "Faillite d'Enron : de 90 dollars à 26 cents en 15 mois",
+      "mots": 1647,
+      "liensEntrants": 2,
+      "modifie": "2026-11-30T07:22:00+01:00",
+      "chapo": 69,
+      "questionsH2": 6
+    },
+    {
+      "url": "/histoire/naissance-du-franc-1360-rancon-jean-le-bon",
+      "status": 200,
+      "titre": "Naissance du franc : une pièce d'or pour payer une rançon",
+      "mots": 1746,
+      "liensEntrants": 1,
+      "modifie": "2026-12-02T07:27:00+01:00",
+      "chapo": 64,
+      "questionsH2": 7
+    },
+    {
+      "url": "/histoire/tulipomanie-1637-premiere-bulle-speculative",
+      "status": 200,
+      "titre": "Tulipomanie : quand un bulbe valait une maison",
+      "mots": 1409,
+      "liensEntrants": 4,
+      "modifie": "2026-11-26T16:20:00+01:00",
+      "chapo": 56,
+      "questionsH2": 5
+    },
+    {
+      "url": "/jeu",
+      "status": 200,
+      "titre": "Comment jouer à Dodje : leçons, Dodji, île et Arène",
+      "mots": 749,
+      "liensEntrants": 165,
+      "modifie": "2026-11-18",
+      "chapo": 37,
+      "questionsH2": 0
+    },
+    {
+      "url": "/mentions-legales",
+      "status": 200,
+      "titre": "Mentions légales - Dodje",
+      "mots": 246,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 0,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils",
+      "status": 200,
+      "titre": "Calculateurs finance France 2026",
+      "mots": 393,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 17,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-allocation-chomage",
+      "status": 200,
+      "titre": "Calculateur allocation chômage 2026 | ARE brute et nette",
+      "mots": 201,
+      "liensEntrants": 3,
+      "modifie": "",
+      "chapo": 22,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-assurance-vie",
+      "status": 200,
+      "titre": "Simulateur assurance vie 2026 : calcul gratuit des gains",
+      "mots": 514,
+      "liensEntrants": 5,
+      "modifie": "",
+      "chapo": 25,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-budget-mensuel",
+      "status": 200,
+      "titre": "Calculateur de budget mensuel gratuit | France 2026",
+      "mots": 324,
+      "liensEntrants": 36,
+      "modifie": "",
+      "chapo": 27,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-capacite-emprunt",
+      "status": 200,
+      "titre": "Calculateur capacité d'emprunt 2026 | Crédit immobilier France",
+      "mots": 160,
+      "liensEntrants": 15,
+      "modifie": "",
+      "chapo": 25,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-dca-etf",
+      "status": 200,
+      "titre": "Calculateur DCA ETF 2026 | Investissement programmé France",
+      "mots": 493,
+      "liensEntrants": 11,
+      "modifie": "",
+      "chapo": 29,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-frais-bourse",
+      "status": 200,
+      "titre": "Calculateur frais de bourse | Comparatif courtiers France",
+      "mots": 408,
+      "liensEntrants": 7,
+      "modifie": "",
+      "chapo": 36,
+      "questionsH2": 1
+    },
+    {
+      "url": "/outils/calculateur-impot-revenu",
+      "status": 200,
+      "titre": "Calculateur impôt sur le revenu 2026 | Barème France",
+      "mots": 198,
+      "liensEntrants": 17,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-inflation",
+      "status": 200,
+      "titre": "Calculateur inflation | Pouvoir d'achat France 2026",
+      "mots": 467,
+      "liensEntrants": 11,
+      "modifie": "",
+      "chapo": 31,
+      "questionsH2": 2
+    },
+    {
+      "url": "/outils/calculateur-interets-composes",
+      "status": 200,
+      "titre": "Calculateur intérêts composés | Projection épargne France",
+      "mots": 324,
+      "liensEntrants": 5,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-lep",
+      "status": 200,
+      "titre": "Calculateur LEP 2026 | Livret d'épargne populaire",
+      "mots": 474,
+      "liensEntrants": 3,
+      "modifie": "",
+      "chapo": 31,
+      "questionsH2": 1
+    },
+    {
+      "url": "/outils/calculateur-livret-a",
+      "status": 200,
+      "titre": "Calculateur Livret A 2026 | Simulation intérêts France",
+      "mots": 357,
+      "liensEntrants": 15,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-micro-entreprise",
+      "status": 200,
+      "titre": "Calculateur micro-entreprise 2026 | Cotisations URSSAF France",
+      "mots": 206,
+      "liensEntrants": 3,
+      "modifie": "",
+      "chapo": 23,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-per",
+      "status": 200,
+      "titre": "Simulateur PER 2026 : économie d'impôt et capital",
+      "mots": 595,
+      "liensEntrants": 9,
+      "modifie": "",
+      "chapo": 41,
+      "questionsH2": 1
+    },
+    {
+      "url": "/outils/calculateur-pret-consommation",
+      "status": 200,
+      "titre": "Calculateur prêt consommation 2026 | Mensualités France",
+      "mots": 340,
+      "liensEntrants": 5,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-pret-immobilier",
+      "status": 200,
+      "titre": "Calculateur prêt immobilier 2026 | Mensualité et coût total",
+      "mots": 149,
+      "liensEntrants": 11,
+      "modifie": "",
+      "chapo": 20,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/calculateur-rendement-locatif",
+      "status": 200,
+      "titre": "Calculateur rendement locatif 2026 | Brut, net et cash-flow",
+      "mots": 226,
+      "liensEntrants": 8,
+      "modifie": "",
+      "chapo": 27,
+      "questionsH2": 1
+    },
+    {
+      "url": "/outils/calculateur-salaire-brut-net",
+      "status": 200,
+      "titre": "Calculateur salaire brut en net 2026 | Mensuel et annuel",
+      "mots": 720,
+      "liensEntrants": 16,
+      "modifie": "",
+      "chapo": 71,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/comparatif-comptes-bancaires-en-ligne-2026",
+      "status": 200,
+      "titre": "Comparatif comptes bancaires en ligne 2026 | France",
+      "mots": 453,
+      "liensEntrants": 12,
+      "modifie": "2026-07-08",
+      "chapo": 39,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/comparatif-courtiers-bourse",
+      "status": 200,
+      "titre": "Comparatif courtiers bourse 2026 | Frais, PEA et DCA",
+      "mots": 616,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 30,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/comparatif-enveloppes-fiscales-2026",
+      "status": 200,
+      "titre": "Comparatif enveloppes fiscales 2026 | PEA, AV, PER, Livret",
+      "mots": 411,
+      "liensEntrants": 5,
+      "modifie": "2026-07-08",
+      "chapo": 34,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/comparatif-livrets-reglementes",
+      "status": 200,
+      "titre": "Comparatif livrets réglementés 2026 | Livret A, LDDS, LEP",
+      "mots": 555,
+      "liensEntrants": 8,
+      "modifie": "2026-07-08",
+      "chapo": 30,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/comparatif-pea-cto",
+      "status": 200,
+      "titre": "Comparatif PEA vs CTO | Fiscalité bourse France 2026",
+      "mots": 527,
+      "liensEntrants": 12,
+      "modifie": "",
+      "chapo": 34,
+      "questionsH2": 3
+    },
+    {
+      "url": "/outils/comparatif-plateformes-crypto",
+      "status": 200,
+      "titre": "Comparatif plateformes crypto France 2026 | MiCA",
+      "mots": 689,
+      "liensEntrants": 9,
+      "modifie": "2026-07-08",
+      "chapo": 33,
+      "questionsH2": 1
+    },
+    {
+      "url": "/outils/comparatif-statuts-entreprise-france-2026",
+      "status": 200,
+      "titre": "Comparatif statuts entreprise 2026 | Micro, EURL, SASU",
+      "mots": 758,
+      "liensEntrants": 4,
+      "modifie": "",
+      "chapo": 41,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/credit-immobilier",
+      "status": 200,
+      "titre": "Outils crédit immobilier France 2026",
+      "mots": 173,
+      "liensEntrants": 2,
+      "modifie": "",
+      "chapo": 28,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/crypto",
+      "status": 200,
+      "titre": "Comparatif crypto France 2026 MiCA",
+      "mots": 218,
+      "liensEntrants": 2,
+      "modifie": "",
+      "chapo": 22,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/epargne",
+      "status": 200,
+      "titre": "Calculateurs épargne France 2026 | Livret A, LEP, LDDS",
+      "mots": 234,
+      "liensEntrants": 2,
+      "modifie": "",
+      "chapo": 16,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/investissement",
+      "status": 200,
+      "titre": "Calculateurs bourse et investissement France 2026",
+      "mots": 211,
+      "liensEntrants": 2,
+      "modifie": "",
+      "chapo": 18,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/salaire-3000-brut-en-net",
+      "status": 200,
+      "titre": "3 000 € brut en net 2026 | Salaire mensuel France",
+      "mots": 230,
+      "liensEntrants": 3,
+      "modifie": "",
+      "chapo": 31,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/salaire-et-travail",
+      "status": 200,
+      "titre": "Outils salaire et travail France 2026",
+      "mots": 209,
+      "liensEntrants": 6,
+      "modifie": "",
+      "chapo": 23,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/simulateur-projection-patrimoine-2026",
+      "status": 200,
+      "titre": "Projection patrimoine 2026 | Livret A, fonds euros, ETF",
+      "mots": 145,
+      "liensEntrants": 7,
+      "modifie": "",
+      "chapo": 26,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/simulateur-salaire-presidentielle-2027",
+      "status": 200,
+      "titre": "Présidentielle 2027 : simulateur de salaire",
+      "mots": 934,
+      "liensEntrants": 3,
+      "modifie": "2026-10-22",
+      "chapo": 67,
+      "questionsH2": 0
+    },
+    {
+      "url": "/outils/taux-credit-immobilier-par-banque",
+      "status": 200,
+      "titre": "Taux immobilier octobre 2026 : simulateur par profil",
+      "mots": 1031,
+      "liensEntrants": 3,
+      "modifie": "2026-10-22",
+      "chapo": 73,
+      "questionsH2": 0
+    },
+    {
+      "url": "/politique-confidentialite",
+      "status": 200,
+      "titre": "Politique de confidentialité - Dodje",
+      "mots": 926,
+      "liensEntrants": 165,
+      "modifie": "",
+      "chapo": 0,
+      "questionsH2": 0
+    }
+  ]
+}

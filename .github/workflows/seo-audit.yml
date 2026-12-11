@@ -1,16 +1,29 @@
-name: SEO Audit
+name: Audit SEO / GEO hebdomadaire
 
+# Chaque lundi à 6 h (UTC) : audit complet du site en ligne (scripts/seo-hebdo.mjs, plan docs/plan-seo-geo.md).
+# Le rapport et l'historique sont commités sur main ; la routine Claude du lundi les lit (docs/routine-seo-hebdo.md).
+# Un commit fait avec GITHUB_TOKEN ne relance pas le déploiement : seul le rapport change.
 on:
   schedule:
-    - cron: '0 7 * * 1'
+    - cron: '0 6 * * 1'
   workflow_dispatch:
+    inputs:
+      rapide:
+        description: 'Mode rapide (sans PageSpeed ni suggestions Google)'
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: seo-hebdo
+  cancel-in-progress: false
 
 jobs:
   audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout
@@ -21,9 +34,22 @@ jobs:
         with:
           node-version: 20
 
-      - name: Run live SEO audit
+      - name: Audit SEO / GEO du site en ligne
         env:
           SITE_URL: https://dodje.fr
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           AUDIT_EMAIL: ${{ secrets.AUDIT_EMAIL }}
-        run: node scripts/seo-audit.mjs
+        run: node scripts/seo-hebdo.mjs ${{ inputs.rapide && '--rapide' || '' }}
+
+      - name: Enregistrer le rapport
+        run: |
+          git config user.name "dodje-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/rapports/seo-hebdo-*.md data/seo-hebdo.json data/seo-hebdo-derniere.json data/seo-gsc.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "seo: audit hebdomadaire du $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

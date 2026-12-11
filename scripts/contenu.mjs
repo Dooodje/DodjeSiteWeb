@@ -7,6 +7,7 @@
  *   node scripts/contenu.mjs publier  content/actualites/mon-article.json   contrôle, crée la page, met à jour les hubs
  *   node scripts/contenu.mjs hubs                                           régénère les grilles des hubs et le bloc de l'accueil
  *   node scripts/contenu.mjs sujets histoire                                titres déjà publiés (pour éviter les doublons)
+ *   node scripts/contenu.mjs perimees                                       actus dont la date limite du titre est passée
  *
  * Format d'un article : docs/format-article.md. Règles de ton : docs/charte-editoriale.md.
  * Une page publiée a toujours un titre « … | Dodje », l'auteur Dodje Solutions, une image dédiée
@@ -199,6 +200,65 @@ export function factsIn(text) {
   return facts
 }
 
+/* ------------------------------------------------------------------ longueur des phrases et titres */
+
+// Charte : une idée par phrase, 25 mots maximum.
+export const MAX_SENTENCE_WORDS = 25
+export const MAX_TITLE_CHARS = 55
+
+// Phrases d'un texte ou d'un HTML d'article. Les tableaux ne sont pas des phrases : on les ignore.
+// Chaque paragraphe, élément de liste ou citation est coupé à part.
+export function sentencesIn(html) {
+  const text = String(html ?? '')
+    .replace(/<table[\s\S]*?<\/table>/gi, '\n')
+    .replace(/<\/(p|li|blockquote|ul|ol)>|<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&#39;|&rsquo;/g, "'").replace(/&amp;/g, '&').replace(/&quot;/g, '"')
+  return text
+    .split(/\n|(?<=[.!?…](?:\s*»)?)\s+(?=[«"A-ZÀ-ÖØ-Þ0-9])/)
+    .map((s) => s.replace(/\s+/g, ' ').trim())
+    .filter(Boolean)
+}
+// Mots d'une phrase : « € », « : » ou « % » isolés ne comptent pas.
+export const sentenceWords = (s) => String(s).split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length
+
+export function longSentences(a, max = MAX_SENTENCE_WORDS) {
+  const blocks = [
+    ['chapô', a.bluf], ['leçon', a.lesson], ...(a.keyPoints || []).map((k) => ['à retenir', k]),
+    ...(a.sections || []).map((s) => [`« ${stripHtml(s.h2).slice(0, 40)} »`, s.html]),
+    ...(a.faq || []).map((f) => ['FAQ', f.answer]),
+    ...(a.quiz ? [['quiz', a.quiz.explanation]] : [])
+  ]
+  const out = []
+  for (const [where, html] of blocks) {
+    for (const s of sentencesIn(html)) {
+      const n = sentenceWords(s)
+      if (n > max) out.push({ where, words: n, text: s })
+    }
+  }
+  return out
+}
+
+// Fins de titre qui ne donnent aucune information (charte, point 1).
+export const VAGUE_TITLE = /(ce qui (change|bouge)( vraiment)?|ce que ça (change|donne)( pour toi)?|ce qu'il faut (savoir|retenir|faire)|tout savoir|tout comprendre|la suite|les explications|explications|on fait le point|le point)\s*$/i
+
+// Dates limites dans un titre (« avant le 6 décembre », « jusqu'au 31/12 ») : renvoie la plus tardive, ou null.
+const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
+export function deadlineIn(title, published) {
+  const ref = new Date(published || Date.now())
+  const found = []
+  const re = /(?:avant le|jusqu'au|d'ici le|au plus tard le|date limite[^0-9]*)\s*(\d{1,2})(?:er)?(?:\s+([a-zéû]+)|\/(\d{1,2}))(?:\s+|\/)?(\d{4})?/gi
+  for (const m of String(title).replace(/’/g, "'").matchAll(re)) {
+    const day = Number(m[1])
+    const month = m[2] ? MOIS.indexOf(m[2].toLowerCase()) : Number(m[3]) - 1
+    if (month < 0 || month > 11) continue
+    let year = m[4] ? Number(m[4]) : ref.getFullYear()
+    if (!m[4] && month < ref.getMonth()) year++
+    found.push(new Date(Date.UTC(year, month, day, 23, 0)))
+  }
+  return found.length ? found.sort((x, y) => y - x)[0] : null
+}
+
 /* ------------------------------------------------------------------ normalisation et garde */
 
 function sanitizeHtml(html, links) {
@@ -259,9 +319,9 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   const exists = ['actualites', 'histoire', 'blog', 'guides'].some((d) => fs.existsSync(path.join(rootDir, d, `${a.slug}.html`)))
   if (exists && !allowExisting) errors.push(`une page ${a.slug}.html existe déjà`)
   if (a.title.length < 30 || a.title.length > 62) errors.push(`titre de ${a.title.length} caractères (30 à 62 ; « | Dodje » est ajouté automatiquement)`)
-  if (a.title.length > 55) warnings.push(`titre de ${a.title.length} caractères : Google mobile coupe vers 55, garde la réponse dans les 45 premiers (charte, point 1)`)
+  else if (a.title.length > MAX_TITLE_CHARS) errors.push(`titre de ${a.title.length} caractères : ${MAX_TITLE_CHARS} maximum, Google mobile coupe au-delà ; garde la réponse dans les 45 premiers (charte, point 1)`)
   if (kind === 'actu' && !/\d/.test(a.title)) warnings.push('titre sans chiffre ni date : les recherches portent sur une date ou un montant, mets la réponse dans le titre (charte, point 1)')
-  if (/ce qui change vraiment|ce que ça change pour toi/i.test(a.title)) warnings.push('fin de titre vague : remplace-la par le chiffre ou la date (charte, point 1)')
+  if (VAGUE_TITLE.test(a.title)) errors.push(`fin de titre vague (« ${a.title.match(VAGUE_TITLE)[0].trim()} ») : remplace-la par le chiffre ou la date que le lecteur cherche (charte, point 1)`)
   if (!a.metaDescription || a.metaDescription.length < 110 || a.metaDescription.length > 158) errors.push(`meta description de ${a.metaDescription?.length || 0} caractères (110 à 158)`)
   if (!/[.!?]$/.test(a.metaDescription || '')) errors.push('la meta description doit finir par un point')
   if (!a.kicker || a.kicker.length > 32) errors.push('rubrique (kicker) absente ou trop longue (32 caractères max)')
@@ -305,6 +365,12 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   const fullText = `${a.title} ${a.metaDescription} ${body} ${a.sections.map((s) => s.h2).join(' ')} ${a.faq.map((f) => f.question).join(' ')}`.toLowerCase()
   const banned = BANNED.filter((b) => fullText.includes(b))
   if (banned.length) errors.push(`tournures interdites (charte éditoriale) : ${banned.join(' ; ')}`)
+  const tooLong = longSentences(a)
+  if (tooLong.length) {
+    errors.push(`${tooLong.length} phrase(s) de plus de ${MAX_SENTENCE_WORDS} mots : coupe-les (une idée par phrase, charte « La voix »)\n` +
+      tooLong.slice(0, 8).map((s) => `    · ${s.where}, ${s.words} mots : « ${s.text.length > 90 ? `${s.text.slice(0, 90)}…` : s.text} »`).join('\n') +
+      (tooLong.length > 8 ? `\n    · et ${tooLong.length - 8} autre(s)` : ''))
+  }
   if (/\bvous\b/i.test(body)) warnings.push('vouvoiement détecté : Dodje tutoie')
   const exclam = (body.match(/!/g) || []).length
   if (exclam > 4) warnings.push(`${exclam} points d'exclamation : c'est beaucoup`)
@@ -720,10 +786,21 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const kinds = arg ? [arg] : ['actu', 'histoire']
       for (const k of kinds) for (const p of sortedPages(k)) console.log(`${p.date.slice(0, 10) || '????-??-??'}  ${p.href}  ${p.title}`)
       if (!arg || arg === 'actu') for (const p of listPages('blog').concat(listPages('guides'))) console.log(`(page)       ${p.href}  ${p.title}`)
+    } else if (cmd === 'perimees') {
+      // Actus dont la date limite du titre est passée : le titre pousse à agir alors que c'est trop tard.
+      const today = new Date()
+      const stale = sortedPages('actu')
+        .map((p) => ({ ...p, deadline: deadlineIn(p.title, p.date) }))
+        .filter((p) => p.deadline && p.deadline < today)
+      for (const p of stale) {
+        const json = fs.existsSync(path.join(rootDir, 'content/actualites', `${p.slug}.json`)) ? `content/actualites/${p.slug}.json` : '(page écrite à la main, pas de JSON)'
+        console.log(`${p.deadline.toISOString().slice(0, 10)}  ${p.href}  ${p.title}\n            ${json}`)
+      }
+      if (!stale.length) console.log('Aucune actu avec une date limite passée.')
     } else if (cmd === 'liens') {
       for (const p of inventory()) console.log(`${p.href}  ${p.title}`)
     } else {
-      console.log('Usage : node scripts/contenu.mjs verifier|publier <fichier.json> | hubs | sujets [actu|histoire] | liens')
+      console.log('Usage : node scripts/contenu.mjs verifier|publier <fichier.json> | hubs | sujets [actu|histoire] | perimees | liens')
       process.exit(2)
     }
   } catch (err) {
