@@ -305,6 +305,12 @@
       "date": "2026-12-09",
       "title": "PVT Australie 2027 : 120 jours pour un 2e visa dès mars",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "hausse-forfait-mobile-box-resilier-sans-frais-4-mois",
+      "date": "2026-12-12",
+      "title": "Hausse forfait mobile : 4 mois pour résilier sans frais",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
