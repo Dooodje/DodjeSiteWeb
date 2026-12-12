@@ -905,5 +905,19 @@
       "id": "6b1cd7eb669944ad5fb5da18",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-12-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-12",
+    "heure": "09:00",
+    "rubrique": "ce-jour-la",
+    "texte": "53,3 millions de sachets de pièces vendus en cinq jours, à la mi-décembre 2001. Pour apprendre à compter en euros.\n\nÀ trois jours près, ça fait 25 ans : le 14 décembre 2001, les douze pays de la zone euro mettent en vente des « kits de démarrage ». Environ 15 euros de pièces, l'éventail complet des nouvelles pièces, pour s'entraîner avant le 1er janvier 2002.\n\nLa demande est telle qu'une deuxième série d'une valeur d'un milliard d'euros doit être fabriquée avant la fin de l'année.\n\nPourquoi une telle ruée sur des pièces qu'on ne pouvait pas encore dépenser ? Parce que le repère mental, lui, ne se change pas en une nuit. Le taux était fixé : 1 euro = 6,55957 francs. Pendant six semaines, francs et euros ont circulé ensemble, et tout le monde multipliait dans sa tête.\n\nUn kit à 15 euros, c'est environ 98 francs : une centaine de francs, le prix d'un repère que tout le monde avait déjà.\n\nLa leçon vaut encore aujourd'hui. Quand un prix change d'unité, on le juge mal. Un abonnement à 119,88 € par an fait peur, le même à 9,99 € par mois passe inaperçu. Un salaire brut ou net, un loyer par mois ou par jour : tu te trompes tant que tu n'as pas tout converti dans ton repère à toi.\n\nL'astuce des kits était simple : manipuler avant que ça compte. Prends 5 minutes ce week-end, convertis tes trois plus grosses dépenses en euros par jour. Tu verras vite lesquelles tu ne remarquais plus.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-12T05:43:01.369Z",
+    "buffer": {
+      "id": "6b1cdee6f30f22d706aa74e1",
+      "status": "scheduled"
+    }
   }
 ]
