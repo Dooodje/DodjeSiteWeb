@@ -1,0 +1,32 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-12",
+  "posts": [
+    {
+      "id": "2026-12-12-li-1",
+      "heure": "09:00",
+      "rubrique": "ce-jour-la",
+      "texte": "53,3 millions de sachets de pièces vendus en cinq jours, à la mi-décembre 2001. Pour apprendre à compter en euros.\n\nÀ trois jours près, ça fait 25 ans : le 14 décembre 2001, les douze pays de la zone euro mettent en vente des « kits de démarrage ». Environ 15 euros de pièces, l'éventail complet des nouvelles pièces, pour s'entraîner avant le 1er janvier 2002.\n\nLa demande est telle qu'une deuxième série d'une valeur d'un milliard d'euros doit être fabriquée avant la fin de l'année.\n\nPourquoi une telle ruée sur des pièces qu'on ne pouvait pas encore dépenser ? Parce que le repère mental, lui, ne se change pas en une nuit. Le taux était fixé : 1 euro = 6,55957 francs. Pendant six semaines, francs et euros ont circulé ensemble, et tout le monde multipliait dans sa tête.\n\nUn kit à 15 euros, c'est environ 98 francs : une centaine de francs, le prix d'un repère que tout le monde avait déjà.\n\nLa leçon vaut encore aujourd'hui. Quand un prix change d'unité, on le juge mal. Un abonnement à 119,88 € par an fait peur, le même à 9,99 € par mois passe inaperçu. Un salaire brut ou net, un loyer par mois ou par jour : tu te trompes tant que tu n'as pas tout converti dans ton repère à toi.\n\nL'astuce des kits était simple : manipuler avant que ça compte. Prends 5 minutes ce week-end, convertis tes trois plus grosses dépenses en euros par jour. Tu verras vite lesquelles tu ne remarquais plus.",
+      "visuel": {
+        "kicker": "Ce jour-là",
+        "titre": "53,3 millions de kits d'euros en 2001"
+      },
+      "sources": [
+        {
+          "url": "https://www.larousse.fr/archives/journaux_annee/2003/1/l_europe_se_met_a_l_euro",
+          "extrait": "53,3 millions de ces sachets ont été vendus du 14 au 18 décembre 2001 dans les douze pays de la zone euro. Ces « kits » d'euros proposant l'éventail complet des nouvelles pièces pour une valeur d'environ 15 euros. Une nouvelle série de kits d'une valeur totale d'un milliard d'euros a dû être éditée avant la fin de l'année."
+        },
+        {
+          "url": "https://www.larousse.fr/archives/journaux_annee/2003/77/la_revolution_monetaire_de_l_euro",
+          "extrait": "Le taux de conversion est d'un euro pour 6,55957 francs. Les francs et les euros sont monnaie légale pour une période de six semaines. La France change officiellement de monnaie au premier janvier 2002."
+        }
+      ],
+      "calculs": [
+        "15 € x 6,55957 = 98,39 F, soit environ 98 francs",
+        "9,99 € x 12 = 119,88 € par an",
+        "2026 - 2001 = 25 ans",
+        "1 euro = 6,55957 francs (taux fixé)"
+      ]
+    }
+  ]
+}
