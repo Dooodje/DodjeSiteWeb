@@ -849,5 +849,61 @@
       "id": "6b1b8e7b623bb285404c55db",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-12-x-1",
+    "reseau": "x",
+    "date": "2026-12-12",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Ton forfait mobile ou ta box vient d'augmenter de 3 ou 4 € par mois ? Tu peux partir sans payer un centime, même en plein engagement de 12 ou 24 mois.\n\nL'opérateur doit te prévenir au moins un mois avant le nouveau prix. Tu as ensuite jusqu'au 4e mois après cette notification pour résilier sans frais.\n\nLe piège : le délai part de la date du mail ou du courrier, pas de la première facture plus chère. Une notification reçue le 27 octobre garde l'ancien prix jusqu'au 27 novembre, la facture augmentée arrive en décembre, et tu peux partir jusqu'au 27 février.\n\nTu perds ce droit seulement si tu acceptes expressément les nouvelles conditions. Ne rien répondre ne vaut pas accord.\n\nCette semaine : cherche dans ta boîte mail « évolution tarifaire », note la date, compare les offres sans engagement. Chez Orange, l'offre 2h 20 Go est passée de 14,99 € à 17,99 € : 36 € de plus par an.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-12T05:13:14.046Z",
+    "buffer": {
+      "id": "6b1cd7eaf30f22d706a92ecc",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-12-x-2",
+    "reseau": "x",
+    "date": "2026-12-12",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "3 abonnements à 9,99 € par mois, ça passe inaperçu sur le relevé.\n\n9,99 € x 3 = 29,97 € par mois\n29,97 € x 12 = 359,64 € par an\n\nSur 5 ans : 1 798,20 €. Ouvre ton relevé de décembre et résilie celui que tu n'as pas utilisé ce mois-ci.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-12T05:13:14.451Z",
+    "buffer": {
+      "id": "6b1cd7ebbc9ba00e3249fef0",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-12-x-3",
+    "reseau": "x",
+    "date": "2026-12-12",
+    "heure": "18:00",
+    "rubrique": "ce-jour-la",
+    "texte": "Les 15 et 16 décembre 1995, à Madrid (à 3 jours près), les dirigeants européens doivent trancher une question de prénom : comment appeler la future monnaie unique ?\n\nLe favori s'appelait l'écu, simple et connu. Problème : c'est aussi le nom d'une vieille monnaie française, donc pas neutre. Le chancelier Kohl proposait d'accoler « euro » aux monnaies nationales, un « euromark » par exemple. Plusieurs pays refusent : trop de confusion entre les pays.\n\nRésultat à Madrid : ce sera l'euro, un nom qui doit être simple et symboliser l'Europe.\n\nIl faudra attendre le 1er janvier 2002 pour payer avec des pièces et des billets, avec un taux fixé à 1 euro = 6,55957 francs. Les paiements en francs restent possibles jusqu'au 17 février à minuit.\n\nLa leçon : une monnaie ne vaut que par la confiance, et la confiance commence par un nom que personne n'a de raison de refuser.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-12T05:13:15.348Z",
+    "buffer": {
+      "id": "6b1cd7ebe4127730e1415e87",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-12-x-4",
+    "reseau": "x",
+    "date": "2026-12-12",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Changer d'opérateur en gardant ton numéro : appelle le 3179 (gratuit depuis un mobile), tu reçois ton code RIO de 12 chiffres par SMS.\n\nDonne-le au nouvel opérateur : portabilité en 1 jour ouvrable, il résilie l'ancien contrat. Ne résilie pas toi-même avant.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-12T05:13:15.496Z",
+    "buffer": {
+      "id": "6b1cd7eb669944ad5fb5da18",
+      "status": "scheduled"
+    }
   }
 ]
