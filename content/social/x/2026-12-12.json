@@ -1,0 +1,74 @@
+{
+  "reseau": "x",
+  "date": "2026-12-12",
+  "posts": [
+    {
+      "id": "2026-12-12-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Ton forfait mobile ou ta box vient d'augmenter de 3 ou 4 € par mois ? Tu peux partir sans payer un centime, même en plein engagement de 12 ou 24 mois.\n\nL'opérateur doit te prévenir au moins un mois avant le nouveau prix. Tu as ensuite jusqu'au 4e mois après cette notification pour résilier sans frais.\n\nLe piège : le délai part de la date du mail ou du courrier, pas de la première facture plus chère. Une notification reçue le 27 octobre garde l'ancien prix jusqu'au 27 novembre, la facture augmentée arrive en décembre, et tu peux partir jusqu'au 27 février.\n\nTu perds ce droit seulement si tu acceptes expressément les nouvelles conditions. Ne rien répondre ne vaut pas accord.\n\nCette semaine : cherche dans ta boîte mail « évolution tarifaire », note la date, compare les offres sans engagement. Chez Orange, l'offre 2h 20 Go est passée de 14,99 € à 17,99 € : 36 € de plus par an.",
+      "sources": [
+        {
+          "url": "https://www.arcep.fr/demarches-et-services/consommateurs/un-operateur-peut-il-modifier-le-contrat-qui-me-lie-a-lui.html",
+          "extrait": "Tout projet de modification des conditions contractuelles doit être porté à la connaissance de ses abonnés au minimum un mois avant la mise en œuvre effective. Le consommateur dispose du droit de résilier son contrat sans frais de résiliation ni droit à dédommagement pour l'opérateur, jusqu'au quatrième mois après la notification du projet, sauf si l'utilisateur a expressément accepté les nouvelles conditions."
+        },
+        {
+          "url": "https://www.jechange.fr/telecom/mobile/news/dgccrf-operateurs-information-hausses-prix-forfait-box-pas-claire",
+          "extrait": "Vous avez jusqu'au 4e mois après la notification pour résilier gratuitement, même pendant un engagement de 12 ou 24 mois. Le délai court à partir de la date de la notification, et non de l'application du nouveau tarif. Ne pas répondre ne vaut pas acceptation."
+        },
+        {
+          "url": "https://labanque.org/actualites/hausse-tarifs-forfaits-mobiles-recours",
+          "extrait": "Chez Orange, l'offre 2h 20 Go passe de 14,99 € à 17,99 €, soit 3 € de plus par mois. Chez SFR et RED by SFR, les hausses atteignent 4 € par mois sur plusieurs offres. Exemple : une notification reçue le 27 octobre 2026 conserve l'ancien prix jusqu'au 27 novembre 2026, la première facture augmentée arrivant en décembre."
+        }
+      ],
+      "calculs": [
+        "17,99 € - 14,99 € = 3 € par mois ; 3 € x 12 = 36 € par an",
+        "27 octobre + 4 mois = 27 février"
+      ]
+    },
+    {
+      "id": "2026-12-12-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "3 abonnements à 9,99 € par mois, ça passe inaperçu sur le relevé.\n\n9,99 € x 3 = 29,97 € par mois\n29,97 € x 12 = 359,64 € par an\n\nSur 5 ans : 1 798,20 €. Ouvre ton relevé de décembre et résilie celui que tu n'as pas utilisé ce mois-ci.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "3 x 9,99 € par mois = 359,64 € par an"
+      },
+      "calculs": [
+        "9,99 x 3 = 29,97 € par mois",
+        "29,97 x 12 = 359,64 € par an",
+        "359,64 x 5 = 1 798,20 € sur 5 ans"
+      ]
+    },
+    {
+      "id": "2026-12-12-x-3",
+      "heure": "18:00",
+      "rubrique": "ce-jour-la",
+      "texte": "Les 15 et 16 décembre 1995, à Madrid (à 3 jours près), les dirigeants européens doivent trancher une question de prénom : comment appeler la future monnaie unique ?\n\nLe favori s'appelait l'écu, simple et connu. Problème : c'est aussi le nom d'une vieille monnaie française, donc pas neutre. Le chancelier Kohl proposait d'accoler « euro » aux monnaies nationales, un « euromark » par exemple. Plusieurs pays refusent : trop de confusion entre les pays.\n\nRésultat à Madrid : ce sera l'euro, un nom qui doit être simple et symboliser l'Europe.\n\nIl faudra attendre le 1er janvier 2002 pour payer avec des pièces et des billets, avec un taux fixé à 1 euro = 6,55957 francs. Les paiements en francs restent possibles jusqu'au 17 février à minuit.\n\nLa leçon : une monnaie ne vaut que par la confiance, et la confiance commence par un nom que personne n'a de raison de refuser.",
+      "calculs": ["15 décembre - 12 décembre = 3 jours"],
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/20-ans-euro-dates-cles-histoire-monnaie-unique-europeenne",
+          "extrait": "Madrid, décembre 1995. Ce sera : l'« euro ». Le nom doit être simple et symboliser l'Europe. Pour rappel, 1 euro = 6,55957 francs. Le 1er janvier 2002, l'euro a cours légal en France et dans les douze États membres. Les citoyens règlent leurs achats avec des billets et des pièces en euros. Les paiements en francs restent possibles jusqu'au 17 février à minuit."
+        },
+        {
+          "url": "https://www.consilium.europa.eu/sl/documents-publications/library/library-blog/posts/ecu-euro-or-euromark-the-name-of-the-single-currency/",
+          "extrait": "The final decision would be taken at the European Council meeting in Madrid on 15 and 16 December 1995. Ecu was the favourite, but its link with the old French medieval currency made it not completely neutral, and therefore problematic. Chancellor Helmut Kohl proposed adding euro to national currency names, for example euromark, rejected by several countries on the grounds it would create huge confusion between the countries."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Changer d'opérateur en gardant ton numéro : appelle le 3179 (gratuit depuis un mobile), tu reçois ton code RIO de 12 chiffres par SMS.\n\nDonne-le au nouvel opérateur : portabilité en 1 jour ouvrable, il résilie l'ancien contrat. Ne résilie pas toi-même avant.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22479",
+          "extrait": "Pour obtenir votre relevé d'identité opérateur (RIO), un numéro de 12 chiffres, vous devez appeler le 3179, gratuit depuis un mobile. Vous le recevez par serveur vocal puis par SMS. La portabilité est réalisée en 1 jour ouvrable. Vous ne devez pas résilier vous-même votre ancien abonnement : c'est votre nouvel opérateur qui effectue les démarches."
+        }
+      ]
+    }
+  ]
+}
