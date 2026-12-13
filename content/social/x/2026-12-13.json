@@ -1,0 +1,103 @@
+{
+  "reseau": "x",
+  "date": "2026-12-13",
+  "posts": [
+    {
+      "id": "2026-12-13-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Mardi 5 janvier 2027 : premier paiement de la Caf de l'année. Voici les 11 autres dates, et le piège d'un loyer prélevé le même jour.\n\nLa règle : la Caf paie le 5 de chaque mois, avancé au vendredi si le 5 tombe un samedi, reporté au lundi si c'est un dimanche. En 2027, trois mois font exception : vendredi 4 juin, lundi 6 septembre, lundi 6 décembre. Les 9 autres, c'est bien le 5.\n\nÇa vaut pour le RSA, la prime d'activité, l'AAH, les allocations familiales et les aides au logement.\n\nLe piège : le 5, c'est le jour où la Caf envoie l'argent, pas celui où il arrive. Compte 1 à 3 jours selon ta banque. Si ton loyer est prélevé le 5, il peut passer avant : 250 € d'aide au logement qui arrivent le jeudi 7 janvier, ce sont 2 jours à découvert.\n\nAvant le 5 janvier : demande à décaler ton prélèvement au 8 ou au 10, garde un petit coussin sur ton compte, et vérifie ton RIB sur caf.fr.",
+      "sources": [
+        {
+          "url": "https://www.caf.fr/allocataires/actualites/actualites-nationales/calendrier-2027-mois-par-mois-la-date-des-versements-de-la-caf",
+          "extrait": "Mardi 5 janvier. Vendredi 5 février. Vendredi 5 mars. Lundi 5 avril. Mercredi 5 mai. Vendredi 4 juin. Lundi 5 juillet. Jeudi 5 août. Lundi 6 septembre. Mardi 5 octobre. Vendredi 5 novembre. Lundi 6 décembre. Si le 5 tombe un samedi, le versement est avancé au vendredi ; s'il tombe un dimanche, il est reporté au lundi. Les Caf versent notamment les allocations familiales, le RSA, la prime d'activité et l'AAH. Publié le 7 décembre 2026."
+        },
+        {
+          "url": "https://www.jechange.fr/banques/news/caf-calendrier-2027-versements-rsa-apl-prime-activite-3-jours-delai-banque",
+          "extrait": "L'argent peut arriver sur ton compte 1 à 3 jours après la date de versement de la CAF, selon ta banque. Un prélèvement fixé au 5 peut passer avant l'arrivée de l'argent de la CAF. Le calendrier 2027 a été publié le 27 novembre 2026."
+        }
+      ],
+      "calculs": [
+        "12 mois - 3 exceptions = 9 mois payés le 5",
+        "12 mois - 1 (janvier) = 11 autres dates",
+        "Paiement Caf le mardi 5 janvier + 2 jours de délai bancaire = jeudi 7 janvier",
+        "Exemple fictif : une aide au logement de 250 € par mois qui arrive avec 2 jours de retard = 250 € manquants pendant 2 jours"
+      ]
+    },
+    {
+      "id": "2026-12-13-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Le Navigo annuel coûte 11 mois, pas 12.\n\n12 x 93,40 € = 1 120,80 €\nAnnuel 2027 : 1 027,40 €\n\nÉcart : 93,40 €, un mois offert. Si tu prends le Navigo toute l'année, compare avant le 1er janvier.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "Navigo annuel : 1 027,40 € au lieu de 1 120,80 €"
+      },
+      "sources": [
+        {
+          "url": "https://presse.iledefrance-mobilites.fr/des-nouveaux-tarifs-en-2027-pour-continuer-a-investir-sur-le-reseau/?lang=fr",
+          "extrait": "Le passe Navigo est à 93,40 € par mois. Navigo Annuel 1 027,40 €. Île-de-France Mobilités soumettra au vote de son Conseil d'administration du 9 décembre 2026 les tarifs pour l'année 2027."
+        }
+      ],
+      "calculs": [
+        "12 x 93,40 € = 1 120,80 €",
+        "1 120,80 € - 1 027,40 € = 93,40 €",
+        "11 x 93,40 € = 1 027,40 €"
+      ]
+    },
+    {
+      "id": "2026-12-13-x-3",
+      "heure": "18:00",
+      "rubrique": "recap",
+      "texte": "Trois infos argent de la semaine à garder.\n\n1. Euro numérique : accord européen dans la nuit du 9 au 10 décembre. Émission visée en 2029, plafond autour de 3 000 € par personne, aucun intérêt. Le texte doit encore être formellement approuvé.\n\n2. Smic : 1 501,94 € net par mois depuis le 1er décembre, soit 24 € de plus. La hausse apparaît sur ta paie de fin décembre.\n\n3. Prime de Noël : versée à partir du mardi 15 décembre aux bénéficiaires du RSA, de l'ASS ou de l'AER. 152,45 € pour une personne seule, sans démarche. Compte quelques jours de délai bancaire.",
+      "sources": [
+        {
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "extrait": "Council and Parliament secure agreement on digital euro and cash safeguards (10 December 2026). The text must now be finalised and formally endorsed by both the Council and the European Parliament."
+        },
+        {
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.fr.html",
+          "extrait": "Une première émission potentielle de l'euro numérique en 2029. Comme pour les espèces, aucun intérêt ne serait payé sur les avoirs. La BCE a testé des limites allant jusqu'à 3 000 euros par personne."
+        },
+        {
+          "url": "https://www.clubic.com/actualite-643906-euro-numerique-un-accord-trouve-entre-pays-europeens-permet-de-lancer-le-projet.html",
+          "extrait": "Dans la nuit du mercredi 9 au jeudi 10 décembre, les États membres et le Parlement européen ont trouvé un compromis. La BCE veut pouvoir lancer le système dès 2029. Le compte pourrait accueillir jusqu'à 3000 euros en monnaie numérique."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026, pour les personnes qui ont bénéficié du RSA, de l'ASS ou de l'AER. ASS ou AER : le montant est fixe et s'élève à 152,45 €. Bénéficiaires du RSA en métropole : personne seule 152,45 €."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+          "extrait": "Vérifié le 01 décembre 2026. Montants du Smic : Smic horaire 12,51 € brut, 9,90 € net ; Smic mensuel 1 897,35 € brut, 1 501,94 € net."
+        },
+        {
+          "url": "https://www.lafinancepourtous.com/2026/11/12/smic-annonce-dune-hausse-de-16-au-1er-decembre-2026/",
+          "extrait": "Avec la hausse de 1,6 %, le montant du smic passera de 1 477,93 € à 1 501,94 € nets mensuels, soit 24 € nets/mois supplémentaires."
+        }
+      ],
+      "calculs": [
+        "1 501,94 € - 1 477,93 € = 24,01 €, soit 24 € net de plus par mois"
+      ]
+    },
+    {
+      "id": "2026-12-13-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Tu comptes mettre de l'argent sur ton Livret A avant la fin de l'année ? Fais-le au plus tard mardi 15 décembre.\n\nDépôt du 1er au 15 : il rapporte dès le 16. Dépôt le 16 : il attend le 1er janvier. Une quinzaine perdue, c'est 0,71 € sur 1 000 €.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/facileco/specificites-livret-a-interets",
+          "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les dépôts effectués pendant une quinzaine ne portent intérêt qu'à la date de la quinzaine suivante."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 1,7 % = 17 € par an, divisé par 24 quinzaines = 0,708 €, soit 0,71 €."
+      ]
+    }
+  ]
+}
