@@ -919,5 +919,61 @@
       "id": "6b1cdee6f30f22d706aa74e1",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-13-x-1",
+    "reseau": "x",
+    "date": "2026-12-13",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Mardi 5 janvier 2027 : premier paiement de la Caf de l'année. Voici les 11 autres dates, et le piège d'un loyer prélevé le même jour.\n\nLa règle : la Caf paie le 5 de chaque mois, avancé au vendredi si le 5 tombe un samedi, reporté au lundi si c'est un dimanche. En 2027, trois mois font exception : vendredi 4 juin, lundi 6 septembre, lundi 6 décembre. Les 9 autres, c'est bien le 5.\n\nÇa vaut pour le RSA, la prime d'activité, l'AAH, les allocations familiales et les aides au logement.\n\nLe piège : le 5, c'est le jour où la Caf envoie l'argent, pas celui où il arrive. Compte 1 à 3 jours selon ta banque. Si ton loyer est prélevé le 5, il peut passer avant : 250 € d'aide au logement qui arrivent le jeudi 7 janvier, ce sont 2 jours à découvert.\n\nAvant le 5 janvier : demande à décaler ton prélèvement au 8 ou au 10, garde un petit coussin sur ton compte, et vérifie ton RIB sur caf.fr.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-13T05:13:09.970Z",
+    "buffer": {
+      "id": "6b1e29664e5641fbcca131ed",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-13-x-2",
+    "reseau": "x",
+    "date": "2026-12-13",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Le Navigo annuel coûte 11 mois, pas 12.\n\n12 x 93,40 € = 1 120,80 €\nAnnuel 2027 : 1 027,40 €\n\nÉcart : 93,40 €, un mois offert. Si tu prends le Navigo toute l'année, compare avant le 1er janvier.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-13T05:13:10.548Z",
+    "buffer": {
+      "id": "6b1e2967bee0e9daaebe9b24",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-13-x-3",
+    "reseau": "x",
+    "date": "2026-12-13",
+    "heure": "18:00",
+    "rubrique": "recap",
+    "texte": "Trois infos argent de la semaine à garder.\n\n1. Euro numérique : accord européen dans la nuit du 9 au 10 décembre. Émission visée en 2029, plafond autour de 3 000 € par personne, aucun intérêt. Le texte doit encore être formellement approuvé.\n\n2. Smic : 1 501,94 € net par mois depuis le 1er décembre, soit 24 € de plus. La hausse apparaît sur ta paie de fin décembre.\n\n3. Prime de Noël : versée à partir du mardi 15 décembre aux bénéficiaires du RSA, de l'ASS ou de l'AER. 152,45 € pour une personne seule, sans démarche. Compte quelques jours de délai bancaire.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-13T05:13:11.466Z",
+    "buffer": {
+      "id": "6b1e29672efac0defcf955b6",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-13-x-4",
+    "reseau": "x",
+    "date": "2026-12-13",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Tu comptes mettre de l'argent sur ton Livret A avant la fin de l'année ? Fais-le au plus tard mardi 15 décembre.\n\nDépôt du 1er au 15 : il rapporte dès le 16. Dépôt le 16 : il attend le 1er janvier. Une quinzaine perdue, c'est 0,71 € sur 1 000 €.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-13T05:13:11.642Z",
+    "buffer": {
+      "id": "6b1e29672efac0defcf955b7",
+      "status": "scheduled"
+    }
   }
 ]
