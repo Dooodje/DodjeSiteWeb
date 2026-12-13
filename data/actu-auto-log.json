@@ -311,6 +311,12 @@
       "date": "2026-12-12",
       "title": "Hausse forfait mobile : 4 mois pour résilier sans frais",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "calendrier-versement-caf-rsa-2027",
+      "date": "2026-12-13",
+      "title": "Paiement CAF 2027 : mardi 5 janvier et 11 autres dates",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
