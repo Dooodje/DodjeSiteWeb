@@ -1031,5 +1031,33 @@
       "id": "6b1f7afc409ff95798b1f390",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-14-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-14",
+    "heure": "08:30",
+    "rubrique": "coulisses",
+    "texte": "L'écran d'accueil de Dodje a changé trois fois. À chaque fois, il racontait autre chose.\n\nAu début, une liste de cours. Ça marchait, mais une liste, c'est une to-do list. Personne n'ouvre sa to-do list avec plaisir.\n\nEn février 2026, on l'a remplacée par un arbre, avec une pastille par étape. Mieux : on voyait où on en était. Sauf que l'arbre n'était pas à toi, tout le monde avait le même.\n\nEn juillet 2026, on a tout remplacé par une île. 15 zones, une par chapitre, presque toutes cachées sous les nuages au départ. Tu ne vois que ta première zone.\n\nPourquoi une île ? Parce qu'une île, ça se termine. Tu la vois en entier, tu sais d'où tu pars, tu vois ce qui reste à découvrir. Ton progrès n'est plus un petit pourcentage dans un coin de l'écran, c'est un paysage qui grandit.\n\nCe qu'on en retient, et que tu peux reprendre pour ton propre argent : on persévère sur ce qu'on voit grandir. Un pourcentage dans une appli de banque, personne n'y revient. Un objectif que tu peux regarder, si.\n\nConcrètement : ouvre un livret à part avec un nom précis (« voyage de l'été »), et mets en place un virement automatique le jour de ta paie. Tu verras la jauge monter sans y penser.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:37:53.455Z",
+    "buffer": {
+      "id": "6b1f80b2cc218f1d97ebd3ae",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-14-li-2",
+    "reseau": "linkedin",
+    "date": "2026-12-14",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "texte": "Tu as modulé ton prélèvement à la source en 2026 ? Il s'arrête le 31 décembre, et personne ne te prévient.\n\nSelon impots.gouv.fr, un taux modifié ne vaut que pour l'année civile en cours. Au 1er janvier 2027, ton employeur reprend le taux de ta dernière déclaration de revenus, celle du printemps 2026.\n\nDeux cas où ça pique :\n→ tu avais baissé ton taux après une perte de revenus : il remonte en janvier\n→ tu l'avais augmenté pour éviter une facture à la rentrée : il redescend, et le complément d'impôt arrive plus tard\n\nUn exemple chiffré, avec des taux fictifs. Sur 1 600 € net imposable, un taux qui passe de 2 % à 6 %, c'est 32 € prélevés contre 96 €, soit 64 € de moins sur ta paie. Le fisc te rend l'écart après ta déclaration des revenus 2027, mais en janvier, entre les cadeaux et les soldes, 64 € qui manquent se sentent.\n\nLa date du 6 décembre, conseillée par MoneyVox pour la paie de janvier, est passée. Ce n'est pas une date légale : refais la démarche quand même. Les employeurs appliquent le nouveau taux dans un délai de 1 à 3 mois, 2 mois en moyenne.\n\nCe que tu fais, ce soir, en 10 minutes :\n→ espace Particuliers sur impots.gouv.fr, rubrique « Prélèvement à la source »\n→ actualise ton taux avec une estimation de tes revenus 2027\n→ pour une baisse, il faut un écart de plus de 5 % avec le prélèvement normal, sinon elle est refusée\n\nSois honnête dans ton estimation : le fisc compare avec ta vraie déclaration.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:37:54.554Z",
+    "buffer": {
+      "id": "6b1f80b34e5641fbcc06ce2e",
+      "status": "scheduled"
+    }
   }
 ]
