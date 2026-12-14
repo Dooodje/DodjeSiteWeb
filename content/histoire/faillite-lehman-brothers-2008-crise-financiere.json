@@ -1,0 +1,168 @@
+{
+  "kind": "histoire",
+  "slug": "faillite-lehman-brothers-2008-crise-financiere",
+  "kicker": "Bulles et krachs",
+  "title": "Lehman Brothers 2008 : la faillite à 613 milliards",
+  "primaryKeyword": "faillite lehman brothers",
+  "metaDescription": "Le 15 septembre 2008, Lehman Brothers fait faillite avec 613 milliards de dollars de dettes. Comment une banque de 158 ans a lancé la crise mondiale.",
+  "eventDate": "2008-09-15",
+  "bluf": "Le lundi 15 septembre 2008, Lehman Brothers, quatrième banque d'affaires américaine, se déclare en faillite. Elle affiche 639 milliards de dollars d'actifs et 613 milliards de dettes, selon History.com. C'est la plus grosse faillite de l'histoire des États-Unis. Pour la Banque des règlements internationaux et Citéco, elle transforme la crise des subprimes en panique financière mondiale.",
+  "keyFigures": [
+    {
+      "value": "613 milliards $",
+      "label": "les dettes déclarées le 15 septembre 2008, selon History.com"
+    },
+    {
+      "value": "31 pour 1",
+      "label": "l'effet de levier de la banque en 2007 : 31 dollars d'actifs pour 1 dollar de fonds propres"
+    },
+    {
+      "value": "25 000",
+      "label": "salariés dans le monde au moment de la chute"
+    },
+    {
+      "value": "-504 points",
+      "label": "la chute du Dow Jones le jour de la faillite"
+    }
+  ],
+  "keyPoints": [
+    "Lehman Brothers naît en 1850 à Montgomery, en Alabama, fondée par trois frères venus d'Allemagne.",
+    "En 2007, la banque détient 31 dollars d'actifs pour 1 dollar de fonds propres, contre 24 pour 1 en 2003.",
+    "Le week-end du 13 et 14 septembre 2008, aucun repreneur ne se présente et l'État refuse de la sauver.",
+    "Le 15 septembre 2008, elle dépose le bilan avec 613 milliards de dollars de dettes.",
+    "Le lendemain, la Fed prête 85 milliards de dollars à l'assureur AIG. Puis Washington lance un plan de 700 milliards."
+  ],
+  "sections": [
+    {
+      "h2": "Qui était Lehman Brothers ?",
+      "html": "<p><strong>Une institution de Wall Street vieille de 158 ans, née en 1850 en Alabama, selon la bibliothèque de Harvard.</strong> Les frères Henry, Emanuel et Mayer Lehman y montent d'abord un commerce. History.com fait remonter le premier magasin d'Henry à 1844.</p><p>Au fil du temps, la boutique devient une banque d'affaires. Elle conseille les grandes entreprises, place leurs actions et leurs obligations, et spécule pour son propre compte. En 2008, Lehman est la quatrième banque d'investissement des États-Unis. Elle emploie environ 25 000 personnes dans le monde, d'après History.com.</p>"
+    },
+    {
+      "h2": "Comment une banque si solide est devenue si fragile ?",
+      "html": "<p><strong>Lehman a parié énormément d'argent emprunté sur l'immobilier américain : 31 dollars d'actifs pour 1 dollar de fonds propres en 2007, selon Wikipédia.</strong> En 2003, ce ratio n'était que de 24 pour 1.</p><p>Ce chiffre, c'est l'effet de levier. Imagine que tu achètes un appartement de 310 000 € avec seulement 10 000 € à toi. Si le prix monte de 3 %, tu gagnes presque autant que ta mise. Mais s'il baisse de 3 %, ta mise a disparu. Avec un levier de 31 pour 1, une baisse d'environ 3 % de ses actifs suffisait à effacer les fonds propres de Lehman.</p><p>Or la banque est gavée de crédits immobiliers « subprime ». Ce sont des prêts accordés à des ménages américains peu solvables. Selon Citéco, deux tiers de ces prêts ont été titrisés, c'est-à-dire découpés et revendus sous forme de titres financiers. Quand les emprunteurs ne remboursent plus, à partir de l'été 2007, ces titres perdent leur valeur. Et personne ne sait exactement combien ils valent encore.</p>"
+    },
+    {
+      "h2": "Que s'est-il passé le week-end du 13 septembre 2008 ?",
+      "html": "<p><strong>Pendant deux jours, Wall Street cherche un acheteur pour Lehman, puis abandonne : la banque dépose le bilan le lundi 15 septembre 2008.</strong></p><p>La semaine d'avant, la panique est déjà là. Le 7 septembre, l'État américain a pris le contrôle de Fannie Mae et Freddie Mac, deux géants du crédit immobilier. Le 9 septembre, l'action Lehman plonge de 45 % en une séance, à 7,79 dollars, selon Wikipédia. Depuis février 2007, elle a perdu plus de 90 %.</p><p>Le samedi et le dimanche, les patrons des grandes banques s'enferment à la Fed de New York. Bank of America préfère racheter Merrill Lynch. Barclays est intéressée, mais le régulateur britannique bloque l'accord. Le Trésor, dirigé par Henry Paulson, refuse de mettre de l'argent public. Après le sauvetage de Bear Stearns en mars, il ne veut plus donner l'impression que l'État paiera toujours.</p><p>Faute de repreneur, Lehman se place sous la protection du Chapter 11, la loi américaine sur les faillites. Selon History.com, elle déclare 639 milliards de dollars d'actifs et 613 milliards de dettes. Le soir même, le Dow Jones a perdu 504 points, soit 4,4 %.</p>"
+    },
+    {
+      "h2": "Pourquoi une seule faillite a fait trembler le monde ?",
+      "html": "<p><strong>Parce que Lehman devait de l'argent à presque tout le monde : selon la Banque des règlements internationaux, sa chute a paralysé les prêts entre banques.</strong></p><p>Une banque ne vit pas seule. Elle emprunte chaque jour auprès des autres et leur vend des contrats. Quand Lehman tombe, chaque banque se demande qui d'autre va tomber. Résultat : plus personne ne prête à personne. Citéco parle d'une « paralysie accrue des marchés interbancaires ».</p><p>Le choc touche aussi les épargnants. Le fonds monétaire Reserve Primary, un placement réputé sans risque, détenait des titres Lehman. Selon la BRI, sa part passe sous 1,00 dollar, et le fonds doit être liquidé. Les détenteurs d'obligations Lehman, eux, ne récupèrent que 8,625 % de leur mise.</p><p>Dès le lendemain, l'État change d'avis. Citéco rappelle que l'assureur AIG reçoit 85 milliards de dollars contre 79,9 % de son capital. Puis Henry Paulson annonce un plan de 700 milliards de dollars, selon Hérodote. Mais la crise est lancée, et la récession mondiale aussi.</p>"
+    },
+    {
+      "h2": "Fallait-il sauver Lehman Brothers ?",
+      "html": "<p><strong>Le débat dure encore aujourd'hui : la Fed dit qu'elle n'avait pas le droit de prêter, des économistes affirment le contraire.</strong></p><p>Ben Bernanke, alors président de la Fed, a expliqué que Lehman n'avait pas assez de garanties solides pour obtenir un prêt suffisant. L'économiste Laurence Ball conteste cette version. Selon lui, la banque aurait pu survivre avec 88 milliards de dollars de prêts au jour le jour. Elle avait au moins 131 milliards de garanties acceptables, d'après ses calculs publiés par VoxEU.</p><p>Ce qui est établi : la décision a été autant politique que technique. Laisser tomber Lehman devait servir de leçon à Wall Street. C'est le reste du monde qui a payé l'addition.</p>"
+    },
+    {
+      "h2": "Et en France, ton argent était-il en danger ?",
+      "html": "<p><strong>Les dépôts sur ton compte sont garantis jusqu'à 100 000 € par déposant et par banque, rappelle le ministère de l'Économie.</strong> Cette règle vaut toujours aujourd'hui.</p><p>En 2008, plusieurs banques européennes ont dû être aidées par les États. Aucun particulier français n'a perdu ses dépôts. Ceux qui ont souffert, ce sont les actionnaires, les détenteurs d'obligations et les salariés licenciés pendant la récession qui a suivi.</p><p>Sur l'île de Dodje, c'est le rôle de la réserve : un endroit sûr pour ton argent du quotidien. Le phare, lui, est l'endroit où tu acceptes le risque des marchés. Pour comprendre la différence, lis notre guide pour <a href=\"/guides/comprendre-la-bourse\">comprendre la bourse sans jargon</a>. Et relis l'<a href=\"/histoire/krach-de-1929-jeudi-noir-wall-street\">histoire du jeudi noir à Wall Street</a>, qui annonçait déjà le même scénario.</p>"
+    }
+  ],
+  "lesson": "L'argent emprunté multiplie les gains, mais aussi les pertes. Lehman avait misé 31 dollars pour 1 dollar à elle et a tout perdu. Pour toi, ça veut dire deux choses. N'investis jamais à crédit. Et garde ton épargne de sécurité sur des comptes garantis, séparée de tes placements en bourse.",
+  "definitions": [
+    {
+      "term": "Banque d'affaires",
+      "definition": "Une banque qui ne gère pas les comptes des particuliers. Elle conseille les entreprises, les aide à lever de l'argent et spécule sur les marchés."
+    },
+    {
+      "term": "Effet de levier",
+      "definition": "Le fait d'investir avec de l'argent emprunté. Il amplifie les gains quand ça monte, et les pertes quand ça baisse."
+    },
+    {
+      "term": "Subprime",
+      "definition": "Un crédit immobilier accordé à un emprunteur peu solvable, à un taux plus élevé. Ces prêts sont au cœur de la crise de 2007-2008."
+    },
+    {
+      "term": "Chapter 11",
+      "definition": "La procédure américaine de faillite qui protège une entreprise de ses créanciers le temps de se réorganiser ou de vendre ses activités."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quand Lehman Brothers a fait faillite ?",
+      "answer": "Lehman Brothers s'est déclarée en faillite le lundi 15 septembre 2008. Aucun repreneur n'avait été trouvé pendant le week-end."
+    },
+    {
+      "question": "Pourquoi Lehman Brothers a fait faillite ?",
+      "answer": "La banque avait énormément emprunté pour investir dans l'immobilier américain, avec un levier de 31 pour 1 en 2007. Quand les crédits subprime n'ont plus été remboursés, ses pertes ont dépassé ses fonds propres. L'État a refusé de la sauver."
+    },
+    {
+      "question": "Combien de dettes avait Lehman Brothers ?",
+      "answer": "Selon History.com, Lehman Brothers a déclaré 613 milliards de dollars de dettes pour 639 milliards d'actifs. C'est la plus grosse faillite de l'histoire des États-Unis."
+    },
+    {
+      "question": "Quelles ont été les conséquences de la faillite de Lehman Brothers ?",
+      "answer": "Les banques ont cessé de se prêter entre elles et les bourses ont plongé. Les États ont dû sauver l'assureur AIG, puis lancer des plans géants, comme celui de 700 milliards de dollars aux États-Unis."
+    },
+    {
+      "question": "Mon argent est-il protégé si ma banque fait faillite ?",
+      "answer": "En France, tes dépôts sont garantis jusqu'à 100 000 € par déposant et par banque. Cette garantie ne couvre pas les pertes sur des actions ou des obligations."
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/histoire/krach-de-1929-jeudi-noir-wall-street",
+      "label": "Krach de 1929"
+    },
+    {
+      "href": "/guides/comprendre-la-bourse",
+      "label": "Comprendre la bourse"
+    },
+    {
+      "href": "/guides/epargne-de-precaution-combien-mettre-de-cote",
+      "label": "Épargne de précaution"
+    },
+    {
+      "href": "/histoire/affaire-madoff-2008-pyramide-de-ponzi",
+      "label": "Affaire Madoff"
+    }
+  ],
+  "calculs": [
+    "De 1850 à 2008 : 2008 - 1850 = 158 ans.",
+    "Week-end des samedi 13 et dimanche 14 septembre 2008, veille du lundi 15 septembre.",
+    "Levier de 31 pour 1 : 31 dollars d'actifs pour 1 dollar de fonds propres. Une perte de 1 / 31 = environ 3,2 % des actifs, soit environ 3 %, efface les fonds propres.",
+    "Exemple : appartement de 310 000 € avec 10 000 € d'apport, soit 31 pour 1. Une baisse de 3 % = 9 300 €, presque toute la mise de 10 000 €."
+  ],
+  "sources": [
+    {
+      "label": "History.com, « Lehman Brothers collapses » (15 septembre 2008)",
+      "url": "https://www.history.com/this-day-in-history/september-15/lehman-brothers-collapses",
+      "extrait": "Henry Lehman started the business as a dry goods store in Montgomery, Alabama, in 1844. When it filed, the firm reported $639 billion in assets and $613 billion in debts, the largest bankruptcy filing in U.S. history. At the time of its collapse, it had about 25,000 employees worldwide."
+    },
+    {
+      "label": "Banque des règlements internationaux, « Trois conséquences de la faillite de Lehman Brothers sur les marchés » (décembre 2008)",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt0812x_fr.htm",
+      "extrait": "Lehman accusait plus de $600 milliards de dettes bancaires et obligataires consolidées. Une séance de négoce exceptionnelle a été organisée le dimanche 14 septembre. Le taux de recouvrement a été fixé à 8,625 % pour les obligations de Lehman. L'actif net du fonds Reserve Primary est tombé en deçà de $1,00 par action, ce qui l'a conduit à la liquidation."
+    },
+    {
+      "label": "Citéco, « La crise financière » (dossier pédagogique, PDF)",
+      "url": "https://www.citeco.fr/sites/default/files/images_spip/La_crise_financiere.pdf",
+      "extrait": "La faillite de la banque d'investissement Lehman Brothers le 15 septembre 2008 a marqué un tournant décisif dans la crise. La faillite a provoqué une paralysie accrue des marchés interbancaires. Deux tiers des prêts subprime octroyés aux États-Unis ont été titrisés. AIG : une aide de 85 milliards de dollars en échange de 79,9 % de son capital."
+    },
+    {
+      "label": "Wikipedia (en), « Bankruptcy of Lehman Brothers »",
+      "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+      "extrait": "Lehman Brothers filed for Chapter 11 bankruptcy protection on Monday, September 15, 2008. Leverage increased from approximately 24:1 in 2003 to 31:1 by 2007. On September 9, 2008, shares plunged 45% to $7.79. The Dow Jones closed down just over 500 points (−4.4%) on September 15, 2008."
+    },
+    {
+      "label": "Harvard Business School, Baker Library, « Lehman Brothers: 1850 - 2008 », la faillite",
+      "url": "https://www.library.hbs.edu/hc/lehman/exhibition/bankruptcy",
+      "extrait": "Lehman Brothers: 1850 - 2008. Another dire sign of the state of the financial system occurred on September 7, 2008, when the government placed Fannie Mae and Freddie Mac in conservatorship. By Monday, September 15, 2008, with no buyer, Lehman Brothers declared bankruptcy; the Dow Jones fell 504 points. Lehman's stock had fallen more than 90 percent since February 2007."
+    },
+    {
+      "label": "Ministère de l'Économie, « La garantie bancaire des dépôts »",
+      "url": "https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots",
+      "extrait": "La garantie des dépôts protège ton argent si ta banque fait faillite. La règle : 100 000 € par déposant et par établissement."
+    },
+    {
+      "label": "Hérodote, « 15 septembre 2008 : faillite de Lehman Brothers »",
+      "url": "https://www.herodote.net/almanach-ID-3224.php",
+      "extrait": "La crise culmine le 15 septembre 2008 avec la mise en faillite de Lehman Brothers. Le Secrétaire du Trésor Henry Paulson annonce un plan massif avec un crédit de 700 milliards de dollars."
+    },
+    {
+      "label": "Laurence Ball, « The Fed and Lehman Brothers: A new narrative », VoxEU/CEPR",
+      "url": "https://voxeu.org/article/fed-and-lehman-brothers",
+      "extrait": "Bernanke said Lehman's available collateral fell well short of the amount needed. Lehman could have survived with $88 billion in overnight PDCF lending, and it had at least $131 billion in eligible collateral. For AIG's $85 billion loan, the collateral included hard-to-value equity."
+    }
+  ]
+}
