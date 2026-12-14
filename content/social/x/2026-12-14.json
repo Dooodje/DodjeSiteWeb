@@ -1,0 +1,97 @@
+{
+  "reseau": "x",
+  "date": "2026-12-14",
+  "posts": [
+    {
+      "id": "2026-12-14-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Ton Smic de décembre : 12,51 € brut de l'heure, 9,90 € net. Sur un temps plein, 1 897,35 € brut, soit 1 501,94 € net par mois. Va comparer avec ta fiche de paie.\n\nLa hausse de 1,6 % s'applique depuis le 1er décembre, un mois plus tôt que d'habitude : elle mélange la formule légale et un coup de pouce de 0,6 %.\n\nSur l'année, ça donne 22 768,20 € brut, 18 023,34 € net.\n\nÀ vérifier sur ta paie de fin décembre : le taux horaire de base ne doit pas être sous 12,51 €. Si tu es payé au Smic et que c'est moins, parle-en à ta paie ou à ton employeur, c'est une erreur à corriger.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+          "extrait": "Vérifié le 01 décembre 2026. Montants du Smic : Smic horaire 12,51 € brut, 9,90 € net ; Smic mensuel 1 897,35 € brut, 1 501,94 € net ; Smic annuel 22 768,20 € brut, 18 023,34 € net."
+        },
+        {
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987",
+          "extrait": "A compter du 1er décembre 2026, le décret porte : en métropole [...] le montant du SMIC brut horaire à 12,51 euros (augmentation de 1,6 %), soit 1 897,35 euros mensuels sur la base de la durée légale du travail de 35 heures hebdomadaires. Ce relèvement de 1,6 % résulte de l'application anticipée de la formule du calcul de la revalorisation annuelle du SMIC sur le fondement de l'inflation anticipée pour la fin d'année et l'application d'un coup de pouce."
+        },
+        {
+          "url": "https://www.lafinancepourtous.com/2026/11/12/smic-annonce-dune-hausse-de-16-au-1er-decembre-2026/",
+          "extrait": "Hausse du smic en décembre 2026 avec un coup de pouce de 0,6 %."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "La prime de Noël coûte 450 millions d'euros à l'État pour 2,3 millions de ménages.\n\n450 000 000 / 2 300 000 = 196 € par ménage en moyenne.\n\nMais une personne seule au RSA touche 152,45 €. La moyenne monte parce que les familles avec enfants reçoivent plus.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "450 M€ pour 2,3 M de ménages : 196 € chacun"
+      },
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111154/prime-de-noel-2026-c-est-officiel-le-virement-aura-lieu-le-15-decembre",
+          "extrait": "La prime de Noël 2026 sera versée le 15 décembre prochain, avec des montants inchangés. Au total, cette reconduction va coûter 450 millions d'euros à l'État."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "Elle concerne environ 2,3 millions de ménages aux revenus modestes. ASS ou AER : le montant est fixe et s'élève à 152,45 €."
+        }
+      ],
+      "calculs": [
+        "450 000 000 € / 2 300 000 ménages = 195,65 €, soit 196 € par ménage en moyenne"
+      ]
+    },
+    {
+      "id": "2026-12-14-x-3",
+      "heure": "18:00",
+      "rubrique": "calendrier",
+      "texte": "Les dates argent de ta semaine, avant Noël.\n\nMardi 15 : la prime de Noël part pour le RSA, l'ASS et l'AER, 152,45 € pour une personne seule. Aucune démarche, jusqu'à 8 jours ouvrés de délai.\n\nMardi 15 aussi : dernier jour pour qu'un dépôt sur ton Livret A rapporte dès le 16. Après, il attend le 1er janvier.\n\nMercredi 23 : dernier jour pour envoyer un virement classique avant le blocage du vendredi 25 au dimanche 27 décembre.\n\nJeudi 31 : fin de la demande du chèque énergie 2026.",
+      "visuel": {
+        "kicker": "Ta semaine",
+        "titre": "15 déc. : prime de Noël. 23 déc. : dernier virement."
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026, pour les personnes qui ont bénéficié du RSA, de l'ASS ou de l'AER ; un versement à partir de janvier 2027, pour les personnes qui ont perçu une de ces aides à partir du mois de décembre 2026. ASS ou AER : le montant est fixe et s'élève à 152,45 €. La prime de Noël n'est pas imposable."
+        },
+        {
+          "url": "https://money.wizbii.com/advices/prime-de-noel-2026-date-versement",
+          "extrait": "Le versement sera effectué automatiquement par la Caf, la MSA ou France Travail, selon l'allocation perçue. Il faudra parfois patienter jusqu'à 8 jours ouvrés pour recevoir l'argent."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant."
+        },
+        {
+          "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an",
+          "extrait": "du vendredi 25 au dimanche 27 décembre 2026 inclus. Envoyer au plus tard le mercredi 23 décembre ou le mercredi 30 décembre."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885",
+          "extrait": "Vous pourrez demander cette aide financière jusqu'au 31 décembre 2026."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Au RSA ou à l'ASS depuis décembre seulement ? Ta prime de Noël (152,45 € pour une personne seule) n'arrive pas le 15 : elle vient en janvier, sans démarche.\n\nNe donne jamais tes coordonnées bancaires à quelqu'un qui promet de l'accélérer.",
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111350/prime-de-noel-un-deuxieme-versement-programme-en-janvier-2027",
+          "extrait": "Les personnes qui perçoivent le RSA ou l'ASS que depuis décembre 2026 recevront un second versement en janvier 2027, à une date qui doit encore être précisée. Les envois se font de manière progressive en fonction de la date d'inscription enregistrée en décembre. Selon la banque, jusqu'à huit jours ouvrés de délai."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14502",
+          "extrait": "À partir du 15 déc. 2026 : un versement à partir du 15 décembre 2026, pour les personnes qui ont bénéficié du RSA, de l'ASS ou de l'AER ; un versement à partir de janvier 2027, pour les personnes qui ont perçu une de ces aides à partir du mois de décembre 2026. ASS ou AER : le montant est fixe et s'élève à 152,45 €. La prime de Noël n'est pas imposable."
+        }
+      ]
+    }
+  ]
+}
