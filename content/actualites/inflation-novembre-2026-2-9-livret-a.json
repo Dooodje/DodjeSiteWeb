@@ -2,95 +2,95 @@
   "kind": "actu",
   "slug": "inflation-novembre-2026-2-9-livret-a",
   "kicker": "Pouvoir d'achat",
-  "title": "Inflation novembre 2026 : 2,9 % sur un an selon l'Insee",
+  "title": "Inflation novembre 2026 : 2,8 %, le gaz à +31,4 %",
   "primaryKeyword": "inflation novembre 2026",
-  "metaDescription": "Inflation de novembre 2026 : 2,9 % sur un an selon l'Insee, après 3,4 % en octobre. Carburants, courses, Livret A à 1,7 % : ce que ça change.",
-  "bluf": "Selon l'estimation provisoire de l'Insee publiée le 27 novembre 2026, les prix ont augmenté de 2,9 % sur un an en novembre, après 3,4 % en octobre. Les carburants expliquent l'essentiel de la baisse. Les produits frais, eux, grimpent de 9,4 %. Avec un Livret A à 1,7 %, ton épargne perd encore 1,2 point face aux prix. Le chiffre définitif tombe le 11 décembre 2026.",
+  "metaDescription": "Inflation de novembre 2026 : 2,8 % sur un an, chiffre définitif de l'Insee du 11 décembre. Gaz +31,4 %, box +7,1 %, Livret A à 1,7 % : le calcul.",
+  "bluf": "L'inflation de novembre 2026 est de 2,8 % sur un an, selon les résultats définitifs publiés par l'Insee le 11 décembre 2026. L'estimation provisoire disait 2,9 %. En octobre, c'était 3,4 %. Le gaz bondit de 31,4 % sur un an et les produits frais de 9,5 %. Avec un Livret A à 1,7 %, ton épargne perd 1,1 point face aux prix.",
   "keyFigures": [
     {
-      "value": "2,9 %",
-      "label": "hausse des prix sur un an en novembre 2026 (Insee, provisoire)"
+      "value": "2,8 %",
+      "label": "hausse des prix sur un an en novembre 2026 (Insee, définitif)"
     },
     {
       "value": "3,4 %",
       "label": "le chiffre d'octobre 2026"
     },
     {
-      "value": "19,2 %",
-      "label": "hausse de l'énergie sur un an, après 24,1 % en octobre"
+      "value": "31,4 %",
+      "label": "hausse du gaz sur un an, après 27,1 % en octobre"
     },
     {
-      "value": "9,4 %",
+      "value": "9,5 %",
       "label": "hausse des produits frais sur un an"
     }
   ],
   "keyPoints": [
-    "L'inflation retombe à 2,9 % sur un an en novembre 2026, contre 3,4 % en octobre, selon l'Insee.",
-    "Sur un mois, les prix baissent de 0,7 %, surtout grâce au repli des carburants.",
-    "Les produits frais restent chers : 9,4 % de hausse sur un an.",
-    "Le Livret A à 1,7 % reste 1,2 point sous l'inflation : ton épargne perd du pouvoir d'achat.",
-    "Le chiffre définitif sera publié par l'Insee le 11 décembre 2026."
+    "L'Insee a fixé l'inflation de novembre 2026 à 2,8 % sur un an, contre 2,9 % annoncé fin novembre.",
+    "Sur un mois, les prix baissent de 0,7 %, surtout grâce aux carburants.",
+    "Le gaz grimpe de 31,4 % sur un an et l'électricité de 4,2 %.",
+    "Le Livret A à 1,7 % reste 1,1 point sous l'inflation : sur 1 000 €, il te manque 11 € en un an.",
+    "Le prochain chiffre, celui de décembre, sort le 5 janvier 2027 en provisoire."
   ],
   "sections": [
     {
-      "h2": "Quel est le chiffre de l'inflation en novembre 2026 ?",
-      "html": "<p><strong>Les prix ont augmenté de 2,9 % sur un an en novembre 2026, après 3,4 % en octobre.</strong> C'est l'estimation provisoire de l'Insee, publiée le 27 novembre. C'est une vraie bonne surprise : les économistes attendaient 3,2 %, d'après France Épargne.</p><p>Sur un seul mois, les prix reculent même de 0,7 %, après une hausse de 0,4 % en octobre. Octobre avait marqué le plus haut niveau d'inflation depuis décembre 2023. Novembre redescend au plus bas depuis août.</p><p>Il faut garder le recul. Il y a un an, en novembre 2025, l'inflation n'était que de 0,9 %. Les prix montent donc toujours, simplement un peu moins vite qu'en octobre.</p><p>L'indice harmonisé, celui qui sert à comparer les pays européens, passe de 3,7 % à 3,2 % sur un an.</p>"
+      "h2": "Quel est le chiffre définitif de l'inflation en novembre 2026 ?",
+      "html": "<p><strong>Les prix ont augmenté de 2,8 % sur un an en novembre 2026, selon les résultats définitifs de l'Insee publiés le 11 décembre 2026.</strong> Fin novembre, l'estimation provisoire annonçait 2,9 %. Le chiffre a donc été revu d'un dixième de point vers le bas.</p><p>En octobre, l'inflation atteignait 3,4 %. C'était son plus haut niveau depuis décembre 2023, d'après France Épargne. Sur un seul mois, les prix reculent de 0,7 % en novembre, après une hausse de 0,4 % en octobre.</p><p>Il faut garder le recul. En novembre 2025, l'inflation n'était que de 0,9 %. Les prix montent toujours, juste un peu moins vite.</p><p>L'indice harmonisé, qui sert à comparer les pays européens, passe de 3,7 % à 3,1 % sur un an. L'inflation sous-jacente, qui retire les prix les plus volatils, tombe à 1,5 %.</p>"
     },
     {
-      "h2": "Pourquoi les prix ralentissent-ils ce mois-ci ?",
-      "html": "<p><strong>L'Insee attribue l'essentiel du ralentissement à l'énergie, dont la hausse sur un an passe de 24,1 % en octobre à 19,2 % en novembre.</strong> Ce sont surtout les produits pétroliers, donc l'essence et le gazole, qui ont reculé.</p><p>Un coup de pouce a aidé à la pompe. D'après ToutSurMesFinances, 10 millions de barils de gazole issus des stocks stratégiques sont libérés de novembre à janvier pour rendre le diesel moins cher.</p><p>Tout ne baisse pas pour autant. Les prix du gaz accélèrent au contraire, selon l'Insee. Si tu te chauffes au gaz, ta facture de l'hiver ne profite pas de ce mouvement.</p><p>Les services ralentissent aussi, de 2,6 % à 2,3 %, grâce à l'hébergement et aux transports. Les produits manufacturés, comme les vêtements ou l'électroménager, restent en légère baisse de 0,2 % sur un an.</p>"
+      "h2": "Pourquoi les prix ralentissent, alors que le gaz flambe ?",
+      "html": "<p><strong>Le ralentissement vient des carburants : selon l'Insee, les produits pétroliers passent de 38,5 % à 24,5 % de hausse sur un an.</strong> Du coup, l'énergie dans son ensemble ralentit, de 24,1 % à 18,6 %.</p><p>Le gaz fait l'inverse. Il grimpe de 31,4 % sur un an en novembre, après 27,1 % en octobre. L'électricité accélère aussi, à 4,2 % après 2,7 %.</p><p>Si tu te chauffes au gaz, la moyenne de 2,8 % ne raconte donc pas ta réalité. Ta facture d'hiver pèse bien plus lourd que l'an dernier.</p><p>Les services ralentissent, de 2,6 % à 2,3 % sur un an. Les produits manufacturés, comme les vêtements ou l'électroménager, restent en baisse de 0,2 %.</p>"
     },
     {
-      "h2": "Les courses, elles, coûtent-elles moins cher ?",
-      "html": "<p><strong>Non : l'alimentation accélère légèrement, à 1,3 % sur un an après 1,2 % en octobre, et les produits frais grimpent de 9,4 %, selon l'Insee.</strong> En octobre, les produits frais montaient déjà de 8 %.</p><p>Les produits frais, ce sont les fruits, les légumes, le poisson. Ce sont aussi ceux qu'on achète le plus souvent.</p><p>Exemple concret. Si tu dépensais 50 € de fruits et légumes par mois en novembre 2025, le même panier te coûte environ 54,70 € aujourd'hui. Soit 4,70 € de plus chaque mois, sans avoir rien changé à tes habitudes.</p><p>Le reste de l'alimentation, lui, est quasi stable : 0,2 % de hausse sur un an. Les produits de base emballés (pâtes, conserves, surgelés) pèsent donc moins sur ton ticket que le rayon frais.</p>"
+      "h2": "Box, forfaits, assurances : les abonnements qui grimpent",
+      "html": "<p><strong>Les box, forfaits et services postaux coûtent 7,1 % de plus qu'il y a un an, d'après les chiffres de l'Insee relevés par JeChange.</strong> C'est plus de deux fois l'inflation moyenne.</p><p>Les assurances suivent avec 5 % de hausse. Les loyers, l'eau et les ordures ménagères montent de 1,5 %. Les téléphones et ordinateurs, de 1,3 %.</p><p>Ces dépenses ont un point commun : ce sont des prélèvements automatiques. On ne les voit plus passer. C'est justement là qu'une hausse s'installe sans qu'on la remarque.</p><p>Si ton opérateur augmente ton forfait, tu as souvent le droit de résilier sans frais. Le délai et les règles sont détaillés dans notre article sur les hausses de forfait.</p>"
     },
     {
-      "h2": "Ce que ça change pour ton épargne",
-      "html": "<p><strong>Le Livret A rapporte 1,7 % par an depuis le 1er août 2026, d'après France Épargne.</strong> C'est 1,2 point de moins que la hausse des prix de novembre. L'écart se réduit par rapport à octobre, mais ton argent placé perd toujours du pouvoir d'achat.</p><p>Fais le calcul sur 1 000 € laissés un an sur un Livret A. Tu gagnes 17 € d'intérêts. Pendant ce temps, ce qui coûtait 1 000 € coûte 1 029 € avec une inflation à 2,9 %. Il te manque donc 12 € pour acheter la même chose. Avec l'inflation d'octobre à 3,4 %, il t'en manquait 17 €.</p><p>Ça ne veut pas dire que le Livret A ne sert à rien. Il reste l'endroit logique pour ton épargne de précaution : disponible tout de suite, sans risque, sans impôt. Il ne protège juste pas contre la hausse des prix en ce moment. Sur l'île de Dodje, c'est le rôle du moulin : il garde ton grain au sec, il ne le multiplie pas.</p>"
+      "h2": "Et les courses ?",
+      "html": "<p><strong>L'alimentation augmente de 1,3 % sur un an en novembre 2026, et les produits frais de 9,5 %, selon l'Insee.</strong> En octobre, les produits frais montaient de 8 %.</p><p>Les produits frais, ce sont les fruits, les légumes, le poisson. Ce sont aussi ceux qu'on achète le plus souvent.</p><p>Exemple concret. Si tu dépensais 50 € de fruits et légumes par mois en novembre 2025, le même panier coûte environ 54,75 € aujourd'hui. Ça fait 4,75 € de plus chaque mois, sans rien changer à tes habitudes.</p><p>Les légumes de saison et le surgelé restent les moyens les plus simples de limiter la casse au rayon frais.</p>"
     },
     {
-      "h2": "Et le taux du Livret A au 1er février 2027 ?",
-      "html": "<p><strong>La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026, selon France Épargne.</strong> L'inflation de novembre entre donc dans le calcul.</p><p>Le taux découle d'une formule légale qui combine la moyenne de l'inflation hors tabac sur six mois et les taux du marché monétaire. Une inflation plus forte que prévu tire le taux vers le haut. Le recul de novembre freine un peu ce mouvement.</p><p>Personne ne connaît encore le taux exact. Il dépendra aussi du chiffre de décembre, que l'Insee publiera début janvier. Le gouvernement peut en plus décider de s'écarter du résultat de la formule. Tant que rien n'est annoncé, le taux en vigueur reste 1,7 %.</p>"
+      "h2": "Ce que ça change pour ton Livret A",
+      "html": "<p><strong>Le Livret A rapporte 1,7 % par an depuis le 1er août 2026, d'après France Épargne, soit 1,1 point de moins que l'inflation de novembre.</strong> Ton argent placé perd encore du pouvoir d'achat.</p><p>Fais le calcul sur 1 000 € laissés un an. Tu gagnes 17 € d'intérêts. Pendant ce temps, ce qui coûtait 1 000 € coûte 1 028 €. Il te manque donc 11 € pour acheter la même chose. Avec l'inflation d'octobre à 3,4 %, il t'en manquait 17 €.</p><p>Le Livret A reste l'endroit logique pour ton épargne de précaution : disponible, sans risque, sans impôt. Il ne protège juste pas contre la hausse des prix en ce moment. Sur l'île de Dodje, c'est le rôle du moulin : il garde ton grain au sec, il ne le multiplie pas.</p>"
     },
     {
-      "h2": "Ce que tu peux faire cette semaine",
-      "html": "<p><strong>Le plus utile est de regarder où l'inflation te touche vraiment : la pompe et le rayon frais, pas la moyenne de 2,9 % publiée par l'Insee.</strong> Ta propre inflation dépend de ce que tu achètes.</p><ul><li>Si tu roules beaucoup, surveille les prix à la pompe : les carburants ont reculé en novembre, et l'écart entre stations peut rester important.</li><li>Pour les courses, remplace une partie des produits frais hors saison par des légumes de saison ou surgelés.</li><li>Garde ton épargne de précaution sur un livret disponible, même s'il rapporte moins que l'inflation.</li><li>Note le 11 décembre 2026 : l'Insee publiera le chiffre définitif, qui peut légèrement bouger.</li></ul><p>Pour mesurer ce que la hausse des prix fait à ton propre budget, le calculateur d'inflation de Dodje te donne le chiffre en euros.</p>"
+      "h2": "Quand sort l'inflation de décembre 2026 ?",
+      "html": "<p><strong>L'Insee publiera l'estimation provisoire de décembre le 5 janvier 2027 et le chiffre définitif le 15 janvier 2027.</strong> Ce chiffre compte double pour ton épargne.</p><p>La Banque de France calculera en janvier le taux du Livret A du 1er février 2027. Elle utilisera les données de juillet à décembre 2026, selon France Épargne. L'inflation de novembre et celle de décembre entrent donc dans le calcul.</p><p>La formule combine la moyenne de l'inflation hors tabac sur six mois et un taux du marché monétaire. Le gouvernement peut aussi s'écarter du résultat. Tant que rien n'est annoncé, le taux en vigueur reste 1,7 %.</p><p>Pour mesurer ce que la hausse des prix fait à ton propre budget, le calculateur d'inflation de Dodje te donne le chiffre en euros.</p>"
     }
   ],
   "definitions": [
     {
       "term": "Inflation",
-      "definition": "La hausse générale des prix sur une période. Une inflation de 2,9 % sur un an veut dire que ce qui coûtait 100 € il y a un an coûte en moyenne 102,90 €."
+      "definition": "La hausse générale des prix sur une période. Une inflation de 2,8 % sur un an veut dire que ce qui coûtait 100 € il y a un an coûte en moyenne 102,80 €."
     },
     {
-      "term": "Estimation provisoire",
-      "definition": "Le premier chiffre publié par l'Insee à la fin du mois, sur des données incomplètes. Le chiffre définitif arrive environ deux semaines plus tard."
+      "term": "Chiffre définitif",
+      "definition": "Le chiffre publié par l'Insee environ deux semaines après l'estimation provisoire, avec des données complètes. C'est celui qui fait référence."
     },
     {
-      "term": "IPCH",
-      "definition": "L'indice des prix à la consommation harmonisé. Il est calculé de la même façon dans tous les pays de l'Union européenne pour pouvoir les comparer."
+      "term": "Inflation sous-jacente",
+      "definition": "L'inflation calculée sans les prix les plus volatils, comme l'énergie ou les produits frais. Elle montre la tendance de fond."
     }
   ],
   "faq": [
     {
       "question": "Quelle est l'inflation en novembre 2026 ?",
-      "answer": "Selon l'estimation provisoire de l'Insee du 27 novembre 2026, les prix ont augmenté de 2,9 % sur un an en novembre 2026, après 3,4 % en octobre."
+      "answer": "Les prix ont augmenté de 2,8 % sur un an en novembre 2026, après 3,4 % en octobre. C'est le chiffre définitif publié par l'Insee le 11 décembre 2026."
     },
     {
-      "question": "Pourquoi l'inflation baisse en novembre 2026 ?",
-      "answer": "Surtout à cause des carburants. La hausse de l'énergie sur un an passe de 24,1 % à 19,2 %, grâce au repli des produits pétroliers, selon l'Insee."
+      "question": "Pourquoi l'inflation de novembre est passée de 2,9 % à 2,8 % ?",
+      "answer": "Le 2,9 % était une estimation provisoire publiée le 27 novembre 2026, sur des données incomplètes. Le chiffre définitif du 11 décembre 2026 l'a ramenée à 2,8 %."
     },
     {
-      "question": "Quand sera publiée l'inflation définitive de novembre 2026 ?",
-      "answer": "L'Insee publiera les résultats définitifs le 11 décembre 2026 à 8h45."
+      "question": "Combien a augmenté le gaz en novembre 2026 ?",
+      "answer": "Le prix du gaz a augmenté de 31,4 % sur un an en novembre 2026, selon l'Insee. L'électricité a augmenté de 4,2 %."
+    },
+    {
+      "question": "Quand sort l'inflation de décembre 2026 ?",
+      "answer": "L'Insee publiera l'estimation provisoire le 5 janvier 2027 et le chiffre définitif le 15 janvier 2027."
     },
     {
       "question": "Le Livret A rapporte-t-il plus que l'inflation ?",
-      "answer": "Non. Le Livret A rapporte 1,7 % depuis le 1er août 2026, soit 1,2 point de moins que l'inflation de novembre 2026. Sur 1 000 €, il manque environ 12 € de pouvoir d'achat sur un an."
-    },
-    {
-      "question": "Les courses augmentent-elles encore ?",
-      "answer": "Oui. L'alimentation augmente de 1,3 % sur un an en novembre 2026 et les produits frais de 9,4 %, selon l'Insee."
+      "answer": "Non. Le Livret A rapporte 1,7 % depuis le 1er août 2026, soit 1,1 point de moins que l'inflation de novembre 2026. Sur 1 000 €, il manque 11 € de pouvoir d'achat sur un an."
     }
   ],
   "internalLinks": [
@@ -103,40 +103,51 @@
       "label": "Taux du Livret A au 1er février 2027"
     },
     {
-      "href": "/blog/epargne-de-precaution-combien-mettre-de-cote",
-      "label": "Épargne de précaution : combien mettre de côté"
+      "href": "/actualites/hausse-forfait-mobile-box-resilier-sans-frais-4-mois",
+      "label": "Hausse de forfait : résilier sans frais"
     },
     {
-      "href": "/guides/faire-son-budget",
-      "label": "Faire son budget sans se mentir"
+      "href": "/blog/facture-gaz-decembre-2026-prix-repere",
+      "label": "Facture de gaz décembre 2026"
+    },
+    {
+      "href": "/blog/epargne-de-precaution-combien-mettre-de-cote",
+      "label": "Épargne de précaution : combien mettre de côté"
     }
   ],
   "sources": [
     {
-      "label": "Insee, Informations rapides n° 295 : En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an",
+      "label": "Insee, Informations rapides n° 297 : en novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+      "url": "https://www.insee.fr/fr/statistiques/9189458",
+      "extrait": "Paru le 11/12/2026. Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre. Sur un mois, ils baissent de 0,7 %, après +0,4 % en octobre. Énergie 24,1 puis 18,6 ; produits pétroliers 38,5 puis 24,5 ; gaz 27,1 puis 31,4 ; électricité 2,7 puis 4,2 ; alimentation 1,2 puis 1,3 ; produits frais 8,0 puis 9,5 ; services 2,6 puis 2,3 ; produits manufacturés -0,2 puis -0,2. Inflation sous-jacente 1,7 puis 1,5. IPCH 3,7 puis 3,1. Résultats provisoires de décembre le 5 janvier 2027, définitifs le 15 janvier 2027."
+    },
+    {
+      "label": "Insee, Informations rapides n° 295 : estimation provisoire de novembre 2026",
       "url": "https://www.insee.fr/fr/statistiques/9161375",
-      "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre. Sur un mois, les prix à la consommation se replieraient de 0,7 % en novembre 2026, après +0,4 % en octobre. Sur un an, l'indice des prix à la consommation harmonisé augmenterait de 3,2 % en novembre 2026, après +3,7 % en octobre. Tableau : Alimentation 1,2 puis 1,3 ; dont produits frais 8,0 puis 9,4 ; autre alimentation 0,3 puis 0,2 ; Énergie 24,1 puis 19,2 ; Produits manufacturés -0,2 puis -0,2 ; Services 2,6 puis 2,3 ; Ensemble novembre 2025 : 0,9. Les résultats définitifs seront publiés le 11 décembre 2026."
+      "extrait": "Paru le 27/11/2026. Les prix à la consommation augmenteraient de 2,9 % en novembre 2026, après +3,4 % en octobre. Ensemble novembre 2025 : 0,9. Les résultats définitifs seront publiés le 11 décembre 2026."
     },
     {
-      "label": "France Épargne : l'inflation française ralentit bien plus que prévu en novembre, freinée par l'énergie",
+      "label": "JeChange : box et forfaits, +7,1 % en un an en novembre selon l'Insee",
+      "url": "https://www.jechange.fr/telecom/internet/news/box-forfaits-7-1-pourcent-un-an-novembre-2026-insee-assurances-electricite",
+      "extrait": "Box, forfaits et services postaux : +7,1 % sur un an en novembre 2026. Assurances : +5 %. Électricité : +4,2 %. Gaz : +31,4 %. Loyers, eau et ordures ménagères : +1,5 %. Alimentation : +1,3 %. Téléphones et ordinateurs : +1,3 %. Ensemble des prix : +2,8 %, après +3,4 % en octobre."
+    },
+    {
+      "label": "France Épargne : l'inflation française ralentit bien plus que prévu en novembre",
       "url": "https://www.france-epargne.fr/news/linflation-francaise-ralentit-bien-plus-que-prevu-en-novembre-freinee-par-lenergie",
-      "extrait": "Les économistes attendaient 3,2 %. 3,4 % en octobre, son plus haut niveau depuis décembre 2023. Le chiffre de novembre est le plus bas depuis août. Il reste plus de trois fois supérieur aux 0,9 % de novembre 2025. Les prix du gaz accélèrent au contraire. Le Livret A rapporte 1,7 % par an depuis la révision de l'été 2026, soit 1,2 point de moins que la hausse des prix de novembre. Le Livret A rémunère 1,70 % depuis le 1er août 2026. La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026. L'Insee publiera les résultats définitifs le 11 décembre 2026 à 8h45."
-    },
-    {
-      "label": "ToutSurMesFinances : inflation, les prix baisseraient de 0,7 % en novembre",
-      "url": "https://www.toutsurmesfinances.com/actualites/a/inflation-les-prix-baisseraient-de-07-en-novembre",
-      "extrait": "L'inflation tomberait à 2,9% sur un an en novembre, d'après les chiffres provisoires de l'Insee. Libération de 10 millions de barils de gazole issus des stocks stratégiques, prévue de novembre à janvier pour rendre le diesel moins cher. Les prix des produits manufacturés, comme les vêtements ou l'électroménager, resteraient en légère baisse (- 0,2% sur un an). Les prix de l'alimentation augmenteraient de 1,3% en novembre, contre 1,2% en octobre, tirés par l'envolée des prix des produits frais (+ 9,4%, après + 8% le mois dernier)."
+      "extrait": "3,4 % en octobre, son plus haut niveau depuis décembre 2023. Il reste plus de trois fois supérieur aux 0,9 % de novembre 2025. Le Livret A rémunère 1,70 % depuis le 1er août 2026. La Banque de France calculera en janvier la révision du 1er février 2027 à partir des données de juillet à décembre 2026."
     }
   ],
   "calculs": [
     "Livret A : 1,7 % de 1 000 € = 17 € d'intérêts sur un an",
-    "Inflation : 2,9 % de 1 000 € = 29 €, donc 1 000 € + 29 € = 1 029 €",
-    "Écart : 29 € - 17 € = 12 € de pouvoir d'achat perdu sur 1 000 €",
+    "Inflation : 2,8 % de 1 000 € = 28 €, donc 1 000 € + 28 € = 1 028 €",
+    "Écart : 28 € - 17 € = 11 € de pouvoir d'achat perdu sur 1 000 €",
     "Octobre : 3,4 % de 1 000 € = 34 €, 34 € - 17 € = 17 €",
-    "Produits frais : 9,4 % de 50 € = 4,70 €, donc 50 € + 4,70 € = 54,70 €",
-    "Définition : 2,9 % de 100 € = 2,90 €, donc 102,90 €",
-    "Écart Livret A : 2,9 - 1,7 = 1,2 point",
-    "Moyenne sur six mois : de juillet à décembre = 6 mois"
+    "Produits frais : 9,5 % de 50 € = 4,75 €, donc 50 € + 4,75 € = 54,75 €",
+    "Définition : 2,8 % de 100 € = 2,80 €, donc 102,80 €",
+    "Écart Livret A : 2,8 - 1,7 = 1,1 point",
+    "Moyenne sur six mois : de juillet à décembre = 6 mois",
+    "Box et forfaits : 7,1 % contre 2,8 %, soit plus de deux fois l'inflation moyenne",
+    "Révision : 2,9 % - 2,8 % = 0,1 point, un dixième de point"
   ],
   "update": true
 }

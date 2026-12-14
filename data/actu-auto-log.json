@@ -253,12 +253,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "inflation-novembre-2026-2-9-livret-a",
-      "date": "2026-11-28",
-      "title": "Inflation novembre 2026 : 2,9 % sur un an selon l'Insee",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "prime-de-noel-2026-versement-15-decembre",
       "date": "2026-11-30",
       "title": "Prime de Noël 2026 : 152,45 €, versée le 15 décembre",
@@ -316,6 +310,12 @@
       "slug": "calendrier-versement-caf-rsa-2027",
       "date": "2026-12-13",
       "title": "Paiement CAF 2027 : mardi 5 janvier et 11 autres dates",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "inflation-novembre-2026-2-9-livret-a",
+      "date": "2026-11-28",
+      "title": "Inflation novembre 2026 : 2,8 %, le gaz à +31,4 %",
       "engine": "claude-scheduled"
     }
   ],
