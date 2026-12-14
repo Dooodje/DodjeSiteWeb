@@ -975,5 +975,61 @@
       "id": "6b1e29672efac0defcf955b7",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-14-x-1",
+    "reseau": "x",
+    "date": "2026-12-14",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Ton Smic de décembre : 12,51 € brut de l'heure, 9,90 € net. Sur un temps plein, 1 897,35 € brut, soit 1 501,94 € net par mois. Va comparer avec ta fiche de paie.\n\nLa hausse de 1,6 % s'applique depuis le 1er décembre, un mois plus tôt que d'habitude : elle mélange la formule légale et un coup de pouce de 0,6 %.\n\nSur l'année, ça donne 22 768,20 € brut, 18 023,34 € net.\n\nÀ vérifier sur ta paie de fin décembre : le taux horaire de base ne doit pas être sous 12,51 €. Si tu es payé au Smic et que c'est moins, parle-en à ta paie ou à ton employeur, c'est une erreur à corriger.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:13:30.730Z",
+    "buffer": {
+      "id": "6b1f7afb4e5641fbcc055f91",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-14-x-2",
+    "reseau": "x",
+    "date": "2026-12-14",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "La prime de Noël coûte 450 millions d'euros à l'État pour 2,3 millions de ménages.\n\n450 000 000 / 2 300 000 = 196 € par ménage en moyenne.\n\nMais une personne seule au RSA touche 152,45 €. La moyenne monte parce que les familles avec enfants reçoivent plus.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:13:31.138Z",
+    "buffer": {
+      "id": "6b1f7afc5764005428bea997",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-14-x-3",
+    "reseau": "x",
+    "date": "2026-12-14",
+    "heure": "18:00",
+    "rubrique": "calendrier",
+    "texte": "Les dates argent de ta semaine, avant Noël.\n\nMardi 15 : la prime de Noël part pour le RSA, l'ASS et l'AER, 152,45 € pour une personne seule. Aucune démarche, jusqu'à 8 jours ouvrés de délai.\n\nMardi 15 aussi : dernier jour pour qu'un dépôt sur ton Livret A rapporte dès le 16. Après, il attend le 1er janvier.\n\nMercredi 23 : dernier jour pour envoyer un virement classique avant le blocage du vendredi 25 au dimanche 27 décembre.\n\nJeudi 31 : fin de la demande du chèque énergie 2026.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:13:32.114Z",
+    "buffer": {
+      "id": "6b1f7afc4e5641fbcc055f9a",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-14-x-4",
+    "reseau": "x",
+    "date": "2026-12-14",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Au RSA ou à l'ASS depuis décembre seulement ? Ta prime de Noël (152,45 € pour une personne seule) n'arrive pas le 15 : elle vient en janvier, sans démarche.\n\nNe donne jamais tes coordonnées bancaires à quelqu'un qui promet de l'accélérer.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-14T05:13:32.724Z",
+    "buffer": {
+      "id": "6b1f7afc409ff95798b1f390",
+      "status": "scheduled"
+    }
   }
 ]
