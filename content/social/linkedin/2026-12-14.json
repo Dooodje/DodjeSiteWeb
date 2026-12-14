@@ -1,0 +1,67 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-14",
+  "posts": [
+    {
+      "id": "2026-12-14-li-1",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "texte": "L'écran d'accueil de Dodje a changé trois fois. À chaque fois, il racontait autre chose.\n\nAu début, une liste de cours. Ça marchait, mais une liste, c'est une to-do list. Personne n'ouvre sa to-do list avec plaisir.\n\nEn février 2026, on l'a remplacée par un arbre, avec une pastille par étape. Mieux : on voyait où on en était. Sauf que l'arbre n'était pas à toi, tout le monde avait le même.\n\nEn juillet 2026, on a tout remplacé par une île. 15 zones, une par chapitre, presque toutes cachées sous les nuages au départ. Tu ne vois que ta première zone.\n\nPourquoi une île ? Parce qu'une île, ça se termine. Tu la vois en entier, tu sais d'où tu pars, tu vois ce qui reste à découvrir. Ton progrès n'est plus un petit pourcentage dans un coin de l'écran, c'est un paysage qui grandit.\n\nCe qu'on en retient, et que tu peux reprendre pour ton propre argent : on persévère sur ce qu'on voit grandir. Un pourcentage dans une appli de banque, personne n'y revient. Un objectif que tu peux regarder, si.\n\nConcrètement : ouvre un livret à part avec un nom précis (« voyage de l'été »), et mets en place un virement automatique le jour de ta paie. Tu verras la jauge monter sans y penser.",
+      "visuel": {
+        "kicker": "Coulisses",
+        "titre": "Trois accueils pour une seule idée"
+      },
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "L'écran d'accueil de Dodje a changé trois fois. Et à chaque fois, ça racontait un truc différent."
+        },
+        {
+          "url": "interne",
+          "extrait": "Au début, c'était une liste de cours. Ça marchait, mais c'était froid. Une liste, c'est une to-do list. Et je connais personne qui ouvre sa to-do list avec plaisir."
+        },
+        {
+          "url": "interne",
+          "extrait": "En février 2026, on a refait l'accueil autour d'un arbre, avec des pastilles pour chaque étape du parcours. C'était déjà mieux. On voyait où on en était, et il y avait une image derrière (faire pousser son patrimoine). Mais il manquait un truc, et on a mis du temps à mettre le doigt dessus : l'arbre, il était pas à toi. Tout le monde avait le même."
+        },
+        {
+          "url": "interne",
+          "extrait": "En juillet 2026, on a tout remplacé par une île. Découpée en 15 zones, une par chapitre, chacune avec son décor : forêt, montagne enneigée, plage, ville. Au début, presque tout est caché sous les nuages, avec des cadenas. Tu ne vois que ta première zone."
+        },
+        {
+          "url": "interne",
+          "extrait": "Parce qu'une île, ça se termine. Tu peux la voir en entier d'un coup d'œil. Tu sais d'où tu pars, tu vois tout ce qui reste à découvrir, et chaque zone débloquée agrandit ton monde pour de vrai."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-li-2",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "texte": "Tu as modulé ton prélèvement à la source en 2026 ? Il s'arrête le 31 décembre, et personne ne te prévient.\n\nSelon impots.gouv.fr, un taux modifié ne vaut que pour l'année civile en cours. Au 1er janvier 2027, ton employeur reprend le taux de ta dernière déclaration de revenus, celle du printemps 2026.\n\nDeux cas où ça pique :\n→ tu avais baissé ton taux après une perte de revenus : il remonte en janvier\n→ tu l'avais augmenté pour éviter une facture à la rentrée : il redescend, et le complément d'impôt arrive plus tard\n\nUn exemple chiffré, avec des taux fictifs. Sur 1 600 € net imposable, un taux qui passe de 2 % à 6 %, c'est 32 € prélevés contre 96 €, soit 64 € de moins sur ta paie. Le fisc te rend l'écart après ta déclaration des revenus 2027, mais en janvier, entre les cadeaux et les soldes, 64 € qui manquent se sentent.\n\nLa date du 6 décembre, conseillée par MoneyVox pour la paie de janvier, est passée. Ce n'est pas une date légale : refais la démarche quand même. Les employeurs appliquent le nouveau taux dans un délai de 1 à 3 mois, 2 mois en moyenne.\n\nCe que tu fais, ce soir, en 10 minutes :\n→ espace Particuliers sur impots.gouv.fr, rubrique « Prélèvement à la source »\n→ actualise ton taux avec une estimation de tes revenus 2027\n→ pour une baisse, il faut un écart de plus de 5 % avec le prélèvement normal, sinon elle est refusée\n\nSois honnête dans ton estimation : le fisc compare avec ta vraie déclaration.",
+      "visuel": {
+        "kicker": "Avant le 31 décembre",
+        "titre": "Ton taux modulé expire le 31/12"
+      },
+      "sources": [
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/comment-puis-je-diminuer-mon-taux-de-prelevement-la-source-jusqua-quand-ce",
+          "extrait": "La modulation à la baisse de votre taux est soumise à l'existence d'un écart de plus de 5 %. Les tiers collecteurs appliquent le taux dans un délai allant de 1 à 3 mois. Le nouveau taux s'applique jusqu'au 31/12/2026. Au 1er janvier 2027, c'est le taux issu de votre dernière déclaration de revenus qui s'appliquera. Vous pourrez le moduler à nouveau à partir de la fin novembre 2026."
+        },
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/pourquoi-la-modification-de-taux-de-prelevement-la-source-que-jai-effectuee",
+          "extrait": "Les modifications de taux de prélèvement à la source sont valables uniquement pour l'année civile en cours. Les tiers collecteurs disposent d'un délai moyen de 2 mois pour appliquer le nouveau taux. Sans action de votre part, le taux calculé à l'issue de votre dernière déclaration de revenus s'appliquera."
+        },
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111285/retraite-heures-creuses-fin-des-jours-rouges-tempo-tout-ce-qui-change-en-decembre-pour-votre-budget",
+          "extrait": "Si vous avez modulé votre taux de prélèvement à la source en cours d'année, il faut recommencer la manœuvre avant le 6 décembre pour que cela soit pris en compte sur votre bulletin de paie de janvier 2027. Article publié le mardi 1er décembre 2026."
+        }
+      ],
+      "calculs": [
+        "1 600 € x 2 % = 32 €",
+        "1 600 € x 6 % = 96 €",
+        "96 € - 32 € = 64 €"
+      ]
+    }
+  ]
+}
