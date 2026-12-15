@@ -1,0 +1,80 @@
+{
+  "reseau": "x",
+  "date": "2026-12-15",
+  "posts": [
+    {
+      "id": "2026-12-15-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Ton CSE te donne un bon de 230 € pour Noël ? Les 230 € entiers peuvent être soumis aux cotisations, pas seulement les 30 € au-dessus du seuil.\n\nEn 2026, un chèque cadeau est exonéré jusqu'à 200 € par salarié. Pour Noël, chaque enfant jusqu'à 16 ans révolus dans l'année ajoute 200 €. Un parent avec 2 enfants peut donc recevoir 3 bons de 200 €, soit 600 €.\n\nAu-dessus de 200 €, il faut que le bon soit lié à l'événement : il doit nommer des rayons, un type de bien ou des magasins. Un bon « valable partout » ne passe pas.\n\nLe seuil monte à 204 € au 1er janvier 2027. Un bon remis en décembre 2026 relève encore des 200 €.\n\nSi une ligne « avantage » apparaît sur ta fiche de paie de décembre, demande au CSE ce qu'elle recouvre.\n\nhttps://dodje.fr/actualites/cheque-cadeau-noel-2026-200-euros-exoneres",
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/entreprises/cheques-bons-achat-cadeaux-salaries",
+          "extrait": "Le montant global des bons d'achat et cadeaux attribués à un salarié sur une année civile qui n'excède pas 5 % du plafond mensuel de la sécurité sociale (soit 200 euros en 2026) est exonéré de cotisations. Noël pour les salariés et les enfants jusqu'à 16 ans révolus dans l'année civile. Leur utilisation doit être déterminée et en lien avec l'événement : nature du bien, un ou plusieurs rayons de grand magasin, nom d'un ou plusieurs magasins. 5 % par enfant plus 5 % pour le salarié à Noël. Sinon, soumis aux cotisations pour leur montant global."
+        },
+        {
+          "url": "https://www.legisocial.fr/reperes-sociaux/bons-achat-cadeaux-cse-2027-204-euros-an-salarie.html",
+          "extrait": "Le plafond mensuel de la sécurité sociale est fixé à 4 075 € au 1er janvier 2027 par l'arrêté du 18 novembre 2026. 4 075 € × 5 % = 203,75 €, arrondis à 204 €. Les bons sont exonérés dans la limite de 204 € par bénéficiaire et par année civile."
+        }
+      ],
+      "calculs": [
+        "200 € x 3 bénéficiaires (1 salarié + 2 enfants) = 600 €",
+        "230 € - 200 € = 30 € au-dessus du seuil ; sans les conditions, base soumise aux cotisations = 230 € en entier"
+      ]
+    },
+    {
+      "id": "2026-12-15-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Perte moyenne d'une victime d'arnaque crypto : 5 668 €.\n\n5 668 € ÷ 1 501,94 € de Smic net = 3,8 mois de salaire envolés. Et 57 % des victimes ont moins de 35 ans. Pas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/banques/news/arnaques-cryptos-1-francais-sur-4-vise-8-pourcent-perdu-argent-enquete-amf",
+          "extrait": "Perte moyenne de 5 668 €, 6 946 € chez les détenteurs. 57 % des victimes ont moins de 35 ans (contre 25 % des adultes), 61 % sont des hommes (contre 48 %), 78 % disent bien comprendre les cryptos (contre 36 %)."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+          "extrait": "Smic mensuel 1 897,35 € brut, 1 501,94 € net."
+        }
+      ],
+      "calculs": [
+        "5 668 / 1 501,94 = 3,77, arrondi à 3,8 mois de Smic net"
+      ],
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "5 668 € perdus = 3,8 mois de Smic net"
+      }
+    },
+    {
+      "id": "2026-12-15-x-3",
+      "heure": "18:00",
+      "rubrique": "idee-recue",
+      "texte": "« Tout ce que j'ai à la banque est protégé. » Pas tout.\n\nL'Europe protège 100 000 € par personne et par banque. Au-delà, rien. Un couple avec un compte joint : 200 000 € au maximum. Le Livret A, le LDDS et le LEP, eux, sont couverts en totalité par l'État.\n\nUne grosse somme ? Pose-la sur plusieurs banques.",
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots",
+          "extrait": "La règle : 100 000 € par déposant et par établissement. Les sommes placées sur le Livret A, le LDDS et le LEP sont garanties en totalité par l'Etat, et non par le mécanisme de garantie des dépôts. Pour un compte joint, chaque titulaire est couvert, soit une garantie de 200 000 € maximum pour le compte joint."
+        }
+      ],
+      "calculs": [
+        "2 titulaires x 100 000 € = 200 000 €"
+      ]
+    },
+    {
+      "id": "2026-12-15-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Des titres-restaurant 2026 qui traînent dans ton appli ? Utilise-les avant fin février 2027. Mais les courses tout alimentaire (pâtes, riz, viande crue) ne sont permises que jusqu'au 31 décembre 2026, dans la limite de 25 € par jour.",
+      "sources": [
+        {
+          "url": "https://selectra.info/finance/actualites/marche/titres-restaurant-courses-31-decembre-supermarche",
+          "extrait": "La dérogation qui permet de les payer en titres-restaurant s'arrête le 31 décembre 2026. Le plafond de 25 € par jour figure à l'article R. 3262-10 du code du travail. En décembre, vous pourrez en dépenser 25 € par jour au plus, hors dimanches et 25 décembre. Un titre-restaurant millésimé 2026 reste utilisable jusqu'à fin février 2027."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18011",
+          "extrait": "Titres-restaurant : la liste dérogatoire des produits est maintenue jusqu'au 31 décembre 2026. Les titres-restaurant peuvent être utilisés jusqu'au 31 décembre 2026 pour l'achat de tout produit alimentaire."
+        }
+      ]
+    }
+  ]
+}
