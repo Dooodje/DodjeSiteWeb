@@ -1059,5 +1059,61 @@
       "id": "6b1f80b34e5641fbcc06ce2e",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-15-x-1",
+    "reseau": "x",
+    "date": "2026-12-15",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Ton CSE te donne un bon de 230 € pour Noël ? Les 230 € entiers peuvent être soumis aux cotisations, pas seulement les 30 € au-dessus du seuil.\n\nEn 2026, un chèque cadeau est exonéré jusqu'à 200 € par salarié. Pour Noël, chaque enfant jusqu'à 16 ans révolus dans l'année ajoute 200 €. Un parent avec 2 enfants peut donc recevoir 3 bons de 200 €, soit 600 €.\n\nAu-dessus de 200 €, il faut que le bon soit lié à l'événement : il doit nommer des rayons, un type de bien ou des magasins. Un bon « valable partout » ne passe pas.\n\nLe seuil monte à 204 € au 1er janvier 2027. Un bon remis en décembre 2026 relève encore des 200 €.\n\nSi une ligne « avantage » apparaît sur ta fiche de paie de décembre, demande au CSE ce qu'elle recouvre.\n\nhttps://dodje.fr/actualites/cheque-cadeau-noel-2026-200-euros-exoneres",
+    "statut": "programme",
+    "envoyeLe": "2026-12-15T05:13:26.946Z",
+    "buffer": {
+      "id": "6b20cc77116c75075ce42511",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-15-x-2",
+    "reseau": "x",
+    "date": "2026-12-15",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Perte moyenne d'une victime d'arnaque crypto : 5 668 €.\n\n5 668 € ÷ 1 501,94 € de Smic net = 3,8 mois de salaire envolés. Et 57 % des victimes ont moins de 35 ans. Pas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-15T05:13:27.621Z",
+    "buffer": {
+      "id": "6b20cc7876fbc494e9a14ab4",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-15-x-3",
+    "reseau": "x",
+    "date": "2026-12-15",
+    "heure": "18:00",
+    "rubrique": "idee-recue",
+    "texte": "« Tout ce que j'ai à la banque est protégé. » Pas tout.\n\nL'Europe protège 100 000 € par personne et par banque. Au-delà, rien. Un couple avec un compte joint : 200 000 € au maximum. Le Livret A, le LDDS et le LEP, eux, sont couverts en totalité par l'État.\n\nUne grosse somme ? Pose-la sur plusieurs banques.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-15T05:13:28.784Z",
+    "buffer": {
+      "id": "6b20cc7876fbc494e9a14ab5",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-15-x-4",
+    "reseau": "x",
+    "date": "2026-12-15",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Des titres-restaurant 2026 qui traînent dans ton appli ? Utilise-les avant fin février 2027. Mais les courses tout alimentaire (pâtes, riz, viande crue) ne sont permises que jusqu'au 31 décembre 2026, dans la limite de 25 € par jour.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-15T05:13:28.994Z",
+    "buffer": {
+      "id": "6b20cc7976fbc494e9a14ab6",
+      "status": "scheduled"
+    }
   }
 ]
