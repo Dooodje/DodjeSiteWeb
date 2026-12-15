@@ -317,6 +317,12 @@
       "date": "2026-11-28",
       "title": "Inflation novembre 2026 : 2,8 %, le gaz à +31,4 %",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "cheque-cadeau-noel-2026-200-euros-exoneres",
+      "date": "2026-12-15",
+      "title": "Chèque cadeau Noël 2026 : 200 € exonérés, 204 € en 2027",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
