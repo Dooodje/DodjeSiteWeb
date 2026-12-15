@@ -1115,5 +1115,19 @@
       "id": "6b20cc7976fbc494e9a14ab6",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-15-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-15",
+    "heure": "08:30",
+    "rubrique": "idee-recue",
+    "texte": "« -40 % », ça ne dit pas -40 % de quoi.\n\nUn casque audio affiché 500 € barré, 300 € aujourd'hui. Tu lis -40 %, tu crois économiser 200 €.\n\nTu vérifies l'historique : le même casque était à 350 € tout le mois d'octobre. Ton économie réelle : 50 €. Soit 14,3 %, pas 40 %. (Exemple chiffré pour l'illustration, pas un produit précis.)\n\nCe que dit la loi, selon Service Public : le prix de référence est le prix pratiqué pendant au moins 30 jours avant la réduction, et c'est le plus bas des 30 jours qui compte. La règle est en vigueur depuis le 28 mai 2022. Si le vendeur enchaîne plusieurs baisses, la référence reste le prix d'avant la première.\n\nAvant de payer tes cadeaux :\n→ cherche le même modèle chez 2 ou 3 autres enseignes\n→ regarde l'historique du prix si le site ou une extension de navigateur le montre\n→ calcule ta remise réelle : (prix des 30 derniers jours - prix payé) ÷ prix des 30 derniers jours\n→ un doute ? Signale-le sur SignalConso. L'amende peut atteindre 3 000 € pour un entrepreneur individuel et 15 000 € pour une société\n\nEt si tu paies en plusieurs fois, ajoute les frais au prix. S'ils dépassent ton économie réelle, tu as payé plus cher qu'hors promo.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-15T05:37:35.804Z",
+    "buffer": {
+      "id": "6b20d22154d6a426baa027ac",
+      "status": "scheduled"
+    }
   }
 ]
