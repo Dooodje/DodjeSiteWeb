@@ -1,0 +1,36 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-15",
+  "posts": [
+    {
+      "id": "2026-12-15-li-1",
+      "heure": "08:30",
+      "rubrique": "idee-recue",
+      "texte": "« -40 % », ça ne dit pas -40 % de quoi.\n\nUn casque audio affiché 500 € barré, 300 € aujourd'hui. Tu lis -40 %, tu crois économiser 200 €.\n\nTu vérifies l'historique : le même casque était à 350 € tout le mois d'octobre. Ton économie réelle : 50 €. Soit 14,3 %, pas 40 %. (Exemple chiffré pour l'illustration, pas un produit précis.)\n\nCe que dit la loi, selon Service Public : le prix de référence est le prix pratiqué pendant au moins 30 jours avant la réduction, et c'est le plus bas des 30 jours qui compte. La règle est en vigueur depuis le 28 mai 2022. Si le vendeur enchaîne plusieurs baisses, la référence reste le prix d'avant la première.\n\nAvant de payer tes cadeaux :\n→ cherche le même modèle chez 2 ou 3 autres enseignes\n→ regarde l'historique du prix si le site ou une extension de navigateur le montre\n→ calcule ta remise réelle : (prix des 30 derniers jours - prix payé) ÷ prix des 30 derniers jours\n→ un doute ? Signale-le sur SignalConso. L'amende peut atteindre 3 000 € pour un entrepreneur individuel et 15 000 € pour une société\n\nEt si tu paies en plusieurs fois, ajoute les frais au prix. S'ils dépassent ton économie réelle, tu as payé plus cher qu'hors promo.",
+      "visuel": {
+        "kicker": "Idée reçue",
+        "titre": "-40 % affichés, 14,3 % réels"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344?lang=fr",
+          "extrait": "Le prix de référence du produit, c'est-à-dire le prix pratiqué pendant au moins 30 jours avant la réduction. [...] est puni d'une amende de 3 000 € pour les entrepreneurs individuels ou 15 000 € pour les sociétés."
+        },
+        {
+          "url": "https://www.inc-conso.fr/content/black-friday-pour-en-profiter-eviter-les-fausses-bonnes-affaires",
+          "extrait": "Depuis le 28 mai 2022, [l'annonce de réduction de prix] doit faire référence au prix le plus bas pratiqué par le professionnel au cours des 30 jours précédents. La DGCCRF encourage donc vivement les consommateurs à utiliser cet outil qui a démontré son efficacité ! (SignalConso)"
+        },
+        {
+          "url": "https://kohenavocats.fr/2026/10/10/prix-barres-black-friday-2026-vendeur-prix-reference-dgccrf-sanction-contester/",
+          "extrait": "en cas de réductions de prix successives pendant une période déterminée, le prix antérieur est celui pratiqué avant l'application de la première réduction de prix."
+        }
+      ],
+      "calculs": [
+        "(500 € - 300 €) / 500 € = 40 % de remise affichée ; 500 € - 300 € = 200 €",
+        "prix de référence réel de l'exemple : 350 € ; 350 € - 300 € = 50 €",
+        "50 € / 350 € = 14,3 % de remise réelle",
+        "exemple du casque à 500 €, 350 € et 300 € : hypothétique, pour l'illustration"
+      ]
+    }
+  ]
+}
