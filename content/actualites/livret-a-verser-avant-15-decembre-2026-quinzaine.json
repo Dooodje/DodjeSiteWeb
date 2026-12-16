@@ -1,83 +1,93 @@
 {
   "kind": "actu",
+  "update": true,
   "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
   "kicker": "Épargne",
-  "title": "Livret A : verser avant le 15/12/2026, retirer après",
-  "primaryKeyword": "livret a 15 décembre",
-  "metaDescription": "Livret A : un dépôt fait au plus tard le 15 décembre 2026 rapporte dès le 16, selon Service Public. Sinon, il attend le 1er janvier. Retrait : vise le 16.",
-  "bluf": "Sur le Livret A, les intérêts tombent par quinzaines entières, selon Service Public. Un dépôt fait entre le 1er et le 15 décembre 2026 rapporte dès le 16 décembre. Un dépôt fait à partir du 16 attend le 1er janvier 2027. Pour un retrait, c'est l'inverse : attends le 16 décembre. À 1,7 %, une quinzaine sur 1 000 € vaut 0,71 €.",
+  "title": "Livret A : raté le 15/12 ? Verse avant le 31/12/2026",
+  "primaryKeyword": "livret a 31 décembre",
+  "metaDescription": "Livret A : un dépôt fait du 16 au 31 décembre 2026 rapporte dès le 1er janvier 2027, selon Service Public. Après, il attend le 16 janvier. Exemples chiffrés.",
+  "bluf": "Tu as raté le 15 décembre ? Pas grave. Selon Service Public, un dépôt fait entre le 16 et le 31 décembre 2026 rapporte dès le 1er janvier 2027. Un dépôt fait à partir du 1er janvier attend le 16 janvier. Pour un retrait, vise le 1er janvier : tu gardes toute la seconde quinzaine de décembre. À 1,7 %, une quinzaine sur 1 000 € vaut 0,71 €.",
   "keyFigures": [
-    { "value": "15 décembre 2026", "label": "dernier jour pour un dépôt qui rapporte dès le 16 décembre" },
+    { "value": "31 décembre 2026", "label": "dernier jour pour un dépôt qui rapporte dès le 1er janvier 2027" },
     { "value": "1,7 %", "label": "taux du Livret A et du LDDS jusqu'au 31 janvier 2027" },
     { "value": "0,71 €", "label": "une quinzaine d'intérêts sur 1 000 €" },
     { "value": "22 950 €", "label": "plafond du Livret A" }
   ],
   "keyPoints": [
-    "Les intérêts du Livret A sont calculés le 1er et le 16 de chaque mois, selon Service Public.",
-    "Un dépôt fait au plus tard le 15 décembre 2026 rapporte à partir du 16 décembre.",
-    "Un retrait fait avant le 16 décembre te fait perdre la quinzaine du 1er au 15 décembre.",
-    "La règle vaut aussi pour le LDDS et le LEP.",
-    "Le gain reste modeste : 0,71 € par quinzaine pour 1 000 € à 1,7 %."
+    "Un dépôt fait du 16 au 31 décembre 2026 rapporte à partir du 1er janvier 2027, selon Service Public.",
+    "Un dépôt fait le 1er janvier 2027 ou après attend le 16 janvier pour rapporter.",
+    "Un retrait fait du 16 au 31 décembre te fait perdre la quinzaine du 16 au 31 décembre.",
+    "Un retrait fait à partir du 1er janvier 2027 garde tous les intérêts de 2026.",
+    "La règle vaut aussi pour le LDDS et le LEP."
   ],
   "sections": [
     {
-      "h2": "Pourquoi le 15 décembre compte sur ton Livret A",
-      "html": "<p><strong>Selon Service Public, l'argent d'un Livret A ne rapporte que par quinzaines entières.</strong> Les intérêts sont calculés le 1er et le 16 de chaque mois. Une année compte donc 24 quinzaines.</p><p>Concrètement, l'argent que tu verses ne travaille pas dès le jour du virement. Il attend le début de la quinzaine suivante. Le site Facileco du ministère de l'Économie le dit clairement. Pour un dépôt fait entre le 1er et le 15, la date de valeur sera le 16. Pour un dépôt fait entre le 16 et la fin du mois, la date de valeur sera le 1er du mois suivant.</p><p>En décembre 2026, ça donne deux dates à retenir. Le mardi 15 décembre est le dernier jour pour qu'un dépôt compte dès le 16. Et le 16 décembre est le premier jour où un retrait ne te coûte pas la première quinzaine du mois.</p>"
+      "h2": "J'ai raté le 15 décembre : que faire maintenant ?",
+      "html": "<p><strong>Verse quand même, mais avant le 31 décembre 2026 : selon Service Public, ton argent rapportera dès le 1er janvier 2027.</strong> Tu as simplement perdu la quinzaine du 16 au 31 décembre. Rien de plus.</p><p>Le Livret A compte les intérêts par quinzaines entières. Elles commencent le 1er et le 16 de chaque mois. Un dépôt fait entre le 16 et la fin du mois prend date de valeur le 1er du mois suivant. Le site Facileco du ministère de l'Économie donne la même règle.</p><p>Le vrai piège, c'est d'attendre janvier. Un dépôt fait le 2 janvier 2027 ne rapporte qu'à partir du 16 janvier. Tu perdrais alors une deuxième quinzaine, celle du 1er au 15 janvier.</p>"
     },
     {
-      "h2": "Ce que tu peux faire avant le 15 décembre",
-      "html": "<p><strong>Fais ton virement au plus tard le 15 décembre 2026 : il rapportera dès le 16 décembre au lieu du 1er janvier 2027.</strong> Il te reste 13 jours à compter du 2 décembre.</p><ul><li><strong>Vire depuis ton compte courant dans la même banque.</strong> Le transfert est en général rapide. Depuis une autre banque, compte une marge, car c'est la date d'arrivée sur le livret qui compte.</li><li><strong>Vérifie la place qu'il te reste.</strong> Le plafond du Livret A est de 22 950 €, selon Service Public. Les intérêts ajoutés au 31 décembre peuvent le dépasser, mais toi, tu ne peux plus verser au-delà.</li><li><strong>Respecte le minimum.</strong> Un versement sur le Livret A est de 10 € au moins dans le cas général, et de 1,5 € à La Banque postale.</li></ul><p>Tu touches une prime ou un 13e mois après le 15 ? Pas de panique. Verse-la quand même : elle rapportera à partir du 1er janvier 2027. Laisser dormir l'argent sur le compte courant ne rapporte rien du tout.</p>"
+      "h2": "Le calendrier de fin décembre 2026 à mi-janvier 2027",
+      "html": "<p><strong>D'après le tableau de Service Public, tout se joue sur deux dates : le 31 décembre pour déposer, le 1er janvier pour retirer.</strong> Voici ce que ça donne concrètement.</p><table><thead><tr><th>Ce que tu fais</th><th>Quand</th><th>Effet sur les intérêts</th></tr></thead><tbody><tr><td>Dépôt</td><td>Du 16 au 31 décembre 2026</td><td>Rapporte dès le 1er janvier 2027</td></tr><tr><td>Dépôt</td><td>Du 1er au 15 janvier 2027</td><td>Rapporte dès le 16 janvier 2027</td></tr><tr><td>Retrait</td><td>Du 16 au 31 décembre 2026</td><td>Solde arrêté au 15 décembre</td></tr><tr><td>Retrait</td><td>Du 1er au 15 janvier 2027</td><td>Solde arrêté au 31 décembre</td></tr></tbody></table><p>Le 31 décembre 2026 tombe un jeudi. Il te reste 15 jours à compter du 16 décembre. C'est la date d'arrivée sur le livret qui compte, pas celle où tu cliques.</p>"
     },
     {
-      "h2": "Et si tu dois retirer de l'argent en décembre ?",
-      "html": "<p><strong>Pour un retrait, attends le 16 décembre 2026 si tu peux.</strong> Selon le tableau de Service Public, un retrait fait entre le 1er et le 15 compte comme s'il avait eu lieu le 30 novembre. Tu perds alors les intérêts de la quinzaine du 1er au 15 décembre sur la somme retirée.</p><p>À l'inverse, un retrait fait à partir du 16 décembre arrête le calcul au 15 décembre. La quinzaine écoulée est gagnée.</p><p>C'est le mois où ça pique le plus, avec les cadeaux. Si tu sais déjà que tu vas piocher dans ton livret pour Noël, regroupe tes retraits et fais-les le 16 ou juste après. Mais ne t'endette pas et ne paie pas d'agios pour attendre : un découvert coûte bien plus que la quinzaine perdue.</p>"
+      "h2": "Ce que tu peux faire avant le 31 décembre",
+      "html": "<p><strong>Fais ton virement vers le Livret A au plus tard le 31 décembre 2026, et de préférence avant Noël.</strong> Les jours fériés ralentissent les virements entre banques.</p><ul><li><strong>Vire depuis ton compte courant dans la même banque.</strong> Le transfert est en général rapide. Depuis une autre banque, garde quelques jours de marge. Notre article sur les virements de Noël détaille les jours bloqués.</li><li><strong>Vérifie la place qu'il te reste.</strong> Le plafond du Livret A est de 22 950 €, selon Service Public. Les intérêts ajoutés au 31 décembre peuvent le dépasser. Toi, tu ne peux plus verser au-delà.</li><li><strong>Respecte le minimum.</strong> Un versement est de 10 € au moins dans le cas général, et de 1,5 € à La Banque postale.</li></ul><p>Tu touches ton 13e mois le 18 décembre ? Ce qui ne part pas en cadeaux peut aller sur le livret dans la foulée. Sur le compte courant, il ne rapporte rien.</p>"
+    },
+    {
+      "h2": "Et si tu dois retirer de l'argent pour les fêtes ?",
+      "html": "<p><strong>Si ton retrait peut attendre le 1er janvier 2027, tu gardes les intérêts de la quinzaine du 16 au 31 décembre.</strong> Selon Service Public, un retrait fait à partir du 16 arrête le calcul au 15 du mois. Un retrait fait entre le 1er et le 15 l'arrête au dernier jour du mois précédent.</p><p>En clair, retirer le 28 décembre te coûte la seconde moitié de décembre. Retirer le 1er janvier ne te coûte rien sur 2026. Et retirer le 15 janvier ne rapporte pas plus que le 1er : la quinzaine de janvier est perdue dans les deux cas.</p><p>Mais ne paie pas d'agios pour attendre. Un découvert coûte bien plus qu'une quinzaine d'intérêts. Si tu as besoin de l'argent pour Noël, retire-le, tout simplement.</p>"
     },
     {
       "h2": "Combien ça rapporte vraiment : exemples chiffrés",
-      "html": "<p><strong>À 1,7 %, une quinzaine d'intérêts vaut 0,71 € pour 1 000 € placés, et 16,26 € pour un Livret A rempli à 22 950 €.</strong> Le calcul : le taux annuel divisé par 24 quinzaines, multiplié par la somme.</p><table><thead><tr><th>Somme</th><th>Intérêts d'une quinzaine à 1,7 %</th></tr></thead><tbody><tr><td>1 000 €</td><td>0,71 €</td></tr><tr><td>2 000 €</td><td>1,42 €</td></tr><tr><td>5 000 €</td><td>3,54 €</td></tr><tr><td>22 950 € (plafond)</td><td>16,26 €</td></tr></tbody></table><p>Prends Inès. Elle a 2 000 € sur son Livret A et veut les retirer pour les fêtes. Si elle retire le 14 décembre, elle perd 1,42 €. Si elle attend le 16, elle les garde.</p><p>Soyons honnêtes : sur une petite somme, l'enjeu se compte en centimes. Ça ne change pas une vie. Mais ça ne coûte qu'un coup d'œil au calendrier. Et c'est un bon réflexe pour les années où les sommes seront plus grosses.</p>"
+      "html": "<p><strong>À 1,7 %, une quinzaine vaut 0,71 € pour 1 000 € et 16,26 € pour un Livret A au plafond de 22 950 €.</strong> Le calcul : le taux annuel divisé par 24 quinzaines, multiplié par la somme.</p><table><thead><tr><th>Somme</th><th>Une quinzaine à 1,7 %</th></tr></thead><tbody><tr><td>1 000 €</td><td>0,71 €</td></tr><tr><td>2 000 €</td><td>1,42 €</td></tr><tr><td>5 000 €</td><td>3,54 €</td></tr><tr><td>22 950 € (plafond)</td><td>16,26 €</td></tr></tbody></table><p>Prends Inès. Elle reçoit 2 000 € de 13e mois le 18 décembre. Si elle les verse le 30 décembre, ils rapportent dès le 1er janvier. Si elle attend le 4 janvier, ils démarrent le 16 janvier. Écart : 1,42 €.</p><p>Soyons honnêtes : sur une petite somme, ça se compte en centimes. Mais ça ne demande qu'un coup d'œil au calendrier. Et le réflexe servira quand les sommes seront plus grosses.</p>"
     },
     {
       "h2": "LDDS et LEP : la même règle",
-      "html": "<p><strong>Le LDDS et le LEP fonctionnent aussi par quinzaines entières, selon Service Public, et leurs intérêts s'ajoutent au capital le 31 décembre.</strong> Le LDDS rapporte 1,7 %, comme le Livret A, avec un plafond de 12 000 €.</p><p>Si tu as un Livret A et un LDDS au plafond, soit 34 950 €, une quinzaine représente 24,76 € à 1,7 %. Le LEP, réservé aux revenus modestes, est plafonné à 10 000 € de versements.</p><p>Dans Dodje, c'est le principe du moulin : ton épargne tourne en continu, mais chaque mouvement mal placé lui fait perdre un tour. Rien de grave, mais autant ne pas le gaspiller.</p>"
+      "html": "<p><strong>Le LDDS et le LEP fonctionnent aussi par quinzaines entières, selon Service Public.</strong> Le LDDS rapporte 1,7 %, comme le Livret A, avec un plafond de 12 000 €. Le LEP est plafonné à 10 000 € de versements.</p><p>Avec un Livret A et un LDDS au plafond, soit 34 950 €, une quinzaine représente 24,76 € à 1,7 %.</p><p>Dans Dodje, c'est le principe du moulin. Ton épargne tourne en continu, mais un dépôt mal calé lui fait perdre un tour. Rien de grave, autant ne pas le gaspiller.</p>"
     },
     {
       "h2": "Ce qui se passe le 31 décembre 2026",
-      "html": "<p><strong>Le 31 décembre, les intérêts de l'année s'ajoutent au capital de ton Livret A, selon Service Public.</strong> Ils sont exonérés d'impôt sur le revenu et de prélèvements sociaux. Tu n'as rien à déclarer.</p><p>Ces intérêts ajoutés produisent à leur tour des intérêts dès 2027. C'est l'effet boule de neige, en version très douce à 1,7 %.</p><p>Le taux de 1,7 % s'applique jusqu'au 31 janvier 2027. Le prochain taux, au 1er février 2027, n'est pas encore officiel. Tu peux suivre les prévisions dans notre article sur le taux du Livret A en février 2027.</p>"
+      "html": "<p><strong>Le 31 décembre, les intérêts de l'année s'ajoutent au capital de ton Livret A, selon Service Public.</strong> Ils sont exonérés d'impôt sur le revenu et de prélèvements sociaux. Tu n'as rien à déclarer.</p><p>Ces intérêts ajoutés produisent à leur tour des intérêts dès 2027. C'est l'effet boule de neige, en version très douce.</p><p>Le taux de 1,7 % s'applique jusqu'au 31 janvier 2027. La Banque de France propose un nouveau taux tous les 6 mois. Celui du 1er février 2027 n'est pas encore officiel. Tu peux suivre les prévisions dans notre article dédié.</p>"
     }
   ],
   "faq": [
-    { "question": "Quand déposer sur son Livret A en décembre 2026 ?", "answer": "Au plus tard le 15 décembre 2026. Selon Service Public, un dépôt fait entre le 1er et le 15 rapporte dès le 16 du mois. Un dépôt fait à partir du 16 attend le 1er janvier 2027." },
-    { "question": "Quand retirer de l'argent de son Livret A sans perdre d'intérêts ?", "answer": "À partir du 16 du mois. Un retrait fait entre le 1er et le 15 te fait perdre les intérêts de la première quinzaine du mois sur la somme retirée." },
-    { "question": "Comment sont calculés les intérêts du Livret A ?", "answer": "Par quinzaines entières, avec un calcul le 1er et le 16 de chaque mois, selon Service Public. Les intérêts de l'année s'ajoutent au capital le 31 décembre." },
+    { "question": "J'ai raté le 15 décembre, quand déposer sur mon Livret A ?", "answer": "Avant le 31 décembre 2026. Selon Service Public, un dépôt fait entre le 16 et le 31 décembre rapporte dès le 1er janvier 2027. Après, il attend le 16 janvier." },
+    { "question": "Quand retirer de l'argent de son Livret A fin décembre ?", "answer": "À partir du 1er janvier 2027 si tu peux attendre. Un retrait fait entre le 16 et le 31 décembre te fait perdre les intérêts de la seconde quinzaine de décembre." },
+    { "question": "Quand sont versés les intérêts du Livret A ?", "answer": "Le 31 décembre de chaque année, selon Service Public. Les intérêts de l'année s'ajoutent alors au capital, sans impôt ni prélèvements sociaux." },
     { "question": "Combien rapporte une quinzaine sur le Livret A ?", "answer": "À 1,7 %, une quinzaine rapporte 0,71 € pour 1 000 € et 16,26 € pour un livret au plafond de 22 950 €." },
     { "question": "La règle des quinzaines s'applique-t-elle au LDDS et au LEP ?", "answer": "Oui. Service Public indique que les sommes déposées sur le LDDS et le LEP produisent aussi des intérêts par quinzaines entières." }
   ],
   "internalLinks": [
     { "href": "/actualites/taux-livret-a-fevrier-2027-prevision", "label": "Taux du Livret A au 1er février 2027 : les prévisions" },
+    { "href": "/actualites/virement-bancaire-noel-2026-bloque-25-27-decembre", "label": "Virement Noël 2026 : les jours bloqués" },
     { "href": "/outils/calculateur-livret-a", "label": "Calculateur Livret A" },
-    { "href": "/outils/comparatif-livrets-reglementes", "label": "Comparatif des livrets réglementés" },
-    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" }
+    { "href": "/outils/comparatif-livrets-reglementes", "label": "Comparatif des livrets réglementés" }
   ],
   "sources": [
     {
       "label": "Service Public : Livret A (F2365, vérifié le 1er août 2026)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
-      "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €. Le montant minimum d'un versement sur le livret A est de 10 €. À La Banque postale, 1,5 €. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois. Dépôt du 1er au 15 : pris en compte le 16. Dépôt à partir du 16 : le 1er du mois suivant. Retrait du 1er au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15. Au 31 décembre de chaque année, les intérêts cumulés sur l'année s'ajoutent au capital. Les intérêts sont exonérés d'impôt sur le revenu et de prélèvements sociaux."
+      "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027. Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €. Le montant minimum d'un versement sur le livret A est de 10 €. À La Banque postale, 1,5 €. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Dépôt jusqu'au 15 : à partir du 16 du mois. Dépôt à partir du 16 : le 1er du mois suivant. Retrait jusqu'au 15 : solde arrêté au dernier jour du mois précédent ; à partir du 16 : au 15. Au 31 décembre de chaque année, les intérêts cumulés sur l'année s'ajoutent au capital. Exonérés d'impôt sur le revenu et de prélèvements sociaux."
     },
     {
-      "label": "Service Public : Livret de développement durable et solidaire (F2368, vérifié le 1er août 2026)",
+      "label": "Service Public : Livret A et LEP, taux au 1er août 2026 (A18000)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18000",
+      "extrait": "À compter du 1er août 2026, le taux d'intérêt annuel du livret A est fixé à 1,7 %. Livret de développement durable et solidaire (LDDS) : 1,7 %. La Banque de France est chargée de calculer et de proposer tous les 6 mois au ministère de l'Économie et des Finances les taux de ces livrets."
+    },
+    {
+      "label": "Service Public : Livret de développement durable et solidaire (F2368)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2368",
       "extrait": "Le taux d'intérêt annuel est de 1,7 %, du 1er août 2026 au 31 janvier 2027. Le plafond du LDDS est de 12 000 €. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Au 31 décembre de chaque année, les intérêts cumulés sur l'année s'ajoutent au capital."
     },
     {
-      "label": "Service Public : Livret d'épargne populaire (F2367, vérifié le 1er août 2026)",
+      "label": "Service Public : Livret d'épargne populaire (F2367)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
       "extrait": "Le plafond des versements sur le LEP est fixé à 10 000 €. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Au 31 décembre de chaque année, les intérêts cumulés sur l'année s'ajoutent au capital."
     },
     {
       "label": "Facileco (ministère de l'Économie) : les spécificités du livret A",
       "url": "https://www.economie.gouv.fr/facileco/specificites-livret-a-interets",
-      "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les quinzaines commencent donc le 1er et le 16 de chaque mois. Les dépôts effectués pendant une quinzaine ne portent intérêt qu'à la date de la quinzaine suivante. Par exemple, pour un dépôt fait entre le 1er et le 15, la date de valeur sera le 16. Pour un dépôt fait entre le 16 et la fin du mois, la date de valeur sera le 1er du mois suivant."
+      "extrait": "Les intérêts sont calculés deux fois par mois, c'est-à-dire qu'ils sont calculés pour deux durées de quinze jours. Les quinzaines commencent donc le 1er et le 16 de chaque mois. Pour un dépôt fait entre le 1er et le 15, la date de valeur sera le 16. Pour un dépôt fait entre le 16 et la fin du mois, la date de valeur sera le 1er du mois suivant."
     }
   ],
   "calculs": [
@@ -88,9 +98,13 @@
     "22 950 € x 1,7 % / 24 = 16,26 €.",
     "Livret A et LDDS au plafond : 22 950 € + 12 000 € = 34 950 €.",
     "34 950 € x 1,7 % / 24 = 24,76 €.",
-    "Du 2 décembre au 15 décembre 2026 : 15 - 2 = 13 jours.",
-    "Le 15 décembre 2026 tombe un mardi ; retrait entre le 1er et le 15 décembre : solde arrêté au 30 novembre 2026, dernier jour du mois précédent.",
-    "Inès retire le 14 décembre : 14 est entre le 1er et le 15, elle perd 1,42 € sur 2 000 €.",
+    "Du 16 décembre au 31 décembre 2026 : 31 - 16 = 15 jours.",
+    "Le 31 décembre 2026 tombe un jeudi ; le 1er janvier 2027 est le jour suivant.",
+    "Dépôt du 16 au 31 décembre 2026 : date de valeur le 1er janvier 2027 (1er du mois suivant).",
+    "Dépôt du 1er au 15 janvier 2027 (par exemple le 2 ou le 4 janvier) : date de valeur le 16 janvier 2027.",
+    "Retrait du 16 au 31 décembre 2026 (par exemple le 28 décembre) : solde arrêté au 15 décembre.",
+    "Retrait du 1er au 15 janvier 2027 : solde arrêté au 31 décembre 2026.",
+    "Inès : 13e mois de 2 000 € reçu le 18 décembre, versé le 30 décembre ; écart avec un dépôt le 4 janvier = une quinzaine = 1,42 €.",
     "13e mois : prime de fin d'année."
   ]
 }

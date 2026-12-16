@@ -229,12 +229,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
-      "date": "2026-12-02",
-      "title": "Livret A : verser avant le 15/12/2026, retirer après",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "prelevement-a-la-source-2027-moduler-avant-6-decembre",
       "date": "2026-12-03",
       "title": "Prélèvement à la source 2027 : ton taux modulé expire",
@@ -322,6 +316,12 @@
       "slug": "cheque-cadeau-noel-2026-200-euros-exoneres",
       "date": "2026-12-15",
       "title": "Chèque cadeau Noël 2026 : 200 € exonérés, 204 € en 2027",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "date": "2026-12-02",
+      "title": "Livret A : raté le 15/12 ? Verse avant le 31/12/2026",
       "engine": "claude-scheduled"
     }
   ],
