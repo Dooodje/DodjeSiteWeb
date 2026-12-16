@@ -1,0 +1,37 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "id": "2026-12-16-li-1",
+      "heure": "09:00",
+      "rubrique": "guide",
+      "texte": "Il reste 15 jours pour sortir tes cryptos de Binance France. Après le 31 décembre, ce n'est plus toi qui décides.\n\nBinance France SAS clôture tous ses comptes le 31 décembre 2026. La plateforme n'a pas obtenu l'agrément européen MiCA, obligatoire depuis le 1er juillet. Le dépôt et le trading sont déjà coupés : seul le retrait marche.\n\nLe piège, c'est le petit solde. Depuis le 29 novembre, les actifs restés sur le compte paient 0,025 % par mois, avec un minimum de 10 USDC.\n→ 1 000 USDC sur le compte : 0,25 USDC de frais au pourcentage, donc 10 USDC facturés\n→ 200 USDC : 10 USDC par mois, soit 5 % du solde\n→ il faut 40 000 USDC pour que le pourcentage dépasse le minimum\n\nAprès le 31, un compte qui contient encore des actifs peut être traité comme inactif. Binance peut alors les convertir ou les transférer, sans que tu choisisses ni le moment ni la forme.\n\nCe que tu peux faire :\n→ fais l'inventaire de ce qui reste, y compris les petits soldes oubliés\n→ envoie d'abord un petit montant vers un wallet à toi ou une plateforme sur la liste blanche de l'AMF, vérifie qu'il arrive, puis le reste\n→ télécharge l'historique de tes opérations avant la clôture : il te servira pour tes impôts\n\nTransférer n'est pas vendre. Tant que tu ne convertis pas en euros, il n'y a pas de plus-value. Si tu vends, les cessions sont exonérées sous 305 € sur l'année, puis taxées à 31,4 %.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Avant le 31 décembre",
+        "titre": "Binance France ferme : 15 jours pour sortir"
+      },
+      "sources": [
+        {
+          "url": "https://www.binance.com/fr/square/post/386075445897821",
+          "extrait": "Tous les comptes de Binance France SAS seront clôturés le 31 décembre 2026. Dès le 29 novembre, les actifs encore présents sur la plateforme seront soumis à des frais mensuels de 0,025 %, minimum 10 USDC ; le premier prélèvement devrait avoir lieu dans les trois jours suivant le 29 novembre. Nous considérerons votre compte comme inactif. Cela peut entraîner la conversion, le transfert ou tout autre traitement de vos actifs numériques. Les services de dépôt et de trading sont déjà suspendus, seule la fonction de retrait reste disponible."
+        },
+        {
+          "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/entree-en-application-du-reglement-europeen-mica-quelles-consequences-pour-les-detenteurs-de-cryptos",
+          "extrait": "Le 1er juillet 2026 a marqué la fin de la période de transition du régime français vers le régime européen harmonisé MiCA. Si votre plateforme n'est pas un PSCA autorisé : renseignez-vous sur les modalités de cessation d'activité. Vous aurez le temps de transférer vos cryptos vers la plateforme de votre choix autorisée en tant que PSCA, vers un wallet auto-hébergé, ou de les convertir en euros. Ne vous fiez qu'aux sociétés qui figurent sur notre liste blanche."
+        },
+        {
+          "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
+          "extrait": "Les plus-values réalisées à titre privé sont imposées au prélèvement forfaitaire unique (PFU) de 31,4 %, avec option possible pour le barème progressif. Les opérations d'échange sans soulte d'actifs numériques bénéficient d'un sursis d'imposition. Exonération si le total des cessions n'excède pas 305 € au cours de l'année d'imposition."
+        }
+      ],
+      "calculs": [
+        "frais mensuels de 0.025 % sur les actifs restés, minimum 10 USDC",
+        "0,025 % de 1 000 USDC = 0,25 USDC par mois, inférieur au minimum de 10 USDC",
+        "10 USDC / 200 USDC = 5 % du solde par mois",
+        "10 USDC / 0,025 % = 40 000 USDC, seuil où les 0,025 % égalent le minimum",
+        "du 16 décembre au 31 décembre 2026 = 15 jours"
+      ]
+    }
+  ]
+}
