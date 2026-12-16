@@ -1185,5 +1185,19 @@
       "id": "6b221fad15fab30c3c59b11a",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-16-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "rubrique": "guide",
+    "texte": "Il reste 15 jours pour sortir tes cryptos de Binance France. Après le 31 décembre, ce n'est plus toi qui décides.\n\nBinance France SAS clôture tous ses comptes le 31 décembre 2026. La plateforme n'a pas obtenu l'agrément européen MiCA, obligatoire depuis le 1er juillet. Le dépôt et le trading sont déjà coupés : seul le retrait marche.\n\nLe piège, c'est le petit solde. Depuis le 29 novembre, les actifs restés sur le compte paient 0,025 % par mois, avec un minimum de 10 USDC.\n→ 1 000 USDC sur le compte : 0,25 USDC de frais au pourcentage, donc 10 USDC facturés\n→ 200 USDC : 10 USDC par mois, soit 5 % du solde\n→ il faut 40 000 USDC pour que le pourcentage dépasse le minimum\n\nAprès le 31, un compte qui contient encore des actifs peut être traité comme inactif. Binance peut alors les convertir ou les transférer, sans que tu choisisses ni le moment ni la forme.\n\nCe que tu peux faire :\n→ fais l'inventaire de ce qui reste, y compris les petits soldes oubliés\n→ envoie d'abord un petit montant vers un wallet à toi ou une plateforme sur la liste blanche de l'AMF, vérifie qu'il arrive, puis le reste\n→ télécharge l'historique de tes opérations avant la clôture : il te servira pour tes impôts\n\nTransférer n'est pas vendre. Tant que tu ne convertis pas en euros, il n'y a pas de plus-value. Si tu vends, les cessions sont exonérées sous 305 € sur l'année, puis taxées à 31,4 %.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-16T05:37:36.886Z",
+    "buffer": {
+      "id": "6b2223a21052e0dcc41c9e26",
+      "status": "scheduled"
+    }
   }
 ]
