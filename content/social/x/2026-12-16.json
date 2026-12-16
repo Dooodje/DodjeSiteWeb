@@ -1,0 +1,103 @@
+{
+  "reseau": "x",
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "id": "2026-12-16-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Le 1er février 2027, ton Livret A pourrait passer de 1,7 % à 2,5 ou 2,6 %. Rien n'est officiel : voici le calcul, et ce que tu peux faire d'ici là.\n\nLa formule : la moyenne de l'inflation hors tabac et du taux court terme de la zone euro (l'€STR), sur six mois, arrondie au dixième. L'inflation de novembre est de 2,8 % (Insee, 11 décembre). L'€STR moyen est estimé à environ 2,35 %. Moyenne : 2,58 %, soit 2,6 % une fois arrondie.\n\nMais le gouverneur de la Banque de France peut recommander de ne pas appliquer la formule, et c'est le ministre qui tranche. Ça s'est déjà vu. L'annonce tombe environ quinze jours avant la révision, donc vers la mi-janvier. Le LEP remonterait de 2,5 % à au moins 3,1 %.\n\nSur 1 000 €, 1,7 % donne 17 € par an. À 2,6 %, 26 € : 9 € de plus.\n\nÀ faire : rien avant l'annonce, et ne bouge pas ton épargne par peur. Les intérêts se calculent par quinzaines, le 1er et le 16 du mois.",
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/livret-a/actualites/110315/livret-a-ldds-et-lep-voici-les-nouveaux-taux-attendus-au-1er-fevrier-2027",
+          "extrait": "Le Livret A, actuellement à 1,70 %, devrait être révisé au 1er février 2027 entre 2,50 % et 2,60 %, soit 2,5 % ou 2,6 %. Le LEP remonterait de 2,50 % à au moins 3,10 %, soit 3,1 %. L'inflation de novembre 2026 était de 2,8 % sur un an. Le taux est la moyenne de l'€STR et de l'inflation hors tabac sur six mois, arrondie au dixième. L'€STR moyen devrait atteindre environ 2,35 % en fin d'année. Le gouverneur de la Banque de France peut recommander de ne pas appliquer la formule. Le ministre tranche. Le ministre officialise les nouveaux taux 15 jours avant la révision."
+        },
+        {
+          "url": "https://www.insee.fr/fr/statistiques/9189458",
+          "extrait": "Paru le 11/12/2026. Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre."
+        },
+        {
+          "url": "https://www.banque-france.fr/en/node/1314056",
+          "extrait": "selon une formule légale basée sur l'inflation et les taux de court terme des marchés financiers (€STR) ; puis de proposer sa recommandation au ministre de l'Économie. La Banque de France est chargée d'effectuer semestriellement le calcul du taux de rémunération."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027. Les sommes déposées produisent des intérêts si elles sont placées par quinzaines entières. Les intérêts sont calculés le 1er et le 16 de chaque mois."
+        }
+      ],
+      "calculs": [
+        "(2,8 + 2,35) / 2 = 2,575, soit 2,58 %, arrondi au dixième : 2,6 %",
+        "1 000 € x 1,7 % = 17 €",
+        "1 000 € x 2,6 % = 26 €",
+        "26 € - 17 € = 9 €"
+      ]
+    },
+    {
+      "id": "2026-12-16-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Sur un billet d'avion à 100 €, Air France-KLM garde 6,10 € de résultat opérationnel.\n\nSa marge est de 6,1 % en 2025. Sur un aller-retour à 300 €, ça fait 18,30 €. Le reste paie le carburant, les équipages, les avions et les taxes.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "Un billet à 100 € : 6,10 € de résultat"
+      },
+      "sources": [
+        {
+          "url": "https://www.voyages-d-affaires.com/air-france-klm-resultats-financiers/",
+          "extrait": "En 2025, le Groupe Air France-KLM a atteint un résultat opérationnel record de 2,0 milliards d'euros. Il améliore sa marge opérationnelle à 6,1 %. Le chiffre d'affaires du Groupe s'établit à 33 milliards d'euros, en hausse de 4,9 % par rapport à 2024."
+        }
+      ],
+      "calculs": [
+        "100 € x 6,1 % = 6,10 €",
+        "300 € x 6,1 % = 18,30 €"
+      ]
+    },
+    {
+      "id": "2026-12-16-x-3",
+      "heure": "18:00",
+      "rubrique": "arene-deck",
+      "texte": "Le deck Dodje de la semaine : Noël, du sapin à la table. Cinq entreprises cotées, cinq façons de vivre de tes achats de décembre.\n\nLVMH : 6 secteurs, plus de 75 maisons, du champagne à la maroquinerie. 80,8 milliards d'euros de ventes en 2025.\nL'Oréal : n° 1 mondial de la beauté, 40 marques. 44,05 milliards d'euros de ventes en 2025.\nCarrefour : tes courses du réveillon. 91,48 milliards d'euros de ventes en 2025, en hausse de 2,8 %.\nAir France-KLM : tes départs en vacances. 33 milliards d'euros de ventes en 2025 et un résultat opérationnel record de 2,0 milliards.\nPernod Ricard : l'apéro. Ventes en baisse de 14,2 % sur son dernier exercice, mais de 3,9 % seulement en organique, c'est-à-dire hors effets de change et cessions.\n\nLa notion : une baisse publiée n'est pas une baisse organique. Les ventes organiques enlèvent les effets de change et les marques cédées, pour comparer ce qui est comparable.\n\nRésultat vendredi 18 décembre, avec les cours de clôture. C'est un jeu : aucune de ces valeurs n'est un conseil. Pas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "https://www.lvmh.com/fr/le-calendrier-des-evenements-financiers/resultats-annuels-2025",
+          "extrait": "LVMH compte, au sein de 6 secteurs d'activité, plus de 75 Maisons à l'identité forte. LVMH a enregistré un chiffre d'affaires de 80,8 milliards d'euros en 2025. Vins & Spiritueux, Mode & Maroquinerie, Parfums & Cosmétiques, Montres & Joaillerie, Distribution sélective, Autres activités."
+        },
+        {
+          "url": "https://www.loreal-finance.com/fr/loreal-en-bref-0",
+          "extrait": "N° 1 mondial de la beauté. 40 marques internationales. Chiffre d'affaires de 44,05 milliards d'euros en 2025, en hausse de 4 % à données comparables."
+        },
+        {
+          "url": "https://www.abcbourse.com/marches/carrefour-chiffre-d-affaires-en-hausse-de-2-8-en-2025-grace-a-la-france-et-l_689240",
+          "extrait": "Carrefour enregistre 91,48 milliards d'euros de chiffre d'affaires en 2025, en hausse de 2,8 %."
+        },
+        {
+          "url": "https://www.voyages-d-affaires.com/air-france-klm-resultats-financiers/",
+          "extrait": "En 2025, le Groupe Air France-KLM a atteint un résultat opérationnel record de 2,0 milliards d'euros, soit 2 milliards. Il améliore sa marge opérationnelle à 6,1 %. Le chiffre d'affaires du Groupe s'établit à 33 milliards d'euros, en hausse de 4,9 % par rapport à 2024."
+        },
+        {
+          "url": "https://bourse.fortuneo.fr/actualites/des-benefices-annuels-en-berne-pour-pernod-ricard-5973477",
+          "extrait": "Le chiffre d'affaires du géant des spiritueux s'est contracté de 14,2% à 9 404 MEUR. En organique, son CA s'est tassé de 3,9%, plombé par la faiblesse des Etats-Unis et de la Chine."
+        }
+      ],
+      "calculs": [
+        "Résultat opérationnel : 2,0 milliards d'euros"
+      ]
+    },
+    {
+      "id": "2026-12-16-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Ton revenu fiscal de référence est sous 23 028 € (1 part) ? Tu as droit au LEP, dont le taux devrait passer de 2,5 % à au moins 3,1 % le 1er février. Le chiffre est sur ton avis d'imposition. Demande l'ouverture à ta banque.",
+      "sources": [
+        {
+          "url": "https://www.lafinancepourtous.com/2026/04/22/livret-depargne-populaire-plafonds-de-revenus-pour-2026/",
+          "extrait": "Les plafonds de revenu fiscal de référence pour le LEP : 23 028 € pour un célibataire (1 part) ; 35 326 € pour un couple marié ou pacsé (2 parts). Vérifier sur votre avis d'imposition votre revenu fiscal de référence."
+        },
+        {
+          "url": "https://www.moneyvox.fr/livret-a/actualites/110315/livret-a-ldds-et-lep-voici-les-nouveaux-taux-attendus-au-1er-fevrier-2027",
+          "extrait": "Le LEP remonterait de 2,50 % à au moins 3,10 %, soit 2,5 % à au moins 3,1 %, au 1er février 2027. Le LEP n'est pas encore officiel."
+        }
+      ]
+    }
+  ]
+}
