@@ -1129,5 +1129,61 @@
       "id": "6b20d22154d6a426baa027ac",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-16-x-1",
+    "reseau": "x",
+    "date": "2026-12-16",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Le 1er février 2027, ton Livret A pourrait passer de 1,7 % à 2,5 ou 2,6 %. Rien n'est officiel : voici le calcul, et ce que tu peux faire d'ici là.\n\nLa formule : la moyenne de l'inflation hors tabac et du taux court terme de la zone euro (l'€STR), sur six mois, arrondie au dixième. L'inflation de novembre est de 2,8 % (Insee, 11 décembre). L'€STR moyen est estimé à environ 2,35 %. Moyenne : 2,58 %, soit 2,6 % une fois arrondie.\n\nMais le gouverneur de la Banque de France peut recommander de ne pas appliquer la formule, et c'est le ministre qui tranche. Ça s'est déjà vu. L'annonce tombe environ quinze jours avant la révision, donc vers la mi-janvier. Le LEP remonterait de 2,5 % à au moins 3,1 %.\n\nSur 1 000 €, 1,7 % donne 17 € par an. À 2,6 %, 26 € : 9 € de plus.\n\nÀ faire : rien avant l'annonce, et ne bouge pas ton épargne par peur. Les intérêts se calculent par quinzaines, le 1er et le 16 du mois.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-16T05:20:42.970Z",
+    "buffer": {
+      "id": "6b221fab15fab30c3c59b118",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-16-x-2",
+    "reseau": "x",
+    "date": "2026-12-16",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Sur un billet d'avion à 100 €, Air France-KLM garde 6,10 € de résultat opérationnel.\n\nSa marge est de 6,1 % en 2025. Sur un aller-retour à 300 €, ça fait 18,30 €. Le reste paie le carburant, les équipages, les avions et les taxes.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-16T05:20:43.595Z",
+    "buffer": {
+      "id": "6b221fac7015302f331d9a4d",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-16-x-3",
+    "reseau": "x",
+    "date": "2026-12-16",
+    "heure": "18:00",
+    "rubrique": "arene-deck",
+    "texte": "Le deck Dodje de la semaine : Noël, du sapin à la table. Cinq entreprises cotées, cinq façons de vivre de tes achats de décembre.\n\nLVMH : 6 secteurs, plus de 75 maisons, du champagne à la maroquinerie. 80,8 milliards d'euros de ventes en 2025.\nL'Oréal : n° 1 mondial de la beauté, 40 marques. 44,05 milliards d'euros de ventes en 2025.\nCarrefour : tes courses du réveillon. 91,48 milliards d'euros de ventes en 2025, en hausse de 2,8 %.\nAir France-KLM : tes départs en vacances. 33 milliards d'euros de ventes en 2025 et un résultat opérationnel record de 2,0 milliards.\nPernod Ricard : l'apéro. Ventes en baisse de 14,2 % sur son dernier exercice, mais de 3,9 % seulement en organique, c'est-à-dire hors effets de change et cessions.\n\nLa notion : une baisse publiée n'est pas une baisse organique. Les ventes organiques enlèvent les effets de change et les marques cédées, pour comparer ce qui est comparable.\n\nRésultat vendredi 18 décembre, avec les cours de clôture. C'est un jeu : aucune de ces valeurs n'est un conseil. Pas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-16T05:20:44.886Z",
+    "buffer": {
+      "id": "6b221fac15fab30c3c59b119",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-16-x-4",
+    "reseau": "x",
+    "date": "2026-12-16",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Ton revenu fiscal de référence est sous 23 028 € (1 part) ? Tu as droit au LEP, dont le taux devrait passer de 2,5 % à au moins 3,1 % le 1er février. Le chiffre est sur ton avis d'imposition. Demande l'ouverture à ta banque.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-16T05:20:45.086Z",
+    "buffer": {
+      "id": "6b221fad15fab30c3c59b11a",
+      "status": "scheduled"
+    }
   }
 ]
