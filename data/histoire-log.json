@@ -53,6 +53,12 @@
       "date": "2026-12-14",
       "title": "Lehman Brothers 2008 : la faillite à 613 milliards",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "bitcoin-pizza-day-2010-10000-bitcoins-deux-pizzas",
+      "date": "2026-12-16",
+      "title": "Bitcoin Pizza Day 2010 : 2 pizzas pour 10 000 bitcoins",
+      "engine": "claude-scheduled"
     }
   ]
 }
