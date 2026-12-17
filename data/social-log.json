@@ -1255,5 +1255,33 @@
       "id": "6b236e35b22d0a9fb24a7c52",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-17-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-17",
+    "heure": "09:00",
+    "rubrique": "coulisses",
+    "texte": "Notre règle était juste. Des joueurs ont pourtant cru qu'on leur volait leur argent.\n\nDans l'ancienne économie de Dodje, ton portefeuille avait un plafond qui dépendait de ton niveau : 3 000 Dodji au niveau 1, 110 000 au niveau 20. Si tu dépassais, l'excédent était retiré de ton compte au démarrage de l'appli.\n\nL'idée était pédagogique : l'argent qui dort ne fait rien pour toi, il faut le placer. Sauf que les joueurs ouvraient l'appli et une partie de leurs Dodji avait disparu, sans rien avoir fait. Ils n'ont pas vécu une leçon sur l'épargne. Ils ont vécu un vol.\n\nC'est ce qu'on a appris de plus cher : une règle peut être juste sur le fond et ratée dans la forme. Si on ne comprend pas pourquoi on est puni, on n'apprend rien. On s'en va.\n\nOn n'a pas rajouté des messages d'alerte. On a tout refait. Depuis octobre, plus rien ne disparaît : ton compte n'a plus de plafond, mais la réserve prélève des frais chaque semaine, de 1 % à 0,1 % selon son niveau. Pendant ce temps, ce que tu places dans le moulin rapporte des intérêts. Les deux chiffres se lisent côte à côte, et chacun comprend tout seul.\n\nCe que tu peux réutiliser pour ton propre projet : avant de poser une règle qui coûte quelque chose à quelqu'un, vérifie qu'il peut voir pourquoi, au moment où ça lui arrive.\n\nEt à ceux qui avaient perdu des Dodji à l'époque : pardon.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-17T05:38:14.014Z",
+    "buffer": {
+      "id": "6b237547b22d0a9fb24cac86",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-17-li-2",
+    "reseau": "linkedin",
+    "date": "2026-12-17",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "200 € par mois pendant 30 ans, c'est 72 000 € versés. Selon les frais, ça donne 127 100 € ou 160 400 €.\n\nLa différence ? 1,3 point de frais par an. Sur un relevé, ça ne ressemble à rien.\n\nLe calcul, avec un rendement de 5 % par an avant frais :\n→ frais de 0,2 % par an : 4,8 % net, environ 160 400 € au bout de 30 ans\n→ frais de 1,5 % par an : 3,5 % net, environ 127 100 € au bout de 30 ans\n→ écart : environ 33 300 €, soit un cinquième du capital\n\nLes 72 000 € que tu verses sont les mêmes dans les deux cas. Les frais ne s'ajoutent pas, ils se multiplient : chaque année, ils mordent aussi sur les gains des années d'avant.\n\nCe que tu peux faire dès cette semaine : retrouve les frais annuels de ton assurance vie, de ton PER ou de ton PEA (la ligne « frais de gestion » et les frais des supports). Compare avec le même placement dans une autre enveloppe. Un point d'écart se négocie ou se change, bien plus facilement qu'un rendement.\n\nLes taux de cet exemple sont des hypothèses, pas une prévision.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-17T05:38:15.499Z",
+    "buffer": {
+      "id": "6b2375487f34d5a51fdacfb5",
+      "status": "scheduled"
+    }
   }
 ]
