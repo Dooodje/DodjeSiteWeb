@@ -1,0 +1,67 @@
+{
+  "reseau": "x",
+  "date": "2026-12-17",
+  "posts": [
+    {
+      "id": "2026-12-17-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Le 14 décembre 2026, la BCE a choisi le dessin des prochains billets en euros : des fleuves et des oiseaux, un martin-pêcheur sur le 10 €, une cigogne sur le 50 €. Premières coupures attendues au début des années 2030.\n\nCe que ça change pour toi : rien. Tes billets actuels gardent leur valeur et circuleront à côté des nouveaux. Même le 500 €, qui n'est plus émis depuis 2019, reste valable. Les billets de 2002 s'échangent toujours à la Banque de France.\n\nPas de date limite, rien à déposer en banque.\n\nSi un SMS ou un appel te presse de « convertir ton cash avant une date », c'est une arnaque : ni la BCE ni la Banque de France n'en ont fixé.\n\nhttps://dodje.fr/actualites/nouveaux-billets-euro-2030-oiseaux-fleuves-bce",
+      "sources": [
+        {
+          "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-14_La-BCE-choisit-le-graphisme-des-nouveaux-billets-en-euros.pdf",
+          "extrait": "Communiqué de presse du 14 décembre 2026. La proposition de graphisme H, inspirée du thème « Fleuves et oiseaux : force et diversité », a été sélectionnée. Les premières coupures devraient entrer en circulation au début des années 2030. Les billets des séries précédentes conserveront leur valeur."
+        },
+        {
+          "url": "https://www.jechange.fr/banques/news/nouveaux-billets-euros-martin-pecheur-10-euros-cigogne-50-euros-bce-6-coupures",
+          "extrait": "Martin-pêcheur sur le 10 €. Le 50 € montre une cigogne blanche en vol au-dessus d'un fleuve. Les billets de 2002 peuvent toujours être échangés auprès de la Banque de France. Le billet de 500 € garde sa valeur, même s'il n'est plus émis depuis 2019."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Un billet de 50 € oublié dans un tiroir rapporte 0 € par an. Sur un Livret A à 1,7 %, il rapporte 0,85 € par an.\n\n50 € x 1,7 % = 0,85 €.\n\nC'est peu, mais 500 € de cash qui dorment, ce sont 8,50 € d'intérêts par an qui ne viennent pas.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "500 € au Livret A à 1,7 % = 8,50 € par an"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027."
+        }
+      ],
+      "calculs": [
+        "50 € en cash : 0 € d'intérêts par an",
+        "50 € x 1,7 % = 0,85 €",
+        "500 € x 1,7 % = 8,50 €"
+      ]
+    },
+    {
+      "id": "2026-12-17-x-3",
+      "heure": "18:00",
+      "rubrique": "coulisses",
+      "texte": "Dans plein d'apps éducatives, la stratégie gagnante, c'est de cliquer jusqu'au bout sans lire : la récompense tombe quand même.\n\nDans Dodje, on a voulu l'inverse. Chaque module rapporte de l'XP une seule fois, et le quiz final reprend tout. À 100 %, sans une erreur, tu gagnes le double d'XP.\n\nLes deux gains s'affichent séparément, le gain de base et le bonus « parfait », pour que tu voies ce que tu as raté de peu. Et c'est notre serveur qui corrige tes réponses, pas ton téléphone : sinon, quelques manipulations suffiraient pour se donner le bonus.\n\nLa leçon vaut pour ton argent : un système qui récompense le temps passé ou les clics pousse à tricher. Celui qui récompense ce que tu as retenu pousse à comprendre.",
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Dans Dodje, chaque module te rapporte de l'XP, une seule fois. Mais à la fin, il y a un quiz qui reprend tout ce que tu viens de voir. Si tu le fais à 100 %, sans une seule erreur, tu gagnes le double d'XP. Et surtout, c'est notre serveur qui corrige tes réponses, pas ton téléphone."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un don ou un crédit d'impôt oublié sur tes revenus 2023 ? Dépose une réclamation avant le 31 décembre 2026, ensuite c'est perdu.\n\nMessagerie de ton compte impots.gouv.fr, case 7UF pour les dons, justificatifs joints. Revenus 2024 : jusqu'au 31 décembre 2027.",
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/banques/news/dons-garde-enfants-emploi-domicile-oublies-3-annees-impot-corriger-31-decembre",
+          "extrait": "Revenus 2023 : 31 décembre 2026. Revenus 2024 : 31 décembre 2027. Revenus 2025 : 31 décembre 2028. Depuis le 1er décembre, toute correction passe par une réclamation, via la messagerie sécurisée du compte impots.gouv.fr. Dons aux associations : case 7UF, réduction de 66 %."
+        }
+      ]
+    }
+  ]
+}
