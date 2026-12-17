@@ -323,6 +323,12 @@
       "date": "2026-12-02",
       "title": "Livret A : raté le 15/12 ? Verse avant le 31/12/2026",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "nouveaux-billets-euro-2030-oiseaux-fleuves-bce",
+      "date": "2026-12-17",
+      "title": "Nouveaux billets euro : vers 2030, rien à échanger",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
