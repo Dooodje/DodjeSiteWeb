@@ -1,0 +1,38 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-18",
+  "posts": [
+    {
+      "id": "2026-12-18-li-1",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "texte": "En janvier 1720, une action valait 10 000 livres. En décembre, 1 000. Le même mois, son inventeur quittait la France sans un sou.\n\nL'inventeur, c'est John Law, un Écossais qui calculait mieux que tout le monde aux cartes. En 1715, la dette de la France dépasse 2 milliards de livres. Il reste 800 000 livres dans les caisses. Le Régent écoute n'importe qui.\n\nLaw monte deux choses. Une banque qui imprime des billets, devenue Banque royale en 1719. Et une compagnie qui promet les richesses de la Louisiane. Sauf qu'en 1718, il y a 700 Européens là-bas.\n\nL'action, émise à 500 livres, atteint 10 000 livres en janvier 1720. Pour la soutenir, la banque imprime : 620 millions de livres de billets dès le 30 décembre 1719. Le 5 mars, Law fixe même son prix à 9 000 livres.\n\nLe 17 juillet 1720, la foule réclame son argent rue Vivienne. Une quinzaine de morts. L'action tombe à 2 000 livres en septembre, 1 000 en décembre, et 500 en septembre 1721. Retour au point de départ, avec les économies de beaucoup de gens en moins.\n\nCe qu'on en garde pour ton argent :\n→ Quand une action monte parce que tout le monde achète, et plus parce que l'entreprise gagne, le prix ne dit plus rien de sa valeur\n→ Méfie-toi d'un système où la même personne gère la monnaie, la dette et le produit qu'on te vend\n→ Ne mets jamais dans un pari ce que tu ne peux pas laisser dormir longtemps\n\nL'idée de départ n'était pas folle. C'est l'absence de garde-fou qui a tout cassé.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Histoire",
+        "titre": "10 000 livres en janvier, 1 000 en décembre"
+      },
+      "sources": [
+        {
+          "url": "https://www.lafinancepourtous.com/decryptages/finance-et-societe/il-etait-une-fois-leconomie/17-juillet-1720-la-bousculade-de-la-rue-vivienne-et-la-chute-du-systeme-de-law/",
+          "extrait": "La dette publique française s'élève à plus de 2 milliards de livres. En 1717, Law crée la Compagnie d'Occident. La Banque devient Banque Royale officiellement à partir du 1er janvier 1719. D'une valeur nominale de 500 livres, le cours des actions de la Compagnie dépasse la barre des 9 000 livres. Le 17 juillet 1720, un mouvement de foule rue Vivienne provoque la mort d'une quinzaine de personnes."
+        },
+        {
+          "url": "https://www.herodote.net/2_mai_1716_26_janvier_1721-evenement-17160502.php",
+          "extrait": "Dans les caisses, il ne reste que 800 000 livres de trésorerie. Les mères s'échangent à 5000 livres en septembre 1719 et même 10.000 livres en janvier 1720. Le 30 décembre 1719, la Banque royale a déjà émis des billets pour un montant virtuel de 620 millions de livres. Law fixe le 5 mars 1720 le prix des actions de la Compagnie à 9 000 livres."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mississippi_Company",
+          "extrait": "In 1718, there were only 700 Europeans in Louisiana. The market price of company shares eventually reached the peak of 10,000 livres. By September 1720 the price of shares in the company had fallen to 2,000 livres and to 1,000 by December. By September 1721 share prices had dropped to 500 livres, where they had been at the beginning."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Law_(economist)",
+          "extrait": "Law moved to Brussels on 22 December 1720 in impoverished circumstances. Died: 21 March 1729, Venice."
+        }
+      ],
+      "calculs": [
+        "action de 10 000 livres en janvier 1720 à 1 000 livres en décembre 1720 : 1 000 / 10 000 = 10 %, soit -90 %",
+        "1715 : dette de plus de 2 milliards de livres, 800 000 livres en caisse"
+      ]
+    }
+  ]
+}
