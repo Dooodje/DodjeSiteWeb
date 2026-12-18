@@ -1,0 +1,117 @@
+{
+  "kind": "histoire",
+  "slug": "hyperinflation-allemande-1923-pain-201-milliards-de-marks",
+  "kicker": "Inflation",
+  "title": "Hyperinflation allemande 1923 : un pain à 201 milliards",
+  "primaryKeyword": "hyperinflation allemande 1923",
+  "metaDescription": "En novembre 1923, un pain coûte 201 milliards de marks à Berlin et un dollar 4 200 milliards. L'histoire de l'hyperinflation, et sa leçon pour ton épargne.",
+  "eventDate": "1923-11-15",
+  "bluf": "En 1923, l'Allemagne vit la pire inflation de son histoire. Selon le Bundestag, un pain coûte 250 marks en janvier et 201 milliards de marks en novembre. Le dollar vaut alors 4 200 milliards de marks. Le 15 novembre 1923, une nouvelle monnaie, le rentenmark, remplace le mark à raison de 1 pour 1 000 milliards. Les épargnants ont tout perdu.",
+  "keyFigures": [
+    { "value": "201 milliards de marks", "label": "le prix d'un pain en novembre 1923, selon le Bundestag" },
+    { "value": "4 200 milliards", "label": "le nombre de marks pour 1 dollar en novembre 1923" },
+    { "value": "x 7 milliards", "label": "la hausse des prix de gros entre juillet 1922 et novembre 1923, selon Universalis" },
+    { "value": "1 pour 1 000 milliards", "label": "le taux d'échange du rentenmark contre l'ancien mark" }
+  ],
+  "keyPoints": [
+    "Après 1919, l'Allemagne doit payer des réparations égales à deux ans de son PIB d'avant-guerre, selon Citéco.",
+    "Le 11 janvier 1923, les troupes françaises et belges occupent la Ruhr. Berlin paie les grévistes en imprimant des billets.",
+    "Le prix du pain passe de 250 marks en janvier 1923 à 201 milliards de marks en novembre, d'après le Bundestag.",
+    "Le 15 novembre 1923, le rentenmark remplace le mark : 1 rentenmark pour 1 000 milliards de marks papier.",
+    "Les épargnants sont ruinés, les emprunteurs voient leurs dettes fondre presque du jour au lendemain."
+  ],
+  "sections": [
+    {
+      "h2": "Comment l'Allemagne en est arrivée là ?",
+      "html": "<p><strong>L'Allemagne paie une guerre perdue avec de l'argent qu'elle n'a pas. Selon Citéco, le traité de Versailles de 1919 lui impose des réparations égales à deux ans de PIB.</strong></p><p>Le pays sort ruiné de la Première Guerre mondiale. Pour payer, l'État ne lève pas assez d'impôts. Il fait tourner la planche à billets. Le mark glisse doucement d'abord. Selon Wikipedia, il faut 4,2 marks pour un dollar en 1914 et 7,9 en 1918.</p><p>Puis tout s'accélère. Le dollar vaut 420 marks en juillet 1922, d'après Vikidia. En janvier 1923, il en vaut 49 000. C'est environ 117 fois plus en six mois.</p>"
+    },
+    {
+      "h2": "Que s'est-il passé le 11 janvier 1923 ?",
+      "html": "<p><strong>Ce jour-là, des troupes françaises et belges occupent la Ruhr, le cœur industriel du pays, rapporte le Bundestag.</strong> La France veut se payer en charbon, puisque Berlin ne paie plus.</p><p>Le gouvernement allemand répond par la « résistance passive ». Les mineurs, les cheminots et les fonctionnaires de la Ruhr arrêtent de travailler. L'État continue pourtant de verser leurs salaires. Avec quel argent ? Celui qu'il imprime.</p><p>Le Bundestag raconte la suite. Les imprimeries et les fabricants de papier tournent à la limite de leurs capacités. Le pays produit des billets à la chaîne, mais presque plus de charbon ni d'acier. Plus de billets pour moins de choses à acheter : les prix s'envolent.</p>"
+    },
+    {
+      "h2": "À quoi ressemblait la vie avec des prix fous ?",
+      "html": "<p><strong>Un pain coûte 250 marks en janvier 1923, 174 millions en octobre et 201 milliards en novembre, selon le Bundestag.</strong> Entre janvier et novembre, son prix est multiplié par environ 800 millions.</p><p>Le salaire perd sa valeur dans la journée. Les entreprises passent de la paie hebdomadaire à la paie quotidienne, puis à la paie pendant la pause de midi. Les récits divergent sur la fréquence : deux fois par jour selon Vikidia, trois fois selon l'Encyclopædia Universalis. Dès qu'on touche son argent, on court l'échanger contre n'importe quoi qui ne fond pas.</p><p>Fais le calcul pour un épargnant prudent. Avec 10 000 marks en 1914, il avait de quoi voir venir. En novembre 1923, il lui faudrait 20,1 millions de fois cette somme pour acheter un seul pain. Selon Universalis, les prix de gros ont été multipliés par plus de 7 milliards entre juillet 1922 et novembre 1923.</p>"
+    },
+    {
+      "h2": "Pourquoi l'inflation devient-elle incontrôlable ?",
+      "html": "<p><strong>Parce que chacun dépense son argent le plus vite possible, ce qui fait encore monter les prix, explique Citéco.</strong> La spirale s'entretient toute seule.</p><ol><li><strong>L'État imprime</strong> pour payer ses dépenses.</li><li><strong>Les prix montent</strong>, donc les gens se méfient du mark.</li><li><strong>Tout le monde dépense tout de suite</strong>, avant la prochaine hausse.</li><li><strong>La demande grimpe encore</strong>, les prix aussi, et l'État doit imprimer plus pour suivre.</li></ol><p>Au bout de la spirale, la monnaie ne sert plus à rien. En novembre 1923, un dollar vaut 4 200 milliards de marks, selon le Bundestag. En 1914, il en valait 4,2. Le mark a donc perdu environ 1 000 milliards de fois sa valeur face au dollar.</p>"
+    },
+    {
+      "h2": "Qui a perdu et qui a gagné ?",
+      "html": "<p><strong>Les épargnants des classes moyennes ont été « littéralement expropriés », écrit le Bundestag, tandis que les emprunteurs voyaient leurs dettes disparaître.</strong></p><p>Imagine un retraité qui a placé toute sa vie ses économies sur un livret ou en obligations d'État. En 1923, tout ça ne vaut plus rien. À l'inverse, celui qui avait emprunté pour acheter une usine ou une maison rembourse avec des billets sans valeur. Le plus gros débiteur du pays, l'État, efface ainsi sa dette intérieure.</p><p>Le choc est aussi politique. Les 8 et 9 novembre 1923, Adolf Hitler tente un coup d'État à Munich, qui échoue, rappelle Citéco. Selon la Banque de France, on pense que l'hyperinflation a contribué à l'ascension du parti nazi. Les historiens soulignent aussi le rôle de la crise de 1929, dix ans plus tard.</p>"
+    },
+    {
+      "h2": "Comment le rentenmark a arrêté la folie ?",
+      "html": "<p><strong>Le 15 novembre 1923, une nouvelle monnaie, le rentenmark, remplace le mark au taux de 1 pour 1 000 milliards, selon Citéco et le Bundestag.</strong> Wikipedia date son lancement du 16 novembre. On a donc rayé douze zéros d'un coup.</p><p>Le décret créant la Rentenbank est adopté le 15 octobre 1923. Le dollar se stabilise à 4,20 rentenmarks. Surtout, l'État arrête d'imprimer pour financer ses déficits. Le banquier Hjalmar Schacht, nommé commissaire à la monnaie, ferme le robinet. Le 20 novembre 1923, le président de la Reichsbank, Rudolf Havenstein, meurt. Schacht le remplace.</p><p>La confiance revient parce que la nouvelle monnaie reste rare. En 1924, le Reichsmark prend le relais du rentenmark, à valeur égale.</p>"
+    },
+    {
+      "h2": "Les brouettes de billets : vrai ou légende ?",
+      "html": "<p><strong>Les images d'enfants jouant avec des liasses de billets sont bien réelles : la Banque de France en publie une, datée de 1923.</strong></p><p>D'autres scènes viennent de témoignages, comme les ouvriers qui venaient chercher leur paie avec une charrette, cité par le Bundestag. Les billets utilisés comme papier peint ou pour allumer le poêle font aussi partie des souvenirs de l'époque. En revanche, l'histoire du voleur qui garde le panier et laisse les billets ressemble surtout à une blague qui circulait déjà à l'époque. Impossible de la vérifier.</p><p>Ce qui est sûr, c'est le traumatisme. Cent ans plus tard, l'Allemagne reste très attachée à la stabilité des prix. C'est une des raisons pour lesquelles la Banque centrale européenne, installée à Francfort, a pour mission première de contenir l'inflation.</p>"
+    },
+    {
+      "h2": "Et aujourd'hui, ton épargne est-elle en danger ?",
+      "html": "<p><strong>Une hyperinflation comme 1923 est rarissime dans un pays avec une banque centrale indépendante, mais une inflation modérée grignote ton épargne chaque année.</strong></p><p>Le mécanisme est le même, en beaucoup plus lent. Si ton livret rapporte moins que la hausse des prix, ton argent perd du pouvoir d'achat. Pour suivre les chiffres du moment, lis notre point sur <a href=\"/actualites/inflation-novembre-2026-2-9-livret-a\">l'inflation du dernier mois</a>. Et pour savoir quoi faire, notre article <a href=\"/blog/livret-a-inflation-3-4-que-faire-epargne\">Livret A et inflation</a>.</p><p>Dans Dodje, c'est le rôle du moulin et du phare. Le moulin garde ton épargne de précaution disponible. Le phare t'apprend à placer une partie de ton argent sur des actifs qui suivent mieux les prix sur le long terme.</p>"
+    }
+  ],
+  "lesson": "L'argent qui dort perd de la valeur quand les prix montent, même doucement. Garde une épargne de précaution disponible, puis regarde si le reste suit au moins l'inflation sur plusieurs années. Et méfie-toi de tout ce qui promet de te protéger totalement.",
+  "definitions": [
+    { "term": "Hyperinflation", "definition": "Une inflation tellement rapide que la monnaie perd l'essentiel de sa valeur en quelques semaines ou quelques jours." },
+    { "term": "Réparations", "definition": "Les sommes que l'Allemagne vaincue devait verser aux vainqueurs de la Première Guerre mondiale, fixées par le traité de Versailles." },
+    { "term": "Rentenmark", "definition": "La monnaie provisoire créée en novembre 1923 pour arrêter l'hyperinflation, remplacée par le Reichsmark en 1924." }
+  ],
+  "faq": [
+    { "question": "Combien coûtait un pain en Allemagne en 1923 ?", "answer": "Selon le Bundestag, un pain coûtait 250 marks en janvier 1923, 69 000 marks en août et 201 milliards de marks en novembre 1923." },
+    { "question": "Pourquoi y a-t-il eu une hyperinflation en Allemagne en 1923 ?", "answer": "L'État imprimait des billets pour payer les réparations de guerre et les salaires des grévistes de la Ruhr, occupée depuis le 11 janvier 1923. Les gens dépensaient leur argent tout de suite, ce qui accélérait la hausse des prix." },
+    { "question": "Combien valait un dollar en marks en 1923 ?", "answer": "Un dollar valait 49 000 marks en janvier 1923, d'après Vikidia. En novembre 1923, il en valait 4 200 milliards, selon le Bundestag." },
+    { "question": "Comment l'hyperinflation allemande s'est-elle arrêtée ?", "answer": "Le 15 novembre 1923, le rentenmark a remplacé le mark à raison de 1 rentenmark pour 1 000 milliards de marks. L'État a cessé de financer ses déficits avec la planche à billets." },
+    { "question": "Qui a été ruiné par l'hyperinflation de 1923 ?", "answer": "Surtout les épargnants des classes moyennes, dont les économies sont devenues sans valeur. Les emprunteurs, eux, ont remboursé leurs dettes avec des billets dévalués." }
+  ],
+  "internalLinks": [
+    { "href": "/actualites/inflation-novembre-2026-2-9-livret-a", "label": "L'inflation du mois" },
+    { "href": "/blog/livret-a-inflation-3-4-que-faire-epargne", "label": "Livret A et inflation : que faire ?" },
+    { "href": "/guides/combien-epargner-par-mois-france-2026", "label": "Combien épargner par mois" },
+    { "href": "/histoire/corralito-argentine-2001-comptes-bancaires-geles", "label": "Corralito 2001 en Argentine" }
+  ],
+  "calculs": [
+    "Dollar : de 420 marks (juillet 1922) à 49 000 marks (janvier 1923) : 49 000 / 420 = environ 117 fois plus, en six mois.",
+    "Pain : 201 milliards / 250 marks = environ 800 millions de fois plus cher entre janvier et novembre 1923.",
+    "Épargnant : 201 milliards / 10 000 marks = 20,1 millions de fois la somme pour un pain.",
+    "1 trillion (anglais) = 1 Billion (allemand) = 1 000 milliards. 4,2 Billionen = 4 200 milliards de marks.",
+    "« plus de sept milliards » = plus de 7 milliards.",
+    "Dollar : de 4,2 marks (1914) à 4 200 milliards (1923) = environ 1 000 milliards de fois plus.",
+    "Douze zéros rayés : 1 000 milliards = 10 puissance 12. De 1923 à 2023 : cent ans. De 1919 à 1929 : dix ans."
+  ],
+  "sources": [
+    {
+      "label": "Deutscher Bundestag, « Hyperinflation » (100 ans de Weimar)",
+      "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722",
+      "extrait": "Lag er im Januar 1923 bereits bei 250 Mark, stieg er im August auf 69.000 Mark, im September auf 1,5 Millionen Mark, im Oktober auf 174 Millionen Mark und im November 1923 schließlich auf 201 Milliarden Mark. Auf dem Höhepunkt der Krise im November 1923 entsprach der Kurs für einen US-Dollar 4,2 Billionen Mark. Am 11. Januar 1923 besetzten französische und belgische Truppen das Ruhrgebiet. Firmen gingen von wöchentlicher zu täglicher Lohnzahlung über und weiter zur Zahlung in der Mittagspause. Sparer aus dem mittleren und wohlhabenden Bürgertum, die durch die Inflation regelrecht enteignet wurden. Verordnung zur Rentenbank am 15. Oktober. Die Rentenmark wurde ab dem 15. November 1923 ausgegeben. Der Wechselkurs einer Rentenmark war mit einer Billion Papiermark festgelegt worden, ein US-Dollar entsprach 4,20 Rentenmark."
+    },
+    {
+      "label": "Citéco, « Hyperinflation in Germany » (10 000 ans d'histoire économique)",
+      "url": "https://www.citeco.fr/10000-years-history-economics/industrial-revolutions/hyperinflation-in-germany",
+      "extrait": "Between 1913 and December 1923, retail prices increased by about 1 trillion, with inflation accelerating in 1922-1923. The 1919 Versailles Treaty imposed reparations of a disproportionate amount (equivalent to two years of its pre-war GDP). On 15 November 1923, a monetary reform broke the inflationary spiral by replacing the Reichsmark by the Rentenmark, on the basis of 1 Rentenmark for 1 trillion Reichsmark. Hitler's coup attempt in Munich on 8-9 November 1923 failed."
+    },
+    {
+      "label": "Banque de France, « Les racines budgétaires de l'hyperinflation : une perspective historique » (Bloc-notes Éco, 2023)",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-racines-budgetaires-de-lhyperinflation-une-perspective-historique",
+      "extrait": "Durant la période d'hyperinflation en Allemagne en 1922-1923, le mark était utilisé comme jouet. Enfants jouant avec des marks, 1923. L'hyperinflation allemande de 1922-1923, dont on pense qu'elle a contribué à l'ascension du parti nazi."
+    },
+    {
+      "label": "Encyclopædia Universalis, « Inflation : quelques repères historiques »",
+      "url": "https://www.universalis.fr/encyclopedie/inflation/2-quelques-reperes-historiques/",
+      "extrait": "En Allemagne, l'indice des prix de gros étant multiplié par plus de sept milliards entre juillet 1922 et novembre 1923. Les salariés étaient payés trois fois par jour et les prix de détail ne cessaient de monter."
+    },
+    {
+      "label": "Vikidia, « Crise de 1923 en Allemagne »",
+      "url": "https://fr.vikidia.org/wiki/Crise_de_1923_en_Allemagne",
+      "extrait": "En juillet 1922 un dollar américain valait 420 marks, mais en janvier 1923 il en valait 49 000 soit plus de cent fois plus. La France en profite, en janvier 1923, pour occuper militairement la Ruhr, la plus grande région industrielle d'Allemagne. Les salariés exigent d'être payés deux fois par jour."
+    },
+    {
+      "label": "Wikipedia (en), « Hyperinflation in the Weimar Republic »",
+      "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+      "extrait": "Between 1914 and 1918 the mark fell from 4.2 to 7.9 marks per dollar. By November 1923, one US dollar was worth 4.2105 trillion German marks. The Rentenmark was introduced on 16 November 1923. Twelve zeros were cut from prices. When the president of the Reichsbank, Rudolf Havenstein, died on 20 November 1923, Schacht was appointed to replace him. In 1924 the Reichsmark replaced the Rentenmark at par."
+    }
+  ]
+}
