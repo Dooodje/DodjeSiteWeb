@@ -1,0 +1,121 @@
+{
+  "kind": "actu",
+  "slug": "taux-bce-2-75-decembre-2026-credit-livret-a",
+  "kicker": "Crédit et épargne",
+  "title": "Taux BCE : 2,75 % au 23/12/2026, crédit plus cher",
+  "primaryKeyword": "taux bce décembre 2026",
+  "metaDescription": "Taux BCE : 2,75 % au 23 décembre 2026, 3e hausse de l'année. Ton crédit à taux fixe ne bouge pas, ton futur prêt oui : exemple chiffré sur 200 000 €.",
+  "bluf": "Le 17 décembre 2026, la BCE a relevé ses trois taux directeurs de 0,25 point. Son taux de dépôt passe de 2,50 % à 2,75 % le 23 décembre 2026. C'est sa troisième hausse de l'année. Un prêt immobilier à taux fixe déjà signé ne change pas. Un nouveau prêt risque de coûter plus cher. Le Livret A reste à 1,7 % jusqu'au 31 janvier 2027.",
+  "keyFigures": [
+    { "value": "2,75 %", "label": "taux de dépôt de la BCE à partir du 23 décembre 2026" },
+    { "value": "3e hausse", "label": "en 2026, après le 11 juin et le 10 septembre" },
+    { "value": "3,7 %", "label": "inflation de la zone euro en novembre 2026" },
+    { "value": "1,7 %", "label": "taux du Livret A jusqu'au 31 janvier 2027" }
+  ],
+  "keyPoints": [
+    "La BCE a relevé ses trois taux directeurs de 25 points de base, soit 0,25 point, le 17 décembre 2026.",
+    "Le taux de dépôt passe à 2,75 %, le taux de refinancement à 2,90 % et le taux marginal à 3,15 % le 23 décembre 2026.",
+    "Un prêt immobilier à taux fixe déjà signé garde exactement les mêmes mensualités.",
+    "Pour un nouveau prêt, les taux moyens sont déjà à 3,80 % sur 20 ans selon Pretto, et la hausse risque de continuer.",
+    "Le Livret A reste à 1,7 % jusqu'au 31 janvier 2027, selon Service Public."
+  ],
+  "sections": [
+    {
+      "h2": "Qu'a décidé la BCE le 17 décembre 2026 ?",
+      "html": "<p><strong>La BCE a relevé ses trois taux directeurs de 0,25 point, avec effet au 23 décembre 2026, selon son communiqué officiel.</strong> Le taux de la facilité de dépôt passe à 2,75 %. Celui des opérations principales de refinancement passe à 2,90 %. Le taux de la facilité de prêt marginal passe à 3,15 %.</p><p>Le chiffre à retenir, c'est le taux de dépôt. C'est lui qui guide le prix de l'argent entre les banques. Il était à 2,50 % depuis septembre. Il avait commencé l'année à 2 %, selon Euronews.</p><table><thead><tr><th>Taux directeur</th><th>Au 23 décembre 2026</th></tr></thead><tbody><tr><td>Facilité de dépôt</td><td>2,75 %</td></tr><tr><td>Refinancement</td><td>2,90 %</td></tr><tr><td>Prêt marginal</td><td>3,15 %</td></tr></tbody></table><p>C'est la troisième hausse de 2026, après celles du 11 juin et du 10 septembre. La BCE avait fait une pause en octobre.</p>"
+    },
+    {
+      "h2": "Pourquoi la BCE augmente ses taux en pleine fin d'année ?",
+      "html": "<p><strong>Parce que l'inflation reste trop haute : 3,7 % dans la zone euro en novembre 2026, selon Euronews.</strong> L'objectif de la BCE est de 2 %. Le coupable principal est l'énergie, dont les prix ont grimpé de 17,9 % en un an.</p><p>Dans son communiqué, la BCE explique que le choc énergétique commencé en mars dure plus longtemps que prévu. Ses économistes prévoient encore 3,1 % d'inflation en moyenne en 2027. Le retour à 2,0 % n'est attendu qu'en 2029.</p><p>Monter les taux rend le crédit plus cher. Les ménages et les entreprises empruntent moins et dépensent moins. Ça doit freiner les prix. Le revers, c'est une croissance plus faible : 1,1 % prévu en 2026, selon la BCE.</p>"
+    },
+    {
+      "h2": "Ton crédit immobilier va-t-il coûter plus cher ?",
+      "html": "<p><strong>Si ton prêt est à taux fixe, rien ne change : tes mensualités restent les mêmes jusqu'à la fin.</strong> C'est le cas de la très grande majorité des prêts immobiliers en France. Seuls les prêts à taux variable ou révisable peuvent bouger.</p><p>Pour un prêt pas encore signé, c'est une autre histoire. Selon l'Observatoire Crédit Logement, le taux moyen était de 3,66 % en novembre 2026. Selon Pretto, il atteint 3,80 % sur 20 ans en décembre. Selon MoneyVox, la décision de la BCE va amplifier cette hausse.</p><p>Exemple : tu empruntes 200 000 € sur 25 ans. Au taux moyen de 3,91 % relevé par Pretto, ta mensualité est de 1 045,76 € hors assurance. À 4,13 %, le taux moyen des ménages qui gagnent moins de 40 000 € par an, elle passe à 1 070,08 €. Ça fait 24,32 € de plus par mois, et environ 7 297 € sur toute la durée du prêt.</p><p>Pour tester ton propre cas, utilise notre <a href=\"/outils/calculateur-pret-immobilier\">calculateur de prêt immobilier</a>.</p>"
+    },
+    {
+      "h2": "Et ton Livret A, il va rapporter plus ?",
+      "html": "<p><strong>Pas tout de suite : le taux du Livret A reste à 1,7 % jusqu'au 31 janvier 2027, selon Service Public.</strong> Le plafond reste de 22 950 €. Sur 10 000 € placés pendant un an, ça fait 170 € d'intérêts.</p><p>Le taux est révisé au 1er février et au 1er août. La formule mélange l'inflation française et les taux du marché monétaire. Plusieurs prévisions parlent d'une hausse en février 2027. L'Observatoire BPCE évoque par exemple 2,60 %. Mais rien n'est officiel avant la proposition de la Banque de France, attendue mi-janvier.</p><p>Les comptes à terme et les livrets bancaires réagissent souvent plus vite aux décisions de la BCE, selon MoneyVox. Compare toujours le taux et sa durée. Une offre boostée pendant 3 mois peut retomber très bas ensuite. Notre <a href=\"/outils/comparatif-livrets-reglementes\">comparatif des livrets réglementés</a> t'aide à y voir clair.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire avant fin décembre",
+      "html": "<ul><li><strong>Tu as un projet d'achat immobilier ?</strong> Le taux d'usure actuel, 5,40 % sur 20 ans et plus, vaut jusqu'au 31 décembre 2026. Il sera recalculé au 1er janvier 2027. Si une offre de prêt t'est faite, demande combien de temps elle reste valable.</li><li><strong>Tu as un prêt à taux variable ?</strong> Relis ton contrat. Cherche s'il prévoit un plafond, appelé « cap ». Demande à ta banque la date de la prochaine révision.</li><li><strong>Tu épargnes ?</strong> Ton Livret A ne bouge pas avant le 1er février 2027. Garde ton épargne de précaution disponible. Ne bloque pas tout sur un placement juste parce que les taux montent.</li></ul><p>Dans Dodje, c'est le rôle de la réserve, ta banque sur l'île : ton argent disponible pour les coups durs, avant de penser à placer.</p>"
+    },
+    {
+      "h2": "Les taux vont-ils encore monter en 2027 ?",
+      "html": "<p><strong>Personne ne le sait, et la BCE ne s'engage pas.</strong> Pour Sylvain Broyer, économiste chez S&amp;P Global, cité par Euronews, cette hausse « pourrait bien être la dernière de ce cycle ».</p><p>La prochaine réunion est prévue le 4 février 2027. Elle aura lieu sous une nouvelle présidence. Christine Lagarde quitte la BCE en février et Pablo Hernández de Cos prend sa place le 8 février, selon Euronews. Pour suivre l'épargne de près, lis aussi notre article sur le <a href=\"/actualites/taux-livret-a-fevrier-2027-prevision\">taux du Livret A au 1er février 2027</a>.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Taux de dépôt", "definition": "Le taux que la BCE verse aux banques qui lui confient leur argent pour une nuit. C'est le principal taux directeur depuis plusieurs années." },
+    { "term": "Point de base", "definition": "Un centième de point de pourcentage. 25 points de base, c'est 0,25 point." },
+    { "term": "Taux d'usure", "definition": "Le taux maximum qu'une banque a le droit de te facturer, assurance et frais compris. La Banque de France le fixe chaque trimestre." }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le taux de la BCE en décembre 2026 ?",
+      "answer": "Le taux de dépôt de la BCE passe à 2,75 % le 23 décembre 2026. Le taux de refinancement passe à 2,90 % et le taux de prêt marginal à 3,15 %, selon la BCE."
+    },
+    {
+      "question": "La hausse des taux de la BCE change-t-elle mon prêt immobilier ?",
+      "answer": "Non si ton prêt est à taux fixe : tes mensualités restent les mêmes. Seuls les prêts à taux variable ou révisable peuvent évoluer, selon les règles de ton contrat."
+    },
+    {
+      "question": "Le taux du Livret A va-t-il augmenter avec la BCE ?",
+      "answer": "Pas avant le 1er février 2027. Jusqu'au 31 janvier 2027, le Livret A rapporte 1,7 %, selon Service Public. Le nouveau taux sera annoncé mi-janvier."
+    },
+    {
+      "question": "Pourquoi la BCE a-t-elle augmenté ses taux ?",
+      "answer": "Pour freiner l'inflation, qui atteint 3,7 % dans la zone euro en novembre 2026. La hausse des prix de l'énergie, de 17,9 % en un an, en est la cause principale."
+    },
+    {
+      "question": "Quand a lieu la prochaine réunion de la BCE ?",
+      "answer": "La prochaine décision sur les taux est prévue le 4 février 2027. Ce sera la première sous la présidence de Pablo Hernández de Cos, qui succède à Christine Lagarde."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/outils/calculateur-pret-immobilier", "label": "Calculateur de prêt immobilier" },
+    { "href": "/actualites/taux-livret-a-fevrier-2027-prevision", "label": "Taux du Livret A au 1er février 2027" },
+    { "href": "/outils/comparatif-livrets-reglementes", "label": "Comparatif des livrets réglementés" },
+    { "href": "/guides/perspectives-epargne-credit-2027-france", "label": "Perspectives épargne et crédit 2027" }
+  ],
+  "sources": [
+    {
+      "label": "BCE : décisions de politique monétaire du 17 décembre 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+      "extrait": "Le Conseil des gouverneurs a décidé, ce jour, d'augmenter les trois taux d'intérêt directeurs de la BCE de 25 points de base. En conséquence, les taux d'intérêt de la facilité de dépôt, des opérations principales de refinancement et de la facilité de prêt marginal seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026. L'inflation totale devrait s'établir en moyenne à 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029. Nos services tablent sur une croissance économique de 1,1 % en 2026 et de 1,4 % en 2027, 2028 et 2029."
+    },
+    {
+      "label": "Euronews : la BCE relève ses taux pour la troisième fois en 2026 (17 décembre 2026)",
+      "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique",
+      "extrait": "Le taux de dépôt passera à 2,75 % contre 2,50 % le 23 décembre. La BCE avait commencé l'année à 2 %, puis relevé ses taux le 11 juin et le 10 septembre, avant une pause en octobre. L'inflation de la zone euro est de 3,7 % en novembre, contre 4,0 % en octobre. Les prix de l'énergie progressent de 17,9 % sur un an. « Le choc énergétique qui a débuté en mars s'est avéré plus persistant ces derniers mois. » Sylvain Broyer (S&P Global) : « la hausse de taux décidée aujourd'hui pourrait bien être la dernière de ce cycle. » Pablo Hernández de Cos succède à Christine Lagarde le 8 février ; prochaine réunion le 4 février."
+    },
+    {
+      "label": "Service Public : Livret A, taux et plafond",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365?code=MOUSY",
+      "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027. Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €."
+    },
+    {
+      "label": "Actualité France : hausse des taux BCE de décembre 2026, crédit et épargne",
+      "url": "https://www.actualitefrance.com/actualites/hausse-taux-bce-decembre/",
+      "extrait": "Si vous remboursez déjà un prêt immobilier à taux fixe, la décision de la BCE ne change rien à vos mensualités. Seuls les emprunteurs à taux variable ou révisable peuvent voir leurs échéances évoluer. Selon Pretto, les taux moyens hors assurance atteignent 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans. Sur 25 ans, Pretto relève un taux moyen de 4,13 % pour les ménages gagnant moins de 40 000 euros par an. Le Livret A : son taux reste fixé à 1,7 % jusqu'au 1er février 2027. L'Observatoire BPCE évoque un taux de 2,60 % au 1er février 2027, une projection qui n'a rien d'officiel. Le taux d'usure sera recalculé au 1er janvier 2027."
+    },
+    {
+      "label": "Actual Immo : taux moyen du crédit immobilier et taux d'usure (mis à jour le 16 décembre 2026)",
+      "url": "https://www.actual-immo.fr/taux-credit-immobilier/",
+      "extrait": "Le taux moyen des crédits immobiliers accordés en novembre 2026 s'établit à 3,66 %, selon l'Observatoire Crédit Logement/CSA. Les seuils publiés fin septembre s'appliquent du 1er octobre au 31 décembre 2026. Sur 20 ans et plus, 4,05 % plus un tiers donne 5,40 %."
+    },
+    {
+      "label": "MoneyVox : les 3 infos du jeudi 17 décembre 2026",
+      "url": "https://www.moneyvox.fr/votre-argent/actualites/111783/ce-que-change-la-hausse-des-taux-de-la-bce-budget-2027-cyberattaque-les-3-infos-du-jeudi-17-decembre-2026",
+      "extrait": "La BCE a relevé son principal taux directeur de 0,25 point, à 2,75 %, sa troisième hausse de l'année. Cela va redonner (encore) de l'élan aux dépôts bancaires : les comptes à terme et les livrets bancaires sont probablement les premiers à en profiter. Pour les acheteurs immobiliers, c'est une mauvaise nouvelle de plus : la décision va amplifier la hausse en cours."
+    }
+  ],
+  "calculs": [
+    "200 000 € sur 25 ans (300 mois) à 3,91 % : mensualité = 200 000 x (0,0391/12) / (1 - (1 + 0,0391/12)^-300) = 1 045,76 € hors assurance",
+    "200 000 € sur 25 ans (300 mois) à 4,13 % : mensualité = 1 070,08 € hors assurance",
+    "1 070,08 € - 1 045,76 € = 24,32 € par mois ; 24,32 € x 300 mois = 7 296 €, environ 7 297 € avec les centimes non arrondis",
+    "10 000 € x 1,7 % = 170 € d'intérêts sur un an",
+    "2,75 % - 2,50 % = 0,25 point = 25 points de base",
+    "3e hausse de 2026 : 11 juin, 10 septembre, 17 décembre"
+  ]
+}

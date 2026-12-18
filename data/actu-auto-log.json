@@ -329,6 +329,12 @@
       "date": "2026-12-17",
       "title": "Nouveaux billets euro : vers 2030, rien à échanger",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "taux-bce-2-75-decembre-2026-credit-livret-a",
+      "date": "2026-12-18",
+      "title": "Taux BCE : 2,75 % au 23/12/2026, crédit plus cher",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

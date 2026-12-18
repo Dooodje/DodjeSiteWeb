@@ -74,7 +74,7 @@ const CURATED_LLMS = [
   { label: 'Retraites : revalorisation janvier 2027', url: '/actualites/revalorisation-retraites-janvier-2027' },
   { label: 'Livret A : prévision février 2027', url: '/actualites/taux-livret-a-fevrier-2027-prevision' },
   { label: 'Taux immobilier octobre 2026', url: '/actualites/taux-credit-immobilier-octobre-2026' },
-  { label: 'BCE : taux de dépôt à 2,50 %', url: '/actualites/bce-taux-depot-2-50-septembre-2026' },
+  { label: 'BCE : taux de dépôt à 2,75 %', url: '/actualites/taux-bce-2-75-decembre-2026-credit-livret-a' },
   { label: 'Crypto fin 2026 : MiCA, DAC8, flat tax 31,4 %', url: '/guides/crypto-france-fin-2026-mica-dac8-flat-tax' },
   { label: 'Apps pour gérer son argent : Finary, Bankin, Linxo, Delta', url: '/guides/applications-gestion-finances-personnelles-2026' },
   { label: 'Impôt sur le revenu', url: '/outils/calculateur-impot-revenu' },
