@@ -1283,5 +1283,61 @@
       "id": "6b2375487f34d5a51fdacfb5",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-18-x-1",
+    "reseau": "x",
+    "date": "2026-12-18",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Le 17 décembre, la BCE a relevé son taux de dépôt de 2,50 % à 2,75 %, à partir du 23 décembre. C'est la troisième hausse de 2026, face à une inflation de 3,7 % en novembre.\n\nTon prêt immobilier à taux fixe ne bouge pas : mêmes mensualités jusqu'au bout. Seuls les prêts à taux variable ou révisable peuvent changer.\n\nUn nouveau prêt coûte déjà plus cher : 3,80 % en moyenne sur 20 ans, 3,91 % sur 25 ans, selon Pretto.\n\nTon Livret A reste à 1,7 % jusqu'au 31 janvier 2027. Une hausse en février est évoquée (2,60 % selon l'Observatoire BPCE), mais rien n'est officiel.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-18T05:08:56.029Z",
+    "buffer": {
+      "id": "6b24bfe89ad967ec1ef23b51",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-18-x-2",
+    "reseau": "x",
+    "date": "2026-12-18",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Emprunter 200 000 € sur 25 ans à 3,91 %, mensualité de 1 045,76 €. À 4,13 %, elle monte à 1 070,08 €.\n\nUn écart de 0,22 point de taux : 24,32 € de plus chaque mois, environ 7 300 € de plus à rembourser au total.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-18T05:08:56.649Z",
+    "buffer": {
+      "id": "6b24bfe91944729d88ae0775",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-18-x-3",
+    "reseau": "x",
+    "date": "2026-12-18",
+    "heure": "18:00",
+    "rubrique": "histoire",
+    "texte": "Lehman Brothers avait 31 dollars d'actifs pour 1 dollar à elle en 2007, contre 24 pour 1 en 2003.\n\nC'est l'effet de levier. Avec 31 pour 1, une baisse de 3 % environ de la valeur de ses actifs suffisait à effacer tous ses fonds propres. Même logique qu'un appartement de 310 000 € payé avec 10 000 € d'apport : si le prix baisse de 3 %, ton apport a disparu.\n\nLe 9 septembre 2008, l'action chute de 45 % en une séance. Le lundi 15 septembre, la banque dépose le bilan avec 613 milliards de dollars de dettes.\n\nLe levier multiplie les gains comme les pertes. Avant d'emprunter pour investir, calcule la baisse qui effacerait ta mise : c'est 1 divisé par le levier.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-18T05:08:57.729Z",
+    "buffer": {
+      "id": "6b24bfe9c0c7ba1de17a53c3",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-18-x-4",
+    "reseau": "x",
+    "date": "2026-12-18",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Un prêt à taux variable ou révisable ? Après la hausse de la BCE (taux de dépôt à 2,75 % le 23 décembre), relis ton contrat ce week-end.\n\nCherche le « cap » (plafond de hausse) et la date de la prochaine révision. Un appel à ta banque suffit pour la confirmer.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-18T05:08:57.917Z",
+    "buffer": {
+      "id": "6b24bfea1944729d88ae0a5e",
+      "status": "scheduled"
+    }
   }
 ]
