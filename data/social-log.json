@@ -1339,5 +1339,19 @@
       "id": "6b24bfea1944729d88ae0a5e",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-18-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-18",
+    "heure": "08:30",
+    "rubrique": "histoire",
+    "texte": "En janvier 1720, une action valait 10 000 livres. En décembre, 1 000. Le même mois, son inventeur quittait la France sans un sou.\n\nL'inventeur, c'est John Law, un Écossais qui calculait mieux que tout le monde aux cartes. En 1715, la dette de la France dépasse 2 milliards de livres. Il reste 800 000 livres dans les caisses. Le Régent écoute n'importe qui.\n\nLaw monte deux choses. Une banque qui imprime des billets, devenue Banque royale en 1719. Et une compagnie qui promet les richesses de la Louisiane. Sauf qu'en 1718, il y a 700 Européens là-bas.\n\nL'action, émise à 500 livres, atteint 10 000 livres en janvier 1720. Pour la soutenir, la banque imprime : 620 millions de livres de billets dès le 30 décembre 1719. Le 5 mars, Law fixe même son prix à 9 000 livres.\n\nLe 17 juillet 1720, la foule réclame son argent rue Vivienne. Une quinzaine de morts. L'action tombe à 2 000 livres en septembre, 1 000 en décembre, et 500 en septembre 1721. Retour au point de départ, avec les économies de beaucoup de gens en moins.\n\nCe qu'on en garde pour ton argent :\n→ Quand une action monte parce que tout le monde achète, et plus parce que l'entreprise gagne, le prix ne dit plus rien de sa valeur\n→ Méfie-toi d'un système où la même personne gère la monnaie, la dette et le produit qu'on te vend\n→ Ne mets jamais dans un pari ce que tu ne peux pas laisser dormir longtemps\n\nL'idée de départ n'était pas folle. C'est l'absence de garde-fou qui a tout cassé.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-18T05:37:50.114Z",
+    "buffer": {
+      "id": "6b24c6af4487d8c969248581",
+      "status": "scheduled"
+    }
   }
 ]
