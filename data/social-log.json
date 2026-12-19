@@ -1353,5 +1353,61 @@
       "id": "6b24c6af4487d8c969248581",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-19-x-1",
+    "reseau": "x",
+    "date": "2026-12-19",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Mercredi 6 janvier 2027, 8h00 : les soldes d'hiver ouvrent. Ils se terminent le mardi 2 février inclus, soit 4 semaines. En ligne, les dates sont les mêmes.\n\nTu habites en Meurthe-et-Moselle, Meuse, Moselle ou Vosges ? Pour toi, c'est dès le samedi 2 janvier. Même chose en Guadeloupe.\n\nLe piège : le prix barré. La loi demande que ce soit le prix le plus bas pratiqué dans les 30 derniers jours, pas celui de l'automne. Une remise « -40 % » peut en cacher une de 25 %.\n\nÀ faire dès maintenant : une capture d'écran des articles que tu vises, avec la date visible. Le 6 janvier, tu compares en dix secondes.\n\nhttps://dodje.fr/actualites/soldes-hiver-2027-dates-6-janvier-2-fevrier",
+    "statut": "programme",
+    "envoyeLe": "2026-12-19T05:14:16.238Z",
+    "buffer": {
+      "id": "6b2612a887352906beffee05",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-19-x-2",
+    "reseau": "x",
+    "date": "2026-12-19",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "1 000 € sur un Livret A à 1,7 % : 1 017 € dans un an. Avec une inflation de 3,7 % (zone euro, novembre), le même panier coûte alors 1 037 €.\n\nTu gagnes 17 €, mais ton pouvoir d'achat baisse d'environ 1,9 %.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-19T05:14:16.967Z",
+    "buffer": {
+      "id": "6b2612a9a35e6e409da0690e",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-19-x-3",
+    "reseau": "x",
+    "date": "2026-12-19",
+    "heure": "18:00",
+    "rubrique": "ce-jour-la",
+    "texte": "L'État est endetté, il n'a plus un sou, et il possède d'immenses terres confisquées. Le 21 décembre 1789 (à deux jours près), l'Assemblée constituante vote une idée neuve : les assignats.\n\nC'est d'abord un titre de 1 000 livres qui rapporte 5 %. Son détenteur peut l'échanger contre les terres du clergé et de la Couronne mises en vente. Ce n'est pas encore une monnaie.\n\nLe 17 avril 1790, les assignats deviennent monnaie légale, et leur intérêt tombe à 3 %. Puis l'État en imprime toujours plus. Le 1er février 1792, ils ont perdu presque 50 % de leur valeur. En 1795, un assignat de 1 000 livres a le pouvoir d'achat d'environ 80 livres en argent.\n\nCe qui est établi : la chute. Ce qui reste débattu : le poids exact de chaque cause.\n\nLa leçon : ce qui compte n'est pas le chiffre écrit sur le billet, c'est ce qu'il achète.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-19T05:14:17.977Z",
+    "buffer": {
+      "id": "6b2612aab69b913abba2c5b7",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-19-x-4",
+    "reseau": "x",
+    "date": "2026-12-19",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Un cadeau commandé en ligne arrive le 22 décembre ? Tu as 14 jours pour le renvoyer, donc jusqu'au mardi 5 janvier. Note la date de réception.\n\nEn magasin, le vendeur n'est pas obligé de reprendre un article. Garde le ticket.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-19T05:14:18.210Z",
+    "buffer": {
+      "id": "6b2612aa26775268ff2ac3d1",
+      "status": "scheduled"
+    }
   }
 ]
