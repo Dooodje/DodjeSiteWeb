@@ -335,6 +335,12 @@
       "date": "2026-12-18",
       "title": "Taux BCE : 2,75 % au 23/12/2026, crédit plus cher",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "soldes-hiver-2027-dates-6-janvier-2-fevrier",
+      "date": "2026-12-19",
+      "title": "Soldes d'hiver 2027 : du 6 janvier au 2 février inclus",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
