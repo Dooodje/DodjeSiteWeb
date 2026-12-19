@@ -1,0 +1,87 @@
+{
+  "reseau": "x",
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "id": "2026-12-19-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Mercredi 6 janvier 2027, 8h00 : les soldes d'hiver ouvrent. Ils se terminent le mardi 2 février inclus, soit 4 semaines. En ligne, les dates sont les mêmes.\n\nTu habites en Meurthe-et-Moselle, Meuse, Moselle ou Vosges ? Pour toi, c'est dès le samedi 2 janvier. Même chose en Guadeloupe.\n\nLe piège : le prix barré. La loi demande que ce soit le prix le plus bas pratiqué dans les 30 derniers jours, pas celui de l'automne. Une remise « -40 % » peut en cacher une de 25 %.\n\nÀ faire dès maintenant : une capture d'écran des articles que tu vises, avec la date visible. Le 6 janvier, tu compares en dix secondes.\n\nhttps://dodje.fr/actualites/soldes-hiver-2027-dates-6-janvier-2-fevrier",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15407",
+          "extrait": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier à 8h00 et se terminent le mardi 2 février (inclus), soit 4 semaines, sauf dérogation règlementaire. Les soldes débutent le samedi 2 janvier 2027 en Guadeloupe (971), Meurthe-et-Moselle (54), Meuse (55), Moselle (57) et Vosges (88). Pour la vente à distance, les dates sont alignées sur les dates nationales du commerce traditionnel."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/soldes",
+          "extrait": "Le prix de référence est le prix le plus bas pratiqué au cours des trente derniers jours (30 jours). Les produits soldés doivent avoir été proposés à la vente et payés par le commerçant depuis au moins un mois."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/soldes-hiver-2027-dates-prix-reference",
+          "extrait": "Un manteau vendu 150 € en novembre, puis 120 € du 1er décembre au 5 janvier, affiché « 150 € barré, -40 % » à 90 €. Le rabais réel est de 25 % (30 €), calculé sur le prix de 120 €. Prenez dès maintenant une capture d'écran du prix des articles, avec la date visible."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "1 000 € sur un Livret A à 1,7 % : 1 017 € dans un an. Avec une inflation de 3,7 % (zone euro, novembre), le même panier coûte alors 1 037 €.\n\nTu gagnes 17 €, mais ton pouvoir d'achat baisse d'environ 1,9 %.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "Livret A 1,7 % face à 3,7 % d'inflation : -1,9 %"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027."
+        },
+        {
+          "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique",
+          "extrait": "L'inflation de la zone euro est de 3,7 % en novembre, contre 4,0 % en octobre."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 1,017 = 1 017 €",
+        "1 000 € x 1,037 = 1 037 €",
+        "1 017 / 1 037 = 0,9807, soit -1,9 %",
+        "1 017 € - 1 000 € = 17 €"
+      ]
+    },
+    {
+      "id": "2026-12-19-x-3",
+      "heure": "18:00",
+      "rubrique": "ce-jour-la",
+      "texte": "L'État est endetté, il n'a plus un sou, et il possède d'immenses terres confisquées. Le 21 décembre 1789 (à deux jours près), l'Assemblée constituante vote une idée neuve : les assignats.\n\nC'est d'abord un titre de 1 000 livres qui rapporte 5 %. Son détenteur peut l'échanger contre les terres du clergé et de la Couronne mises en vente. Ce n'est pas encore une monnaie.\n\nLe 17 avril 1790, les assignats deviennent monnaie légale, et leur intérêt tombe à 3 %. Puis l'État en imprime toujours plus. Le 1er février 1792, ils ont perdu presque 50 % de leur valeur. En 1795, un assignat de 1 000 livres a le pouvoir d'achat d'environ 80 livres en argent.\n\nCe qui est établi : la chute. Ce qui reste débattu : le poids exact de chaque cause.\n\nLa leçon : ce qui compte n'est pas le chiffre écrit sur le billet, c'est ce qu'il achète.",
+      "sources": [
+        {
+          "url": "https://www.worldhistory.org/Assignat",
+          "extrait": "On 21 December 1789, the National Constituent Assembly began selling the confiscated crown and clergy lands and ordered that bonds called assignats be issued. The original assignats were 1,000-livre notes paying 5 percent interest. Creditors could redeem them for those lands. By 1795, an assignat nominally worth 1,000 livres had the purchasing power of about 80 livres in silver."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Assignat",
+          "extrait": "On 21 December 1789 a first decree was voted through. On 17 April 1790, the notes were declared legal tender but their interest was reduced to 3%. On 1 February 1792 the assignats depreciated almost with 50%."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un cadeau commandé en ligne arrive le 22 décembre ? Tu as 14 jours pour le renvoyer, donc jusqu'au mardi 5 janvier. Note la date de réception.\n\nEn magasin, le vendeur n'est pas obligé de reprendre un article. Garde le ticket.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F24037",
+          "extrait": "En magasin, le professionnel n'est pas obligé d'échanger ou de rembourser. En ligne, droit de rétractation de 14 jours."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/soldes-hiver-2027-dates-prix-reference",
+          "extrait": "En ligne, délai de rétractation de 14 jours à compter de la réception : des bottines reçues le 12 janvier peuvent être rendues jusqu'au 26 janvier."
+        }
+      ],
+      "calculs": [
+        "22 décembre + 14 jours = 5 janvier (22 + 14 = 36 ; 36 - 31 = 5)"
+      ]
+    }
+  ]
+}
