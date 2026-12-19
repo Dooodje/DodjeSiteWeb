@@ -1,0 +1,28 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-19",
+  "posts": [
+    {
+      "id": "2026-12-19-li-1",
+      "heure": "08:30",
+      "rubrique": "article",
+      "texte": "Un pain à 250 marks en janvier 1923. À 201 milliards en novembre. Entre les deux, une occupation et une planche à billets.\n\nLe 11 janvier 1923, des troupes françaises et belges occupent la Ruhr, le cœur industriel de l'Allemagne. Berlin ne paie plus les réparations imposées en 1919. Les ouvriers de la région arrêtent de travailler, et l'État continue pourtant de les payer. Avec quoi ? Des billets qu'il imprime.\n\nLe Bundestag donne le prix du pain mois après mois :\n→ janvier : 250 marks\n→ août : 69 000 marks\n→ octobre : 174 millions de marks\n→ novembre : 201 milliards de marks\n\nLes entreprises paient chaque jour, puis à la pause de midi. Les grands perdants : les épargnants de la classe moyenne, dont les économies sont littéralement effacées. Ceux qui avaient emprunté ont remboursé avec des billets sans valeur.\n\nLe 15 novembre 1923, une nouvelle monnaie, le rentenmark, remplace l'ancien mark à raison de 1 pour 1 000 milliards.\n\nCe que ça apprend pour ton argent : une épargne qui dort perd de la valeur dès que les prix montent, même doucement. Garde une réserve disponible, puis regarde si le reste suit au moins l'inflation sur plusieurs années. Et méfie-toi de toute promesse de protection totale.\n\nL'histoire complète, avec les sources : https://dodje.fr/histoire/hyperinflation-allemande-1923-pain-201-milliards-de-marks",
+      "sources": [
+        {
+          "label": "Deutscher Bundestag, « Hyperinflation » (100 ans de Weimar)",
+          "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722",
+          "extrait": "Lag er im Januar 1923 bereits bei 250 Mark, stieg er im August auf 69.000 Mark, im September auf 1,5 Millionen Mark, im Oktober auf 174 Millionen Mark und im November 1923 schließlich auf 201 Milliarden Mark. Am 11. Januar 1923 besetzten französische und belgische Truppen das Ruhrgebiet. Firmen gingen von wöchentlicher zu täglicher Lohnzahlung über und weiter zur Zahlung in der Mittagspause. Sparer aus dem mittleren und wohlhabenden Bürgertum, die durch die Inflation regelrecht enteignet wurden. Die Rentenmark wurde ab dem 15. November 1923 ausgegeben."
+        },
+        {
+          "label": "Citéco, « Hyperinflation in Germany » (10 000 ans d'histoire économique)",
+          "url": "https://www.citeco.fr/10000-years-history-economics/industrial-revolutions/hyperinflation-in-germany",
+          "extrait": "On 15 November 1923, a monetary reform broke the inflationary spiral by replacing the Reichsmark by the Rentenmark, on the basis of 1 Rentenmark for 1 trillion Reichsmark. The 1919 Versailles Treaty imposed reparations of a disproportionate amount (equivalent to two years of its pre-war GDP)."
+        }
+      ],
+      "calculs": [
+        "201 milliards / 250 marks = environ 800 millions de fois plus cher entre janvier et novembre 1923",
+        "1 Rentenmark pour 1 Billion (1 000 milliards) de Papiermark"
+      ]
+    }
+  ]
+}
