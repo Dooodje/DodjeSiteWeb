@@ -6,7 +6,7 @@
  *   node scripts/contenu.mjs verifier content/actualites/mon-article.json   contrôle sans rien écrire
  *   node scripts/contenu.mjs publier  content/actualites/mon-article.json   contrôle, crée la page, met à jour les hubs
  *   node scripts/contenu.mjs hubs                                           régénère les grilles des hubs et le bloc de l'accueil
- *   node scripts/contenu.mjs sujets histoire                                titres déjà publiés (pour éviter les doublons)
+ *   node scripts/contenu.mjs sujets histoire                                titres déjà publiés (pour éviter les doublons ; actu, histoire ou blog)
  *   node scripts/contenu.mjs perimees                                       actus dont la date limite du titre est passée
  *
  * Format d'un article : docs/format-article.md. Règles de ton : docs/charte-editoriale.md.
@@ -34,7 +34,8 @@ export const KINDS = {
     dir: 'histoire', hub: 'histoire/index.html', gridId: 'histoire-latest', log: 'data/histoire-log.json',
     schema: 'Article', nav: 'histoire', back: 'Toutes les histoires', label: 'Histoire'
   },
-  // Le blog n'a plus de nouvelles publications automatiques, mais son hub garde le même design.
+  // Blog : articles de fond qui restent vrais longtemps (routine du mardi et du jeudi, docs/routine-blog.md).
+  // Les pages écrites à la main n'ont pas de JSON : le moteur ne les re-rend jamais.
   blog: { dir: 'blog', hub: 'blog.html', gridId: 'blog-latest', log: 'data/blog-auto-log.json', schema: 'Article', nav: 'blog', back: 'Tous les articles', label: 'Blog' }
 }
 
@@ -313,7 +314,7 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   const errors = []
   const warnings = []
   const cfg = KINDS[kind]
-  if (!cfg || kind === 'blog') return { errors: [`type inconnu : ${kind} (actu ou histoire)`], warnings }
+  if (!cfg) return { errors: [`type inconnu : ${kind} (actu, histoire ou blog)`], warnings }
 
   if (!/^[a-z0-9]+(-[a-z0-9]+){2,11}$/.test(a.slug)) errors.push(`slug invalide (3 à 12 mots en minuscules) : « ${a.slug} »`)
   const exists = ['actualites', 'histoire', 'blog', 'guides'].some((d) => fs.existsSync(path.join(rootDir, d, `${a.slug}.html`)))
@@ -339,13 +340,13 @@ export function gate(kind, a, { links = new Set(), pages = [], allowExisting = f
   if (a.internalLinks.length < 2) errors.push('au moins 2 liens internes valides (href pris dans la liste des pages du site)')
 
   const total = words(a.bluf) + a.sections.reduce((n, s) => n + words(s.html), 0) + a.faq.reduce((n, f) => n + words(f.answer), 0) + words(a.lesson || '')
-  const [min, max] = kind === 'histoire' ? [800, 2000] : [650, 1600]
+  const [min, max] = kind === 'histoire' ? [800, 2000] : kind === 'blog' ? [900, 1800] : [650, 1600]
   if (total < min || total > max) errors.push(`${total} mots (${min} à ${max})`)
 
   // Sources
   const https = a.sources.filter((s) => /^https:\/\//.test(s.url))
   if (https.length < 2) errors.push('au moins 2 sources en https')
-  if (kind === 'actu' && !https.some((s) => isOfficial(s.url))) errors.push('une actu cite au moins une source officielle (service-public, impots.gouv, INSEE, Banque de France, AMF...)')
+  if (kind !== 'histoire' && !https.some((s) => isOfficial(s.url))) errors.push(`${kind === 'blog' ? 'un article de blog' : 'une actu'} cite au moins une source officielle (service-public, impots.gouv, INSEE, Banque de France, AMF...)`)
   for (const s of a.sources) if (words(s.extrait) < 15) errors.push(`source sans extrait suffisant (15 mots minimum, copiés de la page) : ${s.url}`)
 
   // Chiffres : tous doivent venir des sources ou des calculs déclarés
@@ -628,7 +629,8 @@ function articleV2(kind, a, { published, modifiedIso, minutes, related, pages })
   const cardImg = (href) => `/img/articles/${href.split('/').pop()}-1x1.png`
   // Précédent et suivant de la même rubrique, en lien texte s'ils ne sont pas déjà dans les cartes.
   const { older, newer } = sequenceNeighbours(kind, a.slug, pages)
-  const seq = [[older, 'prev', `${kind === 'histoire' ? 'Histoire' : 'Actu'} précédente`], [newer, 'next', `${kind === 'histoire' ? 'Histoire' : 'Actu'} suivante`]]
+  const seqLabel = { histoire: ['Histoire précédente', 'Histoire suivante'], blog: ['Article précédent', 'Article suivant'] }[kind] || ['Actu précédente', 'Actu suivante']
+  const seq = [[older, 'prev', seqLabel[0]], [newer, 'next', seqLabel[1]]]
     .filter(([p]) => p && !next.some((q) => q.href === p.href) && !a.internalLinks.some((l) => l.href === p.href))
     .map(([p, rel, label]) => ({ p, rel, label }))
   const quiz = a.quiz ? `
@@ -786,7 +788,6 @@ export async function relinkAll() {
   const links = new Set(inventory().map((p) => p.href))
   let changed = 0
   for (const [kind, cfg] of Object.entries(KINDS)) {
-    if (kind === 'blog') continue
     const dir = path.join(rootDir, 'content', cfg.dir)
     if (!fs.existsSync(dir)) continue
     for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
@@ -809,7 +810,7 @@ export async function relinkAll() {
 export function loadArticle(file) {
   const raw = JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'))
   const kind = raw.kind
-  if (!KINDS[kind] || kind === 'blog') throw new Error(`"kind" doit valoir "actu" ou "histoire" (reçu : ${kind})`)
+  if (!KINDS[kind]) throw new Error(`"kind" doit valoir "actu", "histoire" ou "blog" (reçu : ${kind})`)
   const inv = inventory()
   const links = new Set(inv.map((p) => p.href))
   return { kind, raw, a: normalize(raw, links), links, inv }
@@ -871,9 +872,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const relinked = await relinkAll()
       console.log(`✓ Hubs et accueil à jour, maillage : ${relinked} article(s) re-rendu(s).`)
     } else if (cmd === 'sujets') {
-      const kinds = arg ? [arg] : ['actu', 'histoire']
+      const kinds = arg ? [arg] : ['actu', 'histoire', 'blog']
       for (const k of kinds) for (const p of sortedPages(k)) console.log(`${p.date.slice(0, 10) || '????-??-??'}  ${p.href}  ${p.title}`)
-      if (!arg || arg === 'actu') for (const p of listPages('blog').concat(listPages('guides'))) console.log(`(page)       ${p.href}  ${p.title}`)
+      if (!arg || arg === 'actu' || arg === 'blog') for (const p of listPages('guides')) console.log(`(page)       ${p.href}  ${p.title}`)
     } else if (cmd === 'perimees') {
       // Actus dont la date limite du titre est passée : le titre pousse à agir alors que c'est trop tard.
       const today = new Date()
@@ -888,7 +889,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     } else if (cmd === 'liens') {
       for (const p of inventory()) console.log(`${p.href}  ${p.title}`)
     } else {
-      console.log('Usage : node scripts/contenu.mjs verifier|publier <fichier.json> | hubs | sujets [actu|histoire] | perimees | liens')
+      console.log('Usage : node scripts/contenu.mjs verifier|publier <fichier.json> | hubs | sujets [actu|histoire|blog] | perimees | liens')
       process.exit(2)
     }
   } catch (err) {

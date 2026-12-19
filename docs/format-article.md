@@ -1,6 +1,6 @@
 # Format d'un article (fichier JSON)
 
-Un article = un fichier `content/actualites/<slug>.json` ou `content/histoire/<slug>.json`.
+Un article = un fichier `content/actualites/<slug>.json`, `content/histoire/<slug>.json` ou `content/blog/<slug>.json`.
 Exemple complet : `content/histoire/tulipomanie-1637-premiere-bulle-speculative.json`.
 
 ```
@@ -13,7 +13,7 @@ node scripts/contenu.mjs perimees                                     # actus do
 
 | Champ | Obligatoire | Règle |
 |---|---|---|
-| `kind` | oui | `"actu"` ou `"histoire"` |
+| `kind` | oui | `"actu"`, `"histoire"` ou `"blog"` |
 | `slug` | oui | 3 à 12 mots, minuscules, sans accents, tirets. Contient le mot-clé. Ne change plus jamais une fois publié. |
 | `kicker` | oui | Rubrique courte (32 caractères max) : « Impôts », « Épargne », « Bulles et krachs », « Crypto »... |
 | `title` | oui | 30 à 55 caractères, mot-clé au début, la réponse (date, montant) dedans. Sans « \| Dodje » (ajouté automatiquement). Fin vague refusée (« ce qui change », « la suite »...). |
@@ -32,12 +32,12 @@ node scripts/contenu.mjs perimees                                     # actus do
 | `eventDate` | non | Histoire : date de l'événement (AAAA-MM-JJ). |
 | `update` | non | `true` pour republier une page existante (même slug) en gardant sa date de publication. |
 
-Longueur : 650 à 1 600 mots pour une actu, 800 à 2 000 pour une histoire. Aucune phrase de plus de 25 mots (la garde la refuse).
+Longueur : 650 à 1 600 mots pour une actu, 800 à 2 000 pour une histoire, 900 à 1 800 pour un article de blog. Aucune phrase de plus de 25 mots (la garde la refuse).
 
 Ce que le script fait à la publication :
 - page HTML dans le design éditorial, titre « … | Dodje », auteur Dodje Solutions, données structurées (NewsArticle ou Article, FAQPage), image (créée au déploiement) ;
-- carte en tête du hub (`/actualites` ou `/histoire`) (rien n'est ajouté sur l'accueil : son contenu visible ne change jamais) ;
-- entrée dans le journal (`data/actu-auto-log.json` ou `data/histoire-log.json`), repris par le sitemap, le sitemap Google News (actus), le flux RSS et llms.txt au déploiement ;
+- carte en tête du hub (`/actualites`, `/histoire` ou `/blog`) (rien n'est ajouté sur l'accueil : son contenu visible ne change jamais) ;
+- entrée dans le journal (`data/actu-auto-log.json`, `data/histoire-log.json` ou `data/blog-auto-log.json`), repris par le sitemap, le sitemap Google News (actus), le flux RSS et llms.txt au déploiement ;
 - maillage : le bloc « À lire ensuite » prend les pages les plus proches du sujet, complétées par l'actu (ou l'histoire) précédente et suivante. À chaque publication et à chaque déploiement, tous les articles JSON sont re-rendus avec l'inventaire du jour (sans changer leur fond ni leur date de mise à jour) : un nouvel article est lié dès sa sortie par celui d'avant ;
 - données structurées : NewsArticle ou Article (avec `citation` = tes sources), FAQPage et BreadcrumbList (Dodje › rubrique › article) ;
 - au déploiement : IndexNow (Bing, Yandex, Seznam...) reçoit les nouvelles URL.
