@@ -1409,5 +1409,19 @@
       "id": "6b2612aa26775268ff2ac3d1",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-19-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-19",
+    "heure": "08:30",
+    "rubrique": "article",
+    "texte": "Un pain à 250 marks en janvier 1923. À 201 milliards en novembre. Entre les deux, une occupation et une planche à billets.\n\nLe 11 janvier 1923, des troupes françaises et belges occupent la Ruhr, le cœur industriel de l'Allemagne. Berlin ne paie plus les réparations imposées en 1919. Les ouvriers de la région arrêtent de travailler, et l'État continue pourtant de les payer. Avec quoi ? Des billets qu'il imprime.\n\nLe Bundestag donne le prix du pain mois après mois :\n→ janvier : 250 marks\n→ août : 69 000 marks\n→ octobre : 174 millions de marks\n→ novembre : 201 milliards de marks\n\nLes entreprises paient chaque jour, puis à la pause de midi. Les grands perdants : les épargnants de la classe moyenne, dont les économies sont littéralement effacées. Ceux qui avaient emprunté ont remboursé avec des billets sans valeur.\n\nLe 15 novembre 1923, une nouvelle monnaie, le rentenmark, remplace l'ancien mark à raison de 1 pour 1 000 milliards.\n\nCe que ça apprend pour ton argent : une épargne qui dort perd de la valeur dès que les prix montent, même doucement. Garde une réserve disponible, puis regarde si le reste suit au moins l'inflation sur plusieurs années. Et méfie-toi de toute promesse de protection totale.\n\nL'histoire complète, avec les sources : https://dodje.fr/histoire/hyperinflation-allemande-1923-pain-201-milliards-de-marks",
+    "statut": "programme",
+    "envoyeLe": "2026-12-19T05:43:45.549Z",
+    "buffer": {
+      "id": "6b261992d0c4ec9f2a3c6669",
+      "status": "scheduled"
+    }
   }
 ]
