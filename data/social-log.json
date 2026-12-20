@@ -1423,5 +1423,61 @@
       "id": "6b261992d0c4ec9f2a3c6669",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-20-x-1",
+    "reseau": "x",
+    "date": "2026-12-20",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Le 1er janvier 2027, le prix repère du gaz passe de 206,26 € à 214,37 € le MWh : +3,9 %, soit 12 € de plus en moyenne sur ta facture de janvier.\n\nÇa ne touche que les offres indexées sur ce prix. Avec une offre à prix fixe (environ 40 % des foyers fin 2025), rien ne bouge.\n\nChauffage au gaz, 13 000 kWh par an : le kWh passe de 0,1690 € à 0,1771 €, soit 105,30 € de plus sur l'année, environ 8,78 € par mois. Gaz pour la cuisine seulement, 1 000 kWh : 8 € sur l'année.\n\nCe week-end, ouvre ta dernière facture ou ton espace client et cherche « prix fixe » ou « indexé ». En colocation, ou si les charges sont dans ton loyer, demande à la personne qui a le contrat.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-20T05:08:32.920Z",
+    "buffer": {
+      "id": "6b2762d1c7a6e541bd0fede8",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-20-x-2",
+    "reseau": "x",
+    "date": "2026-12-20",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Cinq hausses du gaz d'affilée : 5,6 %, 6,3 %, 6,6 %, 5,8 %, puis 3,9 %. Tu les additionnes : 28,2 %.\n\nEn vrai : 1,056 x 1,063 x 1,066 x 1,058 x 1,039 = 1,315, soit +31,5 %. Chaque hausse s'applique sur un prix déjà monté.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-20T05:08:33.698Z",
+    "buffer": {
+      "id": "6b2762d2c7a6e541bd0fedea",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-20-x-3",
+    "reseau": "x",
+    "date": "2026-12-20",
+    "heure": "18:00",
+    "rubrique": "recap",
+    "texte": "Ce qu'il fallait retenir côté argent du 14 au 20 décembre : trois infos.\n\n1. BCE : taux de dépôt relevé de 2,50 % à 2,75 % au 23 décembre. Un prêt à taux fixe déjà signé ne bouge pas, un prêt variable ou un futur prêt coûtera plus. Livret A inchangé à 1,7 % jusqu'au 31 janvier.\n\n2. Soldes d'hiver : du mercredi 6 janvier, 8 h, au mardi 2 février inclus. Un manteau à 150 € passé à 120 € en décembre, affiché « -40 % » à 90 € : la remise réelle est de 25 %.\n\n3. Nouveaux billets en euros : décor fleuves et oiseaux choisi le 14 décembre, première mise en circulation au début des années 2030. Tes billets actuels gardent leur valeur, rien à échanger.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-20T05:08:34.978Z",
+    "buffer": {
+      "id": "6b2762d3425e7504c480cb2e",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-20-x-4",
+    "reseau": "x",
+    "date": "2026-12-20",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Ta boîte a moins de 50 salariés et t'a promis une prime ? Demande lundi qu'elle parte avant le 31 décembre.\n\nVersée en janvier, la CSG-CRDS (9,70 %) s'applique : sur 1 000 €, jusqu'à 207 € de moins avec l'impôt. Une prolongation n'est pas encore votée.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-20T05:08:35.193Z",
+    "buffer": {
+      "id": "6b2762d3425e7504c480cb2f",
+      "status": "scheduled"
+    }
   }
 ]
