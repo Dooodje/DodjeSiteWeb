@@ -1,0 +1,117 @@
+{
+  "reseau": "x",
+  "date": "2026-12-20",
+  "posts": [
+    {
+      "id": "2026-12-20-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Le 1er janvier 2027, le prix repère du gaz passe de 206,26 € à 214,37 € le MWh : +3,9 %, soit 12 € de plus en moyenne sur ta facture de janvier.\n\nÇa ne touche que les offres indexées sur ce prix. Avec une offre à prix fixe (environ 40 % des foyers fin 2025), rien ne bouge.\n\nChauffage au gaz, 13 000 kWh par an : le kWh passe de 0,1690 € à 0,1771 €, soit 105,30 € de plus sur l'année, environ 8,78 € par mois. Gaz pour la cuisine seulement, 1 000 kWh : 8 € sur l'année.\n\nCe week-end, ouvre ta dernière facture ou ton espace client et cherche « prix fixe » ou « indexé ». En colocation, ou si les charges sont dans ton loyer, demande à la personne qui a le contrat.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19181",
+          "extrait": "Après une hausse de 5,8 % TTC en décembre, le prix repère de vente de gaz augmentera de nouveau au 1er janvier 2027. Selon la CRE, il s'établira alors à 214,37 € TTC par mégawattheure (MWh), contre 206,26 € TTC/MWh en décembre, soit une hausse moyenne de 3,9 % TTC. Cela aura pour conséquence une augmentation de 12 € TTC en moyenne sur les factures. Cette hausse concerne les consommateurs dont l'offre est indexée au prix repère de vente de gaz. Les ménages ayant souscrit une offre à prix fixe ne sont pas concernés. Fin des tarifs réglementés du gaz au 1er juillet 2023. Publié le 10 décembre 2026."
+        },
+        {
+          "url": "https://www.hellowatt.fr/blog/publication-prix-repere-janvier-2027/",
+          "extrait": "Le prix du kWh pour la cuisson et l'eau chaude passe de 0,2016 à 0,2096 €/kWh, soit +4 %. Le prix du kWh pour le chauffage passe de 0,1690 à 0,1771 €/kWh, soit +4,8 %. Les abonnements restent inchangés : 12,71 €/mois pour la cuisson et l'eau chaude, 30,07 €/mois pour le chauffage. Un foyer chauffé au gaz (13 000 kWh/an). La part approvisionnement passe de 80,47 à 85,92 €/MWh hors taxes. Le coût des certificats de biogaz passe de 0,41 à 1,62 €/MWh hors taxes, car la quantité de certificats exigée a quadruplé."
+        },
+        {
+          "url": "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-39-en-janvier-regulateur-261210",
+          "extrait": "Une hausse de 3,9 % du prix repère du gaz au 1er janvier 2027, à 214,37 EUR/MWh TTC contre 206,26 EUR/MWh TTC au 1er décembre. Moins d'offre depuis la crise dans le détroit d'Ormuz. Le TTF néerlandais passant de 31,47 euros/MWh le 27 février, à 76,75 euros/MWh. Offres à prix fixe détenues par environ 40 % des consommateurs résidentiels de gaz à fin 2025."
+        }
+      ],
+      "calculs": [
+        "Chauffage : de 0,1690 € à 0,1771 € le kWh",
+        "0,1771 € - 0,1690 € = 0,0081 € par kWh",
+        "13 000 kWh x 0,0081 € = 105,30 € par an",
+        "105,30 € / 12 = 8,775 €, soit 8,78 € par mois",
+        "0,2096 € - 0,2016 € = 0,0080 € ; 1 000 kWh x 0,0080 € = 8 € par an",
+        "1771 - 1690 = 81 dix-millièmes d'euro par kWh, soit 0,0081 €"
+      ]
+    },
+    {
+      "id": "2026-12-20-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Cinq hausses du gaz d'affilée : 5,6 %, 6,3 %, 6,6 %, 5,8 %, puis 3,9 %. Tu les additionnes : 28,2 %.\n\nEn vrai : 1,056 x 1,063 x 1,066 x 1,058 x 1,039 = 1,315, soit +31,5 %. Chaque hausse s'applique sur un prix déjà monté.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "5 hausses du gaz : +31,5 %, pas +28,2 %"
+      },
+      "sources": [
+        {
+          "url": "https://www.flash-consulting.fr/2026/12/17/prix-du-gaz-une-nouvelle-hausse-de-39-au-1er-janvier-2027/",
+          "extrait": "Hausses mensuelles du prix repère : septembre 2026 +5,6 %, octobre +6,3 %, novembre +6,6 %, décembre +5,8 %, janvier 2027 +3,9 %. Il s'agit de la cinquième hausse consécutive. Selon la CRE, les consommateurs à offre indexée verront en moyenne une hausse de 12 € TTC sur leur facture de janvier."
+        }
+      ],
+      "calculs": [
+        "5,6 + 6,3 + 6,6 + 5,8 + 3,9 = 28,2",
+        "1,056 x 1,063 = 1,1225",
+        "1,1225 x 1,066 = 1,1966",
+        "1,1966 x 1,058 = 1,2660",
+        "1,2660 x 1,039 = 1,3154, soit +31,5 %"
+      ]
+    },
+    {
+      "id": "2026-12-20-x-3",
+      "heure": "18:00",
+      "rubrique": "recap",
+      "texte": "Ce qu'il fallait retenir côté argent du 14 au 20 décembre : trois infos.\n\n1. BCE : taux de dépôt relevé de 2,50 % à 2,75 % au 23 décembre. Un prêt à taux fixe déjà signé ne bouge pas, un prêt variable ou un futur prêt coûtera plus. Livret A inchangé à 1,7 % jusqu'au 31 janvier.\n\n2. Soldes d'hiver : du mercredi 6 janvier, 8 h, au mardi 2 février inclus. Un manteau à 150 € passé à 120 € en décembre, affiché « -40 % » à 90 € : la remise réelle est de 25 %.\n\n3. Nouveaux billets en euros : décor fleuves et oiseaux choisi le 14 décembre, première mise en circulation au début des années 2030. Tes billets actuels gardent leur valeur, rien à échanger.",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+          "extrait": "Le Conseil des gouverneurs a décidé, ce jour, d'augmenter les trois taux d'intérêt directeurs de la BCE de 25 points de base. En conséquence, les taux d'intérêt de la facilité de dépôt, des opérations principales de refinancement et de la facilité de prêt marginal seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026. L'inflation totale devrait s'établir en moyenne à 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029. Nos services tablent sur une croissance économique de 1,1 % en 2026 et de 1,4 % en 2027, 2028 et 2029."
+        },
+        {
+          "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique",
+          "extrait": "Le taux de dépôt passera à 2,75 % contre 2,50 % le 23 décembre. La BCE avait commencé l'année à 2 %, puis relevé ses taux le 11 juin et le 10 septembre, avant une pause en octobre. L'inflation de la zone euro est de 3,7 % en novembre, contre 4,0 % en octobre. Les prix de l'énergie progressent de 17,9 % sur un an. « Le choc énergétique qui a débuté en mars s'est avéré plus persistant ces derniers mois. » Sylvain Broyer (S&P Global) : « la hausse de taux décidée aujourd'hui pourrait bien être la dernière de ce cycle. » Pablo Hernández de Cos succède à Christine Lagarde le 8 février ; prochaine réunion le 4 février."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365?code=MOUSY",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027. Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15407",
+          "extrait": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier à 8h00 et se terminent le mardi 2 février (inclus), soit 4 semaines, sauf dérogation règlementaire. Les soldes débutent le samedi 2 janvier 2027 en Guadeloupe (971), Meurthe-et-Moselle (54), Meuse (55), Moselle (57) et Vosges (88). Saint-Pierre-et-Miquelon (975) : mercredi 20 janvier 2027. Saint-Barthélemy (977) et Saint-Martin (978) : samedi 1er mai 2027. La Réunion : samedi 4 septembre 2027, les soldes d'été y commencent le samedi 6 février 2027. Pour la vente à distance, les dates sont alignées sur les dates nationales du commerce traditionnel."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/soldes-hiver-2027-dates-prix-reference",
+          "extrait": "Un manteau vendu 150 € en novembre, puis 120 € du 1er décembre au 5 janvier, affiché « 150 € barré, -40 % » à 90 €. Le rabais réel est de 25 % (30 €), calculé sur le prix de 120 €. Prenez dès maintenant une capture d'écran du prix des articles, avec la date visible. En ligne, délai de rétractation de 14 jours à compter de la réception : des bottines reçues le 12 janvier peuvent être rendues jusqu'au 26 janvier."
+        },
+        {
+          "url": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-14_La-BCE-choisit-le-graphisme-des-nouveaux-billets-en-euros.pdf",
+          "extrait": "Communiqué de presse du 14 décembre 2026. La proposition de graphisme H, inspirée du thème « Fleuves et oiseaux : force et diversité », a été sélectionnée. Une consultation en ligne a réuni près de 10 millions de participants, et une enquête un échantillon représentatif de 21 000 citoyens de la zone euro. Les premières coupures devraient entrer en circulation au début des années 2030. Les billets des séries précédentes conserveront leur valeur."
+        }
+      ],
+      "calculs": [
+        "150 € - 90 € = 60 €, mais le prix de référence est 120 € : 120 € - 90 € = 30 €, soit 25 % de 120 €"
+      ]
+    },
+    {
+      "id": "2026-12-20-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Ta boîte a moins de 50 salariés et t'a promis une prime ? Demande lundi qu'elle parte avant le 31 décembre.\n\nVersée en janvier, la CSG-CRDS (9,70 %) s'applique : sur 1 000 €, jusqu'à 207 € de moins avec l'impôt. Une prolongation n'est pas encore votée.",
+      "sources": [
+        {
+          "url": "https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/prime-partage-valeur.html",
+          "extrait": "Exonération de cotisations et contributions sociales dans la limite de 3 000 €, portée à 6 000 € avec intéressement ou participation. Du 1er janvier 2024 au 31 décembre 2026, ce régime particulier continue à s'appliquer si l'effectif est inférieur à 50 salariés et la rémunération inférieure à 3 Smic annuels. Elle est aussi exonérée des CSG-CRDS. Vous pouvez verser la ou les primes en une ou plusieurs fois mais dans la limite toutefois d'une fois par trimestre."
+        },
+        {
+          "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-decembre/ppv-le-senat-veut-elargir-lexoneration-en-2027.html",
+          "extrait": "L'amendement n° I-217 rectifié, adopté par le Sénat le 18 novembre, prolonge l'exonération de CSG et de CRDS jusqu'au 31 décembre 2027 pour les entreprises de moins de 50 salariés, dans la limite de 3 000 € ou 6 000 €. Le gouvernement a formulé un avis favorable. Le Sénat examine le texte jusqu'au 9 décembre, puis une commission mixte paritaire doit chercher un compromis. Le recours au 49.3 reste possible."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/prime-partage-valeur-exoneration-31-decembre",
+          "extrait": "Versée en décembre, la prime arrive intacte : ni cotisations, ni CSG-CRDS, ni impôt sur le revenu. Versée en janvier, elle subit la CSG-CRDS au taux de 9,70 %, puis s'ajoute au salaire imposable, par exemple pour une tranche à 11 %. Sur un plan d'épargne entreprise, les sommes sont bloquées au moins 5 ans."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 9,70 % = 97 €",
+        "1 000 € x 11 % = 110 €",
+        "97 € + 110 € = 207 €"
+      ]
+    }
+  ]
+}
