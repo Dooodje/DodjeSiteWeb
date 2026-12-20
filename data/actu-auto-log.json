@@ -341,6 +341,12 @@
       "date": "2026-12-19",
       "title": "Soldes d'hiver 2027 : du 6 janvier au 2 février inclus",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "prix-gaz-2027-prix-repere-cre-hausse",
+      "date": "2026-12-20",
+      "title": "Prix du gaz janvier 2027 : +3,9 %, 12 € de plus",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

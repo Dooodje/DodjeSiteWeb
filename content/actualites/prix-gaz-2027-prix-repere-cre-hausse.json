@@ -1,0 +1,148 @@
+{
+  "kind": "actu",
+  "slug": "prix-gaz-2027-prix-repere-cre-hausse",
+  "kicker": "Énergie",
+  "title": "Prix du gaz janvier 2027 : +3,9 %, 12 € de plus",
+  "primaryKeyword": "prix du gaz janvier 2027",
+  "metaDescription": "Prix du gaz au 1er janvier 2027 : +3,9 %, prix repère à 214,37 €/MWh, 12 € de plus en moyenne. Qui paie, calcul par usage et quoi faire.",
+  "bluf": "Le prix repère du gaz augmente de 3,9 % au 1er janvier 2027, selon la Commission de régulation de l'énergie (CRE). Il passe de 206,26 € à 214,37 € TTC le MWh. La facture de janvier grimpe de 12 € en moyenne, mais seulement si ton contrat est indexé sur ce prix repère. Avec une offre à prix fixe, rien ne bouge jusqu'à la fin de ton engagement.",
+  "keyFigures": [
+    {
+      "value": "+3,9 %",
+      "label": "hausse du prix repère du gaz au 1er janvier 2027"
+    },
+    {
+      "value": "214,37 €/MWh",
+      "label": "prix repère TTC en janvier 2027 (206,26 € en décembre)"
+    },
+    {
+      "value": "12 €",
+      "label": "hausse moyenne de la facture de janvier, selon la CRE"
+    },
+    {
+      "value": "105,30 €",
+      "label": "de plus sur un an pour un logement chauffé au gaz (13 000 kWh)"
+    }
+  ],
+  "keyPoints": [
+    "Selon la CRE, le prix repère du gaz passe à 214,37 € TTC le MWh au 1er janvier 2027, soit 3,9 % de plus qu'en décembre.",
+    "C'est la cinquième hausse d'affilée : en cumulé depuis septembre 2026, le prix repère a pris 31,5 %.",
+    "Seuls les contrats indexés sur le prix repère sont touchés. Environ 40 % des ménages ont une offre à prix fixe et y échappent.",
+    "Pour un logement chauffé au gaz qui consomme 13 000 kWh par an, la hausse représente 105,30 € sur douze mois.",
+    "Les abonnements ne bougent pas : 12,71 € par mois pour la cuisson et l'eau chaude, 30,07 € pour le chauffage."
+  ],
+  "sections": [
+    {
+      "h2": "Combien coûte le gaz au 1er janvier 2027 ?",
+      "html": "<p><strong>Le prix repère du gaz s'établit à 214,37 € TTC le MWh au 1er janvier 2027, contre 206,26 € en décembre, selon la CRE.</strong> La hausse moyenne est de 3,9 %. Service Public l'a annoncé le 10 décembre 2026.</p><p>Le prix change un peu selon ce que tu fais du gaz. D'après Hellowatt, qui reprend la grille de la CRE, voici le prix du kWh :</p><table><thead><tr><th>Usage</th><th>Décembre 2026</th><th>Janvier 2027</th><th>Abonnement mensuel</th></tr></thead><tbody><tr><td>Cuisson et eau chaude</td><td>0,2016 €/kWh</td><td>0,2096 €/kWh</td><td>12,71 €</td></tr><tr><td>Chauffage</td><td>0,1690 €/kWh</td><td>0,1771 €/kWh</td><td>30,07 €</td></tr></tbody></table><p>Le kWh de chauffage prend 4,8 %, celui de la cuisson 4 %. Les abonnements, eux, restent identiques.</p>"
+    },
+    {
+      "h2": "Qui paie la hausse du gaz en janvier 2027 ?",
+      "html": "<p><strong>Seuls les ménages dont le contrat est indexé sur le prix repère voient leur facture monter. Ceux qui ont une offre à prix fixe ne sont pas concernés, rappelle Service Public.</strong> Selon l'AFP, environ 40 % des consommateurs résidentiels avaient une offre à prix fixe fin 2025.</p><p>Les tarifs réglementés du gaz n'existent plus depuis le 1er juillet 2023. Le prix repère les a remplacés comme point de comparaison. Il n'est imposé à personne. Mais beaucoup de fournisseurs l'utilisent pour fixer le prix de leurs offres indexées.</p><p>Pour savoir dans quel cas tu es, ouvre ta dernière facture ou ton espace client. Cherche les mots « prix fixe », « indexé » ou « prix repère ». Si tu vis en colocation ou si les charges sont comprises dans ton loyer, demande à la personne qui a le contrat.</p>"
+    },
+    {
+      "h2": "Combien tu vas payer en plus : l'exemple chiffré",
+      "html": "<p><strong>Pour un logement chauffé au gaz qui consomme 13 000 kWh par an, la hausse coûte 105,30 € sur un an.</strong> Le calcul part de la grille relayée par Hellowatt. Le kWh de chauffage passe de 0,1690 € à 0,1771 €, soit 0,0081 € de plus. Multiplié par 13 000 kWh, ça donne 105,30 €.</p><p>Si tu paies chaque mois une mensualité lissée, ça représente environ 8,78 € de plus par mois. Ton fournisseur peut l'intégrer à ta prochaine régularisation plutôt qu'à ta mensualité.</p><p>Si tu n'as le gaz que pour cuisiner, l'effet est minuscule. Pour 1 000 kWh par an, le kWh prend 0,0080 €. Ça fait 8 € sur l'année.</p><p>La CRE donne, elle, une moyenne de 12 € TTC sur la facture de janvier. Janvier est un mois où l'on chauffe beaucoup, d'où ce chiffre plus élevé que la moyenne mensuelle.</p>"
+    },
+    {
+      "h2": "Pourquoi le prix du gaz monte encore ?",
+      "html": "<p><strong>La hausse vient surtout du prix du gaz sur les marchés de gros, selon la CRE citée par l'AFP.</strong> L'offre est réduite depuis la crise du détroit d'Ormuz. Le prix de référence européen, le TTF néerlandais, est passé de 31,47 € le MWh le 27 février à 76,75 €.</p><p>Hellowatt détaille deux postes. La part approvisionnement passe de 80,47 à 85,92 € le MWh hors taxes. Le coût des certificats de biogaz passe de 0,41 à 1,62 € le MWh hors taxes, car leur quantité exigée a quadruplé.</p><p>Janvier 2027 marque la cinquième hausse consécutive. Le prix repère a pris 5,6 % en septembre, 6,3 % en octobre, 6,6 % en novembre et 5,8 % en décembre. Mis bout à bout, ça fait 31,5 % en cinq mois. L'Insee mesurait d'ailleurs un gaz en hausse de 31,4 % sur un an en novembre 2026.</p>"
+    },
+    {
+      "h2": "Prix fixe ou indexé : que faire maintenant ?",
+      "html": "<p><strong>Personne ne sait si les prix vont continuer à monter ou redescendre. Une offre à prix fixe te protège des hausses, mais aussi des baisses.</strong> C'est un choix de tranquillité, pas un pari gagnant à coup sûr.</p><ul><li><strong>Compare avant de signer.</strong> Le comparateur public du médiateur national de l'énergie, sur energie-info.fr, liste les offres sans pub.</li><li><strong>Vérifie la durée.</strong> Un prix fixe sur un an te couvre jusqu'à l'hiver prochain. Regarde ce qui se passe à la fin de l'engagement.</li><li><strong>Tu peux changer quand tu veux.</strong> Pour un particulier, changer de fournisseur de gaz est gratuit et sans coupure. Le nouveau fournisseur s'occupe de la résiliation.</li><li><strong>Relève ton compteur.</strong> Envoie ton index réel à ton fournisseur début janvier. Tu évites qu'une estimation trop haute gonfle ta mensualité.</li></ul><p>Et si tu as droit au chèque énergie 2026 sans l'avoir demandé, regarde notre article dédié : la date limite tombe le 31 décembre.</p>"
+    },
+    {
+      "h2": "Le gaz dans ton budget : la dépense qu'on oublie",
+      "html": "<p><strong>Une facture de gaz indexée peut bouger chaque mois. Garde une marge dans ton budget plutôt que de découvrir la régularisation au printemps.</strong> Avec 105,30 € de plus sur un an pour un logement chauffé au gaz, la hausse pèse autant qu'un abonnement de streaming.</p><p>Dans Dodje, c'est exactement le rôle de la réserve : un coussin pour encaisser les dépenses qui montent sans prévenir. Mettre de côté chaque mois la différence, c'est ne pas puiser dans ton épargne de précaution le jour de la régularisation.</p>"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Prix repère de vente du gaz",
+      "definition": "Un prix de référence publié chaque mois par la Commission de régulation de l'énergie. Il sert à comparer les offres. Il ne t'est pas imposé."
+    },
+    {
+      "term": "Offre indexée",
+      "definition": "Un contrat dont le prix du kWh suit un indice, comme le prix repère. Il peut monter ou baisser d'un mois à l'autre."
+    },
+    {
+      "term": "Offre à prix fixe",
+      "definition": "Un contrat dont le prix du kWh est bloqué pendant une durée fixée, souvent un an ou plus."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le prix du gaz en janvier 2027 ?",
+      "answer": "Le prix repère du gaz est de 214,37 € TTC le MWh au 1er janvier 2027, selon la CRE. C'est 3,9 % de plus qu'en décembre 2026, où il était de 206,26 €."
+    },
+    {
+      "question": "Le prix du gaz augmente-t-il au 1er janvier 2027 ?",
+      "answer": "Oui, de 3,9 % en moyenne pour les contrats indexés sur le prix repère. La CRE estime la hausse à 12 € TTC en moyenne sur la facture de janvier."
+    },
+    {
+      "question": "Je suis à prix fixe, suis-je concerné ?",
+      "answer": "Non. Selon Service Public, les offres à prix fixe ne sont pas touchées par cette hausse. Ton prix reste bloqué jusqu'à la fin de ton engagement."
+    },
+    {
+      "question": "Combien coûte le kWh de gaz en janvier 2027 ?",
+      "answer": "D'après la grille de la CRE reprise par Hellowatt, le kWh coûte 0,1771 € pour le chauffage et 0,2096 € pour la cuisson et l'eau chaude. Les abonnements ne changent pas."
+    },
+    {
+      "question": "Peut-on changer de fournisseur de gaz gratuitement ?",
+      "answer": "Oui. Un particulier peut changer de fournisseur à tout moment, sans frais ni coupure. Le nouveau fournisseur se charge de résilier l'ancien contrat."
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/blog/facture-gaz-decembre-2026-prix-repere",
+      "label": "Facture de gaz décembre 2026 : +5,8 % et 6 gestes"
+    },
+    {
+      "href": "/actualites/cheque-energie-2026-demande-31-decembre",
+      "label": "Chèque énergie 2026 : demande avant le 31 décembre"
+    },
+    {
+      "href": "/actualites/inflation-novembre-2026-2-9-livret-a",
+      "label": "Inflation novembre 2026 : 2,8 %, le gaz à +31,4 %"
+    },
+    {
+      "href": "/blog/epargne-de-precaution-combien-mettre-de-cote",
+      "label": "Épargne de précaution : combien mettre de côté"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : le prix repère du gaz augmente au 1er janvier 2027",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19181",
+      "extrait": "Après une hausse de 5,8 % TTC en décembre, le prix repère de vente de gaz augmentera de nouveau au 1er janvier 2027. Selon la CRE, il s'établira alors à 214,37 € TTC par mégawattheure (MWh), contre 206,26 € TTC/MWh en décembre, soit une hausse moyenne de 3,9 % TTC. Cela aura pour conséquence une augmentation de 12 € TTC en moyenne sur les factures. Cette hausse concerne les consommateurs dont l'offre est indexée au prix repère de vente de gaz. Les ménages ayant souscrit une offre à prix fixe ne sont pas concernés. Fin des tarifs réglementés du gaz au 1er juillet 2023. Publié le 10 décembre 2026."
+    },
+    {
+      "label": "Hellowatt : prix repère du gaz de janvier 2027, la CRE confirme +3,9 %",
+      "url": "https://www.hellowatt.fr/blog/publication-prix-repere-janvier-2027/",
+      "extrait": "Le prix du kWh pour la cuisson et l'eau chaude passe de 0,2016 à 0,2096 €/kWh, soit +4 %. Le prix du kWh pour le chauffage passe de 0,1690 à 0,1771 €/kWh, soit +4,8 %. Les abonnements restent inchangés : 12,71 €/mois pour la cuisson et l'eau chaude, 30,07 €/mois pour le chauffage. Un foyer chauffé au gaz (13 000 kWh/an). La part approvisionnement passe de 80,47 à 85,92 €/MWh hors taxes. Le coût des certificats de biogaz passe de 0,41 à 1,62 €/MWh hors taxes, car la quantité de certificats exigée a quadruplé."
+    },
+    {
+      "label": "Connaissance des énergies (AFP) : le prix de référence du gaz augmentera de 3,9 % en janvier",
+      "url": "https://www.connaissancedesenergies.org/afp/france-le-prix-de-reference-du-gaz-augmentera-de-39-en-janvier-regulateur-261210",
+      "extrait": "Une hausse de 3,9 % du prix repère du gaz au 1er janvier 2027, à 214,37 EUR/MWh TTC contre 206,26 EUR/MWh TTC au 1er décembre. Moins d'offre depuis la crise dans le détroit d'Ormuz. Le TTF néerlandais passant de 31,47 euros/MWh le 27 février, à 76,75 euros/MWh. Offres à prix fixe détenues par environ 40 % des consommateurs résidentiels de gaz à fin 2025."
+    },
+    {
+      "label": "Flash Energie : une nouvelle hausse de 3,9 % au 1er janvier 2027",
+      "url": "https://www.flash-consulting.fr/2026/12/17/prix-du-gaz-une-nouvelle-hausse-de-39-au-1er-janvier-2027/",
+      "extrait": "Hausses mensuelles du prix repère : septembre 2026 +5,6 %, octobre +6,3 %, novembre +6,6 %, décembre +5,8 %, janvier 2027 +3,9 %. Il s'agit de la cinquième hausse consécutive. Selon la CRE, les consommateurs à offre indexée verront en moyenne une hausse de 12 € TTC sur leur facture de janvier."
+    },
+    {
+      "label": "Insee, Informations rapides n° 297 : prix à la consommation, novembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9189458",
+      "extrait": "Paru le 11/12/2026. Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre. Énergie 24,1 puis 18,6 ; gaz 27,1 puis 31,4 ; électricité 2,7 puis 4,2."
+    }
+  ],
+  "calculs": [
+    "214,37 / 206,26 = 1,0393, soit +3,9 %",
+    "0,1771 - 0,1690 = 0,0081 € par kWh ; 0,0081 x 13 000 kWh = 105,30 € par an",
+    "105,30 / 12 = 8,78 € par mois",
+    "0,2096 - 0,2016 = 0,0080 € par kWh ; 0,0080 x 1 000 kWh = 8 € par an",
+    "1,056 x 1,063 x 1,066 x 1,058 x 1,039 = 1,315, soit +31,5 % cumulés en 5 mois (septembre 2026 à janvier 2027)"
+  ]
+}
