@@ -347,6 +347,12 @@
       "date": "2026-12-20",
       "title": "Prix du gaz janvier 2027 : +3,9 %, 12 € de plus",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "bareme-impot-2027-tranches-2-2-revenus-2026",
+      "date": "2026-12-21",
+      "title": "Barème impôt 2027 : 0 % jusqu'à 11 855 €, seuils +2,2 %",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

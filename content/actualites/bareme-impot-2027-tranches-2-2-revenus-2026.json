@@ -1,0 +1,115 @@
+{
+  "kind": "actu",
+  "slug": "bareme-impot-2027-tranches-2-2-revenus-2026",
+  "kicker": "Impôts",
+  "title": "Barème impôt 2027 : 0 % jusqu'à 11 855 €, seuils +2,2 %",
+  "primaryKeyword": "barème impôt 2027",
+  "metaDescription": "Barème impôt 2027 : 0 % jusqu'à 11 855 €, 11 % jusqu'à 30 230 €, tranches relevées de 2,2 %. Budget adopté le 18/12/2026. Exemple : 152 € de moins.",
+  "bluf": "Le budget 2027 a été adopté le 18 décembre 2026, après un 49.3, selon Vie publique. Les tranches du barème de l'impôt sur le revenu montent de 2,2 %. Tu ne paies rien jusqu'à 11 855 € par part, puis 11 % jusqu'à 30 230 €. Ce barème s'applique à tes revenus de 2026, déclarés au printemps 2027. À revenu égal, ton impôt baisse un peu.",
+  "keyFigures": [
+    { "value": "11 855 €", "label": "revenu par part sous lequel tu ne paies pas d'impôt (contre 11 600 €)" },
+    { "value": "+2,2 %", "label": "hausse de toutes les tranches du barème" },
+    { "value": "18 décembre 2026", "label": "adoption définitive du budget 2027, sans vote, après le 49.3" },
+    { "value": "152 €", "label": "baisse d'impôt pour un célibataire à 35 000 € de revenu imposable" }
+  ],
+  "keyPoints": [
+    "Selon Vie publique, le projet de loi de finances 2027 est « considéré comme définitivement adopté, sans vote » le 18 décembre 2026.",
+    "Les seuils des tranches montent de 2,2 % : 11 855 €, 30 230 €, 86 438 € et 185 919 € par part.",
+    "Les taux ne bougent pas : 0 %, 11 %, 30 %, 41 % et 45 %.",
+    "Ce barème sert à calculer l'impôt sur tes revenus 2026. Tu les déclares au printemps 2027.",
+    "Le texte n'est pas encore promulgué : le Conseil constitutionnel peut encore censurer des articles."
+  ],
+  "sections": [
+    {
+      "h2": "Quel est le barème de l'impôt 2027 ?",
+      "html": "<p><strong>En 2027, tu ne paies pas d'impôt sur la part de tes revenus sous 11 855 € par part, selon le barème voté.</strong> Toutes les tranches montent de 2,2 %, d'après Toutsurmesfinances. Le gouvernement prévoyait 2,1 % au départ. Les taux, eux, restent les mêmes.</p><table><thead><tr><th>Revenu imposable par part</th><th>Barème 2026 (revenus 2025)</th><th>Barème 2027 (revenus 2026)</th></tr></thead><tbody><tr><td>0 %</td><td>jusqu'à 11 600 €</td><td>jusqu'à 11 855 €</td></tr><tr><td>11 %</td><td>de 11 601 € à 29 579 €</td><td>de 11 856 € à 30 230 €</td></tr><tr><td>30 %</td><td>de 29 580 € à 84 577 €</td><td>de 30 231 € à 86 438 €</td></tr><tr><td>41 %</td><td>de 84 578 € à 181 917 €</td><td>de 86 439 € à 185 919 €</td></tr><tr><td>45 %</td><td>plus de 181 917 €</td><td>plus de 185 919 €</td></tr></tbody></table><p>Le barème 2026 vient de Service Public. Le barème 2027 vient des articles publiés à la fin du débat budgétaire. Chaque seuil 2027 correspond bien au seuil 2026 augmenté de 2,2 %.</p>"
+    },
+    {
+      "h2": "Le budget 2027 est-il vraiment voté ?",
+      "html": "<p><strong>Oui, le budget 2027 est adopté depuis le 18 décembre 2026, mais pas encore promulgué.</strong> Selon Vie publique, le gouvernement a utilisé l'article 49.3 le 11 décembre sur la partie recettes. Les motions de censure ont été rejetées. Le 18 décembre, le texte a été « considéré comme définitivement adopté, sans vote ».</p><p>Il reste une étape. D'après Selectra, le Conseil constitutionnel peut censurer des articles avant la promulgation, prévue d'ici la fin décembre. La revalorisation du barème est une mesure classique, votée chaque année. Elle a peu de chances d'être touchée, mais elle ne sera officielle qu'à la publication au Journal officiel.</p>"
+    },
+    {
+      "h2": "Combien tu vas payer en moins ?",
+      "html": "<p><strong>Pour un célibataire avec 35 000 € de revenu imposable, l'impôt passe d'environ 3 604 € à 3 452 €, soit 152 € de moins.</strong> Le calcul est fait sans décote ni réduction d'impôt.</p><p>Voici le détail avec le barème 2027. Les premiers 11 855 € sont à 0 %. De 11 855 € à 30 230 €, tu paies 11 % sur 18 375 €, soit 2 021,25 €. Au-dessus, tu paies 30 % sur 4 770 €, soit 1 431 €. Total : 3 452 €.</p><p>Avec le barème 2026, la même personne payait 1 977,69 € dans la tranche à 11 %. Puis 1 626,30 € dans la tranche à 30 %. Total : environ 3 604 €.</p><table><thead><tr><th>Célibataire, 35 000 € imposables</th><th>Barème 2026</th><th>Barème 2027</th></tr></thead><tbody><tr><td>Tranche à 11 %</td><td>1 977,69 €</td><td>2 021,25 €</td></tr><tr><td>Tranche à 30 %</td><td>1 626,30 €</td><td>1 431 €</td></tr><tr><td>Impôt avant décote</td><td>environ 3 604 €</td><td>environ 3 452 €</td></tr></tbody></table><p>Pour un calcul avec ta propre situation, utilise le <a href=\"/outils/calculateur-impot-revenu\">calculateur d'impôt sur le revenu</a>.</p>"
+    },
+    {
+      "h2": "Ce que ça change pour toi",
+      "html": "<p><strong>Le barème suit l'inflation pour que ton impôt ne monte pas juste parce que les prix montent.</strong> Si ton salaire a progressé d'environ 2,2 % en 2026, ton impôt reste à peu près stable. S'il a moins augmenté, ou pas du tout, ton impôt baisse un peu.</p><p>À l'inverse, une grosse augmentation peut te faire franchir un seuil. Pas de panique : seule la partie au-dessus du seuil est taxée au taux supérieur. Passer de 30 000 € à 31 000 € imposables ne fait jamais payer 30 % sur tout ton revenu.</p><p>Autre point, selon Toutsurmesfinances : la décote n'a pas été revalorisée. Elle reste à 915 € pour une personne seule et 1 513 € pour un couple. La décote réduit l'impôt des petits contribuables. Le plafond du quotient familial passe de 1 807 € à 1 847 € par demi-part.</p>"
+    },
+    {
+      "h2": "Quand le nouveau barème s'applique-t-il ?",
+      "html": "<p><strong>Le barème 2027 sert au calcul de l'impôt sur tes revenus de 2026.</strong> Tu les déclares au printemps 2027. L'administration fait ensuite le calcul définitif, et ton avis d'impôt arrive à l'été 2027.</p><p>Si tu as un trop-perçu ou un reste à payer, c'est à ce moment-là qu'il apparaît. Le prélèvement à la source n'est qu'une avance. Pour comprendre la ligne d'impôt sur ta paie, jette un œil à notre guide pour <a href=\"/guides/lire-fiche-de-paie-2026\">lire ta fiche de paie</a>.</p><p>Il te reste jusqu'au 31 décembre 2026 pour certaines réductions qui comptent sur tes revenus 2026. La liste est dans notre <a href=\"/blog/impots-avant-31-decembre-2026-checklist\">checklist impôts avant le 31 décembre</a>.</p>"
+    },
+    {
+      "h2": "Et les autres mesures du budget 2027 ?",
+      "html": "<p><strong>Le barème n'est qu'une partie du budget, qui touche aussi les retraités et les indemnités de départ, selon Selectra.</strong> L'abattement de 10 % des retraités serait plafonné à 1 000 € par foyer. Les pensions de base augmenteraient d'environ 1,8 % en janvier.</p><p>Pour un jeune actif, l'effet le plus direct reste le barème. Notre page sur le <a href=\"/actualites/budget-2027-plf-mesures-particuliers\">projet de budget 2027</a> détaille les mesures présentées en octobre 2026. Attention, elle date d'avant le vote : le barème y était encore à 2,1 %.</p><p>Sur l'île de Dodje, c'est le principe de l'atelier : ce que tu gagnes compte moins que ce qu'il te reste après impôts.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Barème progressif", "definition": "Le tableau des tranches de l'impôt sur le revenu. Chaque tranche de ton revenu est taxée à son propre taux, pas tout le revenu au taux le plus haut." },
+    { "term": "Article 49.3", "definition": "Un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée." }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le barème de l'impôt 2027 ?",
+      "answer": "0 % jusqu'à 11 855 € par part, 11 % jusqu'à 30 230 €, 30 % jusqu'à 86 438 €, 41 % jusqu'à 185 919 €, puis 45 %. Les seuils montent de 2,2 % par rapport à 2026."
+    },
+    {
+      "question": "Le barème 2027 s'applique sur quels revenus ?",
+      "answer": "Sur tes revenus de 2026. Tu les déclares au printemps 2027 et l'avis d'impôt arrive à l'été 2027."
+    },
+    {
+      "question": "Le budget 2027 est-il adopté ?",
+      "answer": "Oui. Selon Vie publique, il est considéré comme définitivement adopté depuis le 18 décembre 2026, après un 49.3. Il doit encore passer le Conseil constitutionnel avant sa promulgation."
+    },
+    {
+      "question": "Combien je vais payer en moins en 2027 ?",
+      "answer": "À revenu égal, un peu moins. Un célibataire à 35 000 € de revenu imposable paie environ 152 € de moins, avant décote et réductions."
+    },
+    {
+      "question": "À partir de quel revenu on paie des impôts en 2027 ?",
+      "answer": "La tranche à 0 % va jusqu'à 11 855 € de revenu imposable par part. Avec la décote, tu peux ne rien payer un peu au-dessus de ce seuil."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/outils/calculateur-impot-revenu", "label": "Calculateur d'impôt sur le revenu" },
+    { "href": "/blog/impots-avant-31-decembre-2026-checklist", "label": "Impôts : 6 choses à faire avant le 31 décembre 2026" },
+    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Comment lire sa fiche de paie" },
+    { "href": "/actualites/budget-2027-plf-mesures-particuliers", "label": "Budget 2027 (PLF) : les mesures présentées en octobre" }
+  ],
+  "sources": [
+    {
+      "label": "Vie publique : Budget 2027, projet de loi de finances (PLF)",
+      "url": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf",
+      "extrait": "Le PLF prévoit de revaloriser le barème de l'impôt sur le revenu sur l'inflation. 11 décembre 2026 : le gouvernement engage sa responsabilité (article 49.3) sur la partie recettes. 14 décembre : motions de censure rejetées. 18 décembre 2026 : motions de censure rejetées, le PLF est considéré comme définitivement adopté, sans vote."
+    },
+    {
+      "label": "Service Public : Quel est le barème de l'impôt sur le revenu ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419?lang=fr",
+      "extrait": "Vérifié le 12 novembre 2026. Barème applicable aux revenus de 2025 : jusqu'à 11 600 € : 0 % ; de 11 601 € à 29 579 € : 11 % ; de 29 580 € à 84 577 € : 30 % ; de 84 578 € à 181 917 € : 41 % ; plus de 181 917 € : 45 %."
+    },
+    {
+      "label": "Toutsurmesfinances : barème de l'impôt 2027 sur les revenus 2026 relevé de 2,2 %",
+      "url": "https://www.toutsurmesfinances.com/actualites/a/bareme-de-l-impot-2027-sur-les-revenus-2026-finalement-releve-de-22-les-nouvelles-tranches",
+      "extrait": "Le barème de l'impôt sur le revenu (IR) sera finalement relevé de 2,2 %, et non plus de 2,1 %. Tranches 2027 : 0 % jusqu'à 11 855 € ; 11 % jusqu'à 30 230 € ; 30 % jusqu'à 86 438 € ; 41 % jusqu'à 185 919 € ; 45 % au-delà. Les montants de la décote n'ont en revanche pas été ajustés : 915 € pour une personne seule, 1 513 € pour un couple. Plafond du quotient familial : 1 807 € en 2026, 1 847 € en 2027."
+    },
+    {
+      "label": "Économie Matin : impôt sur le revenu 2027, barème à +2,2 %",
+      "url": "https://www.economiematin.fr/impot-revenu-2027-bareme-revalorisation-economies",
+      "extrait": "Jusqu'à 11 855 € : 0 %. De 11 856 à 30 230 € : 11 %. De 30 231 à 86 438 € : 30 %. Le taux de 2,1 % attendu en 2026 est désormais de 2,2 %."
+    },
+    {
+      "label": "Selectra : budget 2027 adopté, ce qui change pour tes impôts et ta pension",
+      "url": "https://selectra.info/finance/actualites/marche/budget-2027-vote-final-ce-qui-change-impot-pension",
+      "extrait": "Vote final le vendredi 18 décembre 2026. Le texte relève les seuils des tranches d'environ 2,2 %. Les pensions de base augmentent d'environ 1,8 % en janvier. L'abattement de 10 % des retraités est plafonné à 1 000 € par foyer. Le Conseil constitutionnel peut censurer des articles avant la promulgation, prévue d'ici la fin décembre."
+    }
+  ],
+  "calculs": [
+    "Barème 2027, 35 000 € : (30 230 - 11 855) = 18 375 € x 11 % = 2 021,25 € ; (35 000 - 30 230) = 4 770 € x 30 % = 1 431 € ; total 3 452,25 €, environ 3 452 €",
+    "Barème 2026, 35 000 € : (29 579 - 11 600) = 17 979 € x 11 % = 1 977,69 € ; (35 000 - 29 579) = 5 421 € x 30 % = 1 626,30 € ; total 3 603,99 €, environ 3 604 €",
+    "Écart : 3 604 - 3 452 = 152 € de moins",
+    "11 600 € x 1,022 = 11 855 € ; 29 579 € x 1,022 = 30 230 € ; 84 577 € x 1,022 = 86 438 € ; 181 917 € x 1,022 = 185 919 €",
+    "Tranches 2027 : 30 231 €, 86 439 € et 11 856 € sont les seuils 2027 plus 1 €",
+    "Exemple de seuil : passer de 30 000 € à 31 000 € imposables"
+  ]
+}
