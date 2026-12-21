@@ -1535,5 +1535,33 @@
       "id": "6b28b4b5e5e3a1422b4e7a3e",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-21-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-21",
+    "heure": "09:00",
+    "rubrique": "coulisses",
+    "texte": "Dans Dodje, quand un joueur tombait à zéro vie, on le mettait dehors.\n\nLe principe : 10 vies, une de moins à chaque mauvaise réponse, une qui revient toute seule chaque heure. Ça sert à une chose : t'empêcher de cliquer au hasard jusqu'à tomber sur la bonne réponse. Quand une erreur coûte quelque chose, tu relis la question. Ces deux secondes de réflexion, c'est là que tu apprends.\n\nLe défaut, c'était la sortie. Arrivé à zéro en pleine leçon, l'appli te renvoyait sur la carte. Leçon perdue, aucune explication, et la fenêtre pour recharger tes vies ne s'ouvrait qu'une fois dehors. Tu étais en train d'apprendre, et le jeu te claquait la porte.\n\nEn octobre 2026, on a changé ça. À zéro, une fenêtre s'ouvre dans la leçon : attendre, regarder une pub pour récupérer 5 vies, faire le défi du jour qui en rend 2, ou recharger avec des Sèves. Dans tous les cas, tu reprends exactement là où tu en étais.\n\nLa leçon vaut pour ton propre projet : une règle stricte tient très bien tant qu'elle ne fait pas perdre le travail déjà fait. La sanction doit coûter un peu, jamais tout.\n\nÀ faire cette semaine : repère le moment où ton client échoue chez toi (paiement refusé, formulaire raté, erreur). Regarde ce qu'il perd à cet instant. S'il perd tout, c'est là qu'il s'en va.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:38:31.254Z",
+    "buffer": {
+      "id": "6b28bb581ade8fa540ea2b63",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-21-li-2",
+    "reseau": "linkedin",
+    "date": "2026-12-21",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "texte": "Ton forfait mobile ou ta box vient d'augmenter ? Tu as 4 mois pour partir sans payer, et le compte à rebours a déjà commencé.\n\nLa règle, rappelée par l'Arcep (article L224-33 du Code de la consommation) : l'opérateur doit te prévenir au moins 1 mois avant la hausse. Tu peux ensuite résilier sans frais jusqu'au quatrième mois après la notification, même pendant un engagement de 12 ou 24 mois.\n\nLe piège : le délai part de la date du mail ou du courrier, pas de la première facture plus chère. Exemple donné par La Banque : notification reçue le 27 octobre 2026, ancien prix jusqu'au 27 novembre, première facture augmentée en décembre. Tu peux encore partir jusqu'au 27 février 2027.\n\nÇa vaut le coup : +3 € par mois chez Orange sur l'offre 2h 20 Go (de 14,99 € à 17,99 €), +4 € chez SFR et RED sur plusieurs offres. Soit 36 à 48 € de plus par an.\n\nPour agir :\n→ cherche « évolution tarifaire » dans tes mails et note la date\n→ appelle le 3179 (gratuit depuis un mobile) : tu reçois ton code RIO de 12 chiffres par SMS\n→ souscris chez le nouvel opérateur avec ce code. C'est lui qui résilie l'ancien contrat, la portabilité prend 1 jour ouvrable\n\nNe clique sur aucun « j'accepte » avant d'avoir comparé : ne rien répondre ne vaut pas accord, un accord exprès fait perdre ton droit.\n\nLe détail et les sources : https://dodje.fr/actualites/hausse-forfait-mobile-box-resilier-sans-frais-4-mois",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:38:32.675Z",
+    "buffer": {
+      "id": "6b28bb581ade8fa540ea2b65",
+      "status": "scheduled"
+    }
   }
 ]
