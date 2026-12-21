@@ -1479,5 +1479,61 @@
       "id": "6b2762d3425e7504c480cb2f",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-21-x-1",
+    "reseau": "x",
+    "date": "2026-12-21",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Le budget 2027 est adopté depuis le vendredi 18 décembre, sans vote, après un 49.3. Pour ta déclaration du printemps 2027 (revenus 2026), les tranches de l'impôt montent de 2,2 %.\n\nTu ne paies rien sur la part de revenu sous 11 855 € par part (11 600 € avant). Ensuite : 11 % jusqu'à 30 230 €, 30 % jusqu'à 86 438 €, 41 % jusqu'à 185 919 €, 45 % au-delà. Les taux ne bougent pas.\n\nExemple : un célibataire à 35 000 € de revenu imposable paie environ 3 604 € avec l'ancien barème, 3 452 € avec le nouveau. 152 € de moins, avant décote et réductions.\n\nDeux limites. La décote n'est pas revalorisée : elle reste à 915 € pour une personne seule. Et le texte n'est pas encore promulgué : le Conseil constitutionnel peut censurer des articles avant la fin décembre. La revalorisation du barème est une mesure classique, mais elle ne sera officielle qu'au Journal officiel.\n\nRien à faire pour l'instant : ce barème sert à calculer l'impôt que tu déclares au printemps, et ton avis arrive à l'été 2027.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:10:10.090Z",
+    "buffer": {
+      "id": "6b28b4b3f2c012c1b7a65a66",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-21-x-2",
+    "reseau": "x",
+    "date": "2026-12-21",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Passer dans la tranche à 30 %, ça ne veut pas dire 30 % sur tout. À 31 000 € imposables (barème 2027) : 18 375 € x 11 % + 770 € x 30 % = 2 252 €. Soit 7,3 % de ton revenu, pas 30 %. Seuls les 770 € au-dessus de 30 230 € sont taxés à 30 %.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:10:11.222Z",
+    "buffer": {
+      "id": "6b28b4b469ca630ae274a41f",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-21-x-3",
+    "reseau": "x",
+    "date": "2026-12-21",
+    "heure": "18:00",
+    "rubrique": "calendrier",
+    "texte": "Les dates argent de ta semaine, du 21 au 27 décembre.\n\nMercredi 23 : dernier jour pour envoyer un virement classique avant Noël. Les systèmes de règlement ferment du vendredi 25 au dimanche 27 : un ordre passé pendant la coupure n'est traité que le lundi 28. Le virement instantané ou Wero passe 24 h sur 24, jours fériés compris.\n\nMercredi 23 aussi : le taux de dépôt de la BCE passe de 2,50 % à 2,75 %. Ton Livret A reste à 1,7 % jusqu'au 31 janvier.\n\nÀ garder en tête pour jeudi 31 : dernier jour pour demander ton chèque énergie 2026 si tu ne l'as pas reçu (de 48 à 277 €), et dernier jour pour payer toutes tes courses alimentaires en titres-restaurant.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:10:12.178Z",
+    "buffer": {
+      "id": "6b28b4b5f2c012c1b7a65b59",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-21-x-4",
+    "reseau": "x",
+    "date": "2026-12-21",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Ton Navigo passe à 93,40 € le 1er janvier. Salarié : ton employeur doit en rembourser au moins 50 %, soit 46,70 € par mois, au plus tard à la fin du mois suivant. Pas de ligne de remboursement sur ta dernière fiche de paie ? Demande-la aux RH, justificatif d'abonnement en main.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-21T05:10:13.469Z",
+    "buffer": {
+      "id": "6b28b4b5e5e3a1422b4e7a3e",
+      "status": "scheduled"
+    }
   }
 ]
