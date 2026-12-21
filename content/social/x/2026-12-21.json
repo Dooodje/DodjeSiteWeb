@@ -1,0 +1,114 @@
+{
+  "reseau": "x",
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "id": "2026-12-21-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Le budget 2027 est adopté depuis le vendredi 18 décembre, sans vote, après un 49.3. Pour ta déclaration du printemps 2027 (revenus 2026), les tranches de l'impôt montent de 2,2 %.\n\nTu ne paies rien sur la part de revenu sous 11 855 € par part (11 600 € avant). Ensuite : 11 % jusqu'à 30 230 €, 30 % jusqu'à 86 438 €, 41 % jusqu'à 185 919 €, 45 % au-delà. Les taux ne bougent pas.\n\nExemple : un célibataire à 35 000 € de revenu imposable paie environ 3 604 € avec l'ancien barème, 3 452 € avec le nouveau. 152 € de moins, avant décote et réductions.\n\nDeux limites. La décote n'est pas revalorisée : elle reste à 915 € pour une personne seule. Et le texte n'est pas encore promulgué : le Conseil constitutionnel peut censurer des articles avant la fin décembre. La revalorisation du barème est une mesure classique, mais elle ne sera officielle qu'au Journal officiel.\n\nRien à faire pour l'instant : ce barème sert à calculer l'impôt que tu déclares au printemps, et ton avis arrive à l'été 2027.",
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf",
+          "extrait": "Le PLF prévoit de revaloriser le barème de l'impôt sur le revenu sur l'inflation. 11 décembre 2026 : le gouvernement engage sa responsabilité (article 49.3) sur la partie recettes. 14 décembre : motions de censure rejetées. 18 décembre 2026 : motions de censure rejetées, le PLF est considéré comme définitivement adopté, sans vote."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419?lang=fr",
+          "extrait": "Vérifié le 12 novembre 2026. Barème applicable aux revenus de 2025 : jusqu'à 11 600 € : 0 % ; de 11 601 € à 29 579 € : 11 % ; de 29 580 € à 84 577 € : 30 % ; de 84 578 € à 181 917 € : 41 % ; plus de 181 917 € : 45 %."
+        },
+        {
+          "url": "https://www.toutsurmesfinances.com/actualites/a/bareme-de-l-impot-2027-sur-les-revenus-2026-finalement-releve-de-22-les-nouvelles-tranches",
+          "extrait": "Le barème de l'impôt sur le revenu (IR) sera finalement relevé de 2,2 %, et non plus de 2,1 %. Tranches 2027 : 0 % jusqu'à 11 855 € ; 11 % jusqu'à 30 230 € ; 30 % jusqu'à 86 438 € ; 41 % jusqu'à 185 919 € ; 45 % au-delà. Les montants de la décote n'ont en revanche pas été ajustés : 915 € pour une personne seule, 1 513 € pour un couple. Plafond du quotient familial : 1 807 € en 2026, 1 847 € en 2027."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/budget-2027-vote-final-ce-qui-change-impot-pension",
+          "extrait": "Vote final le vendredi 18 décembre 2026. Le texte relève les seuils des tranches d'environ 2,2 %. Les pensions de base augmentent d'environ 1,8 % en janvier. L'abattement de 10 % des retraités est plafonné à 1 000 € par foyer. Le Conseil constitutionnel peut censurer des articles avant la promulgation, prévue d'ici la fin décembre."
+        }
+      ],
+      "calculs": [
+        "Barème 2026, 35 000 € : (29 579 - 11 600) x 11 % = 1 977,69 € ; (35 000 - 29 579) x 30 % = 1 626,30 € ; total 3 603,99 €, soit environ 3 604 €",
+        "Barème 2027, 35 000 € : (30 230 - 11 855) x 11 % = 2 021,25 € ; (35 000 - 30 230) x 30 % = 1 431 € ; total 3 452,25 €, soit environ 3 452 €",
+        "3 604 € - 3 452 € = 152 €",
+        "11 855 / 11 600 = 1,022 : +2,2 %"
+      ]
+    },
+    {
+      "id": "2026-12-21-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Passer dans la tranche à 30 %, ça ne veut pas dire 30 % sur tout. À 31 000 € imposables (barème 2027) : 18 375 € x 11 % + 770 € x 30 % = 2 252 €. Soit 7,3 % de ton revenu, pas 30 %. Seuls les 770 € au-dessus de 30 230 € sont taxés à 30 %.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "31 000 € imposables : 7,3 % d'impôt, pas 30 %"
+      },
+      "sources": [
+        {
+          "url": "https://www.toutsurmesfinances.com/actualites/a/bareme-de-l-impot-2027-sur-les-revenus-2026-finalement-releve-de-22-les-nouvelles-tranches",
+          "extrait": "Le barème de l'impôt sur le revenu (IR) sera finalement relevé de 2,2 %, et non plus de 2,1 %. Tranches 2027 : 0 % jusqu'à 11 855 € ; 11 % jusqu'à 30 230 € ; 30 % jusqu'à 86 438 € ; 41 % jusqu'à 185 919 € ; 45 % au-delà. Les montants de la décote n'ont en revanche pas été ajustés : 915 € pour une personne seule, 1 513 € pour un couple. Plafond du quotient familial : 1 807 € en 2026, 1 847 € en 2027."
+        }
+      ],
+      "calculs": [
+        "31 000 € - 11 855 € = 19 145 € imposés",
+        "30 230 € - 11 855 € = 18 375 € à 11 % : 18 375 x 11 % = 2 021,25 €",
+        "31 000 € - 30 230 € = 770 € à 30 % : 770 x 30 % = 231 €",
+        "2 021,25 € + 231 € = 2 252,25 €, soit 2 252 €",
+        "2 252,25 / 31 000 = 7,27 %, soit 7,3 %"
+      ]
+    },
+    {
+      "id": "2026-12-21-x-3",
+      "heure": "18:00",
+      "rubrique": "calendrier",
+      "texte": "Les dates argent de ta semaine, du 21 au 27 décembre.\n\nMercredi 23 : dernier jour pour envoyer un virement classique avant Noël. Les systèmes de règlement ferment du vendredi 25 au dimanche 27 : un ordre passé pendant la coupure n'est traité que le lundi 28. Le virement instantané ou Wero passe 24 h sur 24, jours fériés compris.\n\nMercredi 23 aussi : le taux de dépôt de la BCE passe de 2,50 % à 2,75 %. Ton Livret A reste à 1,7 % jusqu'au 31 janvier.\n\nÀ garder en tête pour jeudi 31 : dernier jour pour demander ton chèque énergie 2026 si tu ne l'as pas reçu (de 48 à 277 €), et dernier jour pour payer toutes tes courses alimentaires en titres-restaurant.",
+      "visuel": {
+        "kicker": "Ta semaine",
+        "titre": "23 déc. : dernier virement classique avant Noël"
+      },
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/banque/actualites/111499/attention-les-virements-bancaires-classiques-seront-bloques-a-noel-et-au-nouvel-an",
+          "extrait": "La Fédération bancaire française, dans une communication du lundi 30 novembre, rappelle les fermetures des systèmes de règlement de la BCE : du vendredi 25 au dimanche 27 décembre 2026 inclus ; du vendredi 1er au dimanche 3 janvier 2027 inclus. Celui-ci ne sera traité qu'à partir du lundi 28 décembre ou du lundi 4 janvier, selon la période concernée. Envoyer au plus tard le mercredi 23 décembre ou le mercredi 30 décembre. Les virements instantanés et Wero ne sont pas concernés par ces fermetures. Disponibles 24 heures sur 24 et 7 jours sur 7, y compris les jours fériés, sans surcoût par rapport à un virement classique depuis le 9 janvier 2025."
+        },
+        {
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html",
+          "extrait": "Le Conseil des gouverneurs a décidé, ce jour, d'augmenter les trois taux d'intérêt directeurs de la BCE de 25 points de base. En conséquence, les taux d'intérêt de la facilité de dépôt, des opérations principales de refinancement et de la facilité de prêt marginal seront relevés à respectivement 2,75 %, 2,90 % et 3,15 % à compter du 23 décembre 2026. L'inflation totale devrait s'établir en moyenne à 3,1 % en 2026 et 2027, 2,3 % en 2028 et 2,0 % en 2029. Nos services tablent sur une croissance économique de 1,1 % en 2026 et de 1,4 % en 2027, 2028 et 2029."
+        },
+        {
+          "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique",
+          "extrait": "Le taux de dépôt passera à 2,75 % contre 2,50 % le 23 décembre. La BCE avait commencé l'année à 2 %, puis relevé ses taux le 11 juin et le 10 septembre, avant une pause en octobre. L'inflation de la zone euro est de 3,7 % en novembre, contre 4,0 % en octobre. Les prix de l'énergie progressent de 17,9 % sur un an. « Le choc énergétique qui a débuté en mars s'est avéré plus persistant ces derniers mois. » Sylvain Broyer (S&P Global) : « la hausse de taux décidée aujourd'hui pourrait bien être la dernière de ce cycle. » Pablo Hernández de Cos succède à Christine Lagarde le 8 février ; prochaine réunion le 4 février."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365?code=MOUSY",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux d'intérêt pour la période du 1er août 2026 au 31 janvier 2027. Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885",
+          "extrait": "Les chèques énergie sont envoyés aux bénéficiaires du dispositif à partir du 1er avril 2026. Si vous êtes identifié comme éligible au dispositif, le chèque vous sera envoyé automatiquement. Le montant des chèques énergie varie de 48 à 277 €, en fonction des revenus et de la composition du foyer fiscal. Vous pourrez demander cette aide financière jusqu'au 31 décembre 2026. Les demandes peuvent également être effectuées par courrier postal. Aucune administration ne vous demandera vos coordonnées bancaires pour vous permettre de bénéficier du dispositif."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18011",
+          "extrait": "Titres-restaurant : la liste dérogatoire des produits est maintenue jusqu'au 31 décembre 2026. Ce régime est rétabli à compter du 23 janvier 2025. Les titres-restaurant peuvent être utilisés jusqu'au 31 décembre 2026 pour l'achat de tout produit alimentaire."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Ton Navigo passe à 93,40 € le 1er janvier. Salarié : ton employeur doit en rembourser au moins 50 %, soit 46,70 € par mois, au plus tard à la fin du mois suivant. Pas de ligne de remboursement sur ta dernière fiche de paie ? Demande-la aux RH, justificatif d'abonnement en main.",
+      "sources": [
+        {
+          "url": "https://presse.iledefrance-mobilites.fr/des-nouveaux-tarifs-en-2027-pour-continuer-a-investir-sur-le-reseau/?lang=fr",
+          "extrait": "Île-de-France Mobilités soumettra au vote de son Conseil d'administration du 9 décembre 2026 les tarifs pour l'année 2027. Remboursement employeur compris entre 50% et 75 %. Le passe Navigo est à 93,40 € par mois. Il revient au salarié entre 46,70 € et 23,35 €."
+        },
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37900?lang=fr",
+          "extrait": "L'employeur doit prendre en charge 50 % du coût des titres d'abonnement. Abonnements annuels, mensuels, hebdomadaires ou à renouvellement tacite. Remboursement au plus tard à la fin du mois suivant celui pour lequel ils ont été validés ; les abonnements annuels sont remboursés chaque mois pendant leur période d'utilisation. Le salarié qui travaille au moins à mi-temps (50 %) a le même traitement qu'un temps plein. Prise en charge exonérée de cotisations sociales jusqu'à 75 % du coût des titres d'abonnement en 2026."
+        }
+      ],
+      "calculs": [
+        "93,40 € x 50 % = 46,70 €"
+      ]
+    }
+  ]
+}
