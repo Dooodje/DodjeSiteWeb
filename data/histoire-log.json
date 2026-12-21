@@ -65,6 +65,12 @@
       "date": "2026-12-18",
       "title": "Hyperinflation allemande 1923 : un pain à 201 milliards",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "bulle-internet-2000-krach-nasdaq",
+      "date": "2026-12-21",
+      "title": "Bulle internet 2000 : -77 % et 15 ans pour revenir",
+      "engine": "claude-scheduled"
     }
   ]
 }
