@@ -1,0 +1,68 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "id": "2026-12-21-li-1",
+      "heure": "09:00",
+      "rubrique": "coulisses",
+      "texte": "Dans Dodje, quand un joueur tombait à zéro vie, on le mettait dehors.\n\nLe principe : 10 vies, une de moins à chaque mauvaise réponse, une qui revient toute seule chaque heure. Ça sert à une chose : t'empêcher de cliquer au hasard jusqu'à tomber sur la bonne réponse. Quand une erreur coûte quelque chose, tu relis la question. Ces deux secondes de réflexion, c'est là que tu apprends.\n\nLe défaut, c'était la sortie. Arrivé à zéro en pleine leçon, l'appli te renvoyait sur la carte. Leçon perdue, aucune explication, et la fenêtre pour recharger tes vies ne s'ouvrait qu'une fois dehors. Tu étais en train d'apprendre, et le jeu te claquait la porte.\n\nEn octobre 2026, on a changé ça. À zéro, une fenêtre s'ouvre dans la leçon : attendre, regarder une pub pour récupérer 5 vies, faire le défi du jour qui en rend 2, ou recharger avec des Sèves. Dans tous les cas, tu reprends exactement là où tu en étais.\n\nLa leçon vaut pour ton propre projet : une règle stricte tient très bien tant qu'elle ne fait pas perdre le travail déjà fait. La sanction doit coûter un peu, jamais tout.\n\nÀ faire cette semaine : repère le moment où ton client échoue chez toi (paiement refusé, formulaire raté, erreur). Regarde ce qu'il perd à cet instant. S'il perd tout, c'est là qu'il s'en va.",
+      "visuel": {
+        "kicker": "Coulisses",
+        "titre": "À zéro vie, on te mettait dehors"
+      },
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Dans Dodje, t'as 10 vies. Chaque mauvaise réponse dans une leçon t'en coûte une. Elles reviennent toutes seules, une par heure."
+        },
+        {
+          "url": "interne",
+          "extrait": "Si ça arrivait au milieu d'une leçon, l'app te renvoyait direct sur la carte. Tu perdais ta progression dans la leçon, sans trop comprendre ce qui venait de se passer. Et la fenêtre pour recharger tes vies s'ouvrait seulement une fois revenu sur l'île."
+        },
+        {
+          "url": "interne",
+          "extrait": "En octobre 2026, on a changé ça. Quand tu tombes à zéro, une fenêtre s'ouvre directement dans la leçon. Tu peux attendre que tes vies reviennent, regarder une pub pour en récupérer 5, faire le défi du jour qui en rend 2, ou recharger avec quelques Sèves. Et quel que soit ton choix, tu reprends exactement là où t'en étais."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-li-2",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "texte": "Ton forfait mobile ou ta box vient d'augmenter ? Tu as 4 mois pour partir sans payer, et le compte à rebours a déjà commencé.\n\nLa règle, rappelée par l'Arcep (article L224-33 du Code de la consommation) : l'opérateur doit te prévenir au moins 1 mois avant la hausse. Tu peux ensuite résilier sans frais jusqu'au quatrième mois après la notification, même pendant un engagement de 12 ou 24 mois.\n\nLe piège : le délai part de la date du mail ou du courrier, pas de la première facture plus chère. Exemple donné par La Banque : notification reçue le 27 octobre 2026, ancien prix jusqu'au 27 novembre, première facture augmentée en décembre. Tu peux encore partir jusqu'au 27 février 2027.\n\nÇa vaut le coup : +3 € par mois chez Orange sur l'offre 2h 20 Go (de 14,99 € à 17,99 €), +4 € chez SFR et RED sur plusieurs offres. Soit 36 à 48 € de plus par an.\n\nPour agir :\n→ cherche « évolution tarifaire » dans tes mails et note la date\n→ appelle le 3179 (gratuit depuis un mobile) : tu reçois ton code RIO de 12 chiffres par SMS\n→ souscris chez le nouvel opérateur avec ce code. C'est lui qui résilie l'ancien contrat, la portabilité prend 1 jour ouvrable\n\nNe clique sur aucun « j'accepte » avant d'avoir comparé : ne rien répondre ne vaut pas accord, un accord exprès fait perdre ton droit.\n\nLe détail et les sources : https://dodje.fr/actualites/hausse-forfait-mobile-box-resilier-sans-frais-4-mois",
+      "sources": [
+        {
+          "url": "https://www.arcep.fr/demarches-et-services/consommateurs/un-operateur-peut-il-modifier-le-contrat-qui-me-lie-a-lui.html",
+          "extrait": "Article L224-33 du Code de la consommation. Tout projet de modification des conditions contractuelles doit être porté à la connaissance de ses abonnés au minimum un mois avant la mise en œuvre effective. Le consommateur dispose du droit de résilier son contrat sans frais de résiliation ni droit à dédommagement pour l'opérateur, jusqu'au quatrième mois après la notification du projet, sauf si l'utilisateur a expressément accepté les nouvelles conditions. Exceptions : modifications exclusivement au bénéfice de l'utilisateur, à caractère purement administratif sans incidence négative, ou découlant de l'évolution de la législation applicable."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/les-enquetes-et-les-controles/enquete-sur-les-contrats-dabonnement-internet-et-telephonique-pour-les-particuliers-et-les",
+          "extrait": "Écrit le 02/12/2026. En 2024, la DGCCRF a mené des contrôles auprès de 52 opérateurs. Une dizaine des 41 opérateurs contrôlés ont fait l'objet de mesures correctives ou répressives : 12 injonctions et un procès-verbal administratif. Les opérateurs peuvent augmenter le prix de l'abonnement mais doivent en informer leurs clients un mois avant et leur rappeler qu'ils peuvent alors résilier sans frais. Cette information est parfois noyée parmi des contenus commerciaux ou publicitaires."
+        },
+        {
+          "url": "https://labanque.org/actualites/hausse-tarifs-forfaits-mobiles-recours",
+          "extrait": "Chez Orange, l'offre 2h 20 Go passe de 14,99 € à 17,99 €, soit 3 € de plus par mois. Chez SFR et RED by SFR, les hausses atteignent 4 € par mois sur plusieurs offres. Exemple : une notification reçue le 27 octobre 2026 conserve l'ancien prix jusqu'au 27 novembre 2026, la première facture augmentée arrivant en décembre."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22479",
+          "extrait": "Pour obtenir votre relevé d'identité opérateur (RIO), un numéro de 12 chiffres, vous devez appeler le 3179, gratuit depuis un mobile. Vous le recevez par serveur vocal puis par SMS. La portabilité est réalisée en 1 jour ouvrable. Vous ne devez pas résilier vous-même votre ancien abonnement : c'est votre nouvel opérateur qui effectue les démarches."
+        },
+        {
+          "url": "https://www.quechoisir.org/conseils-telephonie-internet-comment-reagir-face-aux-augmentations-de-tarifs-n100032",
+          "extrait": "Le changement de tarif doit être notifié au moins 1 mois avant son entrée en vigueur. Vous disposez ensuite de 4 mois à compter de la notification pour résilier sans frais ni pénalités. Faute d'information, vous pouvez refuser le nouveau prix et exiger l'application de votre tarif d'origine. En cas d'échec auprès du service client, saisissez le médiateur des communications électroniques."
+        },
+        {
+          "url": "https://www.jechange.fr/telecom/mobile/news/dgccrf-operateurs-information-hausses-prix-forfait-box-pas-claire",
+          "extrait": "L'information est « pas toujours claire et compréhensible ». Vous avez jusqu'au 4e mois après la notification pour résilier gratuitement, même pendant un engagement de 12 ou 24 mois. Le délai court à partir de la date de la notification, et non de l'application du nouveau tarif. Ne pas répondre ne vaut pas acceptation. 52 opérateurs contrôlés, 12 injonctions et 1 procès-verbal administratif."
+        }
+      ],
+      "calculs": [
+        "14,99 € + 3 € = 17,99 €",
+        "3 € x 12 mois = 36 €",
+        "4 € x 12 mois = 48 €",
+        "27 octobre 2026 + 4 mois = 27 février 2027"
+      ]
+    }
+  ]
+}
