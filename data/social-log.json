@@ -1619,5 +1619,19 @@
       "id": "6b2a05f88ce2727aa121aeef",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-22-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-22",
+    "heure": "09:00",
+    "rubrique": "idee-recue",
+    "texte": "« Le chèque de mamie, je le déposerai quand j'aurai le temps. » Sauf que le temps, lui, ne t'attend pas.\n\nOn entend souvent qu'un chèque ne périme jamais. C'est faux : en France métropolitaine, il est valable 1 an et 8 jours à partir de sa date d'émission.\n\nPrends un chèque daté du 25 décembre 2026. Un an plus tard, on est le 25 décembre 2027. Ajoute 8 jours : tu as jusqu'au 2 janvier 2028 pour le présenter à ta banque. Après, la banque peut te le refuser.\n\nLe chèque de banque suit la même règle : 1 an et 8 jours, pas un jour de plus.\n\nBonne nouvelle quand même : un chèque périmé ne fait pas disparaître la dette. Celui qui te le doit te doit toujours l'argent, mais tu devras le lui redemander, ce qui est beaucoup moins agréable qu'un dépôt en deux minutes.\n\nCe que tu peux faire dès cette semaine :\n→ fouille tes cadeaux de Noël, tes enveloppes et les tiroirs\n→ regarde la date écrite sur chaque chèque, pas celle où tu l'as reçu\n→ note sur ton téléphone la date limite, 1 an et 8 jours après\n→ dépose-le dans les semaines qui suivent, ou prends-le en photo avec ton appli bancaire si ta banque le permet\n\nUn chèque dans un tiroir ne rapporte rien. Et un jour, il ne vaut plus que le papier.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-22T05:43:25.015Z",
+    "buffer": {
+      "id": "6b2a0dfeb3b57be55d207464",
+      "status": "scheduled"
+    }
   }
 ]
