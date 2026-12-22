@@ -1,0 +1,153 @@
+{
+  "kind": "blog",
+  "slug": "decouvert-bancaire-frais-agios-plafonds",
+  "kicker": "Banque",
+  "title": "Découvert bancaire : frais max 8 € et 80 € par mois",
+  "primaryKeyword": "découvert bancaire frais",
+  "metaDescription": "Découvert bancaire : la commission d'intervention est plafonnée à 8 € par opération et 80 € par mois. Calcul des agios et exemple chiffré.",
+  "bluf": "Un découvert coûte deux choses. D'abord des agios, des intérêts calculés au jour le jour, sous le taux d'usure. Ensuite des commissions d'intervention si tu dépasses ton autorisation : 8 € maximum par opération et 80 € par mois, selon Service Public. Pour un client fragile, c'est 4 € et 20 €. Depuis le 20 novembre 2026, toute nouvelle autorisation suit les règles du crédit à la consommation.",
+  "keyFigures": [
+    {
+      "value": "8 €",
+      "label": "commission d'intervention maximum par opération"
+    },
+    {
+      "value": "80 €",
+      "label": "plafond mensuel des commissions d'intervention"
+    },
+    {
+      "value": "20 €",
+      "label": "frais maximum pour un prélèvement rejeté"
+    },
+    {
+      "value": "20 novembre 2026",
+      "label": "les nouveaux découverts suivent les règles du crédit à la consommation"
+    }
+  ],
+  "keyPoints": [
+    "Le découvert n'est jamais gratuit : tu paies des agios, calculés au jour le jour sur la somme utilisée.",
+    "Si tu dépasses ton autorisation, chaque opération peut coûter 8 € de commission d'intervention, dans la limite de 80 € par mois.",
+    "Un client en situation de fragilité financière avec l'offre spécifique paie au maximum 4 € par opération et 20 € par mois.",
+    "Le TAEG de ton découvert doit rester sous le taux d'usure, fixé chaque trimestre par la Banque de France.",
+    "Il n'existe aucun droit au découvert : la banque doit vérifier ta solvabilité avant de l'accorder."
+  ],
+  "sections": [
+    {
+      "h2": "Découvert autorisé ou non autorisé : quelle différence ?",
+      "html": "<p><strong>Un découvert autorisé est une somme négative que ta banque a acceptée à l'avance, par contrat.</strong> Selon Service Public, il n'est pas automatique : tu dois le demander. Une fois accordé, tu peux l'utiliser sans demander la permission à chaque paiement.</p><p>Le découvert non autorisé, c'est quand ton solde passe sous zéro sans accord. Ou quand tu dépasses le montant prévu. La banque peut alors accepter le paiement, ou le rejeter. Dans les deux cas, ça coûte.</p><p>Point important : il n'existe aucun droit au découvert. D'après Service Public, la banque doit vérifier ta solvabilité. Elle doit aussi consulter le fichier national des incidents de remboursement des crédits aux particuliers, le FICP, sauf exceptions.</p>"
+    },
+    {
+      "h2": "Combien coûtent les agios d'un découvert ?",
+      "html": "<p><strong>Les agios sont des intérêts calculés au jour le jour sur la somme à découvert, selon Service Public.</strong> La formule : montant × nombre de jours × taux ÷ 100 ÷ 365.</p><p>Service Public prend l'exemple d'un découvert de 950 € pendant 15 jours au taux de 18 %. Le calcul donne 950 × 15 × 18 / 100 / 365 = 7,03 € d'agios.</p><p>Sur un petit découvert, les agios restent modestes. Avec 300 € à découvert pendant 10 jours à 16 %, tu paies environ 1,32 €. Le vrai danger vient d'ailleurs : les commissions d'intervention et les frais de rejet. Ils tombent par opération, pas en fonction du montant.</p><p>Ta banque affiche aussi un TAEG, qui inclut tous les frais. <em>Le TAEG doit être inférieur au taux d'usure</em>, rappelle Service Public. Depuis le 20 novembre 2026, les minimums forfaitaires d'agios doivent entrer dans ce calcul.</p>"
+    },
+    {
+      "h2": "Commission d'intervention : 8 € par opération, 80 € par mois",
+      "html": "<p><strong>La commission d'intervention est plafonnée à 8 € par opération et 80 € par mois, selon Service Public.</strong> La banque la facture quand elle examine une opération qui pose problème. Par exemple un paiement qui fait passer ton compte au-delà de ton découvert autorisé.</p><p>La finance pour tous l'appelle aussi « frais de forçage ». Elle est due pour chaque opération, même petite. Un café à 3 € payé en dépassement peut donc te coûter 8 € de plus.</p><table><thead><tr><th>Ta situation</th><th>Par opération</th><th>Par mois</th></tr></thead><tbody><tr><td>Client classique</td><td>8 €</td><td>80 €</td></tr><tr><td>Client fragile avec l'offre spécifique</td><td>4 €</td><td>20 €</td></tr></tbody></table><p>Au plafond chaque mois, la note grimpe à 960 € sur un an. C'est le scénario à éviter absolument.</p>"
+    },
+    {
+      "h2": "Et si un prélèvement ou un chèque est rejeté ?",
+      "html": "<p><strong>Un prélèvement ou un virement rejeté coûte au maximum 20 € de frais, selon La finance pour tous.</strong> Attention : la banque n'est pas obligée de te prévenir avant de rejeter un prélèvement.</p><p>Le chèque sans provision coûte plus cher. Les frais montent à 30 € maximum pour un chèque de 50 € ou moins. Au-delà, la banque peut facturer jusqu'à 50 €. Pour le chèque, elle doit t'informer du risque avant le rejet.</p><p>Et l'organisme qui n'a pas été payé peut aussi te facturer ses propres frais de retard. Ton opérateur ou ton propriétaire, par exemple.</p>"
+    },
+    {
+      "h2": "Exemple chiffré : un mois difficile",
+      "html": "<p><strong>Trois prélèvements passés en dépassement et un rejeté peuvent te coûter 44 € de frais en un mois, hors agios.</strong> Voici le détail.</p><p>Léa a un découvert autorisé de 200 €. Le 20 du mois, elle est à -200 €. Trois prélèvements passent quand même : forfait mobile, streaming, assurance. La banque facture 3 × 8 € = 24 € de commissions d'intervention. Un quatrième prélèvement est rejeté : 20 € de frais en plus.</p><p>Total : 44 € de frais bancaires pour quelques jours de retard. Sans compter les agios et les éventuels frais du créancier. À titre de comparaison, décaler les prélèvements après le jour de paie n'aurait rien coûté.</p>"
+    },
+    {
+      "h2": "Ce qui a changé le 20 novembre 2026",
+      "html": "<p><strong>Depuis le 20 novembre 2026, toute nouvelle autorisation de découvert suit les règles du crédit à la consommation, selon Service Public.</strong> C'est vrai quelle que soit la durée, y compris les découverts remboursables en moins d'un mois.</p><p>Concrètement, la banque te le propose sous la forme d'une offre de contrat de crédit à la consommation. Elle vérifie ta solvabilité avant. Les découverts déjà en cours restent valables aux conditions déjà convenues.</p><p>Tu peux réviser ou résilier ton découvert à tout moment. Si c'est la banque qui le supprime, elle doit respecter un préavis. C'est 2 mois minimum pour un contrat à durée indéterminée, 30 jours pour une durée déterminée. Le solde utilisé peut alors être remboursé en 12 mensualités égales.</p>"
+    },
+    {
+      "h2": "Comment payer moins de frais de découvert ?",
+      "html": "<p><strong>Le moyen le plus efficace est d'éviter les dépassements, car c'est là que tombent les frais par opération.</strong> Quelques réflexes simples :</p><ul><li>Active les alertes de solde dans ton appli bancaire, par exemple sous 50 €.</li><li>Cale tes prélèvements quelques jours après ton salaire.</li><li>Garde un petit coussin d'épargne de précaution pour absorber les imprévus.</li><li>Demande un découvert autorisé adapté plutôt que de vivre en non autorisé.</li><li>Si tu as payé beaucoup de frais, appelle ta banque : un geste commercial se demande.</li></ul><p>Si tu es en difficulté, demande si tu peux bénéficier de l'offre clientèle fragile. Pour un client reconnu fragile, même sans cette offre, la banque doit plafonner à 25 € par mois 9 frais d'incidents. C'est ce que précise Service Public. Dans Dodje, c'est le rôle de la réserve : apprendre à garder ton compte au-dessus de zéro.</p>"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Agios",
+      "definition": "Intérêts que la banque facture sur la somme à découvert, calculés au jour le jour."
+    },
+    {
+      "term": "Commission d'intervention",
+      "definition": "Frais facturés pour chaque opération qui crée ou aggrave une irrégularité sur le compte, comme un dépassement de découvert. On dit aussi frais de forçage."
+    },
+    {
+      "term": "Taux d'usure",
+      "definition": "Taux d'intérêt maximum, frais compris, qu'une banque peut pratiquer. La Banque de France le fixe chaque trimestre."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quels sont les frais d'un découvert bancaire ?",
+      "answer": "Tu paies des agios, des intérêts calculés au jour le jour. Si tu dépasses ton autorisation, ajoute une commission d'intervention de 8 € maximum par opération, plafonnée à 80 € par mois."
+    },
+    {
+      "question": "Comment calculer les agios d'un découvert ?",
+      "answer": "Multiplie le montant à découvert par le nombre de jours et par le taux, puis divise par 100 et par 365. Pour 950 € pendant 15 jours à 18 %, ça fait environ 7,03 €."
+    },
+    {
+      "question": "Combien coûte un prélèvement rejeté ?",
+      "answer": "Les frais bancaires d'un prélèvement rejeté ne dépassent jamais 20 €, selon La finance pour tous. Le créancier peut ajouter ses propres frais de retard."
+    },
+    {
+      "question": "La banque peut-elle supprimer mon découvert autorisé ?",
+      "answer": "Oui, mais avec un préavis de 2 mois minimum pour un contrat à durée indéterminée, et de 30 jours pour une durée déterminée. Le solde peut être remboursé en 12 mensualités."
+    },
+    {
+      "question": "Le découvert est-il un crédit ?",
+      "answer": "Oui. Depuis le 20 novembre 2026, toute nouvelle autorisation de découvert suit les règles du crédit à la consommation, quelle que soit sa durée."
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/blog/epargne-de-precaution-combien-mettre-de-cote",
+      "label": "Épargne de précaution : combien mettre de côté"
+    },
+    {
+      "href": "/actualites/frais-bancaires-2027-hausse-changer-de-banque",
+      "label": "Frais bancaires 2027 : les hausses et comment les refuser"
+    },
+    {
+      "href": "/actualites/credit-consommation-nouvelles-regles-20-novembre-2026",
+      "label": "Crédit à la consommation : les nouvelles règles"
+    },
+    {
+      "href": "/guides/faire-son-budget",
+      "label": "Faire son budget sans se mentir"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : autorisation de découvert bancaire (vérifié le 9 décembre 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31423",
+      "extrait": "L'autorisation de découvert n'est pas automatique, vous devez la demander à votre banque. À partir du 20 novembre 2026, les banques doivent respecter les règles du crédit à la consommation, quelle que soit la durée (y compris les découverts remboursables en moins d'1 mois). Les découverts en cours restent valables aux conditions déjà convenues avec la banque. Ils se calculent au jour le jour sur la somme utilisée. Vous avez un découvert de 950 € pendant 15 jours au taux de 18 %. 950 X 15 X 18 / 100 / 365 = 7,027 €. Le TAEG doit être inférieur au taux d'usure. Les commissions d'intervention sont facturées au maximum 8 € par opération et 80 € par mois. Au maximum 4 € par opération et 20 € par mois."
+    },
+    {
+      "label": "Service Public : fin du découvert et préavis",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31423?lang=fr",
+      "extrait": "Il n'existe pas de droit au découvert bancaire. La banque doit préalablement vérifier la solvabilité de son client. Ces minimums forfaitaires d'agios doivent être intégrés au calcul du TAEG. La banque doit respecter un préavis de 2 mois minimum. La banque doit respecter un préavis d'au moins 30 jours. Ce remboursement est possible en 12 mensualités égales. Plafonner à 25 € par mois le tarif des 9 frais d'incidents bancaires suivants."
+    },
+    {
+      "label": "La finance pour tous : les commissions d'intervention",
+      "url": "https://www.lafinancepourtous.com/pratique/banque/le-compte-bancaire/decouvert-bancaire/les-commissions-d-intervention/",
+      "extrait": "La commission d'intervention, ou frais de forçage, est facturée par la banque pour chaque opération. Elles sont limitées à 8 euros par opération avec un plafond de 80 euros par mois. Les personnes en situation de fragilité financière bénéficient d'un plafonnement spécifique de 4 euros par opération et de 20 euros par mois."
+    },
+    {
+      "label": "La finance pour tous : incidents de paiement, combien ça coûte ?",
+      "url": "https://www.lafinancepourtous.com/pratique/banque/le-compte-bancaire/ce-que-coute-un-compte/incidents-de-paiement-combien-ca-coute/",
+      "extrait": "Pour un chèque sans provision, c'est 30 euros maximum pour un chèque de 50 euros ou moins. Pour un chèque plus élevé, la banque peut vous facturer jusqu'à 50 €. Pour un virement ou un prélèvement rejeté, le montant des frais bancaires ne dépassera jamais 20 €. Pour un chèque sans provision, la banque doit vous informer du risque avant le rejet."
+    },
+    {
+      "label": "Banque de France : le taux de l'usure",
+      "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+      "extrait": "Le taux de l'usure correspond au taux d'intérêt maximal que les banques sont autorisées à pratiquer. Il est fixé chaque trimestre et correspond au taux moyen pratiqué au cours du trimestre précédent, augmenté d'un tiers."
+    }
+  ],
+  "calculs": [
+    "950 × 15 × 18 / 100 / 365 = 7,03 € d'agios",
+    "300 × 10 × 16 / 100 / 365 = 1,32 € d'agios (exemple : 300 € pendant 10 jours à 16 %)",
+    "80 € par mois × 12 mois = 960 € par an au plafond",
+    "3 prélèvements × 8 € = 24 € de commissions d'intervention",
+    "24 € + 20 € de rejet = 44 € de frais en un mois",
+    "Exemple : découvert autorisé de 200 €, solde à -200 € le 20 du mois, café à 3 €, alerte sous 50 €, un quatrième prélèvement rejeté"
+  ]
+}
