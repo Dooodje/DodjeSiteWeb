@@ -3,72 +3,130 @@
   "update": true,
   "slug": "smic-decembre-2026-hausse-1-6-montant-net",
   "kicker": "Salaire",
-  "title": "SMIC décembre 2026 : 1 501,94 € net par mois",
-  "primaryKeyword": "smic net décembre 2026",
-  "metaDescription": "SMIC au 1er décembre 2026 : 1 501,94 € net et 1 897,35 € brut par mois, 12,51 € brut de l'heure selon le décret. Ce que ça donne sur ta paie.",
-  "bluf": "Depuis le 1er décembre 2026, le SMIC est de 1 501,94 € net par mois à temps plein, soit 1 897,35 € brut. C'est 12,51 € brut de l'heure, selon le décret du 25 novembre 2026 et Service Public. C'est 24 € net de plus par mois. La hausse apparaît sur ta paie de fin décembre.",
+  "title": "SMIC 2027 : 1 501,94 € net au 1er janvier, sans hausse",
+  "primaryKeyword": "smic 2027",
+  "metaDescription": "SMIC au 1er janvier 2027 : 1 501,94 € net et 12,51 € brut de l'heure, sans nouvelle hausse. Pourquoi, et ce que ça donne sur ta paie.",
+  "bluf": "Le SMIC n'augmente pas au 1er janvier 2027. Il reste à 12,51 € brut de l'heure, soit 1 897,35 € brut et 1 501,94 € net par mois à temps plein. Le Conseil des ministres du 17 décembre 2026 l'a confirmé : la hausse de 1,6 % du 1er décembre 2026 tenait déjà lieu de revalorisation annuelle. Seul Mayotte voit son SMIC monter, à 10,03 € brut de l'heure.",
   "keyFigures": [
-    { "value": "1 501,94 €", "label": "SMIC net mensuel à temps plein (35 h)" },
-    { "value": "1 897,35 €", "label": "SMIC brut mensuel à temps plein" },
-    { "value": "12,51 €", "label": "SMIC horaire brut, soit 9,90 € net" },
-    { "value": "+1,6 %", "label": "hausse au 1er décembre 2026" }
+    {
+      "value": "1 501,94 €",
+      "label": "SMIC net mensuel au 1er janvier 2027 (35 h)"
+    },
+    {
+      "value": "1 897,35 €",
+      "label": "SMIC brut mensuel à temps plein"
+    },
+    {
+      "value": "12,51 €",
+      "label": "SMIC horaire brut, soit 9,90 € net"
+    },
+    {
+      "value": "10,03 €",
+      "label": "SMIC horaire brut à Mayotte au 1er janvier 2027"
+    }
   ],
   "keyPoints": [
-    "Le décret du 25 novembre 2026, publié au Journal officiel le 26 novembre, fixe le SMIC à 12,51 € brut de l'heure.",
+    "Au 1er janvier 2027, le SMIC reste à 12,51 € brut de l'heure, son niveau depuis le 1er décembre 2026.",
     "À temps plein, ça fait 1 897,35 € brut et 1 501,94 € net par mois, selon Service Public.",
-    "Le gain est de 24 € net par mois par rapport à l'ancien montant de 1 477,93 € net.",
-    "À 17 ans, le SMIC minoré est de 11,26 € brut de l'heure, et 10,01 € à 16 ans.",
-    "Si tu gagnes déjà plus que le SMIC, ton salaire n'augmente pas automatiquement."
+    "Pas de hausse en janvier : celle de 1,6 % du 1er décembre dépassait la revalorisation prévue au 1er janvier.",
+    "À Mayotte, le SMIC passe de 9,71 € à 10,03 € brut de l'heure au 1er janvier 2027, soit +3,3 %.",
+    "Une hausse en cours d'année reste possible si les prix montent d'au moins 2 % depuis la dernière fixation."
   ],
   "sections": [
     {
-      "h2": "Quel est le montant du SMIC net en décembre 2026 ?",
-      "html": "<p><strong>Le SMIC net est de 1 501,94 € par mois à temps plein depuis le 1er décembre 2026, selon Service Public.</strong> En brut, c'est 1 897,35 € par mois, et 12,51 € de l'heure.</p><p>Ces montants sont officiels : ils viennent du décret n° 2026-1082 du 25 novembre 2026, publié au Journal officiel du 26 novembre 2026. Ils valent pour un temps plein de 35 heures par semaine.</p><table><thead><tr><th>SMIC</th><th>Brut</th><th>Net</th></tr></thead><tbody><tr><td>Horaire</td><td>12,51 €</td><td>9,90 €</td></tr><tr><td>Mensuel (35 h)</td><td>1 897,35 €</td><td>1 501,94 €</td></tr><tr><td>Annuel</td><td>22 768,20 €</td><td>18 023,34 €</td></tr></tbody></table><p>Le net, c'est ce qui reste après les cotisations salariales. Ce n'est pas encore ce qui arrive sur ton compte : le prélèvement à la source de l'impôt peut s'y ajouter, selon ton taux. Pour convertir ton propre salaire, utilise notre <a href=\"/outils/calculateur-salaire-brut-net\">calculateur salaire brut en net</a>.</p><p>À Mayotte, le décret fixe un SMIC différent : 9,71 € brut de l'heure, soit 1 472,68 € brut par mois.</p>"
+      "h2": "Quel est le montant du SMIC au 1er janvier 2027 ?",
+      "html": "<p><strong>Au 1er janvier 2027, le SMIC net est de 1 501,94 € par mois à temps plein, selon Service Public.</strong> En brut, c'est 1 897,35 € par mois, et 12,51 € de l'heure. Ce sont exactement les montants de décembre 2026.</p><p>Ils viennent du décret n° 2026-1082 du 25 novembre 2026, publié au Journal officiel du 26 novembre 2026. Ils valent pour un temps plein de 35 heures par semaine.</p><table><thead><tr><th>SMIC</th><th>Brut</th><th>Net</th></tr></thead><tbody><tr><td>Horaire</td><td>12,51 €</td><td>9,90 €</td></tr><tr><td>Mensuel (35 h)</td><td>1 897,35 €</td><td>1 501,94 €</td></tr><tr><td>Annuel</td><td>22 768,20 €</td><td>18 023,34 €</td></tr></tbody></table><p>Le net, c'est ce qui reste après les cotisations salariales. Ce n'est pas encore ce qui arrive sur ton compte : le prélèvement à la source de l'impôt peut s'y ajouter, selon ton taux. Pour convertir ton propre salaire, utilise notre <a href=\"/outils/calculateur-salaire-brut-net\">calculateur salaire brut en net</a>.</p>"
     },
     {
-      "h2": "Combien tu gagnes en plus sur ta paie de décembre ?",
-      "html": "<p><strong>À temps plein, tu gagnes 24 € net de plus par mois, selon La finance pour tous.</strong> Le SMIC net passe de 1 477,93 € à 1 501,94 €.</p><p>La hausse s'applique aux heures travaillées à partir du 1er décembre 2026. Ne la cherche donc pas sur ta paie de novembre : elle doit apparaître sur celle de fin décembre.</p><p>Pour vérifier, regarde la ligne du taux horaire brut sur ta fiche de paie de décembre. Elle doit afficher au moins 12,51 €. Si tu ne sais pas où chercher, notre guide pour <a href=\"/guides/lire-fiche-de-paie-2026\">lire sa fiche de paie</a> te montre la bonne ligne.</p>"
+      "h2": "Pourquoi le SMIC n'augmente pas au 1er janvier 2027 ?",
+      "html": "<p><strong>Parce que la hausse du 1er décembre 2026 a pris la place de celle de janvier, selon le Conseil des ministres.</strong> Il l'a confirmé le 17 décembre 2026. D'habitude, le SMIC est revalorisé chaque 1er janvier avec une formule automatique.</p><p>Cette année, le gouvernement a avancé la hausse d'un mois. Il y a ajouté un coup de pouce de 0,6 %, pour un total de 1,6 %. Sans cette décision, le SMIC aurait augmenté de près de 1 % au 1er janvier 2027, selon La finance pour tous.</p><p>La hausse de décembre étant plus forte que celle prévue en janvier, le décret de fin d'année ne relève le SMIC qu'à Mayotte. Sur l'année 2026, le SMIC aura quand même été revalorisé de 5,19 %. Pour comparer avec les prix, lis notre article sur l'<a href=\"/actualites/inflation-novembre-2026-2-9-livret-a\">inflation de novembre 2026</a>.</p>"
     },
     {
-      "h2": "SMIC à 16 et 17 ans, temps partiel : combien ?",
+      "h2": "Combien tu touches de plus depuis décembre 2026 ?",
+      "html": "<p><strong>À temps plein, tu touches 24 € net de plus par mois qu'en novembre 2026, selon La finance pour tous.</strong> Le SMIC net est passé de 1 477,93 € à 1 501,94 € le 1er décembre.</p><p>La hausse s'applique aux heures travaillées depuis le 1er décembre 2026. Elle doit donc apparaître sur ta paie de fin décembre. Ta paie de janvier 2027 affichera le même taux horaire, pas davantage.</p><p>Pour vérifier, regarde la ligne du taux horaire brut sur ta fiche de paie. Elle doit afficher au moins 12,51 €. Si tu ne sais pas où chercher, notre guide pour <a href=\"/guides/lire-fiche-de-paie-2026\">lire sa fiche de paie</a> te montre la bonne ligne.</p>"
+    },
+    {
+      "h2": "SMIC à 16 et 17 ans, temps partiel : combien en 2027 ?",
       "html": "<p><strong>À 17 ans, le SMIC horaire brut est de 11,26 €, et de 10,01 € à 16 ans, selon Service Public.</strong> Ce SMIC minoré concerne les salariés de moins de 18 ans qui ont moins de 6 mois de pratique dans leur métier. Au-delà, c'est le SMIC normal.</p><p>À temps partiel, le SMIC se calcule à l'heure. Exemple : avec un contrat de 24 heures par semaine, fréquent dans la restauration ou le commerce, tu travailles 104 heures par mois. Ça fait 12,51 € x 104 heures, soit 1 301,04 € brut par mois.</p><p>Pour les apprentis et les contrats de professionnalisation, le salaire minimum est un pourcentage du SMIC. Il dépend de ton âge et de ton année de contrat. Vérifie ton contrat.</p>"
     },
     {
-      "h2": "Pourquoi le SMIC augmente en décembre et pas en janvier ?",
-      "html": "<p><strong>Le gouvernement a avancé d'un mois la hausse annuelle du SMIC, selon La finance pour tous.</strong> Il y a ajouté un coup de pouce de 0,6 %. D'habitude, le SMIC est revalorisé le 1er janvier.</p><p>Le décret l'explique : la hausse de 1,6 % applique en avance la formule de revalorisation annuelle, plus un coup de pouce. Cette formule est calculée sur l'inflation attendue pour la fin d'année. Sans cette décision, le SMIC aurait augmenté de près de 1 % au 1er janvier 2027, selon La finance pour tous.</p><p>C'est la troisième hausse de l'année. Au total, le SMIC a été revalorisé de 5,19 % en 2026. Pour comparer avec les prix, lis notre article sur l'<a href=\"/actualites/inflation-novembre-2026-2-9-livret-a\">inflation de novembre 2026</a>.</p>"
+      "h2": "Et à Mayotte, combien au 1er janvier 2027 ?",
+      "html": "<p><strong>À Mayotte, le SMIC passe à 10,03 € brut de l'heure au 1er janvier 2027, contre 9,71 €, selon le Conseil des ministres.</strong> C'est une hausse de 3,3 %.</p><p>En mensuel, le SMIC brut à temps plein y monte de 1 472,68 € à 1 521,22 €. Le but affiché : que le SMIC net mahorais atteigne 90 % de celui de l'Hexagone, contre 87,5 % en 2026. La convergence complète est visée d'ici 2031.</p>"
     },
     {
-      "h2": "Si tu gagnes un peu plus que le SMIC, ton salaire augmente-t-il ?",
-      "html": "<p><strong>Non, pas automatiquement : seuls les salaires sous le nouveau SMIC doivent être relevés.</strong> C'est une erreur fréquente de croire que tout le monde touche +1,6 %.</p><p>Ton salaire ne bouge que si ta branche renégocie ses minimums ou si ton employeur décide une hausse. Et si ta convention collective prévoit un salaire plus bas que le SMIC pour ton poste ? Ton employeur doit quand même te verser au moins le SMIC.</p>"
-    },
-    {
-      "h2": "Ce que tu peux faire dès maintenant",
-      "html": "<ul><li><strong>Vérifie ta paie de décembre</strong> : taux horaire brut d'au moins 12,51 €. Sinon, parles-en à tes RH, puis à l'inspection du travail si rien ne bouge.</li><li><strong>Mets à jour ton budget</strong> avec ces 24 € net en plus, par exemple avec notre <a href=\"/outils/calculateur-budget-mensuel\">calculateur de budget mensuel</a>.</li><li><strong>Prime d'activité</strong> : si tu la touches, refais une simulation sur le site de la CAF, ton montant peut changer avec ton salaire.</li></ul><p>Dans Dodje, ton salaire, c'est l'atelier : c'est lui qui fait tourner le reste de l'île.</p>"
+      "h2": "Le SMIC peut-il encore augmenter en 2027 ?",
+      "html": "<p><strong>Oui, si les prix montent d'au moins 2 % depuis la dernière fixation du SMIC, selon Service Public.</strong> Dans ce cas, la hausse est automatique. C'est ce qui s'est passé le 1er juin 2026, avec +2,41 %.</p><p>Si tu gagnes un peu plus que le SMIC, ton salaire ne bouge pas automatiquement. Il change seulement si ta branche renégocie ses minimums ou si ton employeur décide une hausse.</p><p>Ce que tu peux faire maintenant :</p><ul><li><strong>Vérifie tes paies</strong> de décembre et janvier : taux horaire brut d'au moins 12,51 €. Sinon, parles-en à tes RH, puis à l'inspection du travail.</li><li><strong>Fais ton budget 2027</strong> sur la base de 1 501,94 € net, avec notre <a href=\"/outils/calculateur-budget-mensuel\">calculateur de budget mensuel</a>.</li><li><strong>Prime d'activité</strong> : si tu la touches, refais une simulation sur le site de la CAF en début d'année.</li></ul><p>Dans Dodje, ton salaire, c'est l'atelier : c'est lui qui fait tourner le reste de l'île.</p>"
     }
   ],
   "definitions": [
-    { "term": "Brut et net", "definition": "Le brut est le salaire avant les cotisations sociales. Le net est ce qui reste après, avant le prélèvement à la source de l'impôt." },
-    { "term": "SMIC minoré", "definition": "SMIC réduit pour les salariés de moins de 18 ans qui ont moins de 6 mois de pratique dans leur métier." },
-    { "term": "Coup de pouce", "definition": "Hausse du SMIC décidée par le gouvernement en plus de la revalorisation automatique." }
+    {
+      "term": "Brut et net",
+      "definition": "Le brut est le salaire avant les cotisations sociales. Le net est ce qui reste après, avant le prélèvement à la source de l'impôt."
+    },
+    {
+      "term": "SMIC minoré",
+      "definition": "SMIC réduit pour les salariés de moins de 18 ans qui ont moins de 6 mois de pratique dans leur métier."
+    },
+    {
+      "term": "Coup de pouce",
+      "definition": "Hausse du SMIC décidée par le gouvernement en plus de la revalorisation automatique."
+    }
   ],
   "faq": [
-    { "question": "Quel est le montant du SMIC net en décembre 2026 ?", "answer": "Le SMIC net est de 1 501,94 € par mois à temps plein depuis le 1er décembre 2026, selon Service Public. En brut, c'est 1 897,35 € par mois." },
-    { "question": "Quel est le SMIC horaire brut au 1er décembre 2026 ?", "answer": "Le SMIC horaire brut est de 12,51 € depuis le 1er décembre 2026, selon le décret du 25 novembre 2026. En net, ça fait 9,90 € de l'heure." },
-    { "question": "Sur quelle paie verrai-je la hausse du SMIC ?", "answer": "Sur ta paie de fin décembre 2026. La hausse s'applique aux heures travaillées à partir du 1er décembre." },
-    { "question": "Quel est le SMIC à 17 ans en 2026 ?", "answer": "À 17 ans, le SMIC minoré est de 11,26 € brut de l'heure depuis le 1er décembre 2026, selon Service Public. Il ne s'applique que si tu as moins de 6 mois de pratique dans ton métier." },
-    { "question": "Le SMIC augmentera-t-il au 1er janvier 2027 ?", "answer": "La hausse de décembre applique en avance la revalorisation annuelle, selon le décret. Sans elle, le SMIC aurait augmenté de près de 1 % au 1er janvier 2027, d'après La finance pour tous." }
+    {
+      "question": "Quel est le montant du SMIC au 1er janvier 2027 ?",
+      "answer": "Au 1er janvier 2027, le SMIC est de 1 501,94 € net et 1 897,35 € brut par mois à temps plein. C'est 12,51 € brut de l'heure, comme depuis le 1er décembre 2026."
+    },
+    {
+      "question": "Le SMIC augmente-t-il en janvier 2027 ?",
+      "answer": "Non, sauf à Mayotte. La hausse de 1,6 % du 1er décembre 2026 a remplacé la revalorisation de janvier, selon le Conseil des ministres du 17 décembre 2026."
+    },
+    {
+      "question": "Quel est le SMIC horaire net en 2027 ?",
+      "answer": "Le SMIC horaire net est de 9,90 €, pour 12,51 € brut, selon Service Public."
+    },
+    {
+      "question": "Quel est le SMIC à 17 ans en 2027 ?",
+      "answer": "À 17 ans, le SMIC minoré est de 11,26 € brut de l'heure, selon Service Public. Il ne s'applique que si tu as moins de 6 mois de pratique dans ton métier."
+    },
+    {
+      "question": "Quel est le SMIC à Mayotte en 2027 ?",
+      "answer": "Au 1er janvier 2027, le SMIC à Mayotte passe à 10,03 € brut de l'heure, soit 1 521,22 € brut par mois à temps plein. C'est 3,3 % de plus."
+    }
   ],
   "internalLinks": [
-    { "href": "/outils/calculateur-salaire-brut-net", "label": "Calculateur salaire brut en net" },
-    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Comment lire sa fiche de paie" },
-    { "href": "/actualites/ce-qui-change-1er-janvier-2027-argent", "label": "Ce qui change au 1er janvier 2027" },
-    { "href": "/outils/calculateur-budget-mensuel", "label": "Calculateur de budget mensuel" }
+    {
+      "href": "/outils/calculateur-salaire-brut-net",
+      "label": "Calculateur salaire brut en net"
+    },
+    {
+      "href": "/guides/lire-fiche-de-paie-2026",
+      "label": "Comment lire sa fiche de paie"
+    },
+    {
+      "href": "/actualites/ce-qui-change-1er-janvier-2027-argent",
+      "label": "Ce qui change au 1er janvier 2027"
+    },
+    {
+      "href": "/outils/calculateur-budget-mensuel",
+      "label": "Calculateur de budget mensuel"
+    }
   ],
   "sources": [
+    {
+      "label": "Gouvernement : compte rendu du Conseil des ministres du 17 décembre 2026",
+      "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-17-12-2026",
+      "extrait": "Projet de décret portant relèvement du salaire minimum de croissance à Mayotte. Le montant du SMIC brut horaire applicable à Mayotte sera fixé au 1er janvier 2027 à 10,03 euros, contre 9,71 euros (+3,3 %), soit 1 521,22 euros mensuels contre 1 472,68 euros (+3,30 %). Le SMIC net mahorais atteindra 90 % du SMIC net de l'Hexagone, après 87,5 % en 2026, pour une convergence d'ici 2031. Hors Mayotte, le SMIC reste à 12,51 euros brut par heure, soit 1 897,35 euros brut mensuels, après le décret du 25 novembre 2026 qui l'a relevé de 1,6 % au 1er décembre. La revalorisation du 1er décembre étant supérieure à celle prévue au 1er janvier, seule Mayotte connaît une nouvelle hausse."
+    },
     {
       "label": "Légifrance : décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987",
       "extrait": "Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance. JORF n°0276 du 26 novembre 2026. A compter du 1er décembre 2026, le décret porte : en métropole [...] le montant du SMIC brut horaire à 12,51 euros (augmentation de 1,6 %), soit 1 897,35 euros mensuels sur la base de la durée légale du travail de 35 heures hebdomadaires ; à Mayotte, le montant du SMIC brut horaire à 9,71 euros (augmentation de 1,6 %), soit 1 472,68 euros mensuels. Ce relèvement de 1,6 % résulte de l'application anticipée de la formule du calcul de la revalorisation annuelle du SMIC sur le fondement de l'inflation anticipée pour la fin d'année et l'application d'un coup de pouce."
+    },
+    {
+      "label": "Service Public : quelle revalorisation pour le Smic à compter du 1er décembre ?",
+      "url": "https://www.service-public.gouv.fr/entreprendre/actualites/A17008",
+      "extrait": "Le 1er juin 2026, le Smic avait augmenté de 2,41 %. Le Smic est revalorisé automatiquement en cours d'année si l'indice des prix à la consommation augmente d'au moins 2 % depuis la dernière fixation du Smic. Au 1er décembre 2026, le Smic horaire brut passe de 12,31 € à 12,51 €."
     },
     {
       "label": "Service Public : Smic (salaire minimum interprofessionnel de croissance)",

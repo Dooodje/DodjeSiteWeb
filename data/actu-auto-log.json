@@ -241,12 +241,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "smic-decembre-2026-hausse-1-6-montant-net",
-      "date": "2026-11-19",
-      "title": "SMIC décembre 2026 : 1 501,94 € net par mois",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "prime-de-noel-2026-versement-15-decembre",
       "date": "2026-11-30",
       "title": "Prime de Noël 2026 : 152,45 €, versée le 15 décembre",
@@ -352,6 +346,12 @@
       "slug": "bareme-impot-2027-tranches-2-2-revenus-2026",
       "date": "2026-12-21",
       "title": "Barème impôt 2027 : 0 % jusqu'à 11 855 €, seuils +2,2 %",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "smic-decembre-2026-hausse-1-6-montant-net",
+      "date": "2026-11-19",
+      "title": "SMIC 2027 : 1 501,94 € net au 1er janvier, sans hausse",
       "engine": "claude-scheduled"
     }
   ],
