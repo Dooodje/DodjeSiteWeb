@@ -1,0 +1,82 @@
+{
+  "reseau": "x",
+  "date": "2026-12-22",
+  "posts": [
+    {
+      "id": "2026-12-22-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Mardi 8 décembre, députés et sénateurs se sont accordés : tes titres-restaurant paieraient encore tes courses en 2027. Rien n'est publié au Journal officiel, donc rien n'est sûr.\n\nÀ ce jour, la règle en vigueur s'arrête le 31 décembre 2026. Le compromis la prolongerait jusqu'au 31 décembre 2027. Il doit encore être voté par les deux chambres, puis promulgué.\n\nCe qui ne bouge pas : 25 € par jour maximum.\n\nLe piège, ce sont tes titres 2026. Papier : valables jusqu'au 31 janvier 2027. Carte ou appli : jusqu'au 28 février 2027. Ces deux dates tombent un dimanche, donc compte le samedi 30 janvier et le samedi 27 février.\n\n→ note ces deux samedis si tu as un solde\n→ ne planifie pas tes courses de janvier sur la prolongation avant d'avoir vu le texte publié\n→ en cas de doute, dépense en priorité les titres les plus anciens",
+      "sources": [
+        {
+          "url": "https://www.docteur-factures.fr/titres-restaurant-courses-2027/",
+          "extrait": "Députés et sénateurs se sont accordés ce mardi 8 décembre. Le plafond d'utilisation reste de 25 euros par jour. Titres papier : jusqu'au 31 janvier 2027. Carte ou application : jusqu'au 28 février 2027. Or le 31 janvier et le 28 février 2027 sont des dimanches. Le texte doit encore être voté par les deux chambres, puis promulgué et publié au Journal officiel. Le texte prolongerait la dérogation jusqu'au 31 décembre 2027."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18011",
+          "extrait": "Titres-restaurant : la liste dérogatoire des produits est maintenue jusqu'au 31 décembre 2026. Les titres-restaurant peuvent être utilisés jusqu'au 31 décembre 2026 pour l'achat de tout produit alimentaire."
+        }
+      ],
+      "calculs": [
+        "Le dimanche 31 janvier 2027 moins 1 jour = samedi 30 janvier ; le dimanche 28 février 2027 moins 1 jour = samedi 27 février."
+      ]
+    },
+    {
+      "id": "2026-12-22-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "À 2,8 % d'inflation, tes 100 € d'aujourd'hui valent à peu près 50 € dans 26 ans.\n\nRègle de 72 : 72 / 2,8 = 25,7 ans.\n\nSur un Livret A à 1,7 %, l'argent double en 41 ans : 1 000 € x 1,017^41 = 1 996 €.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "Inflation à 2,8 % : 100 € en valent 50 dans 26 ans"
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/9189458",
+          "extrait": "Paru le 11/12/2026. Sur un an, les prix à la consommation augmentent de 2,8 % en novembre 2026, après +3,4 % en octobre."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+          "extrait": "Le taux d'intérêt annuel du livret A est de 1,7 %. Taux applicable du 1er août 2026 au 31 janvier 2027."
+        }
+      ],
+      "calculs": [
+        "72 / 2,8 = 25,7 ans, soit environ 26 ans",
+        "100 € / 1,028^26 = 48,8 €, soit à peu près 50 €",
+        "1 000 € x 1,017^41 = 1 996 €, soit environ le double"
+      ]
+    },
+    {
+      "id": "2026-12-22-x-3",
+      "heure": "18:00",
+      "rubrique": "idee-recue",
+      "texte": "« En soldes, l'article n'a plus de garantie. » Faux.\n\nUn article soldé garde sa garantie légale : si un défaut apparaît dans les 2 ans après l'achat, tu as droit à une réparation, un remplacement ou un remboursement. Les limitations de garantie sur un produit soldé sont illégales.\n\nCe qui est vrai : en magasin, le vendeur n'est pas obligé de te reprendre un article si tu changes d'avis. En ligne, tu gardes 14 jours après la livraison.\n\nLes soldes d'hiver 2027 : du mercredi 6 janvier à 8 h au mardi 2 février inclus.",
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/soldes",
+          "extrait": "Les limitations de garanties sur les produits soldés sont illégales. En cas de défaut de conformité identifié dans les deux ans après l'achat : réparation, remplacement ou remboursement."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F24037",
+          "extrait": "En magasin, le professionnel n'est pas obligé d'échanger ou de rembourser. En ligne, droit de rétractation de 14 jours."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15407",
+          "extrait": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier à 8h00 et se terminent le mardi 2 février (inclus), soit 4 semaines, sauf dérogation règlementaire."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un SMS te propose d'« ouvrir ton compte euro numérique » ? Ne clique pas et signale-le. Le pilote de la BCE ne démarre qu'au second semestre 2027, et le premier compte possible date de 2029 au plus tôt.",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.fr.html",
+          "extrait": "L'exercice devrait débuter au second semestre 2027 et durera 12 mois. Une première émission potentielle de l'euro numérique en 2029."
+        }
+      ]
+    }
+  ]
+}
