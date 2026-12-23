@@ -1,0 +1,34 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "id": "2026-12-23-li-1",
+      "heure": "09:00",
+      "rubrique": "guide",
+      "texte": "Ton loyer part le 5 janvier. L'aide de la Caf aussi, mais elle peut arriver jusqu'à 3 jours après.\n\nLe premier paiement Caf de 2027 est fixé au mardi 5 janvier. Ce jour-là, la Caf transmet l'argent à ta banque : ce n'est pas le jour où tu le vois sur ton compte. Selon JeChange, il faut compter 1 à 3 jours, selon ta banque.\n\nUn exemple. Tu touches 250 € d'aide au logement et ton loyer est prélevé le 5. Ta banque crédite l'aide le jeudi 7 janvier. Pendant deux jours, il te manque 250 €. Avec des frais de découvert, tu paies pour attendre.\n\nCe que tu peux faire avant le 5 :\n→ demander à décaler ton prélèvement au 8 ou au 10 du mois\n→ garder un petit coussin sur ton compte au moment du 5\n→ vérifier ton RIB sur caf.fr avant la fin décembre\n\nLe reste de l'année suit la même règle : le 5 du mois, avancé au vendredi ou reporté au lundi quand le week-end s'en mêle. Trois dates sont à noter : vendredi 4 juin, lundi 6 septembre et lundi 6 décembre 2027.\n\nLe vrai piège n'est pas de recevoir l'aide en retard. C'est de ne pas savoir quand elle arrive vraiment.",
+      "visuel": {
+        "kicker": "Caf 2027",
+        "titre": "Premier paiement : mardi 5 janvier"
+      },
+      "sources": [
+        {
+          "url": "https://www.caf.fr/allocataires/actualites/actualites-nationales/calendrier-2027-mois-par-mois-la-date-des-versements-de-la-caf",
+          "extrait": "Mardi 5 janvier. Vendredi 5 février. Vendredi 5 mars. Lundi 5 avril. Mercredi 5 mai. Vendredi 4 juin. Lundi 5 juillet. Jeudi 5 août. Lundi 6 septembre. Mardi 5 octobre. Vendredi 5 novembre. Lundi 6 décembre. Si le 5 tombe un samedi, le versement est avancé au vendredi ; s'il tombe un dimanche, il est reporté au lundi. Les Caf versent notamment les allocations familiales, le RSA, la prime d'activité et l'AAH. Publié le 7 décembre 2026."
+        },
+        {
+          "url": "https://www.caf.fr/professionnels/presse/publications/versements-de-la-caf-les-dates-retenir-en-2027",
+          "extrait": "Conformément à l'arrêté du 29 juin 1994, la Caf transmet le paiement à votre banque le 5 de chaque mois. Communiqué du 7 décembre 2026."
+        },
+        {
+          "url": "https://www.jechange.fr/banques/news/caf-calendrier-2027-versements-rsa-apl-prime-activite-3-jours-delai-banque",
+          "extrait": "L'argent peut arriver sur ton compte 1 à 3 jours après la date de versement de la CAF, selon ta banque. Un prélèvement fixé au 5 peut passer avant l'arrivée de l'argent de la CAF."
+        }
+      ],
+      "calculs": [
+        "mardi 5 janvier 2027 + 2 jours de délai bancaire = jeudi 7 janvier",
+        "exemple : aide au logement de 250 € non encore créditée pendant 2 jours"
+      ]
+    }
+  ]
+}
