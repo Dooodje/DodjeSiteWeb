@@ -353,6 +353,12 @@
       "date": "2026-11-19",
       "title": "SMIC 2027 : 1 501,94 € net au 1er janvier, sans hausse",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "contrat-telephone-signature-obligatoire-1er-janvier-2027",
+      "date": "2026-12-23",
+      "title": "Contrat par téléphone : signature obligatoire en 2027",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
