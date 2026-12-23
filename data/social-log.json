@@ -1633,5 +1633,61 @@
       "id": "6b2a0dfeb3b57be55d207464",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-23-x-1",
+    "reseau": "x",
+    "date": "2026-12-23",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Jusqu'au 31 décembre 2026, un « oui » au téléphone peut encore t'engager. Dès le 1er janvier 2027, il faudra signer une offre écrite.\n\nBanque, crédit, épargne, assurance, mutuelle : le professionnel doit d'abord t'envoyer l'offre, et tu n'es engagé qu'après l'avoir signée, sur papier ou en ligne. Même quand c'est toi qui l'appelles. Les contrats signés avant le 1er janvier restent soumis aux anciennes règles.\n\nL'enjeu : une carte haut de gamme à 12 € par mois au lieu de 3 €, c'est 9 € de plus par mois, soit 108 € par an, acceptés au milieu d'un appel sur autre chose.\n\nCe que tu fais : d'ici le 31 décembre, ne dis oui à rien au téléphone et demande l'offre par écrit. Une fois signé, tu as 14 jours pour te rétracter. Pour un paiement non autorisé, tu as 13 mois pour le contester auprès de ta banque.\n\nhttps://dodje.fr/actualites/contrat-telephone-signature-obligatoire-1er-janvier-2027",
+    "statut": "programme",
+    "envoyeLe": "2026-12-23T05:09:04.961Z",
+    "buffer": {
+      "id": "6b2b577126d3a0dbe568996b",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-23-x-2",
+    "reseau": "x",
+    "date": "2026-12-23",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "950 € de découvert pendant 15 jours à 18 % : 7,03 € d'agios.\n\nUne seule commission d'intervention peut coûter 8 €, jusqu'à 80 € par mois. Dépasser ton autorisation coûte plus cher que le découvert lui-même.\n\nAgios = 950 × 15 × 18 / 100 / 365.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-23T05:09:05.376Z",
+    "buffer": {
+      "id": "6b2b5772c966e5f43c0bfa8a",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-23-x-3",
+    "reseau": "x",
+    "date": "2026-12-23",
+    "heure": "18:00",
+    "rubrique": "arene-deck",
+    "texte": "Le deck Dodje de la semaine : l'argent qui circule. Cinq entreprises cotées, du paiement du midi à l'épargne placée.\n\nWorldline : les paiements par carte. 4,5 milliards d'euros de ventes en 2025, en recul organique de 2,4 %.\nEdenred : les titres de paiement des salariés. 521 millions d'euros de résultat net en 2025.\nPluxee : même métier, autre acteur. 1 287 millions d'euros de ventes sur l'exercice 2025, en croissance organique de 10,6 %.\nBNP Paribas : une banque. 51,2 milliards d'euros de produit net bancaire (son « chiffre d'affaires »), 12,2 milliards de bénéfice net.\nAmundi : la gestion d'épargne. Collecte record de 88 milliards d'euros et 1,35 milliard de résultat net ajusté.\n\nLa notion : ventes et bénéfice ne disent pas la même chose. Une banque parle de produit net bancaire, et une croissance « organique » met de côté les changes et les cessions.\n\nC'est un jeu : aucune de ces valeurs n'est un conseil. Pas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-23T05:09:06.382Z",
+    "buffer": {
+      "id": "6b2b5772c966e5f43c0bfa8c",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-23-x-4",
+    "reseau": "x",
+    "date": "2026-12-23",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Un don à une association d'aide aux personnes en difficulté te rend 75 % en réduction d'impôt, jusqu'à 2 000 € (66 % au-delà). 100 € donnés ne te coûtent que 25 €.\n\nLes dons de 2026 se déclarent en 2027 : fais le tien avant le 31 décembre et garde le reçu.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-23T05:09:06.537Z",
+    "buffer": {
+      "id": "6b2b5772a30292cd834c970f",
+      "status": "scheduled"
+    }
   }
 ]
