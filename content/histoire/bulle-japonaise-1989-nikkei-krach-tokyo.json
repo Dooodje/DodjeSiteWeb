@@ -1,0 +1,159 @@
+{
+  "kind": "histoire",
+  "slug": "bulle-japonaise-1989-nikkei-krach-tokyo",
+  "kicker": "Bulles et krachs",
+  "title": "Bulle japonaise 1989 : -82 % et 34 ans pour revenir",
+  "primaryKeyword": "bulle japonaise",
+  "metaDescription": "Le 29 décembre 1989, le Nikkei clôture à 38 915 points. Il perdra 82 % et mettra 34 ans à revenir. L'histoire de la bulle japonaise, et sa leçon.",
+  "eventDate": "1989-12-29",
+  "bluf": "Le 29 décembre 1989, la Bourse de Tokyo atteint son sommet : le Nikkei clôture à 38 915,87 points. Puis la bulle japonaise éclate. En mars 2009, l'indice tombe à 7 054,98 points, soit 82 % de moins. Il faudra attendre le 22 février 2024, 34 ans plus tard, pour revoir un record.",
+  "keyFigures": [
+    {
+      "value": "38 915 points",
+      "label": "le Nikkei à la clôture du 29 décembre 1989, son sommet"
+    },
+    {
+      "value": "-82 %",
+      "label": "la chute du Nikkei entre ce sommet et mars 2009"
+    },
+    {
+      "value": "34 ans",
+      "label": "le temps qu'il a fallu pour battre le record de 1989"
+    },
+    {
+      "value": "+122 %",
+      "label": "la hausse des terrains commerciaux de Tokyo par rapport à 1985"
+    }
+  ],
+  "keyPoints": [
+    "Après les accords du Plaza de 1985, le yen passe de 260 à 130 yens pour un dollar en trois ans.",
+    "Pour soutenir l'économie, la Banque du Japon garde des taux très bas : l'argent facile nourrit une bulle sur les actions et les terrains.",
+    "Le 29 décembre 1989, le Nikkei clôture à 38 915,87 points, son record pour 34 ans.",
+    "Entre mai 1989 et août 1990, la Banque du Japon monte son taux de 2,5 % à 6 %. La bourse perd 40 % en 1990.",
+    "Le Japon entre dans sa « décennie perdue » : déflation, banques fragiles, dette publique qui passe de 62,2 % à 145,1 % du PIB."
+  ],
+  "sections": [
+    {
+      "h2": "Que s'est-il passé le 29 décembre 1989 à Tokyo ?",
+      "html": "<p><strong>Ce jour-là, dernier jour de cotation de l'année, le Nikkei 225 clôture à 38 915,87 points, selon nippon.com : le plus haut de son histoire.</strong> Dans la journée, il a même touché 38 957,44 points.</p><p>À la Bourse de Tokyo, l'ambiance est à la fête. Le Japon est la deuxième économie du monde. Ses entreprises rachètent des studios de cinéma et des immeubles à New York. Beaucoup pensent que le Nikkei passera bientôt les 40 000 points. Personne, ce soir-là, n'imagine qu'il faudra attendre 34 ans pour revoir ce niveau.</p>"
+    },
+    {
+      "h2": "Comment la bulle japonaise a-t-elle gonflé ?",
+      "html": "<p><strong>Tout part d'un yen trop fort et d'un argent trop facile.</strong> Selon la direction générale du Trésor, le yen passe de 260 à 130 yens pour un dollar entre 1985 et 1988.</p><p>En septembre 1985, les grandes puissances signent les accords du Plaza, à New York. Le but : faire baisser le dollar. Ça marche trop bien. Le yen double de valeur et les exportateurs japonais souffrent. Pour compenser, la Banque du Japon garde des taux très bas.</p><p>Résultat, d'après le Trésor : trop de liquidités, et une bulle spéculative sur les actions et les terrains. Les banques prêtent facilement, avec un terrain en garantie. Le terrain monte, donc on peut emprunter plus. Et avec cet argent, on achète d'autres terrains ou des actions. La boucle s'emballe.</p>"
+    },
+    {
+      "h2": "Le palais impérial valait-il vraiment la Californie ?",
+      "html": "<p><strong>C'est l'anecdote la plus célèbre de la bulle. Selon les estimations de l'époque, le palais impérial de Tokyo valait plus que tout l'immobilier de Californie.</strong></p><p>Il faut la prendre comme une image, pas comme un calcul officiel. Personne n'a jamais mis le palais en vente. Mais elle dit bien la folie du moment. D'après Wikipedia, le prix moyen du mètre carré dans les quartiers d'affaires de Tokyo a bondi d'environ 122 % par rapport à 1985.</p><p>En bourse, même vertige. Certaines entreprises valaient des dizaines de fois leurs bénéfices annuels. Les investisseurs justifiaient tout par une idée simple : au Japon, la terre ne baisse jamais. Ils allaient découvrir le contraire.</p>"
+    },
+    {
+      "h2": "Pourquoi la bulle a éclaté en 1990 ?",
+      "html": "<p><strong>La Banque du Japon a fermé le robinet.</strong> Selon l'Encyclopædia Universalis, elle fait passer son taux d'escompte de 2,5 % à 6 % entre mai 1989 et août 1990.</p><p>Quand l'argent coûte plus cher, la boucle tourne à l'envers. Emprunter pour acheter n'est plus rentable. Les acheteurs disparaissent et les prix baissent. Les terrains donnés en garantie valent moins, donc les banques prêtent moins. D'après Universalis, le Nikkei chute de 40 % dès 1990.</p><p>Et ce n'est que le début. En août 1992, l'indice a perdu plus de 60 % de sa valeur, selon les données de Nikkei Inc. reprises par FRED. Côté immobilier, le prix des terrains commerciaux recule pendant 15 années consécutives après son sommet de 1990, d'après nippon.com.</p>"
+    },
+    {
+      "h2": "C'est quoi la « décennie perdue » ?",
+      "html": "<p><strong>C'est le nom donné aux années 1991 à 2001 au Japon, rappelle la direction générale du Trésor.</strong> Croissance en panne, prix qui baissent, banques à genoux.</p><p>Les banques ont prêté des montants énormes sur des terrains qui ne valent plus rien. Plutôt que d'avouer leurs pertes, beaucoup continuent de financer des entreprises en faillite déguisée. Les économistes les appellent les « entreprises zombies ». Tout le monde attend que ça remonte. Ça ne remonte pas.</p><p>Les prix finissent par baisser, eux aussi. Entre 1999 et 2003, l'inflation est négative, entre -0,3 % et -0,9 % par an. En février 1999, la Banque du Japon ramène son taux près de zéro. Et pour soutenir l'économie, l'État dépense. Selon le FMI, cité par le Trésor, sa dette passe de 62,2 % du PIB en 1991 à 145,1 % en 2001.</p>"
+    },
+    {
+      "h2": "Combien de temps pour retrouver le record ?",
+      "html": "<p><strong>34 ans et 2 mois : le Nikkei a clôturé à 39 098,68 points le 22 février 2024, son premier record depuis 1989, selon nippon.com.</strong></p><p>Entre-temps, il est descendu très bas. En mars 2009, après la faillite de Lehman Brothers, il touche 7 054,98 points. C'est 82 % sous le sommet. Concrètement, 1 000 € placés sur le Nikkei au plus haut de 1989 n'en valaient plus que 181 vingt ans plus tard.</p><p>On entend souvent qu'en bourse, il suffit d'attendre. Le Japon montre que l'attente peut durer une vie de travail. Un salarié de 30 ans qui avait tout misé sur Tokyo en 1989 a retrouvé sa mise à 64 ans. Hors dividendes, certes, mais quand même.</p>"
+    },
+    {
+      "h2": "Quelles leçons pour ton argent aujourd'hui ?",
+      "html": "<p><strong>La bulle japonaise rappelle trois choses : le prix d'achat compte, un seul pays reste un pari, et l'argent emprunté transforme une baisse en catastrophe.</strong></p><p>D'abord, acheter au sommet coûte cher, même un très bon actif. L'économie japonaise n'a pas disparu en 1990. Ce sont les prix qui étaient trop hauts. Ensuite, investir petit à petit, chaque mois, évite de tout placer le pire jour. Enfin, les fonds diversifiés sur le monde entier diluent le risque d'un pays qui s'effondre. Sur l'île de Dodje, c'est ce que t'apprend le phare : ne jamais tout miser sur un seul bateau.</p><p>Pour aller plus loin, lis notre guide <a href=\"/guides/comprendre-la-bourse\">comprendre la bourse sans jargon</a>. Puis celui sur les <a href=\"/guides/etf-debutant-france-2026\">ETF pour débutants</a>. Et compare avec <a href=\"/histoire/bulle-internet-2000-krach-nasdaq\">la bulle internet de 2000</a>.</p>"
+    }
+  ],
+  "lesson": "Ne mise jamais tout sur un seul pays, ni au même moment. Investir un peu chaque mois dans des fonds diversifiés sur le monde évite d'acheter tout au sommet, comme les épargnants de Tokyo en 1989. Et n'emprunte pas pour placer en bourse : une baisse de 82 % ne pardonne pas les dettes.",
+  "definitions": [
+    {
+      "term": "Nikkei 225",
+      "definition": "Le principal indice de la Bourse de Tokyo. Il suit le prix de 225 grandes entreprises japonaises."
+    },
+    {
+      "term": "Accords du Plaza",
+      "definition": "Un accord signé en septembre 1985 à New York par les grandes puissances pour faire baisser le dollar face au yen et au mark."
+    },
+    {
+      "term": "Déflation",
+      "definition": "Une baisse générale et durable des prix. Elle pousse à reporter les achats et alourdit le poids des dettes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "C'est quoi la bulle japonaise ?",
+      "answer": "La bulle japonaise est la flambée des actions et des terrains au Japon à la fin des années 1980. Elle culmine le 29 décembre 1989, avec un Nikkei à 38 915,87 points, puis s'effondre à partir de 1990."
+    },
+    {
+      "question": "Quel est le record du Nikkei en 1989 ?",
+      "answer": "Le 29 décembre 1989, le Nikkei 225 a clôturé à 38 915,87 points, après avoir touché 38 957,44 points dans la journée. Ce record a tenu jusqu'au 22 février 2024."
+    },
+    {
+      "question": "Pourquoi la bulle japonaise a éclaté ?",
+      "answer": "La Banque du Japon a relevé son taux d'escompte de 2,5 % à 6 % entre mai 1989 et août 1990. L'argent est devenu cher, les acheteurs ont disparu et le Nikkei a perdu 40 % dès 1990."
+    },
+    {
+      "question": "Combien de temps le Nikkei a-t-il mis à revenir à son record ?",
+      "answer": "34 ans et 2 mois. Le Nikkei a battu son record de 1989 le 22 février 2024, en clôturant à 39 098,68 points."
+    },
+    {
+      "question": "C'est quoi la décennie perdue au Japon ?",
+      "answer": "C'est la période 1991-2001 qui suit l'éclatement de la bulle. Croissance faible, déflation et banques fragiles ont fait passer la dette publique de 62,2 % à 145,1 % du PIB, selon le FMI."
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/guides/comprendre-la-bourse",
+      "label": "Comprendre la bourse"
+    },
+    {
+      "href": "/guides/etf-debutant-france-2026",
+      "label": "ETF pour débutants en 2026"
+    },
+    {
+      "href": "/histoire/bulle-internet-2000-krach-nasdaq",
+      "label": "Bulle internet 2000"
+    },
+    {
+      "href": "/histoire/krach-de-1929-jeudi-noir-wall-street",
+      "label": "Krach de 1929"
+    }
+  ],
+  "calculs": [
+    "7 054,98 / 38 915,87 = 0,18 : une baisse d'environ 82 % entre décembre 1989 et mars 2009.",
+    "1 000 € x 0,18 = 181 € environ en mars 2009, 20 ans après le sommet.",
+    "De décembre 1989 à février 2024 : 34 ans et 2 mois. Un salarié de 30 ans en 1989 a 64 ans en 2024.",
+    "1991 à 2001 : une décennie. La boucle : un yen multiplié par 2 (de 260 à 130 yens pour un dollar), en 3 ans. Il y a trois leçons. Le Nikkei compte 225 entreprises. 40 000 points : seuil rond attendu en 1989.",
+    "Conversion du format anglais : 38,957.44 = 38 957,44 points ; 39,098.68 = 39 098,68 points. Fin des années 1980 : de 1985 à 1989."
+  ],
+  "sources": [
+    {
+      "label": "nippon.com, « Nikkei Index Sets First Record High Since 1989 » (Japan Data, 2024)",
+      "url": "https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+      "extrait": "The Nikkei 225 closed at 39,098.68 on February 22, 2024, up 836.52 points from the previous day, the first close above 39,000. The previous record of 38,915.87 was set on December 29, 1989, the last trading day of that year. It took 34 years and 2 months to surpass the old high. The index fell to a post-bubble low of 7,054.98 in March 2009, after the collapse of Lehman Brothers."
+    },
+    {
+      "label": "nippon.com, « L'ère Heisei en un coup d'œil »",
+      "url": "https://www.nippon.com/fr/in-depth/d00470/",
+      "extrait": "Le 29 décembre 1989, l'indice Nikkei de la Bourse de Tokyo a battu tous les records avec un cours de 38 915 yens. Après avoir atteint un sommet en 1990, le prix des terrains commerciaux a décliné pendant 15 années consécutives. Le plongeon a été particulièrement spectaculaire en 1992 et 1993."
+    },
+    {
+      "label": "Direction générale du Trésor, « Quel risque de japonisation de l'économie chinoise ? », Trésor-Éco n° 352 (novembre 2024)",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/22ced8b8-e7f9-4c6a-b1bd-41f6dc4c976a/files/66ecefdf-3e03-4803-b651-41a343826384",
+      "extrait": "Encadré 1 : 1991-2000, une « décennie perdue » au Japon. Les accords du Plaza de 1985 visent à faire baisser le dollar face au yen et au mark. De 1985 à 1988, le yen passe de 260 à 130 yens pour un dollar. La Banque du Japon maintient des taux très bas, ce qui a entraîné l'émergence d'une bulle spéculative sur le marché actions et les terrains. Les banques japonaises ont continué à financer des « entreprises zombies ». Selon le FMI, la dette publique passe de 62,2 % du PIB en 1991 à 145,1 % en 2001."
+    },
+    {
+      "label": "Encyclopædia Universalis, « Yen : la déflation »",
+      "url": "https://www.universalis.fr/encyclopedie/yen/7-la-deflation/",
+      "extrait": "De mai 1989 à août 1990, la Banque du Japon fait passer son taux d'escompte de 2,5 p. 100 à 6 p. 100. L'indice Nikkei des valeurs boursières chute de 40 p. 100 en 1990. La récession s'installe en 1992 et l'économie entre dans une phase de déflation persistante. Alors que le taux d'intérêt directeur passe progressivement de 6 p. 100 à 0 p. 100."
+    },
+    {
+      "label": "Wikipedia (en), « Japanese asset price bubble »",
+      "url": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
+      "extrait": "The Nikkei 225 touched a then-historical all-time high of 38,957.44 on December 29, 1989, before closing at 38,915.87. Average land prices (per 1sq. metre) in Tokyo commercial districts jumped approximately 122% compared to 1985. The Tokyo Imperial Palace grounds were estimated to be worth more than the entire real estate value of California. The Plaza Accord was signed in 1985. The decade beyond 1991 is known as the Lost Decade."
+    },
+    {
+      "label": "Eco3min, « Décennies perdues du Japon (1989) »",
+      "url": "https://eco3min.fr/crisis-hub/decennies-perdues-japon-1989/",
+      "extrait": "L'indice Nikkei 225 culmine à 38 915,87 points en clôture le 29 décembre 1989. En août 1992, le Nikkei 225 avait perdu plus de 60 % de sa valeur (Nikkei Inc., via FRED). Après les accords du Plaza de septembre 1985, l'appréciation rapide du yen menace les exportateurs. L'inflation reste pourtant négative : de -0,3 % à -0,9 % en glissement annuel entre 1999 et 2003. En février 1999, la Banque du Japon ramène le taux interbancaire près de zéro."
+    }
+  ]
+}

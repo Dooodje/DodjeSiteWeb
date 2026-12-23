@@ -71,6 +71,12 @@
       "date": "2026-12-21",
       "title": "Bulle internet 2000 : -77 % et 15 ans pour revenir",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "bulle-japonaise-1989-nikkei-krach-tokyo",
+      "date": "2026-12-23",
+      "title": "Bulle japonaise 1989 : -82 % et 34 ans pour revenir",
+      "engine": "claude-scheduled"
     }
   ]
 }
