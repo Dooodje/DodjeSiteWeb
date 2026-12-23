@@ -1,0 +1,99 @@
+{
+  "reseau": "x",
+  "date": "2026-12-23",
+  "posts": [
+    {
+      "id": "2026-12-23-x-1",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "texte": "Jusqu'au 31 décembre 2026, un « oui » au téléphone peut encore t'engager. Dès le 1er janvier 2027, il faudra signer une offre écrite.\n\nBanque, crédit, épargne, assurance, mutuelle : le professionnel doit d'abord t'envoyer l'offre, et tu n'es engagé qu'après l'avoir signée, sur papier ou en ligne. Même quand c'est toi qui l'appelles. Les contrats signés avant le 1er janvier restent soumis aux anciennes règles.\n\nL'enjeu : une carte haut de gamme à 12 € par mois au lieu de 3 €, c'est 9 € de plus par mois, soit 108 € par an, acceptés au milieu d'un appel sur autre chose.\n\nCe que tu fais : d'ici le 31 décembre, ne dis oui à rien au téléphone et demande l'offre par écrit. Une fois signé, tu as 14 jours pour te rétracter. Pour un paiement non autorisé, tu as 13 mois pour le contester auprès de ta banque.\n\nhttps://dodje.fr/actualites/contrat-telephone-signature-obligatoire-1er-janvier-2027",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18754",
+          "extrait": "À partir du 1er janvier 2027, lorsqu'un contrat est conclu par téléphone, le fournisseur doit envoyer une confirmation de l'offre sur papier ou sur un support durable. Le consommateur n'est engagé qu'après avoir signé cette offre."
+        },
+        {
+          "url": "https://www.inc-conso.fr/content/services-financiers-souscrits-distance-quelle-protection-pour-le-consommateur",
+          "extrait": "Lorsqu'un contrat est conclu à la suite d'une prise de contact par voie de téléphonie vocale, y compris à l'initiative du consommateur. Délai de rétractation de 14 jours calendaires révolus, 30 jours pour un plan d'épargne retraite individuel."
+        },
+        {
+          "url": "https://selectra.info/finance/actualites/marche/souscription-telephone-2027-signature-banque",
+          "extrait": "À partir du 1er janvier 2027, la banque ou l'assureur doit d'abord envoyer l'offre par écrit. Jusqu'au 31 décembre 2026, le oui téléphonique peut encore engager. Exemple : une carte haut de gamme à 12 € par mois au lieu de 3 € par mois, soit 9 € de plus par mois, ou 108 € par an. Rétractation de 14 jours."
+        },
+        {
+          "url": "https://kohenavocats.fr/2026/12/06/contrat-par-telephone-sans-signature-banque-assurance-mutuelle-1er-janvier-2027/",
+          "extrait": "Le 1er janvier 2027 pour la règle de signature. Banque, moyens de paiement, épargne, crédit, assurance et mutuelles vendus à distance. Pour un paiement non autorisé, le délai de contestation est de treize mois, soit 13 mois."
+        }
+      ],
+      "calculs": [
+        "12 € - 3 € = 9 € par mois ; 9 € x 12 = 108 € par an"
+      ]
+    },
+    {
+      "id": "2026-12-23-x-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "950 € de découvert pendant 15 jours à 18 % : 7,03 € d'agios.\n\nUne seule commission d'intervention peut coûter 8 €, jusqu'à 80 € par mois. Dépasser ton autorisation coûte plus cher que le découvert lui-même.\n\nAgios = 950 × 15 × 18 / 100 / 365.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "Découvert : 15 jours à 18 % = 7,03 €"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31423",
+          "extrait": "Vous avez un découvert de 950 € pendant 15 jours au taux de 18 %. 950 X 15 X 18 / 100 / 365 = 7,027 €. Les commissions d'intervention sont facturées au maximum 8 € par opération et 80 € par mois."
+        }
+      ],
+      "calculs": [
+        "950 x 15 x 18 / 100 / 365 = 7,027 €, soit 7,03 €",
+        "8 € - 7,03 € = 0,97 €"
+      ]
+    },
+    {
+      "id": "2026-12-23-x-3",
+      "heure": "18:00",
+      "rubrique": "arene-deck",
+      "texte": "Le deck Dodje de la semaine : l'argent qui circule. Cinq entreprises cotées, du paiement du midi à l'épargne placée.\n\nWorldline : les paiements par carte. 4,5 milliards d'euros de ventes en 2025, en recul organique de 2,4 %.\nEdenred : les titres de paiement des salariés. 521 millions d'euros de résultat net en 2025.\nPluxee : même métier, autre acteur. 1 287 millions d'euros de ventes sur l'exercice 2025, en croissance organique de 10,6 %.\nBNP Paribas : une banque. 51,2 milliards d'euros de produit net bancaire (son « chiffre d'affaires »), 12,2 milliards de bénéfice net.\nAmundi : la gestion d'épargne. Collecte record de 88 milliards d'euros et 1,35 milliard de résultat net ajusté.\n\nLa notion : ventes et bénéfice ne disent pas la même chose. Une banque parle de produit net bancaire, et une croissance « organique » met de côté les changes et les cessions.\n\nC'est un jeu : aucune de ces valeurs n'est un conseil. Pas un conseil en investissement.",
+      "sources": [
+        {
+          "url": "https://www.abcbourse.com/marches/worldline-affiche-un-ebe-de-841-m-en-2025-et-prevoit-la-suppression-de-30-de_690192",
+          "extrait": "Le chiffre d'affaires annuel ressort à 4,5 milliards d'euros, en recul organique de 2,4 %. Le spécialiste français des moyens de paiement."
+        },
+        {
+          "url": "https://www.tradingsat.com/edenred-FR0010908533/actualites/edenred-le-titre-edenred-s-envole-de-8-apres-des-resultats-2025-legerement-superieurs-et-des-perspectives-2026-inchangees-1157231.html",
+          "extrait": "Edenred, groupe de solutions de paiements. Résultat net part du groupe 2025 de 521 millions d'euros, en hausse de 2,8 %."
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/actions-b/pluxee-rsultats-financiers-2025-et-perspectives-pour-2026/8686.html",
+          "extrait": "Le chiffre d'affaires total pour l'exercice 2025 a atteint 1 287 millions d'euros, représentant une croissance organique de 10,6 %."
+        },
+        {
+          "url": "https://moneyvox.fr/banque/actualites/107437/bnp-paribas-a-depasse-les-12-milliards-euros-de-benefice-net-en-2025",
+          "extrait": "Un bénéfice net en progression de 4,6 %, juste au-dessus de 12,2 milliards d'euros. Un PNB en hausse de 4,9 %, à 51,2 milliards d'euros."
+        },
+        {
+          "url": "https://www.tradingsat.com/amundi-FR0004125920/actualites/amundi-legere-hausse-du-resultat-avant-impot-en-2025-pour-amundi-1155622.html",
+          "extrait": "Amundi dévoile un résultat net ajusté de 1,35 milliard d'euros au titre de 2025. Une collecte record de 88 milliards d'euros."
+        }
+      ],
+      "calculs": [
+        "Worldline : 4,5 milliards d'euros de chiffre d'affaires 2025, organique -2,4 %"
+      ]
+    },
+    {
+      "id": "2026-12-23-x-4",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "texte": "Un don à une association d'aide aux personnes en difficulté te rend 75 % en réduction d'impôt, jusqu'à 2 000 € (66 % au-delà). 100 € donnés ne te coûtent que 25 €.\n\nLes dons de 2026 se déclarent en 2027 : fais le tien avant le 31 décembre et garde le reçu.",
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F426?lang=fr",
+          "extrait": "Pour les dons effectués jusqu'à 2 000 €, la réduction d'impôt est de 75 % du montant donné. Pour la partie du don supérieure à 2 000 €, le montant de la réduction d'impôt est de 66 % du montant donné. Les dons effectués en 2026 seront à déclarer en 2027."
+        }
+      ],
+      "calculs": [
+        "100 € x 75 % = 75 € de réduction ; 100 € - 75 € = 25 €"
+      ]
+    }
+  ]
+}
