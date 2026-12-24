@@ -6,6 +6,7 @@
  *   node scripts/social-buffer.mjs envoyer            envoie à Buffer les posts d'aujourd'hui et de demain pas encore envoyés
  *   node scripts/social-buffer.mjs envoyer --essai    n'envoie rien : affiche les requêtes qui partiraient
  *   node scripts/social-buffer.mjs canaux             liste les canaux Buffer (id, réseau, nom)
+ *   node scripts/social-buffer.mjs stats              relève les résultats des 30 derniers jours dans data/social-stats.json
  *
  * Buffer ne reçoit pas de fichier : les images doivent être en ligne. Le workflow social.yml tourne donc
  * après le déploiement de dodje.fr (workflow_run), quand https://dodje.fr/img/social/<id>.png répond.
@@ -16,7 +17,7 @@
  */
 import fs from 'fs'
 import path from 'path'
-import { rootDir, config, journal, readJson, writeJson, LOG_PATH, verifierFichier, parisDate, parisToIso, liens } from './social.mjs'
+import { rootDir, config, journal, readJson, writeJson, LOG_PATH, STATS_PATH, verifierFichier, parisDate, parisToIso, liens } from './social.mjs'
 import { pageMeta } from './contenu.mjs'
 
 const API = 'https://api.buffer.com'
@@ -234,6 +235,53 @@ async function enLigne(url) {
   return false
 }
 
+/* ------------------------------------------------------------------ résultats */
+
+// Relève dans Buffer les mesures des posts des 30 derniers jours (Buffer les rafraîchit une fois par jour),
+// une fois par jour au plus. Un échec ici ne bloque jamais l'envoi des posts.
+const num = (v) => Number(v) || 0
+export function versStats(entry, post, ancien = {}) {
+  const m = Object.fromEntries((post.metrics || []).map((x) => [x.type, num(x.value)]))
+  return {
+    id: entry.id, reseau: entry.reseau, date: entry.date, heure: entry.heure, rubrique: entry.rubrique,
+    ...(entry.theme ? { theme: entry.theme } : {}),
+    accroche: String(entry.texte).split('\n')[0].slice(0, 110),
+    vues: m.impressions || m.views || m.reach || 0,
+    interactions: num(m.reactions) + num(m.comments) + num(m.reposts) + num(m.shares) + num(m.quotes) + num(m.saves),
+    clics: m.clicks ?? ancien.clics ?? null,
+    mesures: m,
+    releveLe: post.metricsUpdatedAt || null
+  }
+}
+
+async function stats({ force = false } = {}) {
+  const data = readJson(STATS_PATH, { posts: [] })
+  if (!KEY) { console.log('Clé Buffer absente : résultats non relevés.'); return }
+  if (!force && data.majLe === parisDate()) return
+  const debut = parisDate(new Date(Date.now() - 30 * 864e5))
+  const cibles = journal().filter((x) => x.statut === 'programme' && x.buffer?.id && x.date >= debut && new Date(parisToIso(x.date, x.heure)).getTime() < Date.now())
+  const parId = new Map((data.posts || []).map((s) => [s.id, s]))
+  let ok = 0
+  const soucis = new Set()
+  for (let i = 0; i < cibles.length; i += 20) {
+    const lot = cibles.slice(i, i + 20)
+    const query = `query { ${lot.map((x, k) => `p${k}: post(input: { id: ${JSON.stringify(x.buffer.id)} }) { id status metricsUpdatedAt metrics { type value } }`).join(' ')} }`
+    const res = await fetch(API, { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ query }) })
+    const json = await res.json().catch(() => ({}))
+    for (const e of json.errors || []) soucis.add(String(e.message).slice(0, 200))
+    if (!res.ok) soucis.add(`HTTP ${res.status}`)
+    lot.forEach((x, k) => {
+      const post = json.data?.[`p${k}`]
+      if (!post?.metrics?.length) return
+      parId.set(x.id, versStats(x, post, parId.get(x.id)))
+      ok++
+    })
+  }
+  for (const s of soucis) console.log(`! résultats Buffer : ${s}`)
+  console.log(`Résultats relevés : ${ok}/${cibles.length} posts`)
+  if (ok || !soucis.size) writeJson(STATS_PATH, { ...data, majLe: parisDate(), posts: [...parId.values()].sort((a, b) => a.id.localeCompare(b.id)) })
+}
+
 /* ------------------------------------------------------------------ envoi */
 
 async function envoyer({ essai }) {
@@ -319,18 +367,22 @@ async function envoyer({ essai }) {
 }
 
 function entree(reseau, date, post, texte, statut) {
-  return { id: post.id, reseau, date, heure: post.heure, rubrique: post.rubrique, texte, ...(post.fil ? { fil: post.fil } : {}), statut, envoyeLe: new Date().toISOString() }
+  return { id: post.id, reseau, date, heure: post.heure, rubrique: post.rubrique, ...(post.theme ? { theme: post.theme } : {}), texte, ...(post.fil ? { fil: post.fil } : {}), statut, envoyeLe: new Date().toISOString() }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [cmd] = process.argv.slice(2)
   if (cmd === 'visuels') await visuels()
-  else if (cmd === 'envoyer') await envoyer({ essai: process.argv.includes('--essai') })
+  else if (cmd === 'envoyer') {
+    const essai = process.argv.includes('--essai')
+    await envoyer({ essai })
+    if (!essai) await stats().catch((e) => console.log(`! résultats Buffer : ${String(e.message).slice(0, 200)}`))
+  } else if (cmd === 'stats') await stats({ force: true })
   else if (cmd === 'canaux') {
     if (!KEY) { console.log('BUFFER_API_KEY requis.'); process.exit(1) }
     for (const c of await canaux()) console.log(`${c.id}  ${c.service}/${c.type}  ${c.displayName || c.name}  (${c.organisation})${c.isDisconnected ? ' DÉCONNECTÉ' : ''}`)
   } else {
-    console.log('Usage : node scripts/social-buffer.mjs visuels | envoyer [--essai] | canaux')
+    console.log('Usage : node scripts/social-buffer.mjs visuels | envoyer [--essai] | stats | canaux')
     process.exit(1)
   }
 }

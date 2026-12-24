@@ -1,4 +1,4 @@
 {
-  "_aide": "Une ligne par post mesuré, remplie chaque lundi (voir docs/social-suivi.md). id = celui de data/social-log.json. interactions = j'aime + réponses + republications + enregistrements. clics = clics sur le lien. Les tâches planifiées lisent ce fichier (node scripts/social.mjs sujets) pour refaire plus de ce qui marche.",
+  "_aide": "Rempli automatiquement une fois par jour depuis Buffer (scripts/social-buffer.mjs stats, workflow « Réseaux sociaux (Buffer) »). interactions = réactions + commentaires + republications + partages + enregistrements. clics = null si Buffer ne les fournit pas (tu peux les ajouter à la main, ils sont conservés). Une valeur à 0 peut vouloir dire « non fournie par le réseau ».",
   "posts": []
 }

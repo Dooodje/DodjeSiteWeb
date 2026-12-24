@@ -30,8 +30,8 @@ export const RESEAUX = {
     emojis: 2,
     hashtags: 1,
     exclamations: 1,
-    rubriques: ['guide', 'actu', 'calcul', 'reflexe', 'calendrier', 'idee-recue', 'arene-deck', 'arene-resultat', 'coulisses', 'ce-jour-la', 'recap', 'pedagogie', 'histoire', 'chiffre', 'article'],
-    courts: ['calcul', 'reflexe'] // 280 caractères maximum, même avec Premium
+    rubriques: ['guide', 'actu', 'calcul', 'idee-recue', 'coulisses', 'ce-jour-la', 'pedagogie', 'histoire', 'chiffre', 'article'],
+    courts: []
   },
   linkedin: {
     label: 'LinkedIn',
@@ -41,13 +41,13 @@ export const RESEAUX = {
     emojis: 2,
     hashtags: 3,
     exclamations: 1,
-    rubriques: ['coulisses', 'guide', 'actu', 'calcul', 'idee-recue', 'pedagogie', 'histoire', 'ce-jour-la', 'arene-resultat', 'chiffre', 'article'],
+    rubriques: ['coulisses', 'guide', 'actu', 'calcul', 'idee-recue', 'pedagogie', 'histoire', 'ce-jour-la', 'chiffre', 'article'],
     courts: []
   }
 }
 
 // Rubriques qui demandent un visuel (le chiffre ou le calendrier doit se voir dans le fil).
-export const AVEC_VISUEL = ['calcul', 'calendrier']
+export const AVEC_VISUEL = ['calcul']
 
 // La valeur d'un post : au moins un chiffre sourcé, une date ou une action concrète.
 const ACTION_RE = /\b(avant le|jusqu'au|à partir du|dès le|demande|vérifie|note|fais|envoie|compare|regarde|garde|signale|ouvre|active|désactive|programme|déclare|résilie|relis)\b/i
@@ -157,6 +157,31 @@ function chiffresNonSources(texte, post) {
   }
   const sansLiens = String(texte).replace(URL_RE, '')
   return factsIn(sansLiens).filter((f) => !dispo.has(norm(f.n))).map((f) => f.raw)
+}
+
+// Un seul post par jour : le choix du sujet doit être justifié (docs/social-methode.md) et le thème doit tourner.
+export function verifierChoix(post, reseau, date, log = journal()) {
+  const err = []
+  const cfg = config()
+  const themes = cfg.themes || []
+  if (!themes.includes(post.theme)) err.push(`theme manquant ou inconnu (${themes.join(', ')})`)
+  else {
+    const ecart = cfg[reseau]?.ecartTheme ?? 0
+    const debut = new Date(new Date(`${date}T12:00:00Z`).getTime() - ecart * 864e5).toISOString().slice(0, 10)
+    const pris = log.find((x) => x.reseau === reseau && x.id !== post.id && x.theme === post.theme && x.date >= debut && x.date < date && ['brouillon', 'programme'].includes(x.statut))
+    if (pris) err.push(`thème « ${post.theme} » déjà traité le ${pris.date} : change de thème (${ecart} jours d'écart)`)
+  }
+  const a = post.analyse || {}
+  const tendances = (a.tendances || []).filter((x) => x.sujet && x.signal && /^https:\/\//.test(x.url || ''))
+  if (tendances.length < 3) err.push(`analyse.tendances : ${tendances.length}/3 (sujet + signal + url https)`)
+  if (String(a.resultats || '').length < 40) err.push('analyse.resultats : dis ce que les chiffres de data/social-stats.json apprennent (ou qu\'ils manquent encore)')
+  const candidats = (a.candidats || []).filter((x) => x.sujet && Number.isFinite(x.note))
+  if (candidats.length < 5) err.push(`analyse.candidats : ${candidats.length}/5 sujets notés (sujet + note sur 25)`)
+  if (String(a.pourquoi || '').length < 40) err.push('analyse.pourquoi : explique pourquoi ce sujet et cet angle battent les autres')
+  const urls = new Set((post.sources || []).map((s) => s.url).filter((u) => /^https:\/\//.test(u || '')))
+  if (post.rubrique !== 'coulisses' && urls.size < 2) err.push(`${urls.size} source(s) https : 2 minimum, sauf pour les coulisses`)
+  if (!post.visuel && !liens(post.texte).length) err.push('visuel obligatoire (kicker + titre) pour un post sans lien')
+  return err
 }
 
 export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}) {
@@ -288,7 +313,7 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
   const comptes = posts.length
   if (comptes > (cfg.maxParJour ?? 4)) errs.push(`${comptes} posts : plafond ${cfg.maxParJour} par jour (data/social-config.json)`)
   const min = cfg.minParJour ?? 1
-  if (comptes < min) errs.push(`${comptes} post(s) : ${min} minimum par jour (data/social-config.json), un post par rubrique de la grille, jamais plusieurs sujets dans un même post`)
+  if (comptes < min) errs.push(`${comptes} post(s) : ${min} minimum par jour (data/social-config.json), jamais plusieurs sujets dans un même post`)
   const avecLien = posts.filter((x) => liens([x.texte, ...(x.fil || [])].join(' ')).length).length
   if (cfg.lienParJour != null && avecLien > cfg.lienParJour) errs.push(`${avecLien} posts avec lien : ${cfg.lienParJour} maximum par jour`)
   if (cfg.liensParSemaine != null && data.date) {
@@ -316,6 +341,7 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
     ids.add(post.id)
     if (post.heure && !(post.heure >= '07:00' && post.heure <= '22:00')) errs.push(`${post.id} : publication entre 07:00 et 22:00`)
     const r = verifierPost(post, reseau, { log, autres: posts })
+    r.err.push(...verifierChoix(post, reseau, data.date, log))
     out.push({ post, ...r })
   }
   const ok = !errs.length && out.every((r) => !r.err.length)
@@ -338,9 +364,14 @@ function sujets(reseau) {
     const deja = (readJson(`content/social/${reseau}/${today}.json`).posts || []).length
     const min = config()[reseau]?.minParJour ?? 1
     if (deja >= min) console.log('⚠ Le fichier du jour existe déjà : arrête-toi.')
-    else console.log(`⚠ Le fichier du jour existe déjà mais n'a que ${deja} post(s) sur ${min} minimum : complète-le. Ne touche pas aux posts déjà là, ajoute les rubriques manquantes de la grille avec de nouveaux id, à des heures encore à venir.`)
+    else console.log(`⚠ Le fichier du jour existe déjà mais n'a que ${deja} post(s) sur ${min} minimum : complète-le. Ne touche pas aux posts déjà là, ajoute les posts manquants avec de nouveaux id, à des heures encore à venir.`)
   }
   const cfg = config()[reseau] || {}
+  if (cfg.creneaux?.length) console.log(`Heure conseillée : ${cfg.creneaux.join(', ')}`)
+  const ecart = cfg.ecartTheme ?? 0
+  const debutTheme = new Date(new Date(`${today}T12:00:00Z`).getTime() - ecart * 864e5).toISOString().slice(0, 10)
+  const themesPris = new Set(log.filter((x) => x.theme && x.date >= debutTheme && x.date < today && ['brouillon', 'programme'].includes(x.statut)).map((x) => x.theme))
+  console.log(`Thèmes permis aujourd'hui : ${(config().themes || []).filter((t) => !themesPris.has(t)).join(', ')}${themesPris.size ? ` (déjà pris : ${[...themesPris].join(', ')})` : ''}`)
   const grille = cfg.grille?.[parisWeekday(today)]
   if (grille) console.log(`Grille du jour : ${grille.map((r, i) => (cfg.creneaux?.[i] ? `${cfg.creneaux[i]} ${r}` : r)).join(', ')}`)
   // L'Arène : le résultat du vendredi reprend le deck publié plus tôt dans la semaine (champ « suite »).
@@ -353,7 +384,7 @@ function sujets(reseau) {
     const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length
     console.log(`Liens vers dodje.fr encore permis aujourd'hui : ${Math.max(0, Math.min(cfg.lienParJour ?? 1, cfg.liensParSemaine - pris))} (${pris}/${cfg.liensParSemaine} sur les 6 derniers jours)`)
   }
-  // Ce qui a marché : data/social-stats.json, rempli chaque lundi (voir docs/social-suivi.md).
+  // Ce qui a marché : data/social-stats.json, relevé chaque jour dans Buffer (scripts/social-buffer.mjs stats).
   const stats = readJson(STATS_PATH, { posts: [] }).posts.filter((s) => s.reseau === reseau && (s.vues || s.interactions || s.clics))
   if (stats.length) {
     const score = (s) => (s.interactions || 0) + 3 * (s.clics || 0)
@@ -365,9 +396,12 @@ function sujets(reseau) {
       r.score += score(s)
     }
     console.log(`\nCe qui a le plus marché (data/social-stats.json, ${stats.length} posts mesurés) : refais plus de ça.`)
-    for (const s of top) console.log(`  ${s.id} [${s.rubrique}] ${s.vues ?? '?'} vues, ${s.interactions ?? '?'} interactions, ${s.clics ?? '?'} clics`)
+    for (const s of top) console.log(`  ${s.id} [${s.rubrique}] ${s.vues ?? '?'} vues, ${s.interactions ?? '?'} interactions, ${s.clics ?? '?'} clics : ${s.accroche || ''}`)
+    const flop = [...stats].filter((s) => Date.now() - new Date(s.date || 0).getTime() > 2 * 864e5).sort((a, b) => score(a) - score(b) || (a.vues || 0) - (b.vues || 0)).slice(0, 5)
+    if (flop.length) console.log('  Ce qui a le moins marché (à ne pas refaire tel quel) :')
+    for (const s of flop) console.log(`  ${s.id} [${s.rubrique}] ${s.vues ?? '?'} vues, ${s.interactions ?? '?'} interactions : ${s.accroche || ''}`)
     console.log(`  Moyenne par rubrique : ${Object.entries(parRubrique).sort((a, b) => b[1].score / b[1].n - a[1].score / a[1].n).map(([r, v]) => `${r} ${Math.round(v.score / v.n)}`).join(', ')}`)
-  }
+  } else console.log('\nAucun résultat mesuré pour ce réseau dans data/social-stats.json : dis-le dans analyse.resultats, n\'invente rien.')
   // L'autre réseau : ses sujets de la semaine sont pris (le contrôle refuse un même sujet sur X et LinkedIn la même semaine).
   const autre = reseau === 'x' ? 'linkedin' : 'x'
   const debutSemaine = new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)

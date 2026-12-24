@@ -1,42 +1,44 @@
 {
-  "_aide": "actif=false arrête l'envoi vers Buffer. mode=auto : les posts sont programmés et partent seuls (mode=brouillon : ils arrivent en brouillon dans Buffer). Voir docs/social-suivi.md. Chaque post apporte une valeur concrète (date, montant, calcul, démarche, piège, idée reçue corrigée) : pas de quiz, pas de blague, pas de question au public. grille : une rubrique = un post, dans l'ordre des créneaux (creneaux). longsMaxParJour : posts de plus de 280 caractères sur X (le court est la règle). liensParSemaine : liens dans le texte des posts, sur 7 jours glissants. utm : les liens vers dodje.fr partent avec ?utm_source=<réseau>&utm_medium=social&utm_campaign=<rubrique>, et le site reporte la source sur les liens des stores. Plus de commentaire automatique sous les posts (clé commentaire absente).",
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=auto : les posts sont programmés et partent seuls (mode=brouillon : ils arrivent en brouillon dans Buffer). Depuis le 24 décembre 2026 : 1 seul post par jour et par réseau, choisi selon docs/social-methode.md (tendances + résultats). Plus de grille par jour : la variété vient des thèmes. ecartTheme : un thème ne revient pas avant ce nombre de jours sur le même réseau. creneaux : heure conseillée, à ajuster selon les résultats. liensParSemaine : sur 7 jours glissants. utm : marqueurs de campagne ajoutés aux liens à l'envoi.",
   "utm": true,
   "x": {
     "actif": true,
     "mode": "auto",
     "premium": true,
-    "maxParJour": 4,
-    "minParJour": 4,
-    "longsMaxParJour": 2,
+    "maxParJour": 1,
+    "minParJour": 1,
+    "ecartTheme": 3,
     "lienParJour": 1,
-    "liensParSemaine": 3,
-    "creneaux": ["08:00", "12:30", "18:00", "21:00"],
-    "grille": {
-      "lundi": ["guide", "calcul", "calendrier", "reflexe"],
-      "mardi": ["guide", "calcul", "idee-recue", "reflexe"],
-      "mercredi": ["guide", "calcul", "arene-deck", "reflexe"],
-      "jeudi": ["guide", "calcul", "coulisses", "reflexe"],
-      "vendredi": ["guide", "calcul", "arene-resultat", "reflexe"],
-      "samedi": ["guide", "calcul", "ce-jour-la", "reflexe"],
-      "dimanche": ["guide", "calcul", "recap", "reflexe"]
-    }
+    "liensParSemaine": 2,
+    "creneaux": [
+      "12:30"
+    ]
   },
   "linkedin": {
     "actif": true,
     "mode": "auto",
-    "maxParJour": 2,
+    "maxParJour": 1,
     "minParJour": 1,
+    "ecartTheme": 3,
     "lienParJour": 1,
     "liensParSemaine": 2,
-    "creneaux": ["08:30", "12:30"],
-    "grille": {
-      "lundi": ["coulisses", "guide"],
-      "mardi": ["idee-recue"],
-      "mercredi": ["guide"],
-      "jeudi": ["coulisses", "calcul"],
-      "vendredi": ["histoire"],
-      "samedi": ["ce-jour-la"],
-      "dimanche": []
-    }
-  }
+    "creneaux": [
+      "09:30"
+    ]
+  },
+  "themes": [
+    "budget",
+    "epargne",
+    "banque",
+    "impots",
+    "travail",
+    "logement",
+    "consommation",
+    "arnaques",
+    "bourse",
+    "crypto",
+    "economie",
+    "histoire",
+    "entrepreneuriat"
+  ]
 }
