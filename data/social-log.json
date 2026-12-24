@@ -1759,5 +1759,33 @@
       "id": "6b2caa2ba67e7d5caa70a078",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-24-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-24",
+    "heure": "09:00",
+    "rubrique": "coulisses",
+    "texte": "En octobre 2026, on a baissé nos prix. Et on a gardé les anciens pour ceux qui n'avaient pas mis l'appli à jour.\n\nAvec la version 1.7.2, on a revu toute la grille des bâtiments de Dodje. Le but : qu'un nouveau joueur avance plus vite au début, avec une première amélioration dès la première semaine.\n\nLe problème, c'est qu'on avait déjà des joueurs en pleine partie. Certains économisaient depuis des jours pour une amélioration précise, avec l'ancien prix en tête. Changer la grille d'un coup, c'était rendre leur plan plus cher du jour au lendemain.\n\nPour une appli qui apprend à faire confiance aux règles de l'argent, changer les règles sous les pieds des gens, c'est la pire des idées.\n\nAlors on a fait cohabiter deux grilles. Le serveur regarde la version de l'appli : jusqu'à la 1.7.1, il applique l'ancien prix. À partir de la 1.7.2, le nouveau. Ça nous a coûté du code en plus. Pour le joueur, c'est invisible, et c'est exactement le but.\n\nLa leçon vaut pour ton projet comme pour ton budget : quand tu changes un prix, un tarif ou une règle, demande-toi qui avait déjà fait ses plans sur l'ancien. Et laisse-leur une date, pas une surprise.\n\nC'est d'ailleurs ce que la loi impose à ton opérateur mobile : te prévenir un mois avant toute hausse.\n\nUne règle qui change sans prévenir, tu la pardonnes une fois. Après, tu pars.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:38:13.220Z",
+    "buffer": {
+      "id": "6b2cafc6f3f624c49fbde012",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-24-li-2",
+    "reseau": "linkedin",
+    "date": "2026-12-24",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "Un placement qui perd 82 %, ce n'est pas 82 % pour revenir à l'équilibre. C'est 452 %.\n\nLe 29 décembre 1989, le Nikkei, l'indice de la Bourse de Tokyo, clôture à 38 915,87 points. En mars 2009, il est à 7 054,98.\n\nLe calcul :\n→ 7 054,98 ÷ 38 915,87 = 0,181, soit une perte de 82 %\n→ pour remonter, il faut 38 915,87 ÷ 7 054,98 = 5,516, soit +452 %\n\nLa perte et le gain ne se compensent jamais à l'identique : -50 % demande +100 %, -82 % demande +452 %. Plus on descend, plus la pente à remonter est raide.\n\nIl a fallu 34 ans et 2 mois pour que le Nikkei repasse son record, le 22 février 2024.\n\nCe que ça change pour toi : regarde la perte maximale que tu peux encaisser, pas seulement le gain espéré. Le point de départ d'un placement, c'est ce que tu peux te permettre de ne pas retrouver tout de suite.\n\nL'histoire complète de la bulle japonaise est sur dodje.fr.\n\nPas un conseil en investissement.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:38:14.809Z",
+    "buffer": {
+      "id": "6b2cafc7f4651c6202d897c6",
+      "status": "scheduled"
+    }
   }
 ]
