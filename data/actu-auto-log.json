@@ -359,6 +359,12 @@
       "date": "2026-12-23",
       "title": "Contrat par téléphone : signature obligatoire en 2027",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "revendre-cadeaux-noel-2026-impot-vinted",
+      "date": "2026-12-24",
+      "title": "Revendre ses cadeaux de Noël 2026 : 0 € d'impôt",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
