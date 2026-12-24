@@ -1,0 +1,139 @@
+{
+  "kind": "blog",
+  "slug": "premiere-declaration-impots-comment-faire",
+  "kicker": "Impôts",
+  "title": "Première déclaration d'impôts : en ligne, même à 0 €",
+  "primaryKeyword": "première déclaration d'impôts",
+  "metaDescription": "Première déclaration d'impôts : tu peux la faire en ligne, même sans revenus. Rattachement, job étudiant exonéré et exemple chiffré pas à pas.",
+  "bluf": "Ta première déclaration d'impôts se fait en ligne sur impots.gouv.fr, même si tu n'as rien gagné. Si tu reçois un courrier, il contient ton numéro fiscal. Sinon, ton service des impôts vérifie ton identité. Tant que tu as moins de 21 ans, ou moins de 25 ans si tu es étudiant, tu peux rester rattaché à tes parents. Ton job étudiant est exonéré jusqu'à 5 405 € pour les revenus de 2025.",
+  "keyFigures": [
+    {
+      "value": "21 ans",
+      "label": "âge limite du rattachement aux parents (25 ans si tu étudies)"
+    },
+    {
+      "value": "5 405 €",
+      "label": "salaires d'un job étudiant exonérés pour les revenus 2025"
+    },
+    {
+      "value": "0",
+      "label": "revenu fiscal de référence à saisir pour créer ton espace"
+    },
+    {
+      "value": "avril 2027",
+      "label": "début de la déclaration des revenus de 2026"
+    }
+  ],
+  "keyPoints": [
+    "Même sans revenus imposables, tu déclares : c'est ce qui te donne un avis de non-imposition.",
+    "Avec le courrier des impôts, tu crées ton espace en ligne grâce à ton numéro fiscal. Au revenu fiscal de référence, tu saisis 0.",
+    "Sans courrier, ton service des impôts vérifie ton identité, puis t'envoie un mail pour créer ton espace.",
+    "Rattaché à tes parents, tu ne déclares rien toi-même : tes revenus vont sur leur déclaration.",
+    "Les salaires d'un job étudiant sont exonérés jusqu'à 5 405 € pour 2025 : tu déclares seulement ce qui dépasse."
+  ],
+  "sections": [
+    {
+      "h2": "Dois-tu faire ta propre déclaration ?",
+      "html": "<p><strong>Tu dois faire ta propre déclaration si tu n'es plus rattaché au foyer fiscal de tes parents.</strong> Selon Service Public, le rattachement reste possible si tu as moins de 21 ans au 1er janvier. Ou moins de 25 ans si tu poursuis tes études. Au-delà, c'est obligatoire : tu déclares seul.</p><p>Si tu as arrêté tes études, Service Public est clair. Passé l'âge du rattachement, <em>tu dois obligatoirement souscrire ta propre déclaration</em>.</p><p>Entre les deux, tu as le choix. Tu peux rester sur la déclaration de tes parents, ou déclarer seul. Ce choix se refait chaque année.</p><p>Un piège classique : croire qu'on n'a rien à faire parce qu'on ne gagne presque rien. D'après Service Public, même non imposable, tu dois déclarer pour recevoir un avis de non-imposition. Ce papier te sera demandé partout : bourse, logement social, aides.</p>"
+    },
+    {
+      "h2": "Rester rattaché à tes parents ou déclarer seul ?",
+      "html": "<p><strong>Rattaché, tu n'as aucune déclaration à remplir : tes revenus s'ajoutent à ceux de tes parents, selon Service Public.</strong> Si tu ne vis plus chez eux, ils indiquent juste ton adresse.</p><p>Pour être rattaché une fois majeur, il faut le demander. D'après impots.gouv.fr, tu remplis et signes une demande sur papier libre. Tes parents doivent l'accepter. Si tes parents sont séparés, tu te rattaches à celui qui te comptait à charge l'année de ta majorité.</p><p>Comment choisir ? Le rattachement donne en général plus de parts à tes parents, donc moins d'impôt pour eux. Mais tes revenus gonflent leur revenu imposable. Si tu as un vrai salaire, déclarer seul peut coûter moins cher à toute la famille.</p><p>Déclarer seul peut aussi t'ouvrir des aides calculées sur tes propres revenus. Le mieux est de faire les deux simulations avec tes parents. Le <a href=\"/outils/calculateur-impot-revenu\">calculateur d'impôt sur le revenu</a> t'aide à comparer.</p>"
+    },
+    {
+      "h2": "Comment créer ton espace sur impots.gouv.fr ?",
+      "html": "<p><strong>Tout dépend d'une question : as-tu reçu un courrier des Finances publiques ?</strong> D'après Service Public, ce courrier arrive en avril si tu as 20 ans et plus et étais rattaché à tes parents l'année passée.</p><ol><li><strong>Tu as le courrier.</strong> Tu crées ton espace avec le numéro fiscal et le numéro d'accès fournis. Pour le revenu fiscal de référence, tu saisis 0, précise impots.gouv.fr.</li><li><strong>Tu n'as pas de courrier.</strong> Ton service des impôts doit vérifier ton identité. Tu donnes ton état civil, une adresse postale et la copie d'une pièce d'identité.</li><li><strong>Après la vérification</strong>, tu reçois un mail. Il te demande ton numéro fiscal et ta date de naissance. Selon impots.gouv.fr, le lien d'activation n'est valable que 8 heures : ne le laisse pas traîner.</li><li><strong>Tu as déjà un numéro fiscal</strong>, par exemple pour une taxe foncière. Tu peux passer par FranceConnect.</li></ol><p>Et si internet bloque vraiment ? Service Public prévoit une déclaration papier si tu ne peux pas déclarer en ligne.</p>"
+    },
+    {
+      "h2": "Que mettre dans ta première déclaration ?",
+      "html": "<p><strong>Tu déclares ton état civil, ton adresse, ta situation de famille et tous les revenus de l'année précédente, selon impots.gouv.fr.</strong> En avril 2027, tu déclareras donc ce que tu as gagné en 2026.</p><p>Les revenus, ce sont surtout tes salaires. Mais aussi les allocations chômage, les revenus d'une micro-entreprise ou d'une location. Pour un premier job, le net imposable figure sur ta fiche de paie de décembre. Notre guide pour <a href=\"/guides/lire-fiche-de-paie-2026\">lire ta fiche de paie</a> t'aide à le trouver.</p><p>Certaines sommes n'ont pas à être déclarées comme imposables. Impots.gouv.fr cite notamment :</p><ul><li>les bourses d'études sur critères sociaux ;</li><li>l'aide personnalisée au logement (APL) ;</li><li>les indemnités des stages obligatoires de moins de 3 mois prévus dans ton cursus.</li></ul><p>Pour l'apprentissage, le salaire est exonéré dans la limite de 21 622 € pour 2025, toujours selon impots.gouv.fr. Tu le déclares en entier, la part exonérée est déduite.</p>"
+    },
+    {
+      "h2": "Job étudiant : combien est exonéré ?",
+      "html": "<p><strong>Les salaires d'un job étudiant sont exonérés jusqu'à trois fois le SMIC mensuel, soit 5 405 € pour les revenus de 2025, selon impots.gouv.fr.</strong> Il faut avoir 25 ans au plus au 1er janvier de l'année d'imposition.</p><p>Tu déclares seulement ce qui dépasse le plafond. Exemple : tu es étudiant et tu as gagné 6 000 € de salaires en 2025. La part à déclarer est de 6 000 - 5 405 = 595 €.</p><table><thead><tr><th>Salaires du job étudiant en 2025</th><th>À déclarer</th></tr></thead><tbody><tr><td>4 000 €</td><td>0 €</td></tr><tr><td>5 405 €</td><td>0 €</td></tr><tr><td>6 000 €</td><td>595 €</td></tr></tbody></table><p>Le plafond suit le SMIC : il change chaque année. Vérifie le montant à jour sur impots.gouv.fr au moment de déclarer. Attention, la déclaration arrive souvent pré-remplie avec la totalité du salaire. C'est à toi de corriger.</p>"
+    },
+    {
+      "h2": "Et après la déclaration ?",
+      "html": "<p><strong>Après ta déclaration, tu reçois un avis d'impôt en été, même si tu ne paies rien.</strong> Garde-le précieusement. C'est ton justificatif de revenus pour un bail, un prêt ou une aide.</p><p>Si tu travailles déjà, l'impôt est prélevé chaque mois sur ton salaire. Sans historique, ton employeur applique un taux par défaut. Ta déclaration permet de calculer ton vrai taux. S'il est plus bas, le trop-perçu te revient.</p><p>Dans Dodje, c'est l'atelier qui représente ton job : ce que tu y gagnes finit dans le moulin et la réserve. Dans la vraie vie, la déclaration est le moment où tu fais le bilan de ton année. Un bon réflexe : noter dès janvier tes revenus de l'année écoulée, avec ton <a href=\"/guides/faire-son-budget\">budget</a>.</p>"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Numéro fiscal",
+      "definition": "Identifiant personnel attribué par les Finances publiques. Il te suit toute ta vie et sert à créer ton espace en ligne."
+    },
+    {
+      "term": "Rattachement",
+      "definition": "Option qui permet à un jeune majeur d'être compté sur la déclaration de ses parents, sous conditions d'âge."
+    },
+    {
+      "term": "Avis de non-imposition",
+      "definition": "Avis d'impôt envoyé quand tu n'as rien à payer. Il prouve tes revenus pour de nombreuses démarches."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment faire sa première déclaration d'impôts sans numéro fiscal ?",
+      "answer": "Adresse-toi à ton service des impôts avec ton état civil, une adresse postale et la copie d'une pièce d'identité. Après vérification, tu reçois un mail pour créer ton espace sur impots.gouv.fr."
+    },
+    {
+      "question": "Faut-il déclarer ses impôts si on n'a pas de revenus ?",
+      "answer": "Oui, si tu n'es plus rattaché à tes parents. Selon Service Public, c'est la seule façon de recevoir un avis de non-imposition."
+    },
+    {
+      "question": "Jusqu'à quel âge peut-on être rattaché à ses parents ?",
+      "answer": "Jusqu'à moins de 21 ans au 1er janvier, ou moins de 25 ans si tu fais des études. Tu dois signer une demande sur papier libre."
+    },
+    {
+      "question": "Quel revenu fiscal de référence mettre pour une première déclaration ?",
+      "answer": "Tu saisis 0. C'est ce qu'indique impots.gouv.fr quand tu crées ton espace avec le courrier reçu."
+    },
+    {
+      "question": "Un job étudiant est-il imposable ?",
+      "answer": "Seulement au-delà de trois SMIC mensuels, soit 5 405 € pour les revenus de 2025. Il faut avoir 25 ans au plus au 1er janvier de l'année d'imposition."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/outils/calculateur-impot-revenu", "label": "Calculateur d'impôt sur le revenu" },
+    { "href": "/guides/lire-fiche-de-paie-2026", "label": "Comment lire sa fiche de paie" },
+    { "href": "/actualites/bareme-impot-2027-tranches-2-2-revenus-2026", "label": "Barème de l'impôt 2027" },
+    { "href": "/guides/etudiants-france-2026", "label": "Finance étudiant en France" },
+    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : première déclaration de revenus",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F369",
+      "extrait": "Vous devez obligatoirement souscrire votre propre déclaration de revenus. Vous devez créer votre espace Finances publiques en ligne avec le numéro fiscal et le numéro d'accès fournis. Ajoutez un revenu fiscal de référence égal à 0. Une vérification de votre identité est nécessaire : votre état civil, une adresse postale, copie d'une pièce d'identité. Courrier en avril si vous avez 20 ans et plus et étiez rattaché au foyer fiscal de vos parents. La déclaration 2027 des revenus de 2026 débutera en avril 2027. Si vous n'êtes pas imposable, vous devez tout de même effectuer une déclaration pour recevoir un avis de non-imposition. Si vous ne pouvez pas déclarer vos revenus en ligne, vous devez déposer une déclaration de revenus papier."
+    },
+    {
+      "label": "Service Public : revenus et rattachement d'un enfant majeur",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3085",
+      "extrait": "Rattachement possible si vous êtes âgé de moins de 21 ans au 1er janvier 2025. Vous ne pouvez donc pas être rattaché si vous êtes né avant le 1er janvier 2004. Étudiant de moins de 25 ans au 1er janvier 2025 : rattachement possible. Vos revenus doivent être intégrés à la déclaration de revenus de vos parents. Si vous ne vivez pas avec vos parents, ils doivent indiquer votre adresse dans leur déclaration."
+    },
+    {
+      "label": "impots.gouv.fr : c'est ma première déclaration, que dois-je déclarer ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/cest-ma-premiere-declaration-que-dois-je-declarer",
+      "extrait": "Vous devez déclarer votre état civil, votre adresse personnelle, votre situation de famille et tous les revenus que vous avez perçus en 2025. Si vous travaillez en plus de vos études, vos revenus sont exonérés tant qu'ils ne dépassent pas trois fois le SMIC mensuel, soit 5 405 € pour 2025. Les indemnités des stages obligatoires de moins de 3 mois. Les salaires perçus dans le cadre de votre apprentissage, dans la limite annuelle fixée (21 622 € pour 2025). Les bourses d'études accordées suivant des critères sociaux. L'aide personnalisée au logement (APL)."
+    },
+    {
+      "label": "impots.gouv.fr : mon enfant est étudiant, ses revenus sont-ils imposables ?",
+      "url": "https://www.impots.gouv.fr/particulier/questions/mon-enfant-est-etudiant-les-revenus-quil-percus-sont-ils-imposables",
+      "extrait": "À condition d'avoir 25 ans au plus tard le 1er janvier de l'année d'imposition. L'exonération est plafonnée à trois fois le montant mensuel du SMIC (soit 5 405 € pour les revenus perçus en 2025)."
+    },
+    {
+      "label": "impots.gouv.fr : puis-je déclarer en ligne pour ma première déclaration ?",
+      "url": "https://www.impots.gouv.fr/toutes-les-questions/particulier/puis-je-declarer-en-ligne-pour-ma-premiere-declaration-de-revenus",
+      "extrait": "Créez votre espace avec le numéro fiscal et le numéro d'accès figurant sur le courrier. Pour le revenu fiscal de référence, indiquez 0. Sans courrier, faites vérifier votre identité par votre centre des Finances publiques. Vous recevrez un mail et devrez cliquer sur le lien d'activation dans un délai de 8 heures. Si vous avez déjà un numéro fiscal, vous pouvez utiliser FranceConnect."
+    },
+    {
+      "label": "impots.gouv.fr : conditions de rattachement d'un enfant majeur",
+      "url": "https://www.impots.gouv.fr/particulier/questions/jai-un-enfant-celibataire-majeur-quelles-sont-les-conditions-pour-le-rattacher",
+      "extrait": "S'il était âgé de moins de 21 ans au 1er janvier 2025 (né du 1-1-2004 au 31-12-2006), ou s'il était âgé de moins de 25 ans au 1er janvier 2025 et poursuivait ses études. Chaque enfant doit remplir et signer une demande de rattachement sur papier libre. Il ne peut demander son rattachement qu'au parent qui le compte à charge au premier janvier de l'année de sa majorité."
+    }
+  ],
+  "calculs": [
+    "6 000 € de salaires de job étudiant - 5 405 € exonérés = 595 € à déclarer",
+    "4 000 € de salaires de job étudiant, sous le plafond de 5 405 € = 0 € à déclarer"
+  ]
+}

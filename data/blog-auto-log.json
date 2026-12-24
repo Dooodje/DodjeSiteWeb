@@ -213,6 +213,12 @@
       "date": "2026-12-22",
       "title": "Découvert bancaire : frais max 8 € et 80 € par mois",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "premiere-declaration-impots-comment-faire",
+      "date": "2026-12-24",
+      "title": "Première déclaration d'impôts : en ligne, même à 0 €",
+      "engine": "claude-scheduled"
     }
   ]
 }
