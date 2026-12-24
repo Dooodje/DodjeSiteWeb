@@ -1703,5 +1703,61 @@
       "id": "6b2b5e3fc966e5f43c0ebdec",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-24-x-1",
+    "reseau": "x",
+    "date": "2026-12-24",
+    "heure": "08:30",
+    "rubrique": "guide",
+    "texte": "Un pull trop petit déballé demain : tu peux le revendre sans payer un euro d'impôt. Service Public le dit, l'argent tiré de la vente de biens dont tu te débarrasses n'est pas imposable.\n\nLe seul cas taxé : un objet vendu plus de 5 000 € et plus cher que son prix d'achat, 19 % sur la plus-value. Bijoux et objets d'art : 6 %, à déclarer dans le mois.\n\nVinted prévient le fisc à partir de 30 ventes ou de 2 000 € de gains dans l'année. C'est une information, pas un impôt : 35 vêtements à 15 €, soit 525 €, déclenchent l'envoi, et pourtant 0 € à payer.\n\nCe que tu fais : garde une capture de chaque annonce. Et avant de vendre, demande l'échange : en boutique, il n'y a pas de droit à l'échange, c'est au bon vouloir de l'enseigne, ticket en main. En ligne, tu as 14 jours pour te rétracter.\n\nhttps://dodje.fr/actualites/revendre-cadeaux-noel-2026-impot-vinted",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:14:17.942Z",
+    "buffer": {
+      "id": "6b2caa2aa67e7d5caa70a076",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-24-x-2",
+    "reseau": "x",
+    "date": "2026-12-24",
+    "heure": "12:30",
+    "rubrique": "calcul",
+    "texte": "45,30 €, c'est ce qu'un revendeur espère tirer en moyenne d'un cadeau d'occasion.\n\nPour que ton Livret A (1,7 %) te rapporte autant en un an, il faut y laisser 2 665 € : 45,30 ÷ 0,017.\n\nRevendre un cadeau inutile vaut un an d'intérêts sur 2 665 €.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:14:18.449Z",
+    "buffer": {
+      "id": "6b2caa2bfbf01ead73eff68e",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-24-x-3",
+    "reseau": "x",
+    "date": "2026-12-24",
+    "heure": "18:00",
+    "rubrique": "coulisses",
+    "texte": "« Je regarde mon solde, donc je sais où j'en suis. » C'est l'idée reçue qu'on a voulu casser avec l'onglet Patrimoine de Dodje.\n\nTon solde est la photo d'un seul compte. Ta fortune brute, c'est tout : l'argent liquide, l'épargne, les placements, l'immobilier. Dans l'appli, l'onglet Patrimoine les met sur un seul écran, avec une courbe, puis trois vues : Actifs (ce que tu possèdes), Revenus (ce que ça te rapporte par jour), Dépenses (ce que ça te coûte par jour).\n\nCe qu'on a appris en le construisant : les revenus et les coûts sont des estimations par jour, aux taux du moment. On n'a pas le journal de chaque euro, mais l'ordre de grandeur suffit pour décider.\n\nÀ faire chez toi, un quart d'heure, une fois par mois : trois lignes. Ce que tu possèdes (comptes, livrets, placements). Ce que ça te rapporte. Ce que ça te coûte (frais de compte, abonnements). Puis compare avec le mois d'avant.\n\nDans l'appli, l'onglet est en lecture seule : pour agir, un bouton « Gérer » t'envoie dans le bâtiment. D'abord regarder, ensuite décider.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:14:19.389Z",
+    "buffer": {
+      "id": "6b2caa2bb187c1e57c9cb82f",
+      "status": "scheduled"
+    }
+  },
+  {
+    "id": "2026-12-24-x-4",
+    "reseau": "x",
+    "date": "2026-12-24",
+    "heure": "21:00",
+    "rubrique": "reflexe",
+    "texte": "Entre le 25 et le 31 décembre 2025, les annonces de cadeaux non désirés ont bondi de 283 %. Ton pull sera noyé dans la masse.\n\nRéflexe : poste ton annonce début janvier, pas le lendemain de Noël. D'ici là, garde l'étiquette et prends des photos nettes.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-24T05:14:19.526Z",
+    "buffer": {
+      "id": "6b2caa2ba67e7d5caa70a078",
+      "status": "scheduled"
+    }
   }
 ]
