@@ -3,6 +3,8 @@
 Objectif : **un seul post par jour, tous les jours, mais le meilleur possible**. Tu analyses les tendances et les résultats, tu mets plusieurs sujets en concurrence, tu creuses le gagnant.
 Tu travailles seul et le post part seul à son heure (`"mode": "auto"` dans `data/social-config.json`) : écris-le comme s'il était publié tel quel.
 
+**Ce document fait foi** (demande du fondateur, 24 décembre 2026) : si le message de la tâche parle encore de 2 ou 4 posts, ou d'une grille du jour, c'est l'ancienne version. Écris un seul post.
+
 ## 1. Préparer
 
 1. Le dépôt GitHub `Dooodje/DodjeSiteWeb` doit être disponible avec droit d'écriture. S'il ne l'est pas, ajoute-le (outil `add_repo`, owner `Dooodje`, repo `DodjeSiteWeb`, access `push`) puis clone-le (`git clone --depth 50`). Sinon `git pull --rebase origin main`.
