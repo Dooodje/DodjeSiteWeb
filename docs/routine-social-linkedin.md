@@ -15,7 +15,7 @@ Tu travailles seul et le post part seul à son heure (`"mode": "auto"` dans `dat
 ## 2. Choisir le sujet
 
 Suis les étapes 1 à 4 de `docs/social-methode.md` : résultats, tendances, 5 sujets notés, recherche approfondie.
-- Le public de LinkedIn : des salariés, des indépendants et des entrepreneurs. Travail, salaire, entreprise, économie, histoire, coulisses de Dodje. `coulisses` une fois par semaine au plus, et seulement avec une leçon réutilisable.
+- Le public de LinkedIn : des salariés, des indépendants et des entrepreneurs. Travail, salaire, entreprise, économie, histoire, coulisses de Dodje. `coulisses` jusqu'à deux fois par semaine (parmi les plus vues et commentées en décembre 2026), toujours avec une leçon réutilisable.
 - **Jamais un sujet que X a traité cette semaine**, ni deux fois le même sujet en 60 jours (le contrôle compare).
 - Les articles de dodje.fr (`content/actualites/`, `content/histoire/`) sont des pistes et des sources vérifiées, pas une obligation. Le post n'est jamais un simple résumé d'article.
 - Rubriques permises : la liste `rubriques` de `scripts/social.mjs`. Pas de quiz, pas de blague, pas de question au public, pas de fiche produit.
