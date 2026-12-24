@@ -1,4 +1,2486 @@
 {
   "_aide": "Rempli automatiquement une fois par jour depuis Buffer (scripts/social-buffer.mjs stats, workflow « Réseaux sociaux (Buffer) »). interactions = réactions + commentaires + republications + partages + enregistrements. clics = null si Buffer ne les fournit pas (tu peux les ajouter à la main, ils sont conservés). Une valeur à 0 peut vouloir dire « non fournie par le réseau ».",
-  "posts": []
+  "posts": [
+    {
+      "id": "2026-11-30-x-1",
+      "reseau": "x",
+      "date": "2026-11-30",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "accroche": "Les prix montent moins vite en novembre : 2,9 % sur un an, contre 3,4 % en octobre. Ce que ça change pour ton ",
+      "vues": 66,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 3.03,
+        "reposts": 0,
+        "impressions": 66,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-11-30-x-2",
+      "reseau": "x",
+      "date": "2026-11-30",
+      "heure": "18:30",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 25 ans, un 30 novembre, l'Argentine vivait sa dernière journée avant le gel des comptes bancaires. Les ",
+      "vues": 39,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 2.56,
+        "reposts": 0,
+        "impressions": 39,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-11-30-x-3",
+      "reseau": "x",
+      "date": "2026-11-30",
+      "heure": "20:30",
+      "rubrique": "quiz",
+      "accroche": "Petit quiz. En juin 2015, pendant la crise, les banques grecques ont limité les retraits aux distributeurs à :",
+      "vues": 48,
+      "interactions": 3,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 6.25,
+        "reposts": 1,
+        "impressions": 48,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-12-01-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-01",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "accroche": "Tape « dodje » sur Google. Il te répond « dodge ».",
+      "vues": 211,
+      "interactions": 12,
+      "clics": null,
+      "mesures": {
+        "reactions": 7,
+        "comments": 0,
+        "engagementRate": 7.5829383886255926,
+        "impressions": 211,
+        "reach": 135,
+        "shares": 5
+      },
+      "releveLe": "2026-12-24T11:28:37.723Z"
+    },
+    {
+      "id": "2026-12-01-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-01",
+      "heure": "12:30",
+      "rubrique": "pedagogie",
+      "accroche": "1 000 € sur un Livret A, c'est 17 € d'intérêts sur un an. Et 12 € de pouvoir d'achat en moins.",
+      "vues": 31,
+      "interactions": 2,
+      "clics": null,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 6.451612903225806,
+        "impressions": 31,
+        "reach": 20,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.685Z"
+    },
+    {
+      "id": "2026-12-01-x-1",
+      "reseau": "x",
+      "date": "2026-12-01",
+      "heure": "08:15",
+      "rubrique": "guide",
+      "accroche": "Prime de Noël 2026 : elle part à partir du mardi 15 décembre. Ce qu'il faut savoir pour ne pas stresser devant",
+      "vues": 259,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 1.16,
+        "reposts": 0,
+        "impressions": 259,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-12-01-x-3",
+      "reseau": "x",
+      "date": "2026-12-01",
+      "heure": "18:00",
+      "rubrique": "quiz",
+      "accroche": "Petit quiz.",
+      "vues": 22,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 4.55,
+        "reposts": 0,
+        "impressions": 22,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-21T14:24:46.436Z"
+    },
+    {
+      "id": "2026-12-01-x-4",
+      "reseau": "x",
+      "date": "2026-12-01",
+      "heure": "21:00",
+      "rubrique": "coulisses",
+      "accroche": "Problème du jour : quand tu tapes « dodje » sur Google, il te propose « dodge ». Les pick-up américains.",
+      "vues": 38,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 5.26,
+        "reposts": 0,
+        "impressions": 38,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-21T14:24:46.435Z"
+    },
+    {
+      "id": "2026-12-01-x-5",
+      "reseau": "x",
+      "date": "2026-12-01",
+      "heure": "10:15",
+      "rubrique": "reponse-quiz",
+      "accroche": "Réponse au quiz d'hier soir : A, 60 € par jour.",
+      "vues": 22,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 9.09,
+        "reposts": 0,
+        "impressions": 22,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-12-01-x-6",
+      "reseau": "x",
+      "date": "2026-12-01",
+      "heure": "12:30",
+      "rubrique": "ce-jour-la",
+      "accroche": "Le 1er décembre 1913, Henry Ford lance une idée qui fait encore baisser le prix de presque tout ce que tu achè",
+      "vues": 18,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 5.56,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-20T15:24:37.707Z"
+    },
+    {
+      "id": "2026-12-02-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-02",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "accroche": "Il y a 25 ans jour pour jour, la 7e entreprise des États-Unis faisait faillite.",
+      "vues": 73,
+      "interactions": 5,
+      "clics": null,
+      "mesures": {
+        "reactions": 5,
+        "comments": 0,
+        "engagementRate": 10.95890410958904,
+        "impressions": 73,
+        "reach": 43,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.692Z"
+    },
+    {
+      "id": "2026-12-02-x-1",
+      "reseau": "x",
+      "date": "2026-12-02",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "accroche": "Il y a 25 ans jour pour jour, la 7e entreprise des États-Unis faisait faillite. Ses salariés ont tout perdu de",
+      "vues": 20,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 5,
+        "reposts": 0,
+        "impressions": 20,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-02T10:21:27.240Z"
+    },
+    {
+      "id": "2026-12-02-x-2",
+      "reseau": "x",
+      "date": "2026-12-02",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "accroche": "Chèque énergie 2026 pas reçu ? Il te reste jusqu'au 31 décembre pour le demander. Ce qu'il faut savoir 👇",
+      "vues": 26,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.85,
+        "reposts": 0,
+        "impressions": 26,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-22T13:24:57.414Z"
+    },
+    {
+      "id": "2026-12-02-x-3",
+      "reseau": "x",
+      "date": "2026-12-02",
+      "heure": "19:30",
+      "rubrique": "quiz",
+      "accroche": "Petit quiz.",
+      "vues": 14,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 7.14,
+        "reposts": 0,
+        "impressions": 14,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-22T13:24:57.414Z"
+    },
+    {
+      "id": "2026-12-03-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-03",
+      "heure": "08:30",
+      "rubrique": "appli",
+      "accroche": "Pourquoi notre île a un moulin, un phare et une foreuse.",
+      "vues": 120,
+      "interactions": 8,
+      "clics": null,
+      "mesures": {
+        "reactions": 7,
+        "comments": 0,
+        "engagementRate": 6.666666666666667,
+        "impressions": 120,
+        "reach": 77,
+        "shares": 1
+      },
+      "releveLe": "2026-12-24T11:28:37.717Z"
+    },
+    {
+      "id": "2026-12-03-x-1",
+      "reseau": "x",
+      "date": "2026-12-03",
+      "heure": "08:30",
+      "rubrique": "reponse-quiz",
+      "accroche": "Réponse au quiz d'hier : C, 1,8 million.",
+      "vues": 16,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 6.25,
+        "reposts": 0,
+        "impressions": 16,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-22T13:24:57.414Z"
+    },
+    {
+      "id": "2026-12-03-x-2",
+      "reseau": "x",
+      "date": "2026-12-03",
+      "heure": "10:45",
+      "rubrique": "guide",
+      "accroche": "Ton taux de prélèvement à la source modulé s'arrête le 31 décembre. Sans action de ta part, ta paie de janvier",
+      "vues": 31,
+      "interactions": 1,
+      "clics": 2,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 12.9,
+        "reposts": 0,
+        "impressions": 31,
+        "clicks": 2
+      },
+      "releveLe": "2026-12-22T13:24:57.414Z"
+    },
+    {
+      "id": "2026-12-03-x-3",
+      "reseau": "x",
+      "date": "2026-12-03",
+      "heure": "13:00",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 13 ans jour pour jour, une grande ville américaine a obtenu le droit de faire faillite. Detroit, 18,5 m",
+      "vues": 20,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 10,
+        "reposts": 0,
+        "impressions": 20,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-22T13:24:57.414Z"
+    },
+    {
+      "id": "2026-12-03-x-4",
+      "reseau": "x",
+      "date": "2026-12-03",
+      "heure": "17:00",
+      "rubrique": "idee-recue",
+      "accroche": "« Je mets 1 000 € sur mon Livret A le 20, ça rapporte dès le lendemain. » Non.",
+      "vues": 15,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 6.67,
+        "reposts": 0,
+        "impressions": 15,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-23T12:25:06.448Z"
+    },
+    {
+      "id": "2026-12-03-x-5",
+      "reseau": "x",
+      "date": "2026-12-03",
+      "heure": "21:00",
+      "rubrique": "coulisses",
+      "accroche": "Changer les règles d'un jeu en pleine partie, c'est le meilleur moyen de se fâcher avec tout le monde. Même qu",
+      "vues": 15,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 6.67,
+        "reposts": 0,
+        "impressions": 15,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-23T12:25:06.448Z"
+    },
+    {
+      "id": "2026-12-04-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-04",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "accroche": "Sur dodje.fr, un article ne peut pas sortir s'il contient un chiffre sans source.",
+      "vues": 154,
+      "interactions": 3,
+      "clics": null,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 2.5974025974025974,
+        "impressions": 154,
+        "reach": 116,
+        "shares": 1
+      },
+      "releveLe": "2026-12-24T11:28:37.704Z"
+    },
+    {
+      "id": "2026-12-04-x-1",
+      "reseau": "x",
+      "date": "2026-12-04",
+      "heure": "08:45",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 8 ans jour pour jour, un tweet a aidé à faire perdre près de 800 points au Dow Jones en une séance. Com",
+      "vues": 49,
+      "interactions": 4,
+      "clics": 0,
+      "mesures": {
+        "reactions": 2,
+        "comments": 1,
+        "engagementRate": 8.16,
+        "reposts": 1,
+        "impressions": 49,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-23T12:25:06.448Z"
+    },
+    {
+      "id": "2026-12-04-x-2",
+      "reseau": "x",
+      "date": "2026-12-04",
+      "heure": "12:30",
+      "rubrique": "pedagogie",
+      "accroche": "Ton placement perd 50 %, puis regagne 50 %. Tu es revenu à zéro ? Non. Le calcul qui explique pourquoi une chu",
+      "vues": 13,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 7.69,
+        "reposts": 0,
+        "impressions": 13,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.415Z"
+    },
+    {
+      "id": "2026-12-04-x-3",
+      "reseau": "x",
+      "date": "2026-12-04",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "accroche": "Si tu as un compte Revolut en France, ta banque a changé de pays depuis mercredi. Ce que ça change pour ton ar",
+      "vues": 398,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 0.75,
+        "reposts": 0,
+        "impressions": 398,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-04-x-4",
+      "reseau": "x",
+      "date": "2026-12-04",
+      "heure": "20:45",
+      "rubrique": "blague",
+      "accroche": "Ma résolution de décembre : « Je ne dépense plus rien jusqu'à Noël. »",
+      "vues": 16,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 6.25,
+        "reposts": 0,
+        "impressions": 16,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-05-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-05",
+      "heure": "08:30",
+      "rubrique": "appli",
+      "accroche": "Dans l'Arène de Dodje, tu paies pour jouer. Exprès.",
+      "vues": 102,
+      "interactions": 5,
+      "clics": null,
+      "mesures": {
+        "reactions": 5,
+        "comments": 0,
+        "engagementRate": 5.88235294117647,
+        "impressions": 102,
+        "reach": 83,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.710Z"
+    },
+    {
+      "id": "2026-12-05-x-1",
+      "reseau": "x",
+      "date": "2026-12-05",
+      "heure": "08:30",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 30 ans jour pour jour, le patron de la banque centrale américaine a prononcé deux mots à la télé. Tokyo",
+      "vues": 28,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.57,
+        "reposts": 0,
+        "impressions": 28,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-05-x-2",
+      "reseau": "x",
+      "date": "2026-12-05",
+      "heure": "12:30",
+      "rubrique": "quiz",
+      "accroche": "Petit quiz.",
+      "vues": 27,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.7,
+        "reposts": 0,
+        "impressions": 27,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-05-x-3",
+      "reseau": "x",
+      "date": "2026-12-05",
+      "heure": "16:30",
+      "rubrique": "appli",
+      "accroche": "Dans Dodje, l'onglet Patrimoine te montre ta fortune sous forme de courbe, pas d'un chiffre isolé. Comment le ",
+      "vues": 28,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.57,
+        "reposts": 0,
+        "impressions": 28,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-05-x-4",
+      "reseau": "x",
+      "date": "2026-12-05",
+      "heure": "21:00",
+      "rubrique": "reponse-quiz",
+      "accroche": "Réponse au quiz de midi : C, 46 %.",
+      "vues": 22,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 4.55,
+        "reposts": 0,
+        "impressions": 22,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-06-x-1",
+      "reseau": "x",
+      "date": "2026-12-06",
+      "heure": "09:00",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 13 ans jour pour jour, deux ingénieurs ont lancé une crypto pour se moquer des cryptos. Elle a fini par",
+      "vues": 47,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 4.26,
+        "reposts": 0,
+        "impressions": 47,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-06-x-2",
+      "reseau": "x",
+      "date": "2026-12-06",
+      "heure": "13:00",
+      "rubrique": "histoire",
+      "accroche": "Un morceau de métal posé au sommet d'un monument, le 6 décembre 1884, valait plus cher que de l'argent. Aujour",
+      "vues": 31,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.23,
+        "reposts": 0,
+        "impressions": 31,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-06-x-3",
+      "reseau": "x",
+      "date": "2026-12-06",
+      "heure": "19:30",
+      "rubrique": "blague",
+      "accroche": "Mon budget « loisirs » en décembre : 40 €.",
+      "vues": 29,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.45,
+        "reposts": 0,
+        "impressions": 29,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-07-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-07",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "accroche": "En décembre 2025, on a supprimé la moitié de Dodje. En un seul commit.",
+      "vues": 58,
+      "interactions": 3,
+      "clics": null,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 6.896551724137931,
+        "impressions": 58,
+        "reach": 35,
+        "shares": 1
+      },
+      "releveLe": "2026-12-24T11:28:37.753Z"
+    },
+    {
+      "id": "2026-12-07-x-1",
+      "reseau": "x",
+      "date": "2026-12-07",
+      "heure": "08:30",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 32 ans hier, un comté américain qui gérait 7,5 milliards de dollars se déclarait en faillite. Son tréso",
+      "vues": 116,
+      "interactions": 7,
+      "clics": 0,
+      "mesures": {
+        "reactions": 3,
+        "comments": 1,
+        "engagementRate": 7.76,
+        "reposts": 3,
+        "impressions": 116,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-07-x-2",
+      "reseau": "x",
+      "date": "2026-12-07",
+      "heure": "12:30",
+      "rubrique": "quiz",
+      "accroche": "Petit quiz.",
+      "vues": 71,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 2.82,
+        "reposts": 0,
+        "impressions": 71,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-07-x-3",
+      "reseau": "x",
+      "date": "2026-12-07",
+      "heure": "16:30",
+      "rubrique": "actu",
+      "accroche": "Ta prime de partage de la valeur : versée avant le 31 décembre, pas d'impôt ni de CSG. En janvier, elle peut t",
+      "vues": 34,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 2.94,
+        "reposts": 0,
+        "impressions": 34,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-07-x-4",
+      "reseau": "x",
+      "date": "2026-12-07",
+      "heure": "21:00",
+      "rubrique": "reponse-quiz",
+      "accroche": "Réponse au quiz de midi : B.",
+      "vues": 64,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 3.13,
+        "reposts": 0,
+        "impressions": 64,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-08-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-08",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Ta prime de janvier peut te coûter environ 200 € de plus qu'une prime versée en décembre. Voici pourquoi.",
+      "vues": 30,
+      "interactions": 1,
+      "clics": null,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 16.666666666666664,
+        "impressions": 30,
+        "reach": 14,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.722Z"
+    },
+    {
+      "id": "2026-12-08-x-1",
+      "reseau": "x",
+      "date": "2026-12-08",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Ton virement du 24 décembre risque de dormir jusqu'au 28. Les dates à noter pour ne pas payer tes cadeaux en r",
+      "vues": 90,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 1.11,
+        "reposts": 0,
+        "impressions": 90,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-08-x-2",
+      "reseau": "x",
+      "date": "2026-12-08",
+      "heure": "12:30",
+      "rubrique": "ce-jour-la",
+      "accroche": "Il y a 33 ans jour pour jour, trois pays ont décidé de supprimer presque toutes leurs taxes à la frontière. Ça",
+      "vues": 27,
+      "interactions": 3,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 11.11,
+        "reposts": 1,
+        "impressions": 27,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-08-x-3",
+      "reseau": "x",
+      "date": "2026-12-08",
+      "heure": "16:30",
+      "rubrique": "appli",
+      "accroche": "Dans Dodje, ta banque te prend des frais. Exprès.",
+      "vues": 25,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 4,
+        "reposts": 0,
+        "impressions": 25,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-08-x-4",
+      "reseau": "x",
+      "date": "2026-12-08",
+      "heure": "20:45",
+      "rubrique": "blague",
+      "accroche": "Moi en novembre : « Cette année, je fais mes cadeaux de Noël à l'avance, sans stress. »",
+      "vues": 129,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 1.55,
+        "reposts": 0,
+        "impressions": 129,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-09-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-09",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "En 2025, 1,8 million de foyers avaient droit au chèque énergie sans le recevoir. Tu as 22 jours pour réclamer ",
+      "vues": 29,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 3.4482758620689653,
+        "impressions": 29,
+        "reach": 17,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.689Z"
+    },
+    {
+      "id": "2026-12-09-x-1",
+      "reseau": "x",
+      "date": "2026-12-09",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Si tu pars en PVT Australie, la 2e année change au 1er mars 2027 : 120 jours de travail régional, contre 88 au",
+      "vues": 102,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 102,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-09-x-2",
+      "reseau": "x",
+      "date": "2026-12-09",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Binance France prélève 0,025 % par mois sur les actifs restés sur ton compte, minimum 10 USDC.",
+      "vues": 27,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 27,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-09-x-3",
+      "reseau": "x",
+      "date": "2026-12-09",
+      "heure": "18:00",
+      "rubrique": "actu",
+      "accroche": "Tes titres-restaurant paient tous tes courses alimentaires, pâtes et riz compris, mais seulement jusqu'au 31 d",
+      "vues": 39,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 39,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-09-x-4",
+      "reseau": "x",
+      "date": "2026-12-09",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un compte Binance France avec quelques actifs dessus ? Avant le 31 décembre 2026, transfère-les vers une plate",
+      "vues": 29,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 29,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-10-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-10",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "accroche": "Dans Dodje, tu peux avoir tout l'argent du jeu, ton phare reste au niveau 1 tant que tu n'as pas fait les leço",
+      "vues": 21,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 4.761904761904762,
+        "impressions": 21,
+        "reach": 8,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.701Z"
+    },
+    {
+      "id": "2026-12-10-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-10",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "L'inflation est à 2,9 %. Ton panier de fruits et légumes, lui, a pris 9,4 %.",
+      "vues": 18,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 18,
+        "reach": 16,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.718Z"
+    },
+    {
+      "id": "2026-12-10-x-1",
+      "reseau": "x",
+      "date": "2026-12-10",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le Navigo mois passe de 90,80 € à 93,40 € au 1er janvier. L'annuel franchit pour la première fois les 1 000 € ",
+      "vues": 56,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 56,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-10-x-2",
+      "reseau": "x",
+      "date": "2026-12-10",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "-89 % en bourse : pour revenir à zéro, il ne faut pas +89 %.",
+      "vues": 33,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 33,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-10-x-3",
+      "reseau": "x",
+      "date": "2026-12-10",
+      "heure": "18:00",
+      "rubrique": "coulisses",
+      "accroche": "Une leçon par mois, même excellente, tu l'as oubliée avant la suivante. C'est en faisant ce calcul qu'on a cha",
+      "vues": 23,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 23,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-10-x-4",
+      "reseau": "x",
+      "date": "2026-12-10",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un retrait de ton Livret A pour les cadeaux de Noël ? Attends le 16 décembre.",
+      "vues": 41,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 41,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-11-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-11",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "accroche": "85 dévaluations en 23 ans. Voilà l'état de la monnaie française quand le franc est né, début décembre 1360.",
+      "vues": 11,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 11,
+        "reach": 9,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.683Z"
+    },
+    {
+      "id": "2026-12-11-x-1",
+      "reseau": "x",
+      "date": "2026-12-11",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Euro numérique : accord européen dans la nuit du 9 au 10 décembre. Émission visée en 2029, plafond autour de 3",
+      "vues": 53,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 53,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-11-x-2",
+      "reseau": "x",
+      "date": "2026-12-11",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "« 5 % par mois, c'est que 5 %. » Sur 12 mois, 1 000 € deviennent 1 796 €.",
+      "vues": 18,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-11-x-3",
+      "reseau": "x",
+      "date": "2026-12-11",
+      "heure": "18:00",
+      "rubrique": "histoire",
+      "accroche": "Le 11 décembre 2008, Bernard Madoff est arrêté à New York. La veille, il a avoué à ses proches que son fonds é",
+      "vues": 18,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-11-x-4",
+      "reseau": "x",
+      "date": "2026-12-11",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Avant d'envoyer de l'argent à une plateforme de placement, vérifie-la sur la liste noire de l'AMF et sur I-SCA",
+      "vues": 18,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-12-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-12",
+      "heure": "09:00",
+      "rubrique": "ce-jour-la",
+      "accroche": "53,3 millions de sachets de pièces vendus en cinq jours, à la mi-décembre 2001. Pour apprendre à compter en eu",
+      "vues": 16,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 16,
+        "reach": 11,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.707Z"
+    },
+    {
+      "id": "2026-12-12-x-1",
+      "reseau": "x",
+      "date": "2026-12-12",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Ton forfait mobile ou ta box vient d'augmenter de 3 ou 4 € par mois ? Tu peux partir sans payer un centime, mê",
+      "vues": 43,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 43,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-12-x-2",
+      "reseau": "x",
+      "date": "2026-12-12",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "3 abonnements à 9,99 € par mois, ça passe inaperçu sur le relevé.",
+      "vues": 18,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-12-x-3",
+      "reseau": "x",
+      "date": "2026-12-12",
+      "heure": "18:00",
+      "rubrique": "ce-jour-la",
+      "accroche": "Les 15 et 16 décembre 1995, à Madrid (à 3 jours près), les dirigeants européens doivent trancher une question ",
+      "vues": 15,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 15,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-12-x-4",
+      "reseau": "x",
+      "date": "2026-12-12",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Changer d'opérateur en gardant ton numéro : appelle le 3179 (gratuit depuis un mobile), tu reçois ton code RIO",
+      "vues": 12,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 12,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-13-x-1",
+      "reseau": "x",
+      "date": "2026-12-13",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Mardi 5 janvier 2027 : premier paiement de la Caf de l'année. Voici les 11 autres dates, et le piège d'un loye",
+      "vues": 23,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 23,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-13-x-2",
+      "reseau": "x",
+      "date": "2026-12-13",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Le Navigo annuel coûte 11 mois, pas 12.",
+      "vues": 23,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 23,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-13-x-3",
+      "reseau": "x",
+      "date": "2026-12-13",
+      "heure": "18:00",
+      "rubrique": "recap",
+      "accroche": "Trois infos argent de la semaine à garder.",
+      "vues": 38,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 5.26,
+        "reposts": 0,
+        "impressions": 38,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.414Z"
+    },
+    {
+      "id": "2026-12-13-x-4",
+      "reseau": "x",
+      "date": "2026-12-13",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Tu comptes mettre de l'argent sur ton Livret A avant la fin de l'année ? Fais-le au plus tard mardi 15 décembr",
+      "vues": 22,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4.55,
+        "reposts": 0,
+        "impressions": 22,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-14-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-14",
+      "heure": "08:30",
+      "rubrique": "coulisses",
+      "accroche": "L'écran d'accueil de Dodje a changé trois fois. À chaque fois, il racontait autre chose.",
+      "vues": 38,
+      "interactions": 1,
+      "clics": null,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 5.263157894736842,
+        "impressions": 38,
+        "reach": 26,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.714Z"
+    },
+    {
+      "id": "2026-12-14-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-14",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "accroche": "Tu as modulé ton prélèvement à la source en 2026 ? Il s'arrête le 31 décembre, et personne ne te prévient.",
+      "vues": 67,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 67,
+        "reach": 53,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.725Z"
+    },
+    {
+      "id": "2026-12-14-x-1",
+      "reseau": "x",
+      "date": "2026-12-14",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Ton Smic de décembre : 12,51 € brut de l'heure, 9,90 € net. Sur un temps plein, 1 897,35 € brut, soit 1 501,94",
+      "vues": 19,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 5.26,
+        "reposts": 0,
+        "impressions": 19,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-14-x-2",
+      "reseau": "x",
+      "date": "2026-12-14",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "La prime de Noël coûte 450 millions d'euros à l'État pour 2,3 millions de ménages.",
+      "vues": 32,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 15.63,
+        "reposts": 0,
+        "impressions": 32,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-14-x-3",
+      "reseau": "x",
+      "date": "2026-12-14",
+      "heure": "18:00",
+      "rubrique": "calendrier",
+      "accroche": "Les dates argent de ta semaine, avant Noël.",
+      "vues": 52,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 3.85,
+        "reposts": 0,
+        "impressions": 52,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-14-x-4",
+      "reseau": "x",
+      "date": "2026-12-14",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Au RSA ou à l'ASS depuis décembre seulement ? Ta prime de Noël (152,45 € pour une personne seule) n'arrive pas",
+      "vues": 71,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 71,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-15-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-15",
+      "heure": "08:30",
+      "rubrique": "idee-recue",
+      "accroche": "« -40 % », ça ne dit pas -40 % de quoi.",
+      "vues": 107,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 107,
+        "reach": 84,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.698Z"
+    },
+    {
+      "id": "2026-12-15-x-1",
+      "reseau": "x",
+      "date": "2026-12-15",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Ton CSE te donne un bon de 230 € pour Noël ? Les 230 € entiers peuvent être soumis aux cotisations, pas seulem",
+      "vues": 30,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 10,
+        "reposts": 1,
+        "impressions": 30,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-15-x-2",
+      "reseau": "x",
+      "date": "2026-12-15",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Perte moyenne d'une victime d'arnaque crypto : 5 668 €.",
+      "vues": 13,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 13,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-15-x-3",
+      "reseau": "x",
+      "date": "2026-12-15",
+      "heure": "18:00",
+      "rubrique": "idee-recue",
+      "accroche": "« Tout ce que j'ai à la banque est protégé. » Pas tout.",
+      "vues": 20,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 20,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-15-x-4",
+      "reseau": "x",
+      "date": "2026-12-15",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Des titres-restaurant 2026 qui traînent dans ton appli ? Utilise-les avant fin février 2027. Mais les courses ",
+      "vues": 15,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 15,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-16-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-16",
+      "heure": "09:00",
+      "rubrique": "guide",
+      "accroche": "Il reste 15 jours pour sortir tes cryptos de Binance France. Après le 31 décembre, ce n'est plus toi qui décid",
+      "vues": 19,
+      "interactions": 2,
+      "clics": null,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 10.526315789473683,
+        "impressions": 19,
+        "reach": 14,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.691Z"
+    },
+    {
+      "id": "2026-12-16-x-1",
+      "reseau": "x",
+      "date": "2026-12-16",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le 1er février 2027, ton Livret A pourrait passer de 1,7 % à 2,5 ou 2,6 %. Rien n'est officiel : voici le calc",
+      "vues": 27,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 27,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-16-x-2",
+      "reseau": "x",
+      "date": "2026-12-16",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Sur un billet d'avion à 100 €, Air France-KLM garde 6,10 € de résultat opérationnel.",
+      "vues": 25,
+      "interactions": 2,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 8,
+        "reposts": 1,
+        "impressions": 25,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-16-x-3",
+      "reseau": "x",
+      "date": "2026-12-16",
+      "heure": "18:00",
+      "rubrique": "arene-deck",
+      "accroche": "Le deck Dodje de la semaine : Noël, du sapin à la table. Cinq entreprises cotées, cinq façons de vivre de tes ",
+      "vues": 30,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 30,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-16-x-4",
+      "reseau": "x",
+      "date": "2026-12-16",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Ton revenu fiscal de référence est sous 23 028 € (1 part) ? Tu as droit au LEP, dont le taux devrait passer de",
+      "vues": 10,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 10,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-17-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-17",
+      "heure": "09:00",
+      "rubrique": "coulisses",
+      "accroche": "Notre règle était juste. Des joueurs ont pourtant cru qu'on leur volait leur argent.",
+      "vues": 11,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 11,
+        "reach": 9,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.686Z"
+    },
+    {
+      "id": "2026-12-17-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-17",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "200 € par mois pendant 30 ans, c'est 72 000 € versés. Selon les frais, ça donne 127 100 € ou 160 400 €.",
+      "vues": 9,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 9,
+        "reach": 8,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.734Z"
+    },
+    {
+      "id": "2026-12-17-x-1",
+      "reseau": "x",
+      "date": "2026-12-17",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le 14 décembre 2026, la BCE a choisi le dessin des prochains billets en euros : des fleuves et des oiseaux, un",
+      "vues": 28,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.57,
+        "reposts": 0,
+        "impressions": 28,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-17-x-2",
+      "reseau": "x",
+      "date": "2026-12-17",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Un billet de 50 € oublié dans un tiroir rapporte 0 € par an. Sur un Livret A à 1,7 %, il rapporte 0,85 € par a",
+      "vues": 10,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 10,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-17-x-3",
+      "reseau": "x",
+      "date": "2026-12-17",
+      "heure": "18:00",
+      "rubrique": "coulisses",
+      "accroche": "Dans plein d'apps éducatives, la stratégie gagnante, c'est de cliquer jusqu'au bout sans lire : la récompense ",
+      "vues": 38,
+      "interactions": 3,
+      "clics": 0,
+      "mesures": {
+        "reactions": 2,
+        "comments": 0,
+        "engagementRate": 10.53,
+        "reposts": 1,
+        "impressions": 38,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-17-x-4",
+      "reseau": "x",
+      "date": "2026-12-17",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un don ou un crédit d'impôt oublié sur tes revenus 2023 ? Dépose une réclamation avant le 31 décembre 2026, en",
+      "vues": 20,
+      "interactions": 0,
+      "clics": 2,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 20,
+        "reposts": 0,
+        "impressions": 20,
+        "clicks": 2
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-18-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-18",
+      "heure": "08:30",
+      "rubrique": "histoire",
+      "accroche": "En janvier 1720, une action valait 10 000 livres. En décembre, 1 000. Le même mois, son inventeur quittait la ",
+      "vues": 6,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 6,
+        "reach": 5,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.729Z"
+    },
+    {
+      "id": "2026-12-18-x-1",
+      "reseau": "x",
+      "date": "2026-12-18",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le 17 décembre, la BCE a relevé son taux de dépôt de 2,50 % à 2,75 %, à partir du 23 décembre. C'est la troisi",
+      "vues": 59,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.39,
+        "reposts": 0,
+        "impressions": 59,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-18-x-2",
+      "reseau": "x",
+      "date": "2026-12-18",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Emprunter 200 000 € sur 25 ans à 3,91 %, mensualité de 1 045,76 €. À 4,13 %, elle monte à 1 070,08 €.",
+      "vues": 22,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 22,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-18-x-3",
+      "reseau": "x",
+      "date": "2026-12-18",
+      "heure": "18:00",
+      "rubrique": "histoire",
+      "accroche": "Lehman Brothers avait 31 dollars d'actifs pour 1 dollar à elle en 2007, contre 24 pour 1 en 2003.",
+      "vues": 10,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 10,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-18-x-4",
+      "reseau": "x",
+      "date": "2026-12-18",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un prêt à taux variable ou révisable ? Après la hausse de la BCE (taux de dépôt à 2,75 % le 23 décembre), reli",
+      "vues": 26,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 3.85,
+        "reposts": 0,
+        "impressions": 26,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-19-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-19",
+      "heure": "08:30",
+      "rubrique": "article",
+      "accroche": "Un pain à 250 marks en janvier 1923. À 201 milliards en novembre. Entre les deux, une occupation et une planch",
+      "vues": 12,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 12,
+        "reach": 7,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.705Z"
+    },
+    {
+      "id": "2026-12-19-x-1",
+      "reseau": "x",
+      "date": "2026-12-19",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Mercredi 6 janvier 2027, 8h00 : les soldes d'hiver ouvrent. Ils se terminent le mardi 2 février inclus, soit 4",
+      "vues": 18,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 18,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-19-x-2",
+      "reseau": "x",
+      "date": "2026-12-19",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "1 000 € sur un Livret A à 1,7 % : 1 017 € dans un an. Avec une inflation de 3,7 % (zone euro, novembre), le mê",
+      "vues": 15,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 15,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-19-x-3",
+      "reseau": "x",
+      "date": "2026-12-19",
+      "heure": "18:00",
+      "rubrique": "ce-jour-la",
+      "accroche": "L'État est endetté, il n'a plus un sou, et il possède d'immenses terres confisquées. Le 21 décembre 1789 (à de",
+      "vues": 14,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 14,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-19-x-4",
+      "reseau": "x",
+      "date": "2026-12-19",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un cadeau commandé en ligne arrive le 22 décembre ? Tu as 14 jours pour le renvoyer, donc jusqu'au mardi 5 jan",
+      "vues": 20,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 20,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-20-x-1",
+      "reseau": "x",
+      "date": "2026-12-20",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le 1er janvier 2027, le prix repère du gaz passe de 206,26 € à 214,37 € le MWh : +3,9 %, soit 12 € de plus en ",
+      "vues": 24,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 24,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-20-x-2",
+      "reseau": "x",
+      "date": "2026-12-20",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Cinq hausses du gaz d'affilée : 5,6 %, 6,3 %, 6,6 %, 5,8 %, puis 3,9 %. Tu les additionnes : 28,2 %.",
+      "vues": 81,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 1.23,
+        "reposts": 0,
+        "impressions": 81,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-20-x-3",
+      "reseau": "x",
+      "date": "2026-12-20",
+      "heure": "18:00",
+      "rubrique": "recap",
+      "accroche": "Ce qu'il fallait retenir côté argent du 14 au 20 décembre : trois infos.",
+      "vues": 21,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 21,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-20-x-4",
+      "reseau": "x",
+      "date": "2026-12-20",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Ta boîte a moins de 50 salariés et t'a promis une prime ? Demande lundi qu'elle parte avant le 31 décembre.",
+      "vues": 17,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 17,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-21-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-21",
+      "heure": "09:00",
+      "rubrique": "coulisses",
+      "accroche": "Dans Dodje, quand un joueur tombait à zéro vie, on le mettait dehors.",
+      "vues": 23,
+      "interactions": 1,
+      "clics": null,
+      "mesures": {
+        "reactions": 1,
+        "comments": 0,
+        "engagementRate": 4.3478260869565215,
+        "impressions": 23,
+        "reach": 17,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.754Z"
+    },
+    {
+      "id": "2026-12-21-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-21",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "accroche": "Ton forfait mobile ou ta box vient d'augmenter ? Tu as 4 mois pour partir sans payer, et le compte à rebours a",
+      "vues": 14,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 14,
+        "reach": 8,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.752Z"
+    },
+    {
+      "id": "2026-12-21-x-1",
+      "reseau": "x",
+      "date": "2026-12-21",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Le budget 2027 est adopté depuis le vendredi 18 décembre, sans vote, après un 49.3. Pour ta déclaration du pri",
+      "vues": 26,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 26,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-21-x-2",
+      "reseau": "x",
+      "date": "2026-12-21",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Passer dans la tranche à 30 %, ça ne veut pas dire 30 % sur tout. À 31 000 € imposables (barème 2027) : 18 375",
+      "vues": 13,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 13,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-21-x-3",
+      "reseau": "x",
+      "date": "2026-12-21",
+      "heure": "18:00",
+      "rubrique": "calendrier",
+      "accroche": "Les dates argent de ta semaine, du 21 au 27 décembre.",
+      "vues": 35,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 35,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-21-x-4",
+      "reseau": "x",
+      "date": "2026-12-21",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Ton Navigo passe à 93,40 € le 1er janvier. Salarié : ton employeur doit en rembourser au moins 50 %, soit 46,7",
+      "vues": 23,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 23,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-22-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-22",
+      "heure": "09:00",
+      "rubrique": "idee-recue",
+      "accroche": "« Le chèque de mamie, je le déposerai quand j'aurai le temps. » Sauf que le temps, lui, ne t'attend pas.",
+      "vues": 11,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 11,
+        "reach": 5,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.712Z"
+    },
+    {
+      "id": "2026-12-22-x-1",
+      "reseau": "x",
+      "date": "2026-12-22",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Mardi 8 décembre, députés et sénateurs se sont accordés : tes titres-restaurant paieraient encore tes courses ",
+      "vues": 10,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 10,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-22-x-2",
+      "reseau": "x",
+      "date": "2026-12-22",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "À 2,8 % d'inflation, tes 100 € d'aujourd'hui valent à peu près 50 € dans 26 ans.",
+      "vues": 11,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 11,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-22-x-3",
+      "reseau": "x",
+      "date": "2026-12-22",
+      "heure": "18:00",
+      "rubrique": "idee-recue",
+      "accroche": "« En soldes, l'article n'a plus de garantie. » Faux.",
+      "vues": 14,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 14,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-22-x-4",
+      "reseau": "x",
+      "date": "2026-12-22",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un SMS te propose d'« ouvrir ton compte euro numérique » ? Ne clique pas et signale-le. Le pilote de la BCE ne",
+      "vues": 24,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 4.17,
+        "reposts": 0,
+        "impressions": 24,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-23-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-23",
+      "heure": "09:00",
+      "rubrique": "guide",
+      "accroche": "Ton loyer part le 5 janvier. L'aide de la Caf aussi, mais elle peut arriver jusqu'à 3 jours après.",
+      "vues": 8,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 8,
+        "reach": 6,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.750Z"
+    },
+    {
+      "id": "2026-12-23-x-1",
+      "reseau": "x",
+      "date": "2026-12-23",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Jusqu'au 31 décembre 2026, un « oui » au téléphone peut encore t'engager. Dès le 1er janvier 2027, il faudra s",
+      "vues": 17,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 17,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.413Z"
+    },
+    {
+      "id": "2026-12-23-x-2",
+      "reseau": "x",
+      "date": "2026-12-23",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "950 € de découvert pendant 15 jours à 18 % : 7,03 € d'agios.",
+      "vues": 19,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 19,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.412Z"
+    },
+    {
+      "id": "2026-12-23-x-3",
+      "reseau": "x",
+      "date": "2026-12-23",
+      "heure": "18:00",
+      "rubrique": "arene-deck",
+      "accroche": "Le deck Dodje de la semaine : l'argent qui circule. Cinq entreprises cotées, du paiement du midi à l'épargne p",
+      "vues": 65,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 65,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.412Z"
+    },
+    {
+      "id": "2026-12-23-x-4",
+      "reseau": "x",
+      "date": "2026-12-23",
+      "heure": "21:00",
+      "rubrique": "reflexe",
+      "accroche": "Un don à une association d'aide aux personnes en difficulté te rend 75 % en réduction d'impôt, jusqu'à 2 000 €",
+      "vues": 23,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 23,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.412Z"
+    },
+    {
+      "id": "2026-12-24-li-1",
+      "reseau": "linkedin",
+      "date": "2026-12-24",
+      "heure": "09:00",
+      "rubrique": "coulisses",
+      "accroche": "En octobre 2026, on a baissé nos prix. Et on a gardé les anciens pour ceux qui n'avaient pas mis l'appli à jou",
+      "vues": 4,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 4,
+        "reach": 3,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T11:28:37.720Z"
+    },
+    {
+      "id": "2026-12-24-li-2",
+      "reseau": "linkedin",
+      "date": "2026-12-24",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "Un placement qui perd 82 %, ce n'est pas 82 % pour revenir à l'équilibre. C'est 452 %.",
+      "vues": 0,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 0,
+        "reach": 0,
+        "shares": 0
+      },
+      "releveLe": "2026-12-24T05:38:15.879Z"
+    },
+    {
+      "id": "2026-12-24-x-1",
+      "reseau": "x",
+      "date": "2026-12-24",
+      "heure": "08:30",
+      "rubrique": "guide",
+      "accroche": "Un pull trop petit déballé demain : tu peux le revendre sans payer un euro d'impôt. Service Public le dit, l'a",
+      "vues": 8,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 8,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:25:15.412Z"
+    },
+    {
+      "id": "2026-12-24-x-2",
+      "reseau": "x",
+      "date": "2026-12-24",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "accroche": "45,30 €, c'est ce qu'un revendeur espère tirer en moyenne d'un cadeau d'occasion.",
+      "vues": 0,
+      "interactions": 0,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "reposts": 0,
+        "impressions": 0,
+        "clicks": 0
+      },
+      "releveLe": "2026-12-24T11:30:43.469Z"
+    }
+  ],
+  "majLe": "2026-12-24"
 }
