@@ -1,0 +1,51 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-24",
+  "posts": [
+    {
+      "id": "2026-12-24-li-1",
+      "heure": "09:00",
+      "rubrique": "coulisses",
+      "texte": "En octobre 2026, on a baissé nos prix. Et on a gardé les anciens pour ceux qui n'avaient pas mis l'appli à jour.\n\nAvec la version 1.7.2, on a revu toute la grille des bâtiments de Dodje. Le but : qu'un nouveau joueur avance plus vite au début, avec une première amélioration dès la première semaine.\n\nLe problème, c'est qu'on avait déjà des joueurs en pleine partie. Certains économisaient depuis des jours pour une amélioration précise, avec l'ancien prix en tête. Changer la grille d'un coup, c'était rendre leur plan plus cher du jour au lendemain.\n\nPour une appli qui apprend à faire confiance aux règles de l'argent, changer les règles sous les pieds des gens, c'est la pire des idées.\n\nAlors on a fait cohabiter deux grilles. Le serveur regarde la version de l'appli : jusqu'à la 1.7.1, il applique l'ancien prix. À partir de la 1.7.2, le nouveau. Ça nous a coûté du code en plus. Pour le joueur, c'est invisible, et c'est exactement le but.\n\nLa leçon vaut pour ton projet comme pour ton budget : quand tu changes un prix, un tarif ou une règle, demande-toi qui avait déjà fait ses plans sur l'ancien. Et laisse-leur une date, pas une surprise.\n\nC'est d'ailleurs ce que la loi impose à ton opérateur mobile : te prévenir un mois avant toute hausse.\n\nUne règle qui change sans prévenir, tu la pardonnes une fois. Après, tu pars.",
+      "visuel": {
+        "kicker": "Coulisses",
+        "titre": "Deux grilles de prix pour ne vexer personne"
+      },
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "En octobre 2026, avec la 1.7.2, on a revu toute la grille des prix des bâtiments. L'idée, c'était qu'un nouveau joueur avance mieux au début : première amélioration dans la première semaine."
+        },
+        {
+          "url": "interne",
+          "extrait": "Les configs building-* portent la grille courante (v2, app 1.7.2). Ce fichier gèle la grille v1 (apps ≤ 1.7.1) que le serveur continue d'appliquer aux anciens clients."
+        },
+        {
+          "url": "https://www.arcep.fr/demarches-et-services/consommateurs/un-operateur-peut-il-modifier-le-contrat-qui-me-lie-a-lui.html",
+          "extrait": "Tout projet de modification des conditions contractuelles doit être porté à la connaissance de ses abonnés au minimum un mois avant la mise en œuvre effective."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-li-2",
+      "heure": "12:30",
+      "rubrique": "calcul",
+      "texte": "Un placement qui perd 82 %, ce n'est pas 82 % pour revenir à l'équilibre. C'est 452 %.\n\nLe 29 décembre 1989, le Nikkei, l'indice de la Bourse de Tokyo, clôture à 38 915,87 points. En mars 2009, il est à 7 054,98.\n\nLe calcul :\n→ 7 054,98 ÷ 38 915,87 = 0,181, soit une perte de 82 %\n→ pour remonter, il faut 38 915,87 ÷ 7 054,98 = 5,516, soit +452 %\n\nLa perte et le gain ne se compensent jamais à l'identique : -50 % demande +100 %, -82 % demande +452 %. Plus on descend, plus la pente à remonter est raide.\n\nIl a fallu 34 ans et 2 mois pour que le Nikkei repasse son record, le 22 février 2024.\n\nCe que ça change pour toi : regarde la perte maximale que tu peux encaisser, pas seulement le gain espéré. Le point de départ d'un placement, c'est ce que tu peux te permettre de ne pas retrouver tout de suite.\n\nL'histoire complète de la bulle japonaise est sur dodje.fr.\n\nPas un conseil en investissement.",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "-82 % demande +452 % pour revenir"
+      },
+      "sources": [
+        {
+          "url": "https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+          "extrait": "The previous record of 38,915.87 was set on December 29, 1989, the last trading day of that year. It took 34 years and 2 months to surpass the old high. The index fell to a post-bubble low of 7,054.98 in March 2009. The Nikkei 225 closed at 39,098.68 on February 22, 2024."
+        }
+      ],
+      "calculs": [
+        "7 054,98 ÷ 38 915,87 = 0,181 ; 1 - 0,181 = 0,819, soit environ 82 %",
+        "38 915,87 ÷ 7 054,98 = 5,516 ; 5,516 - 1 = 4,516, soit environ +452 %",
+        "-50 % : 100 → 50 ; 50 → 100 = +100 %"
+      ]
+    }
+  ]
+}
