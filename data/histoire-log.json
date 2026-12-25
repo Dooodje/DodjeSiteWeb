@@ -77,6 +77,12 @@
       "date": "2026-12-23",
       "title": "Bulle japonaise 1989 : -82 % et 34 ans pour revenir",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "creation-du-cac-40-1987-base-1000-points",
+      "date": "2026-12-25",
+      "title": "CAC 40 : de 1 000 points en 1987 à 8 669 en 2026",
+      "engine": "claude-scheduled"
     }
   ]
 }

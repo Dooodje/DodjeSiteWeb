@@ -1,0 +1,116 @@
+{
+  "kind": "histoire",
+  "slug": "creation-du-cac-40-1987-base-1000-points",
+  "kicker": "Bourse",
+  "title": "CAC 40 : de 1 000 points en 1987 à 8 669 en 2026",
+  "primaryKeyword": "histoire du cac 40",
+  "metaDescription": "Le CAC 40 est né le 31 décembre 1987 à 1 000 points. Record à 8 669 en 2026, mais 21 ans pour effacer le pic de 2000. Son histoire, et sa leçon.",
+  "eventDate": "1987-12-31",
+  "bluf": "Le CAC 40 a été créé le 31 décembre 1987, avec une valeur de départ fixée à 1 000 points. Lancé officiellement le 15 juin 1988, il a grimpé jusqu'à un record de clôture de 8 669 points le 5 août 2026. Entre-temps, il a mis 21 ans à retrouver son sommet du 4 septembre 2000.",
+  "keyFigures": [
+    { "value": "1 000 points", "label": "la valeur de départ, fixée le 31 décembre 1987" },
+    { "value": "6 944 points", "label": "le pic du 4 septembre 2000, en pleine bulle internet" },
+    { "value": "21 ans", "label": "le temps pour effacer ce pic, en novembre 2021" },
+    { "value": "8 669 points", "label": "le record de clôture du 5 août 2026, selon Trading Economics" }
+  ],
+  "keyPoints": [
+    "Le CAC 40 part de 1 000 points le 31 décembre 1987 et devient officiel le 15 juin 1988.",
+    "CAC veut dire Cotation Assistée en Continu, le nom du système informatique de la Bourse de Paris.",
+    "Après un pic à 6 944 points le 4 septembre 2000, il tombe à 2 401 points en mars 2003.",
+    "Il ne dépasse son record de 2000 qu'en novembre 2021, soit 21 ans plus tard.",
+    "Sans les dividendes, tu rates environ un tiers de la performance des grandes actions françaises, selon l'AFG."
+  ],
+  "sections": [
+    {
+      "h2": "Pourquoi le CAC 40 est né le 31 décembre 1987 ?",
+      "html": "<p><strong>Il démarre le 31 décembre 1987 à 1 000 points, selon le ministère de l'Économie. La Bourse de Paris voulait un thermomètre simple.</strong> Le chiffre est une convention. Il sert de point zéro pour tout ce qui suit.</p><p>Remets-toi dans l'ambiance. Quelques semaines plus tôt, en octobre 1987, Wall Street vient de vivre un krach historique. À Paris, la Bourse se modernise à toute vitesse. Les agents de change à la criée cèdent la place aux ordinateurs. Le système s'appelle Cotation Assistée en Continu. C'est lui qui donne son nom à l'indice : CAC.</p><p>Selon Euronext, c'est la Société des Bourses Françaises qui crée l'indice. Il sert d'abord de support à deux nouveaux marchés : le MATIF pour les contrats à terme et le MONEP pour les options. Pour parier sur « la Bourse de Paris », il fallait un chiffre unique. Le CAC 40 devient ce chiffre.</p>"
+    },
+    {
+      "h2": "Comment se calcule un indice comme le CAC 40 ?",
+      "html": "<p><strong>Le CAC 40 suit 40 valeurs parmi les 100 premières capitalisations françaises, selon le ministère de l'Économie.</strong> Il est mis à jour toutes les 15 secondes.</p><p>Imagine un panier avec 40 grosses entreprises dedans. Plus une entreprise pèse lourd en bourse, plus elle compte dans le panier. Euronext précise qu'on ne compte que les actions vraiment échangeables sur le marché. Un comité revoit la liste tous les trois mois. Les entreprises qui grossissent entrent, celles qui maigrissent sortent. Hermès est entré en 2018, Dassault Systèmes en 2020.</p><p>Le chiffre se lit facilement. Prends l'exemple du ministère de l'Économie. Un CAC 40 à 4 000 points veut dire que 1 000 € placés en 1987 en vaudraient 4 000. Au record d'août 2026, ces 1 000 € seraient devenus environ 8 669 €. Hors dividendes et hors frais.</p>"
+    },
+    {
+      "h2": "Du lancement de 1988 au pic de septembre 2000",
+      "html": "<p><strong>Lancé officiellement le 15 juin 1988, le CAC 40 grimpe jusqu'à 6 944 points le 4 septembre 2000, selon MoneyVox.</strong> En moins de 13 ans, l'indice a presque été multiplié par 7.</p><p>Le départ est solide. D'après Wikipedia, l'indice termine l'année 1988 à 1 573,94 points, soit environ 57 % de hausse sur sa première année. La décennie suivante est celle de la mondialisation. Les grandes entreprises françaises vendent partout dans le monde. Aujourd'hui, elles réalisent 70 % de leur chiffre d'affaires hors de France, selon le Journal de l'économie.</p><p>Puis arrive la fin du siècle. Internet affole tous les marchés. Les valeurs télécoms et technologiques s'envolent, à Paris comme à New York. Le 4 septembre 2000, le CAC 40 touche son sommet. Personne ne sonne la cloche ce jour-là. On ne sait qu'un sommet en était un qu'après coup.</p>"
+    },
+    {
+      "h2": "Combien le CAC 40 a perdu entre 2000 et 2009 ?",
+      "html": "<p><strong>En mars 2003, l'indice touche le fond à 2 401 points, selon MoneyVox : c'est 65 % de moins qu'en septembre 2000.</strong> Et ce n'était que la première chute.</p><p>La bulle internet éclate. Celui qui avait acheté au plus haut voit 1 000 € fondre à environ 350 €. Le marché se reprend ensuite doucement. Puis la crise des subprimes frappe. Selon le Journal de l'économie, le CAC plonge alors de 43 % en un an. En mars 2009, il retombe à 2 465 points, quasiment son niveau de 2003.</p><p>Environ 9 ans après le pic, l'indice vaut donc à peu près un tiers de son sommet. Et ce n'est pas fini. En mars 2020, avec le Covid, le CAC s'effondre de 40 % en trois semaines, d'après le Journal de l'économie.</p>"
+    },
+    {
+      "h2": "Pourquoi il a fallu 21 ans pour revenir ?",
+      "html": "<p><strong>Le CAC 40 ne bat son record de 2000 qu'en novembre 2021, en dépassant les 7 000 points, selon MoneyVox.</strong> L'AFG, l'association des gestionnaires de fonds, date ce retour au 3 novembre 2021.</p><p>21 ans, c'est long. C'est la durée entre ton entrée au CP et la fin de tes études. Le prix payé en 2000 était tout simplement trop élevé. Les bénéfices des entreprises ont dû rattraper les espoirs des acheteurs. Ça a pris deux décennies et trois crises.</p><p>Mais attention à une illusion d'optique. Le CAC 40 qu'on voit au journal télévisé ne compte pas les dividendes. Or ces dividendes représentent un tiers de la performance globale de l'indice, selon l'AFG. Elle ajoute que le CAC 40 dividendes réinvestis a doublé sur la même période. Pour celui qui a réinvesti ses dividendes, l'histoire est bien moins sombre.</p>"
+    },
+    {
+      "h2": "Le CAC 40 en 2026 : nouveaux records",
+      "html": "<p><strong>Le CAC 40 a signé un record de clôture à 8 669 points le 5 août 2026, selon Trading Economics.</strong> Un précédent record avait été posé à 8 621 points le 26 février 2026.</p><p>Depuis sa naissance, l'indice a donc été multiplié par environ 8,7, sans compter les dividendes. Cela ne dit rien de la suite. Mi-décembre 2026, il évoluait vers 8 013 points, toujours selon Trading Economics. Les records se battent puis s'éloignent. C'est la vie normale d'un indice.</p><p>Il existe d'ailleurs une version plus juste. Selon MoneyVox, le CAC 40 GR, lancé en 1994, intègre le réinvestissement des dividendes. C'est lui qu'il faut regarder pour juger ce qu'a vraiment gagné un actionnaire patient. Sur l'île de Dodje, c'est le phare : il éclaire loin, mais il faut accepter les nuits de tempête. Pour aller plus loin, lis <a href=\"/guides/comprendre-la-bourse\">comprendre la bourse sans jargon</a>.</p>"
+    }
+  ],
+  "lesson": "Un indice peut mettre 21 ans à revenir à son sommet. N'investis en actions que l'argent dont tu n'auras pas besoin avant longtemps. Et regarde toujours la performance dividendes compris, car c'est elle qui raconte la vraie histoire.",
+  "definitions": [
+    { "term": "Indice boursier", "definition": "Un chiffre qui résume l'évolution d'un panier d'actions. Le CAC 40 suit 40 grandes entreprises cotées à Paris." },
+    { "term": "Dividende", "definition": "La part des bénéfices qu'une entreprise verse chaque année à ses actionnaires." },
+    { "term": "CAC 40 GR", "definition": "La version du CAC 40 qui fait comme si tous les dividendes étaient réinvestis dans l'indice. GR veut dire Gross Return." }
+  ],
+  "faq": [
+    { "question": "Quand a été créé le CAC 40 ?", "answer": "Le CAC 40 a été créé le 31 décembre 1987, avec une valeur de départ de 1 000 points. Il est entré officiellement en vigueur le 15 juin 1988, selon le ministère de l'Économie." },
+    { "question": "Que veut dire CAC 40 ?", "answer": "CAC signifie Cotation Assistée en Continu, le nom du système informatique de la Bourse de Paris au moment de sa création. Le 40 désigne les 40 entreprises qui composent l'indice." },
+    { "question": "Quel est le record historique du CAC 40 ?", "answer": "Selon Trading Economics, le CAC 40 a clôturé à un record de 8 669 points le 5 août 2026. Avant 2021, son record datait du 4 septembre 2000, à 6 944 points." },
+    { "question": "Combien de temps le CAC 40 a mis à retrouver son record de 2000 ?", "answer": "Il a fallu 21 ans. Le CAC 40 a dépassé son pic de septembre 2000 en novembre 2021, selon MoneyVox et l'AFG." },
+    { "question": "Le CAC 40 compte-t-il les dividendes ?", "answer": "Non, le CAC 40 classique ne suit que le prix des actions. Le CAC 40 GR, lancé en 1994, intègre les dividendes réinvestis. Selon l'AFG, ils représentent un tiers de la performance globale." }
+  ],
+  "internalLinks": [
+    { "href": "/guides/comprendre-la-bourse", "label": "Comprendre la bourse sans jargon" },
+    { "href": "/guides/investir-en-bourse-france-debutant", "label": "Investir en bourse en France quand on débute" },
+    { "href": "/histoire/bulle-internet-2000-krach-nasdaq", "label": "Bulle internet 2000 : -77 % et 15 ans pour revenir" },
+    { "href": "/guides/etf-debutant-france-2026", "label": "ETF pour débutants en France" }
+  ],
+  "calculs": [
+    "De 1 000 à 8 669 points : 8 669 / 1 000 = environ 8,7.",
+    "1 000 € suivant l'indice depuis 1987 = environ 8 669 € au record du 5 août 2026, hors dividendes et hors frais.",
+    "De 1 000 à 1 573,94 points en 1988 : hausse d'environ 57 %.",
+    "Du 15 juin 1988 au 4 septembre 2000 : moins de 13 ans ; 6 944 / 1 000 = presque 7.",
+    "De 6 944 à 2 401 points : 2 401 / 6 944 = 0,35, soit une baisse de 65 % ; 1 000 € deviennent environ 350 €.",
+    "De septembre 2000 à mars 2009 : environ 9 ans ; 2 465 / 6 944 = environ un tiers.",
+    "Du 4 septembre 2000 à novembre 2021 : 21 ans.",
+    "Record du 26 février 2026 : 8,621 dans la source = 8 621 points.",
+    "Niveau des 16 et 17 décembre 2026 : 8,013 dans la source = 8 013 points."
+  ],
+  "sources": [
+    {
+      "label": "Ministère de l'Économie (Facil'éco), « Le CAC 40 »",
+      "url": "https://economie.gouv.fr/facileco/le-cac-40",
+      "extrait": "Créé en 1987, le CAC 40 est le principal indice boursier de la place de Paris. Sa première cotation a été décidée le 31 décembre 1987 mais il est entré en vigueur le 15 juin 1988. Il évolue en référence à sa valeur d'origine de 1 000 points fixée le 31 décembre 1987. CAC signifie Cotation Assistée en Continu. 40 parce qu'il se compose de 40 valeurs parmi les 100 premières capitalisations françaises. Ils se réunissent tous les trois mois. Il est mis à jour toutes les 15 secondes. Si le CAC 40 vaut 4 000 points, cela signifie que 1 000 € investis en 1987 dans un produit indexé sur le CAC 40 en vaudraient 4 000."
+    },
+    {
+      "label": "Euronext, « CAC 40 Index »",
+      "url": "https://www.euronext.com/en/news/cac-40-index-0",
+      "extrait": "The CAC 40 was created by the Société des Bourses Françaises (SBF). On 31 December 1987, the index value was set at 1,000 points. It was officially launched on 15 June 1988, originally to support the MATIF futures market and the MONEP options market. It tracks the 40 largest and most actively traded shares listed on Euronext Paris, weighted by free-float market capitalisation."
+    },
+    {
+      "label": "MoneyVox, « Le CAC 40 bientôt 40 ans : histoire entre pics et abîmes »",
+      "url": "https://www.moneyvox.fr/bourse/actualites/105717/le-cac-40-bientot-40-ans-histoire-entre-pics-et-abimes",
+      "extrait": "31 décembre 1987 : la valeur de l'indice est fixée par convention à 1.000 points. 15 juin 1988 : lancement officiel de l'indice CAC 40. 1994 : lancement du CAC 40 GR, la version de l'indice qui intègre le réinvestissement des dividendes. 4 septembre 2000 : le CAC 40 atteint un pic à 6.944 points. Mars 2003 : l'indice touche le fond à 2.401 points. Retour à son point bas (2.465 points) en mars 2009. L'indice bat son record de 2000 et dépasse les 7.000 points pour la première fois en novembre 2021."
+    },
+    {
+      "label": "AFG (Association française de la gestion financière), tribune « CAC 40 : évolution et performance », 4 novembre 2021",
+      "url": "https://afg.asso.fr/app/uploads/2021/11/21-11-04-tribune-afg-cac40-volution-et-performance-vf.pdf",
+      "extrait": "Le CAC 40 a en effet dépassé le 3 novembre dernier son record du 4 septembre 2000. Sur le long terme, les dividendes représentent un tiers de la performance globale de l'indice. L'indice CAC 40 calculé dividendes réinvestis a doublé sur la même période."
+    },
+    {
+      "label": "Trading Economics, « CAC 40 Closes at Record High » (5 août 2026) et « CAC 40 Pushes Record Higher » (26 février 2026)",
+      "url": "https://tradingeconomics.com/france/stock-market/news/573095",
+      "extrait": "2026-08-05: The CAC 40 edged up to a record close of 8,669 on Wednesday. 2026-02-26: The CAC 40 closed 0.7% higher at a record 8,621 on Thursday. News stream of the same page, 16 and 17 December 2026: the CAC 40 at about 8,013."
+    },
+    {
+      "label": "Journal de l'économie, « Le CAC 40 : trente-huit ans d'histoire en clair-obscur »",
+      "url": "https://www.journaldeleconomie.fr/le-cac-40-trente-huit-ans-dhistoire-en-clair-obscur/",
+      "extrait": "Le 31 décembre 1987, la Bourse de Paris inaugure un nouvel outil. Sur une base de 1 000 points, ce panier de 40 entreprises. Pendant la crise des subprimes, le CAC plonge de 43 % en un an. En mars 2020, le CAC s'effondre de 40 % en trois semaines. Les entreprises réalisent 70 % de leur chiffre d'affaires hors de l'Hexagone. Entrées : Hermès en 2018, Dassault Systèmes en 2020."
+    },
+    {
+      "label": "Wikipedia (en), « CAC 40 »",
+      "url": "https://en.wikipedia.org/wiki/CAC_40",
+      "extrait": "CAC 40's base value of 1,000 was set on 31 December 1987. The index takes its name from the Paris Bourse's early automation system, Cotation Assistée en Continu (Continuous Assisted Quotation). Annual closing level for 1988: 1,573.94."
+    }
+  ]
+}

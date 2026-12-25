@@ -265,7 +265,7 @@
       "sujet": "La création du CAC 40 (base 1 000 points)",
       "anniversaire": "12-31",
       "theme": "bourse",
-      "publie": false
+      "publie": true
     },
     {
       "id": "le-premier-distributeur-de-billets-londres-1967",
