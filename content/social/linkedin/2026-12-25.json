@@ -1,0 +1,49 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-25",
+  "posts": [
+    {
+      "id": "2026-12-25-li-1",
+      "heure": "09:30",
+      "rubrique": "guide",
+      "theme": "travail",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Smic avancé au 1er décembre 2026, +1,6 %", "signal": "Service Public indique la hausse au 1er décembre 2026 ; plusieurs médias l'ont reprise depuis la mi-novembre (La finance pour tous le 12 novembre, Tissot, MoneyVox).", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr" },
+          { "sujet": "Un coup de pouce de 0,6 % sur la hausse automatique", "signal": "La finance pour tous détaille la décision du 12 novembre 2026 : le Smic aurait dû monter de près de 1 % au 1er janvier 2027.", "url": "https://www.lafinancepourtous.com/2026/11/12/smic-annonce-dune-hausse-de-16-au-1er-decembre-2026/" },
+          { "sujet": "Employeurs et branches sous le Smic au 1er janvier 2027", "signal": "Tissot signale que les branches dont les grilles restent sous le Smic verront leur réduction générale dégressive réduite dès le 1er janvier 2027.", "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/smic?M_BT=7000052807438" }
+        ],
+        "resultats": "27 posts LinkedIn mesurés : indice seulement, les écarts sont de quelques réactions. Les coulisses marchent le mieux (3 sur les 5 premiers), les guides très datés moins bien (loyer et Caf, 9 vues, 0 interaction). Le post garde donc une accroche à contre-pied sur un chiffre qui touche tout salarié et tout employeur, et une action unique à faire (lire une ligne de la paie). Aucun chiffre de clics.",
+        "candidats": [
+          { "sujet": "Smic : +1,6 % déjà versé en décembre, rien de plus en janvier", "note": 21 },
+          { "sujet": "Découvert bancaire : frais plafonnés à 8 € et 80 € par mois", "note": 16 },
+          { "sujet": "Première déclaration d'impôts en ligne, même à 0 €", "note": 15 },
+          { "sujet": "Taux BCE à 2,75 % : crédit plus cher", "note": 14 },
+          { "sujet": "Bulle internet 2000 : -77 % et 15 ans pour revenir", "note": 13 }
+        ],
+        "pourquoi": "Le Smic a la meilleure actualité (une confusion probable sur la date de la hausse), une surprise (la hausse est déjà passée), des sources officielles et une vérification que le lecteur peut faire en 30 secondes sur sa paie. Il parle à la fois aux salariés et aux employeurs de la page, et X n'a pas traité le sujet cette semaine."
+      },
+      "texte": "Le Smic ne bouge pas le 1er janvier 2027. Il a déjà bougé le 1er décembre, et ta paie de décembre doit le montrer.\n\nD'habitude, la hausse annuelle tombe le 1er janvier. Cette année, elle a été avancée d'un mois, avec un coup de pouce de 0,6 % en plus. Sans cette décision, la formule automatique aurait donné près de 1 % en janvier. Au total : +1,6 %.\n\nÀ temps plein (35 h) :\n→ taux horaire brut : 12,31 € → 12,51 €\n→ mensuel brut : 1 867,02 € → 1 897,35 €\n→ mensuel net : 1 477,93 € → 1 501,94 €\n\nLe calcul : 12,51 ÷ 12,31 = 1,016, soit +1,6 %. Côté salarié, 1 501,94 − 1 477,93 = 24 € net de plus par mois. Côté employeur, 1 897,35 − 1 867,02 = 30,33 € brut de plus par mois, avant charges, pour chaque salarié au Smic à temps plein.\n\nCe que tu en fais : ouvre ta fiche de paie de décembre et regarde la ligne du taux horaire brut. Au Smic, elle doit afficher au moins 12,51 €. Si tu lis encore 12,31 €, demande pourquoi.\n\nSi tu emploies quelqu'un au Smic, pars de 1 897,35 € brut pour ton budget 2027, pas de 1 867,02 €. Et garde en tête la règle : le Smic peut être relevé en cours d'année dès que les prix montent d'au moins 2 %.\n\nUn salaire minimum n'est pas une date au calendrier. C'est une ligne de ton budget qui bouge quand les prix bougent.",
+      "visuel": { "kicker": "Le Smic", "titre": "12,51 € de l'heure depuis le 1er décembre" },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008?lang=fr",
+          "extrait": "Smic horaire brut : 12,51 € (contre 12,31 €). Smic mensuel brut (base de 35 heures par semaine) : 1 897,35 € (contre 1 867,02 €). Smic mensuel net : 1 501,94 € (contre 1 477,93 €). La revalorisation prend effet le 1er décembre 2026 et représente une hausse de 1,6 %."
+        },
+        {
+          "url": "https://www.lafinancepourtous.com/2026/11/12/smic-annonce-dune-hausse-de-16-au-1er-decembre-2026/",
+          "extrait": "Le 1er décembre, le smic augmentera de 1,6 %, comprenant un coup de pouce de 0,6 %. À cette revalorisation automatique s'ajoute un coup de pouce de 0,6 %. Le smic aurait dû augmenter de près de 1 % au 1er janvier 2027. Soit 24 € nets/mois supplémentaires. Le montant du smic passera de 1 477,93 € à 1 501,94 € nets mensuels. La revalorisation du smic sera effective par anticipation dès le 1er décembre 2026, au lieu du 1er janvier."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15811",
+          "extrait": "Le smic peut être revalorisé en cours d'année si l'indice des prix à la consommation augmente d'au moins 2 %. Le smic est revalorisé chaque année au 1er janvier."
+        }
+      ],
+      "calculs": [
+        "12,51 ÷ 12,31 = 1,0162, soit +1,6 %",
+        "1 501,94 − 1 477,93 = 24,01 €, soit environ 24 € net par mois",
+        "1 897,35 − 1 867,02 = 30,33 € brut par mois"
+      ]
+    }
+  ]
+}
