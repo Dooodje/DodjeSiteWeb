@@ -1787,5 +1787,20 @@
       "id": "6b2cafc7f4651c6202d897c6",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-25-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-25",
+    "heure": "09:30",
+    "rubrique": "guide",
+    "theme": "travail",
+    "texte": "Le Smic ne bouge pas le 1er janvier 2027. Il a déjà bougé le 1er décembre, et ta paie de décembre doit le montrer.\n\nD'habitude, la hausse annuelle tombe le 1er janvier. Cette année, elle a été avancée d'un mois, avec un coup de pouce de 0,6 % en plus. Sans cette décision, la formule automatique aurait donné près de 1 % en janvier. Au total : +1,6 %.\n\nÀ temps plein (35 h) :\n→ taux horaire brut : 12,31 € → 12,51 €\n→ mensuel brut : 1 867,02 € → 1 897,35 €\n→ mensuel net : 1 477,93 € → 1 501,94 €\n\nLe calcul : 12,51 ÷ 12,31 = 1,016, soit +1,6 %. Côté salarié, 1 501,94 − 1 477,93 = 24 € net de plus par mois. Côté employeur, 1 897,35 − 1 867,02 = 30,33 € brut de plus par mois, avant charges, pour chaque salarié au Smic à temps plein.\n\nCe que tu en fais : ouvre ta fiche de paie de décembre et regarde la ligne du taux horaire brut. Au Smic, elle doit afficher au moins 12,51 €. Si tu lis encore 12,31 €, demande pourquoi.\n\nSi tu emploies quelqu'un au Smic, pars de 1 897,35 € brut pour ton budget 2027, pas de 1 867,02 €. Et garde en tête la règle : le Smic peut être relevé en cours d'année dès que les prix montent d'au moins 2 %.\n\nUn salaire minimum n'est pas une date au calendrier. C'est une ligne de ton budget qui bouge quand les prix bougent.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-25T05:39:02.072Z",
+    "buffer": {
+      "id": "6b2e0177b153ef714d08ea08",
+      "status": "scheduled"
+    }
   }
 ]
