@@ -217,12 +217,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "ticket-restaurant-supermarche-2027-senat",
-      "date": "2026-11-29",
-      "title": "Ticket restaurant supermarché 2027 : le Sénat dit oui",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "cheque-energie-2026-demande-31-decembre",
       "date": "2026-12-01",
       "title": "Chèque énergie 2026 : demande avant le 31 décembre",
@@ -364,6 +358,12 @@
       "slug": "revendre-cadeaux-noel-2026-impot-vinted",
       "date": "2026-12-24",
       "title": "Revendre ses cadeaux de Noël 2026 : 0 € d'impôt",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "ticket-restaurant-supermarche-2027-senat",
+      "date": "2026-11-29",
+      "title": "Ticket restaurant supermarché 2027 : oui, c'est la loi",
       "engine": "claude-scheduled"
     }
   ],
