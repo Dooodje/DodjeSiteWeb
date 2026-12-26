@@ -261,7 +261,11 @@ img{max-width:100%}
 .herotxt{display:flex;flex-direction:column;gap:28px}
 .herotxt h1{font-weight:700;font-size:clamp(44px,5.6vw,80px);line-height:.98;letter-spacing:-2.5px}
 .stores{display:flex;flex-wrap:wrap;gap:12px}
-.herovis{display:flex;justify-content:center}
+/* Boky est agrandi (scale) et son SVG transparent déborde sur les boutons : il ne doit jamais
+   capter le toucher. z-index explicite sur .stores car WebKit (Safari et Chrome iOS) ignore
+   « order » pour l'empilement et peindrait Boky par-dessus (bugs.webkit.org/show_bug.cgi?id=247604). */
+.herotxt .stores{position:relative;z-index:2}
+.herovis{display:flex;justify-content:center;pointer-events:none}
 .herolot{width:min(100%,calc(100svh - 190px),580px);aspect-ratio:1}
 .herolot > svg,
 .herolot > .lotposter{transform:scale(1.75) !important;transform-origin:50% 55%}
