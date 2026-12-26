@@ -1814,5 +1814,32 @@
     "statut": "erreur",
     "envoyeLe": "2026-12-26T05:13:30.198Z",
     "erreur": "2 canal(aux) twitter dans Buffer : précise la variable BUFFER_X_CHANNEL_ID (voir « canaux »)"
+  },
+  {
+    "id": "2026-12-26-x-1",
+    "reseau": "x",
+    "date": "2026-12-26",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "theme": "consommation",
+    "texte": "Près d'un Français sur trois a été lésé sur un achat en un an : plus de 12,1 milliards d'euros en tout. Ton cadeau de Noël tombe en panne ? Tu as plus de droits que tu crois.\n\nL'étude de la DGCCRF et du Crédoc, publiée le 18 décembre, a interrogé 6 000 personnes. Sur ces 12,1 milliards, 1,2 sont du temps perdu à réclamer. Le reste, 10,9, est de l'argent perdu.\n\nLe réflexe : la garantie légale de conformité. Elle dure 2 ans à partir de la délivrance du bien. Sur du neuf, le défaut est d'office considéré comme antérieur à l'achat : c'est au vendeur de prouver le contraire, pas à toi. Sur de l'occasion, cette présomption ne dure qu'un an.\n\nTu choisis entre réparation et remplacement, à faire dans les 30 jours. Si c'est impossible ou trop long, tu peux demander le remboursement, dû au plus tard 14 jours après ta décision.\n\nGarde le ticket ou la facture, réclame par écrit. Sans réponse, signale sur SignalConso.",
+    "statut": "erreur",
+    "envoyeLe": "2026-12-26T05:38:29.241Z",
+    "erreur": "2 canal(aux) twitter dans Buffer : précise la variable BUFFER_X_CHANNEL_ID (voir « canaux »)"
+  },
+  {
+    "id": "2026-12-26-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-26",
+    "heure": "09:30",
+    "rubrique": "guide",
+    "theme": "epargne",
+    "texte": "Le taux du Livret A de février 2027 sera calculé le 15 janvier. La formule est publique : on peut déjà faire la moyenne à la main.\n\nLe taux est la moyenne de deux chiffres mesurés sur six mois : l'inflation hors tabac et l'€STR, un taux de référence des banques. Arrondi au dixième, jamais sous 0,5 %.\n\nSur le second semestre 2026, Meilleurtaux relève :\n→ inflation hors tabac moyenne : 2,80 %\n→ €STR moyen : 2,35 %\n\n(2,80 + 2,35) ÷ 2, c'est 5,15 ÷ 2 : un poil sous 2,6 %. Arrondi au dixième, ça donne 2,6 %, contre 1,7 % aujourd'hui.\n\nSur un livret plein au plafond actuel, 22 950 €, un an d'intérêts donne 390 € à 1,7 % et environ 597 € à 2,6 %. Soit 207 € de plus.\n\nAvant de te réjouir :\n→ ce n'est pas officiel : l'Insee publie l'inflation de décembre le 5 janvier, puis le ministre fixe le taux par arrêté\n→ ton taux reste à 1,7 % jusqu'au 31 janvier\n→ le plafond doit aussi monter le 1er février, entre 25 000 € et 30 000 € selon les annonces, montant pas encore tranché\n\nEt un détail qu'on lit rarement : 2,6 %, c'est moins que les 2,80 % d'inflation de la période mesurée. Ton livret grossit en euros, mais il ne rattrape pas tout à fait les prix.\n\nLe taux du Livret A n'est pas un cadeau de ta banque. C'est un rétroviseur : il suit ce qui s'est passé pendant six mois, avec six mois de retard.",
+    "statut": "programme",
+    "envoyeLe": "2026-12-26T05:38:29.960Z",
+    "buffer": {
+      "id": "6b2f52d6b240e18b87cd5569",
+      "status": "scheduled"
+    }
   }
 ]
