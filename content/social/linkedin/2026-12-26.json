@@ -1,0 +1,82 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-26",
+  "posts": [
+    {
+      "id": "2026-12-26-li-1",
+      "heure": "09:30",
+      "rubrique": "guide",
+      "theme": "epargne",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Taux du Livret A attendu autour de 2,6 % au 1er février 2027",
+            "signal": "Plusieurs médias (Meilleurtaux en décembre, Selectra le 21 décembre, MoneyVox) calculent la hausse attendue de 1,7 % vers 2,5 à 2,6 %, avec un calcul officiel le 15 janvier.",
+            "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-les-taux-peuvent-ils-encore-augmenter-en-2027.html"
+          },
+          {
+            "sujet": "Relèvement du plafond du Livret A le 1er février 2027",
+            "signal": "Meilleurtaux indique un plafond entre 25 000 et 30 000 € confirmé à l'Assemblée le 3 novembre, montant définitif attendu en janvier.",
+            "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-plafond-releve-entre-25000-30-000eur-1er-fevrier-2027-ce-qui-est-acte.html"
+          },
+          {
+            "sujet": "Calendrier de janvier : inflation le 5, calcul du taux le 15",
+            "signal": "Selectra, page datée du 21 décembre 2026, liste les dates de publication de l'Insee et de calcul de la Banque de France.",
+            "url": "https://selectra.info/finance/actualites/marche/livret-a-taux-1er-fevrier-calcul-mi-janvier"
+          }
+        ],
+        "resultats": "28 posts LinkedIn mesurés : indice seulement, écarts de quelques réactions, aucun chiffre de clics. Les posts datés très étroits (loyer Caf, Smic) ont peu de vues ; les coulisses marchent mieux. Ce post garde donc une accroche concrète et une démonstration qu'on refait soi-même, plus une leçon générale sur ce qu'est un taux réglementé.",
+        "candidats": [
+          {
+            "sujet": "Livret A 2027 : refaire le calcul du taux à la main",
+            "note": 21
+          },
+          {
+            "sujet": "Plafond du Livret A relevé, ce qui est acté et ce qui ne l'est pas",
+            "note": 18
+          },
+          {
+            "sujet": "Découvert bancaire : frais plafonnés à 8 € et 80 € par mois",
+            "note": 16
+          },
+          {
+            "sujet": "Première déclaration d'impôts en ligne, même à 0 €",
+            "note": 15
+          },
+          {
+            "sujet": "Taux BCE à 2,75 % : crédit plus cher",
+            "note": 14
+          }
+        ],
+        "pourquoi": "Le Livret A gagne sur l'actualité (calcul le 15 janvier, plafond le 1er février), la surprise (la moyenne se refait à la main, et 2,6 % reste sous l'inflation) et la preuve (formule et chiffres sourcés). X n'a pas traité ce sujet cette semaine. Le post du 1er décembre parlait des intérêts d'un Livret A en pouvoir d'achat, pas du calcul du taux de février."
+      },
+      "texte": "Le taux du Livret A de février 2027 sera calculé le 15 janvier. La formule est publique : on peut déjà faire la moyenne à la main.\n\nLe taux est la moyenne de deux chiffres mesurés sur six mois : l'inflation hors tabac et l'€STR, un taux de référence des banques. Arrondi au dixième, jamais sous 0,5 %.\n\nSur le second semestre 2026, Meilleurtaux relève :\n→ inflation hors tabac moyenne : 2,80 %\n→ €STR moyen : 2,35 %\n\n(2,80 + 2,35) ÷ 2, c'est 5,15 ÷ 2 : un poil sous 2,6 %. Arrondi au dixième, ça donne 2,6 %, contre 1,7 % aujourd'hui.\n\nSur un livret plein au plafond actuel, 22 950 €, un an d'intérêts donne 390 € à 1,7 % et environ 597 € à 2,6 %. Soit 207 € de plus.\n\nAvant de te réjouir :\n→ ce n'est pas officiel : l'Insee publie l'inflation de décembre le 5 janvier, puis le ministre fixe le taux par arrêté\n→ ton taux reste à 1,7 % jusqu'au 31 janvier\n→ le plafond doit aussi monter le 1er février, entre 25 000 € et 30 000 € selon les annonces, montant pas encore tranché\n\nEt un détail qu'on lit rarement : 2,6 %, c'est moins que les 2,80 % d'inflation de la période mesurée. Ton livret grossit en euros, mais il ne rattrape pas tout à fait les prix.\n\nLe taux du Livret A n'est pas un cadeau de ta banque. C'est un rétroviseur : il suit ce qui s'est passé pendant six mois, avec six mois de retard.",
+      "visuel": {
+        "kicker": "Livret A 2027",
+        "titre": "Le taux de février se calcule déjà : 2,6 %"
+      },
+      "sources": [
+        {
+          "url": "https://selectra.info/finance/actualites/marche/livret-a-taux-1er-fevrier-calcul-mi-janvier",
+          "extrait": "Le taux du Livret A est la moyenne de deux chiffres mesurés sur six mois : l'€STR et l'inflation en France hors tabac. Le résultat est arrondi au dixième de point et ne descend jamais sous 0,5 %. Le taux du Livret A au 1er février 2027 sera calculé le 15 janvier. Le 5 janvier 2027, l'Insee publie l'estimation provisoire de l'inflation de décembre. Le taux reste de 1,7 %, puisque l'arrêté du 28 juillet 2026 couvre la période jusqu'au 31 janvier 2027. Ensuite, le ministre chargé de l'économie fixe le taux par arrêté."
+        },
+        {
+          "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-les-taux-peuvent-ils-encore-augmenter-en-2027.html",
+          "extrait": "Le Livret A est à 1,70 % net et pourrait passer de 1,70 % à 2,60 % net. Inflation hors tabac moyenne de 2,80 % au second semestre, contre 1,50 % au premier, et €ster moyen de 2,35 % sur la même période. Le plafond doit augmenter le 1er février 2027, entre 25 000 et 30 000 euros."
+        },
+        {
+          "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-novembre/livret-a-plafond-releve-entre-25000-30-000eur-1er-fevrier-2027-ce-qui-est-acte.html",
+          "extrait": "Plafond actuel : 22 950 €. Plafond annoncé : 25 000 € ou 30 000 €. Le montant définitif reste encore à déterminer. Les montants définitifs sont attendus en janvier."
+        }
+      ],
+      "calculs": [
+        "2,80 + 2,35 = 5,15 ; 5,15 ÷ 2 = 2,575 %, arrondi au dixième : 2,6 %",
+        "2,575 % arrondi à 2,6 %",
+        "22 950 € × 1,7 % = 390,15 €, soit environ 390 € par an",
+        "22 950 € × 2,6 % = 596,70 €, soit environ 597 € par an",
+        "596,70 − 390,15 = 206,55 €, soit environ 207 € de plus",
+        "2,6 % − 2,80 % = −0,2 point : sous l'inflation moyenne de la période"
+      ]
+    }
+  ]
+}
