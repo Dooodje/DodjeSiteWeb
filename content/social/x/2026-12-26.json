@@ -3,23 +3,50 @@
   "date": "2026-12-26",
   "posts": [
     {
-      "id": "2026-12-26-x-1",
-      "heure": "12:30",
+      "id": "2026-12-26-x-2",
+      "heure": "18:00",
       "rubrique": "guide",
       "theme": "consommation",
       "analyse": {
         "tendances": [
-          { "sujet": "Étude DGCCRF et Crédoc sur le préjudice des consommateurs", "signal": "Publiée le 18 décembre 2026 par la DGCCRF et reprise par MoneyVox et JeChange les 18 et 19 décembre : plus de 12,1 milliards d'euros, 6 000 personnes interrogées.", "url": "https://www.economie.gouv.fr/node/3243614" },
-          { "sujet": "Cadeaux de Noël déballés, défauts et retours", "signal": "Le 26 décembre, les cadeaux de Noël sont ouverts depuis 24 à 48 h : c'est le moment où les pannes et défauts se découvrent (INC et Service Public traitent le sujet chaque année, article du site du 24 décembre sur la revente).", "url": "https://www.inc-conso.fr/content/cadeaux-de-noel-gerer-les-erreurs-du-pere-noel" },
-          { "sujet": "Loyer impayé : APL maintenue dès 450 € au 1er janvier 2027", "signal": "Article dodje.fr du 26 décembre, règle applicable au 1er janvier 2027 selon la Caf.", "url": "https://caf.fr/allocataires/actualites/actualites-nationales/loyers-impayes-des-changements-au-1er-janvier-2027" }
+          {
+            "sujet": "Étude DGCCRF et Crédoc sur le préjudice des consommateurs",
+            "signal": "Publiée le 18 décembre 2026 par la DGCCRF et reprise par MoneyVox et JeChange les 18 et 19 décembre : plus de 12,1 milliards d'euros, 6 000 personnes interrogées.",
+            "url": "https://www.economie.gouv.fr/node/3243614"
+          },
+          {
+            "sujet": "Cadeaux de Noël déballés, défauts et retours",
+            "signal": "Le 26 décembre, les cadeaux de Noël sont ouverts depuis 24 à 48 h : c'est le moment où les pannes et défauts se découvrent (INC et Service Public traitent le sujet chaque année, article du site du 24 décembre sur la revente).",
+            "url": "https://www.inc-conso.fr/content/cadeaux-de-noel-gerer-les-erreurs-du-pere-noel"
+          },
+          {
+            "sujet": "Loyer impayé : APL maintenue dès 450 € au 1er janvier 2027",
+            "signal": "Article dodje.fr du 26 décembre, règle applicable au 1er janvier 2027 selon la Caf.",
+            "url": "https://caf.fr/allocataires/actualites/actualites-nationales/loyers-impayes-des-changements-au-1er-janvier-2027"
+          }
         ],
         "resultats": "99 posts X mesurés mais de petits volumes (10 à 116 vues, 0 à 7 interactions) : indice seulement. Les posts très datés avec une action concrète (guide, reflexe) et les histoires marchent un peu mieux que les calculs abstraits ; les coulisses sur l'appli ont le moins marché (9 vues). On garde donc un sujet daté (post-Noël) avec une action précise, sans parler de l'appli. Pas de chiffres de clics exploitables. Aucun lien aujourd'hui (quota de 2 liens sur 6 jours atteint), donc un visuel.",
         "candidats": [
-          { "sujet": "Étude DGCCRF : 12,1 Md€ de préjudices, et la garantie légale de 2 ans pour un cadeau en panne", "note": 21 },
-          { "sujet": "Loyer impayé : l'APL maintenue dès 450 € ou 3 mois d'impayés en 2027", "note": 18 },
-          { "sujet": "Livret A : taux au 1er février 2027, calcul pas encore officiel", "note": 15 },
-          { "sujet": "Fin du taux de prélèvement à la source modulé au 31 décembre", "note": 14 },
-          { "sujet": "Ce qui change au 1er janvier 2027 : liste des mesures", "note": 13 }
+          {
+            "sujet": "Étude DGCCRF : 12,1 Md€ de préjudices, et la garantie légale de 2 ans pour un cadeau en panne",
+            "note": 21
+          },
+          {
+            "sujet": "Loyer impayé : l'APL maintenue dès 450 € ou 3 mois d'impayés en 2027",
+            "note": 18
+          },
+          {
+            "sujet": "Livret A : taux au 1er février 2027, calcul pas encore officiel",
+            "note": 15
+          },
+          {
+            "sujet": "Fin du taux de prélèvement à la source modulé au 31 décembre",
+            "note": 14
+          },
+          {
+            "sujet": "Ce qui change au 1er janvier 2027 : liste des mesures",
+            "note": 13
+          }
         ],
         "pourquoi": "Chiffre officiel et récent (12,1 Md€, étude du 18 décembre), jamais traité sur X, et une action utile le jour même : des cadeaux déballés cette semaine peuvent tomber en panne. Le thème consommation n'a pas servi ces trois derniers jours, et le loyer impayé reste proche du sujet Caf traité sur LinkedIn le 23."
       },
@@ -44,7 +71,8 @@
       ],
       "calculs": [
         "12,1 milliards - 1,2 milliard = 10,9 milliards d'euros de pertes d'argent"
-      ]
+      ],
+      "commentaire": "Tes droits et ton argent, ça s'apprend aussi en s'amusant : Dodje est un jeu gratuit pour comprendre l'argent, sur iPhone et Android.\nhttps://dodje.fr"
     }
   ]
 }

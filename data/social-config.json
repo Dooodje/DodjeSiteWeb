@@ -1,5 +1,5 @@
 {
-  "_aide": "actif=false arrête l'envoi vers Buffer. mode=auto : les posts sont programmés et partent seuls (mode=brouillon : ils arrivent en brouillon dans Buffer). Depuis le 24 décembre 2026 : 1 seul post par jour et par réseau, choisi selon docs/social-methode.md (tendances + résultats). Plus de grille par jour : la variété vient des thèmes. ecartTheme : un thème ne revient pas avant ce nombre de jours sur le même réseau. creneaux : heure conseillée, à ajuster selon les résultats. liensParSemaine : sur 7 jours glissants. utm : marqueurs de campagne ajoutés aux liens à l'envoi.",
+  "_aide": "actif=false arrête l'envoi vers Buffer. mode=auto : les posts sont programmés et partent seuls (mode=brouillon : ils arrivent en brouillon dans Buffer). Depuis le 24 décembre 2026 : 1 seul post par jour et par réseau, choisi selon docs/social-methode.md (tendances + résultats). Plus de grille par jour : la variété vient des thèmes. ecartTheme : un thème ne revient pas avant ce nombre de jours sur le même réseau. creneaux : heure conseillée, à ajuster selon les résultats. compte : nom exact du canal dans Buffer (utile quand plusieurs comptes X y sont connectés). lienParJour=0 : le lien vers dodje.fr est dans le commentaire (champ commentaire de chaque post), pas dans le texte. linkedin.premierCommentaire=false : Buffer gratuit refuse le premier commentaire LinkedIn, la phrase part donc en dernière ligne du post ; passer à true avec une offre Buffer payante. utm : marqueurs de campagne ajoutés aux liens à l'envoi.",
   "utm": true,
   "x": {
     "actif": true,
@@ -8,11 +8,11 @@
     "maxParJour": 1,
     "minParJour": 1,
     "ecartTheme": 3,
-    "lienParJour": 1,
-    "liensParSemaine": 2,
+    "lienParJour": 0,
     "creneaux": [
       "12:30"
-    ]
+    ],
+    "compte": "DodjeApp"
   },
   "linkedin": {
     "actif": true,
@@ -20,11 +20,12 @@
     "maxParJour": 1,
     "minParJour": 1,
     "ecartTheme": 3,
-    "lienParJour": 1,
-    "liensParSemaine": 2,
+    "lienParJour": 0,
     "creneaux": [
       "09:30"
-    ]
+    ],
+    "compte": "Dodje",
+    "premierCommentaire": false
   },
   "themes": [
     "budget",

@@ -29,7 +29,12 @@ Ce qui n'existe plus : les quiz, les réponses aux quiz, les blagues, les questi
   - Google Play : `https://play.google.com/store/apps/details?id=xyz.dodje.app&hl=fr`
 - L'univers : une île à développer, la monnaie Dodji, des leçons courtes. Les bâtiments : l'atelier (le travail), le moulin (l'épargne), la réserve (la banque, avec des frais chaque semaine), le phare (la bourse, les dividendes), l'agence (l'immobilier, les loyers), la foreuse (la crypto), l'Arène (compétition chaque semaine, à partir du niveau 5 : un deck de 5 vraies entreprises cotées, 5 manches du lundi au vendredi).
 - Le produit arrive à la fin, jamais dans l'accroche, et seulement s'il éclaire la leçon (« dans Dodje, c'est le rôle du moulin »).
-- **Plus de commentaire automatique** sous les posts, plus de « www.dodje.fr » ajouté en bas. Un lien n'apparaît que quand il apporte quelque chose (l'article complet, le simulateur), 2 fois par semaine au plus sur chaque réseau.
+- **Le lecteur ne connaît pas Dodje.** Il doit pouvoir répondre à trois questions : quelle appli ? c'est quoi Dodje ? je vais où pour essayer ? Dès que le post cite Dodje ou « l'appli », dis ce que c'est à la première mention (« Dodje, notre jeu gratuit pour comprendre l'argent »). Si tu racontes la confusion avec « Dodge », explique que c'est la marque de voitures américaine que Google propose à la place.
+- **Un commentaire sous chaque post** (champ `commentaire`, demande du fondateur du 26 décembre 2026) : une phrase d'accroche liée au sujet du jour, qui dit que Dodje est un jeu gratuit pour comprendre l'argent, puis `https://dodje.fr` à la ligne (ou l'article de dodje.fr qui prolonge exactement le post). 40 à 200 caractères hors lien, jamais deux fois la même phrase.
+  - Bien : « Ton livret, tes impôts, ton budget : Dodje t'apprend à t'y retrouver en jouant. Un jeu gratuit pour comprendre l'argent. »
+  - Pas bien : « Télécharge notre appli », « Lien ici », ou une promesse d'économies.
+  - Sur X, il part en réponse au post. Sur LinkedIn, Buffer gratuit refuse le premier commentaire : il part en dernière ligne du post.
+- **Jamais de lien dans `texte`** : il est dans le commentaire.
 - Les liens partent avec des marqueurs de campagne (`utm_source`, `ct` pour l'App Store, `referrer` pour Google Play), ajoutés à l'envoi : écris le lien propre, sans paramètre.
 
 ## Casser le moule
@@ -54,7 +59,7 @@ Le pote qui s'y connaît, pas le prof ni le banquier, ni le « growth hacker ».
 ## X (@DodjeApp, compte Premium) : 1 post par jour
 
 - 1 500 caractères maximum. L'accroche (premier paragraphe d'un post long) fait 220 caractères maximum et promet un bénéfice concret, sans « 👇 ».
-- 1 lien par jour et 2 par semaine maximum, en fin de post. Le `fil` reste possible, rarement.
+- Le `fil` reste possible, rarement.
 
 ## LinkedIn (page Dodje) : 1 post par jour
 
@@ -88,6 +93,7 @@ Le pote qui s'y connaît, pas le prof ni le banquier, ni le « growth hacker ».
       "theme": "bourse",
       "analyse": { "...": "voir docs/social-methode.md" },
       "texte": "...",
+      "commentaire": "Phrase d'accroche liée au sujet, qui dit ce qu'est Dodje.\nhttps://dodje.fr",
       "visuel": { "kicker": "Le calcul", "titre": "-50 % puis +50 % = -25 %" },
       "sources": [{ "url": "https://www.insee.fr/...", "extrait": "phrases exactes avec les chiffres" }],
       "calculs": ["1 000 € - 50 % = 500 € ; 500 € + 50 % = 750 €"]
@@ -96,5 +102,5 @@ Le pote qui s'y connaît, pas le prof ni le banquier, ni le « growth hacker ».
 }
 ```
 
-`theme` et `analyse` sont obligatoires (`docs/social-methode.md`). `fil` (X seulement) et `calculs` sont facultatifs. `visuel` est obligatoire sauf si le post contient un lien. `heure` est l'heure de Paris.
+`theme` et `analyse` sont obligatoires (`docs/social-methode.md`). `fil` (X seulement) et `calculs` sont facultatifs. `visuel` et `commentaire` sont obligatoires. `heure` est l'heure de Paris.
 Le `visuel` est une image aux couleurs du site (carte noire, Boky, dodje.fr), créée au déploiement : `kicker` en 24 caractères maximum, `titre` en 70 caractères maximum.

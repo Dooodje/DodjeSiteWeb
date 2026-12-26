@@ -8,7 +8,7 @@ Tu travailles seul et le post part seul à son heure (`"mode": "auto"` dans `dat
 ## 1. Préparer
 
 1. Le dépôt GitHub `Dooodje/DodjeSiteWeb` doit être disponible avec droit d'écriture. S'il ne l'est pas, ajoute-le (outil `add_repo`, owner `Dooodje`, repo `DodjeSiteWeb`, access `push`) puis clone-le (`git clone --depth 50`). Sinon `git pull --rebase origin main`.
-2. Lis en entier `docs/social-methode.md` (comment choisir et creuser) puis `docs/social-charte.md` (ton, faits, format). Les exemples `content/social/exemples/x-*.json` montrent le ton ; ils datent d'avant les champs `theme` et `analyse`.
+2. Lis en entier `docs/social-methode.md` (comment choisir et creuser) puis `docs/social-charte.md` (ton, faits, format). Les exemples `content/social/exemples/x-*.json` montrent le ton ; ils datent d'avant les champs `theme`, `analyse` et `commentaire`.
 3. `node scripts/social.mjs sujets x` : résultats, thèmes permis, sujets déjà pris sur LinkedIn, articles du site, derniers posts.
    - Si le fichier du jour existe déjà, ou si `"actif": false` pour `x` dans `data/social-config.json`, **arrête-toi**.
 
@@ -33,13 +33,14 @@ Il nourrit les `coulisses` :
 
 ## 3. Écrire
 
-Crée `content/social/x/<AAAA-MM-JJ>.json` avec **un seul post**, id `<date>-x-1` (format : `docs/social-charte.md`, plus `theme` et `analyse`).
+Crée `content/social/x/<AAAA-MM-JJ>.json` avec **un seul post**, id `<date>-x-1` (format : `docs/social-charte.md`, plus `theme`, `analyse` et `commentaire`).
 - Heure : 12:30 par défaut, et au moins 2 h après l'heure actuelle. Si les résultats montrent nettement qu'une autre heure marche mieux, prends-la et dis-le dans `analyse.resultats`.
 - **280 à 1 500 caractères** si le sujet le mérite, moins si l'idée tient en moins. Jamais de remplissage.
 - Le premier paragraphe fait 220 caractères maximum : c'est ce qu'on voit avant « Afficher plus ».
 - `fil` reste possible si l'idée a vraiment besoin d'étapes, rarement.
-- Un visuel (`visuel`) sauf si le post contient un lien. Il porte l'idée ou le chiffre clé, pas un titre vague.
-- Un lien seulement s'il apporte quelque chose, 2 par semaine au maximum, sans marqueur de campagne.
+- Un visuel (`visuel`) obligatoire. Il porte l'idée ou le chiffre clé, pas un titre vague.
+- Un `commentaire` obligatoire : une phrase d'accroche liée au sujet, qui dit ce qu'est Dodje (un jeu gratuit pour comprendre l'argent), puis `https://dodje.fr` à la ligne, sans marqueur de campagne. Jamais de lien dans `texte`. Règles et exemples : « La marque » dans `docs/social-charte.md`.
+- Si le post cite Dodje ou « l'appli », présente-la dès la première mention : le lecteur ne la connaît pas.
 - Fais la relecture en 5 questions de `docs/social-methode.md` et réécris au moins une fois.
 
 ## 4. Vérifier et publier

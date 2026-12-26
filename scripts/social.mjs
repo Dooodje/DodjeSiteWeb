@@ -184,6 +184,29 @@ export function verifierChoix(post, reseau, date, log = journal()) {
   return err
 }
 
+// Le commentaire : une phrase d'accroche qui dit ce qu'est Dodje, puis le lien. Il répond à « quelle appli ? » et « je vais où ? ».
+const PRESENTATION = /\b(jeu|appli|application|app)\b[^.!?\n]{0,80}\b(argent|finances?|budget|gratuite?)\b/i
+export function verifierCommentaire(post, reseau, log = journal()) {
+  const err = []
+  const c = cleanText(post.commentaire || '')
+  if (!c) return ['commentaire manquant : une phrase d\'accroche + https://dodje.fr']
+  const phrase = c.replace(URL_RE, '').trim()
+  const l = liens(c)
+  if (l.length !== 1 || !/^https:\/\/(www\.)?dodje\.fr(\/|$)/.test(l[0])) err.push('commentaire : exactement un lien, vers https://dodje.fr')
+  if (phrase.length < 40 || phrase.length > 200) err.push(`commentaire : phrase de 40 à 200 caractères hors lien (${phrase.length})`)
+  if (!/\bDodje\b/.test(phrase) || !PRESENTATION.test(phrase) || !/gratuit/i.test(phrase)) err.push('commentaire : dis ce qu\'est Dodje (un jeu gratuit pour comprendre l\'argent)')
+  for (const b of [...BANNED, ...BANNED_SOCIAL]) if (b === 'vous' ? /(^|[^\p{L}-])vous(?![\p{L}-])/iu.test(phrase) : phrase.toLowerCase().includes(b)) err.push(`commentaire : tournure interdite « ${b} »`)
+  for (const re of [...CONSEIL, ...SENSIBLE]) if (re.test(phrase)) err.push(`commentaire : « ${phrase.match(re)[0]} » interdit`)
+  if (/\bdodge\b/i.test(phrase)) err.push('commentaire : la marque s\'écrit Dodje')
+  for (const f of chiffresNonSources(phrase, post)) err.push(`commentaire : chiffre sans source « ${f} »`)
+  const pareil = log.filter((x) => x.reseau === reseau && x.id !== post.id && x.statut !== 'erreur').slice(-10).find((x) => x.commentaire && cleanText(x.commentaire) === c)
+  if (pareil) err.push(`commentaire identique à celui du ${pareil.date} : relie-le au sujet du jour`)
+  // Dans le post lui-même : « l'appli » ou « Dodje » n'arrive jamais sans dire ce que c'est.
+  const t = cleanText(post.texte || '')
+  if (/\b(Dodje|notre appli|l'appli)\b/.test(t.replace(URL_RE, '')) && !PRESENTATION.test(t)) err.push('le post parle de Dodje sans dire ce que c\'est : ajoute « Dodje, notre jeu gratuit pour comprendre l\'argent » à la première mention')
+  return err
+}
+
 export function verifierPost(post, reseau, { log = journal(), autres = [] } = {}) {
   const R = RESEAUX[reseau]
   const err = []
@@ -341,7 +364,7 @@ export function verifierFichier(rel, { log = journal(), now = new Date() } = {})
     ids.add(post.id)
     if (post.heure && !(post.heure >= '07:00' && post.heure <= '22:00')) errs.push(`${post.id} : publication entre 07:00 et 22:00`)
     const r = verifierPost(post, reseau, { log, autres: posts })
-    r.err.push(...verifierChoix(post, reseau, data.date, log))
+    r.err.push(...verifierChoix(post, reseau, data.date, log), ...verifierCommentaire(post, reseau, log))
     out.push({ post, ...r })
   }
   const ok = !errs.length && out.every((r) => !r.err.length)
@@ -379,6 +402,7 @@ function sujets(reseau) {
     const deck = journal().filter((x) => x.rubrique === 'arene-deck' && x.date >= new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)).pop()
     console.log(deck ? `Deck de l'Arène de la semaine (${deck.id}, mets "suite": "${deck.id}") : « ${String(deck.texte).replace(/\n+/g, ' ').slice(0, 400)} »` : 'Pas de deck de l\'Arène publié cette semaine : remplace arene-resultat par un guide.')
   }
+  if (cfg.lienParJour === 0) console.log('Lien : uniquement dans le champ commentaire, jamais dans le texte du post.')
   if (cfg.liensParSemaine != null) {
     const debut = new Date(new Date(`${today}T12:00:00Z`).getTime() - 6 * 864e5).toISOString().slice(0, 10)
     const pris = log.filter((x) => x.date >= debut && x.date < today && ['brouillon', 'programme'].includes(x.statut) && liens([x.texte, ...(x.fil || [])].join(' ')).length).length

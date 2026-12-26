@@ -87,7 +87,8 @@ Du plus doux au plus radical :
 
 Plafonds qui empêchent un emballement :
 - `maxParJour` : 1 post par jour et par réseau, vérifié à l'écriture et à l'envoi.
-- `lienParJour` : 1 lien par jour sur X et sur LinkedIn ; `liensParSemaine` : 2 sur chaque réseau. Plus de commentaire automatique sous les posts depuis le 8 décembre 2026.
+- `lienParJour` : 0. Le lien vers dodje.fr est dans le commentaire de chaque post : réponse sur X, dernière ligne du post sur LinkedIn (`premierCommentaire: true` avec une offre Buffer payante pour en faire un vrai commentaire).
+- `compte` : le canal Buffer visé (`DodjeApp` sur X, `Dodje` sur LinkedIn). Les autres comptes connectés dans Buffer ne reçoivent rien.
 - Une seule exécution de chaque tâche par jour : elle s'arrête si le fichier du jour existe.
 - Un fichier d'un jour passé n'est jamais envoyé en retard. Un post dont l'heure est passée est marqué `expire`.
 - Buffer gratuit refuse au-delà de 10 posts en attente par compte.

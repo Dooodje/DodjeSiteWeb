@@ -18,7 +18,7 @@
 import fs from 'fs'
 import path from 'path'
 import { rootDir, config, journal, readJson, writeJson, LOG_PATH, STATS_PATH, verifierFichier, parisDate, parisToIso, liens } from './social.mjs'
-import { pageMeta } from './contenu.mjs'
+import { pageMeta, cleanText } from './contenu.mjs'
 
 const API = 'https://api.buffer.com'
 const SITE = 'https://dodje.fr'
@@ -93,8 +93,10 @@ async function canalDe(reseau, cache) {
   const env = reseau === 'x' ? process.env.BUFFER_X_CHANNEL_ID : process.env.BUFFER_LINKEDIN_CHANNEL_ID
   if (env) return env
   cache.list ||= await canaux()
-  const ok = cache.list.filter((c) => String(c.service).toLowerCase() === SERVICE[reseau] && !c.isDisconnected)
-  if (ok.length !== 1) throw new Error(`${ok.length} canal(aux) ${SERVICE[reseau]} dans Buffer : précise la variable BUFFER_${reseau.toUpperCase()}_CHANNEL_ID (voir « canaux »)`)
+  const compte = config()[reseau]?.compte
+  const memeNom = (c) => [c.name, c.displayName].some((x) => String(x || '').replace(/^@/, '').toLowerCase() === compte.toLowerCase())
+  const ok = cache.list.filter((c) => String(c.service).toLowerCase() === SERVICE[reseau] && !c.isDisconnected && (!compte || memeNom(c)))
+  if (ok.length !== 1) throw new Error(`${ok.length} canal(aux) ${SERVICE[reseau]} dans Buffer : « ${compte || 'sans nom'} » : vérifie « compte » dans data/social-config.json ou précise la variable BUFFER_${reseau.toUpperCase()}_CHANNEL_ID (voir « canaux »)`)
   return ok[0].id
 }
 
@@ -196,9 +198,12 @@ export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image
     texte = marquerTexte(texte, reseau, post.rubrique)
     post = { ...post, fil: (post.fil || []).map((t) => marquerTexte(t, reseau, post.rubrique)) }
   }
-  // Ancien réglage (retiré le 8 décembre 2026) : une phrase Dodje sous chaque post, si la clé commentaire revient.
-  const commentaireDansTexte = reseau === 'linkedin' && cfg.commentaire && cfg.linkedin?.premierCommentaire === false
-  if (commentaireDansTexte) texte = `${texte}\n\n${cfg.commentaire}`
+  // Le commentaire du post (phrase d'accroche + lien dodje.fr) : réponse au post sur X, premier commentaire sur LinkedIn.
+  // Buffer gratuit refuse le premier commentaire LinkedIn : il part alors en dernière ligne du post.
+  const brut = post.commentaire ? cleanText(post.commentaire) : ''
+  const commentaire = brut && cfg.utm ? marquerTexte(brut, reseau, post.rubrique) : brut
+  const commentaireDansTexte = reseau === 'linkedin' && commentaire && cfg.linkedin?.premierCommentaire === false
+  if (commentaireDansTexte) texte = `${texte}\n\n${commentaire}`
   const input = {
     channelId,
     text: texte,
@@ -210,7 +215,6 @@ export function entreeBuffer(reseau, post, texte, { channelId, mode, date, image
     source: 'dodje-social'
   }
   if (mode !== 'auto') input.saveToDraft = true
-  const commentaire = cfg.commentaire
   // X : pas de « premier commentaire » dans l'API Buffer, il devient une réponse au post (dernier élément du fil).
   const suite = [...(post.fil || []), ...(commentaire ? [commentaire] : [])]
   if (reseau === 'x' && suite.length) {
@@ -342,7 +346,7 @@ async function envoyer({ essai }) {
           const input = entreeBuffer(reseau, post, texte, { channelId, mode: c.mode, date: res.date, image })
           if (essai) {
             console.log(`\n[essai] ${post.id} → ${input.saveToDraft ? 'brouillon' : 'programmé'} ${input.dueAt}${image ? ' + visuel' : ''}${input.metadata ? ` + ${Object.keys(input.metadata)[0]}` : ''}`)
-            console.log([texte, ...(post.fil || [])].join('\n  ---\n').split('\n').map((l) => `    ${l}`).join('\n'))
+            console.log((input.metadata?.twitter?.thread?.map((t) => t.text) || [input.text]).join('\n  ---\n').split('\n').map((l) => `    ${l}`).join('\n'))
             continue
           }
           const r = (await gql(CREATE, { input })).createPost
@@ -367,7 +371,7 @@ async function envoyer({ essai }) {
 }
 
 function entree(reseau, date, post, texte, statut) {
-  return { id: post.id, reseau, date, heure: post.heure, rubrique: post.rubrique, ...(post.theme ? { theme: post.theme } : {}), texte, ...(post.fil ? { fil: post.fil } : {}), statut, envoyeLe: new Date().toISOString() }
+  return { id: post.id, reseau, date, heure: post.heure, rubrique: post.rubrique, ...(post.theme ? { theme: post.theme } : {}), texte, ...(post.fil ? { fil: post.fil } : {}), ...(post.commentaire ? { commentaire: post.commentaire } : {}), statut, envoyeLe: new Date().toISOString() }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
