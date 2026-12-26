@@ -1,0 +1,50 @@
+{
+  "reseau": "x",
+  "date": "2026-12-26",
+  "posts": [
+    {
+      "id": "2026-12-26-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "consommation",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Étude DGCCRF et Crédoc sur le préjudice des consommateurs", "signal": "Publiée le 18 décembre 2026 par la DGCCRF et reprise par MoneyVox et JeChange les 18 et 19 décembre : plus de 12,1 milliards d'euros, 6 000 personnes interrogées.", "url": "https://www.economie.gouv.fr/node/3243614" },
+          { "sujet": "Cadeaux de Noël déballés, défauts et retours", "signal": "Le 26 décembre, les cadeaux de Noël sont ouverts depuis 24 à 48 h : c'est le moment où les pannes et défauts se découvrent (INC et Service Public traitent le sujet chaque année, article du site du 24 décembre sur la revente).", "url": "https://www.inc-conso.fr/content/cadeaux-de-noel-gerer-les-erreurs-du-pere-noel" },
+          { "sujet": "Loyer impayé : APL maintenue dès 450 € au 1er janvier 2027", "signal": "Article dodje.fr du 26 décembre, règle applicable au 1er janvier 2027 selon la Caf.", "url": "https://caf.fr/allocataires/actualites/actualites-nationales/loyers-impayes-des-changements-au-1er-janvier-2027" }
+        ],
+        "resultats": "99 posts X mesurés mais de petits volumes (10 à 116 vues, 0 à 7 interactions) : indice seulement. Les posts très datés avec une action concrète (guide, reflexe) et les histoires marchent un peu mieux que les calculs abstraits ; les coulisses sur l'appli ont le moins marché (9 vues). On garde donc un sujet daté (post-Noël) avec une action précise, sans parler de l'appli. Pas de chiffres de clics exploitables. Aucun lien aujourd'hui (quota de 2 liens sur 6 jours atteint), donc un visuel.",
+        "candidats": [
+          { "sujet": "Étude DGCCRF : 12,1 Md€ de préjudices, et la garantie légale de 2 ans pour un cadeau en panne", "note": 21 },
+          { "sujet": "Loyer impayé : l'APL maintenue dès 450 € ou 3 mois d'impayés en 2027", "note": 18 },
+          { "sujet": "Livret A : taux au 1er février 2027, calcul pas encore officiel", "note": 15 },
+          { "sujet": "Fin du taux de prélèvement à la source modulé au 31 décembre", "note": 14 },
+          { "sujet": "Ce qui change au 1er janvier 2027 : liste des mesures", "note": 13 }
+        ],
+        "pourquoi": "Chiffre officiel et récent (12,1 Md€, étude du 18 décembre), jamais traité sur X, et une action utile le jour même : des cadeaux déballés cette semaine peuvent tomber en panne. Le thème consommation n'a pas servi ces trois derniers jours, et le loyer impayé reste proche du sujet Caf traité sur LinkedIn le 23."
+      },
+      "texte": "Près d'un Français sur trois a été lésé sur un achat en un an : plus de 12,1 milliards d'euros en tout. Ton cadeau de Noël tombe en panne ? Tu as plus de droits que tu crois.\n\nL'étude de la DGCCRF et du Crédoc, publiée le 18 décembre, a interrogé 6 000 personnes. Sur ces 12,1 milliards, 1,2 sont du temps perdu à réclamer. Le reste, 10,9, est de l'argent perdu.\n\nLe réflexe : la garantie légale de conformité. Elle dure 2 ans à partir de la délivrance du bien. Sur du neuf, le défaut est d'office considéré comme antérieur à l'achat : c'est au vendeur de prouver le contraire, pas à toi. Sur de l'occasion, cette présomption ne dure qu'un an.\n\nTu choisis entre réparation et remplacement, à faire dans les 30 jours. Si c'est impossible ou trop long, tu peux demander le remboursement, dû au plus tard 14 jours après ta décision.\n\nGarde le ticket ou la facture, réclame par écrit. Sans réponse, signale sur SignalConso.",
+      "visuel": {
+        "kicker": "Cadeau en panne",
+        "titre": "2 ans de garantie, défaut présumé d'avant l'achat"
+      },
+      "sources": [
+        {
+          "url": "https://www.economie.gouv.fr/node/3243614",
+          "extrait": "Près d'un consommateur sur trois déclare avoir été victime d'un préjudice au cours des douze derniers mois. Le coût total est estimé à plus de 12,1 milliards d'euros, dont 1,2 milliard pour le temps consacré à résoudre les litiges. 6 000 personnes interrogées par questionnaire en ligne, représentatives des 18-80 ans, sur 30 secteurs de biens, services ou abonnements. Publié le 18 décembre 2026. Signalement via SignalConso."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094?lang=fr",
+          "extrait": "Vous avez 2 ans à partir du jour de la délivrance du bien pour utiliser la garantie. Bien neuf : le défaut est d'office considéré comme datant d'avant l'achat du produit. Bien d'occasion ou reconditionné : la non conformité est d'office considérée comme existant pendant un délai d'un an. Réparation ou remplacement : l'intervention doit avoir lieu dans les 30 jours suivant votre demande. Remboursement : sans retard injustifié et au plus tard dans les 14 jours calendaires à compter de votre décision."
+        },
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111791/credit-mobile-service-a-domicile-les-fraudes-ont-coute-12-milliards-euros-aux-francais-sur-un-an",
+          "extrait": "Étude publiée le vendredi 18 décembre 2026, commandée par la DGCCRF au Crédoc, qui a interrogé 6 000 personnes entre janvier et février 2026. Total : 12 milliards d'euros, dont 11 milliards de pertes financières et 1 milliard pour le temps perdu."
+        }
+      ],
+      "calculs": [
+        "12,1 milliards - 1,2 milliard = 10,9 milliards d'euros de pertes d'argent"
+      ]
+    }
+  ]
+}
