@@ -1,0 +1,88 @@
+{
+  "kind": "actu",
+  "slug": "loyer-impaye-apl-2027-seuil-450-euros-3-mois",
+  "kicker": "Logement",
+  "title": "Loyer impayé APL 2027 : dès 450 €, l'aide maintenue",
+  "primaryKeyword": "loyer impayé apl 2027",
+  "metaDescription": "Dès le 1er janvier 2027, un loyer impayé avec APL est constaté à 450 € de dette ou après 3 mois de retard. L'aide continue : exemple chiffré et démarches.",
+  "bluf": "À partir du 1er janvier 2027, si tu touches une aide au logement, l'impayé de loyer est constaté dès que ta dette dépasse 450 €. Il l'est aussi après 3 mois de retard, même sous 450 €. Jusqu'ici, il fallait l'équivalent de 2 mois de loyer. Bonne nouvelle : selon Service Public, tu continues de toucher ton aide, même si le bail est résilié.",
+  "keyFigures": [
+    { "value": "450 €", "label": "de dette cumulée suffisent à constater un impayé dès 2027" },
+    { "value": "3 mois", "label": "de retard, même pour moins de 450 €" },
+    { "value": "2 mois", "label": "laissés au propriétaire pour prévenir la CAF ou la MSA" },
+    { "value": "15 jours", "label": "pour que la caisse alerte la commission de prévention des expulsions" }
+  ],
+  "keyPoints": [
+    "Les nouvelles règles s'appliquent aux impayés signalés à partir du 1er janvier 2027, d'après Service Public.",
+    "L'impayé est constaté dès 450 € de dette, loyer et charges compris, ou après 3 mois de retard.",
+    "Avant 2027, il fallait une dette égale à 2 fois le loyer, aide déduite.",
+    "Tu continues de toucher ton APL, même si le bail est résilié. Seule la mauvaise foi peut la faire suspendre.",
+    "Le propriétaire a 2 mois pour prévenir la CAF ou la MSA, sinon il risque une amende."
+  ],
+  "sections": [
+    {
+      "h2": "Qu'est-ce qui change pour un loyer impayé le 1er janvier 2027 ?",
+      "html": "<p><strong>Selon Service Public, l'impayé est constaté dès que ta dette dépasse 450 €, ou après 3 mois de retard.</strong> Ça vaut pour les locataires qui touchent une aide au logement : APL, ALS ou ALF. Le changement vient d'un décret du 12 février 2026.</p><p>Les deux conditions ne s'additionnent pas. Une seule suffit. Si tu as payé une partie du loyer seulement, le compteur des 3 mois démarre au premier défaut, même partiel, d'après Que Choisir.</p><p>Les nouvelles règles visent les impayés signalés à partir du 1er janvier 2027. Un retard signalé avant cette date relève de l'ancienne règle.</p>"
+    },
+    {
+      "h2": "Quelle était la règle avant 2027 ?",
+      "html": "<p><strong>Jusqu'au 31 décembre 2026, il fallait une dette égale à 2 fois le loyer, charges comprises, aide au logement déduite, selon Service Public.</strong> Avec un loyer élevé, le seuil montait vite.</p><p>Le seuil de 450 € est le même pour tout le monde, quel que soit ton loyer. Il est donc atteint beaucoup plus tôt, surtout dans les grandes villes.</p>"
+    },
+    {
+      "h2": "Exemple chiffré : un loyer de 800 € avec 250 € d'APL",
+      "html": "<p><strong>Avec l'ancienne règle, il fallait 1 100 € de dette pour constater l'impayé. Avec la nouvelle, un seul mois raté de 550 € suffit.</strong> C'est l'exemple donné par Que Choisir.</p><table><thead><tr><th>Règle</th><th>Calcul</th><th>Dette qui déclenche l'impayé</th></tr></thead><tbody><tr><td>Avant 2027</td><td>800 × 2 moins 250 × 2</td><td>1 100 €</td></tr><tr><td>Dès le 1er janvier 2027</td><td>plus de 450 €</td><td>1 mois raté, soit 550 €</td></tr></tbody></table><p>Prends un studio plus petit, avec 400 € à ta charge après l'APL. Un mois raté ne dépasse pas 450 €. Mais si tu ne régularises pas dans les 3 mois, l'impayé est quand même constaté.</p>"
+    },
+    {
+      "h2": "Est-ce que tu perds ton APL en cas d'impayé ?",
+      "html": "<p><strong>Non, pas automatiquement : selon Service Public, tu continues de percevoir ton aide à partir du 1er janvier 2027, même si le bail est résilié.</strong> Dépasser 450 € ne suspend pas l'APL, rappelle aussi MCE TV.</p><p>La suspension reste possible, mais dans des cas précis. C'est la commission de coordination des actions de prévention des expulsions locatives (Ccapex) qui décide. Elle peut couper l'aide en cas de mauvaise foi prouvée ou de troubles.</p><p>Le propriétaire peut aussi demander que l'APL lui soit versée directement. La CAF lui propose cette option une fois l'impayé signalé. Ça ne change pas le montant de ton aide, seulement le destinataire.</p>"
+    },
+    {
+      "h2": "Que se passe-t-il une fois l'impayé constaté ?",
+      "html": "<p><strong>Le propriétaire a 2 mois pour prévenir la CAF ou la MSA, sinon il risque une amende, d'après Service Public.</strong> Ensuite, la caisse a 15 jours pour alerter la Ccapex, selon Que Choisir.</p><p>Ces 2 mois servent aussi à monter un plan d'apurement. C'est un échéancier pour rembourser ta dette en plusieurs fois. Tant que tu le respectes et que tu paies le loyer du mois, ta situation reste sous contrôle.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire dès maintenant",
+      "html": "<p><strong>Si tu sens qu'un mois va coincer, préviens ton propriétaire avant le retard et propose un échéancier.</strong> Avec un seuil à 450 €, tu as moins de marge qu'avant.</p><ul><li>Garde tes quittances, tes preuves de virement et le relevé de ton aide au logement. MCE TV conseille de les rassembler en cas de litige.</li><li>Si on te convoque devant la Ccapex, vas-y. Ne pas répondre peut faire suspendre l'aide.</li><li>Contacte la CAF ou les services sociaux de ta commune. Le fonds de solidarité logement de ton département peut aider à solder une dette.</li></ul><p>Le plus sûr reste un petit coussin de sécurité. Dans Dodje, c'est le rôle du moulin : de l'épargne qui tourne pour absorber un coup dur, comme un mois de loyer.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Impayé de loyer", "definition": "Situation officielle qui déclenche le signalement à la CAF ou à la MSA. Dès 2027 : plus de 450 € de dette ou 3 mois de retard." },
+    { "term": "Ccapex", "definition": "Commission de coordination des actions de prévention des expulsions locatives. Elle suit les impayés et peut suspendre l'aide au logement dans des cas précis." },
+    { "term": "Plan d'apurement", "definition": "Échéancier pour rembourser une dette de loyer en plusieurs fois, en plus du loyer courant." }
+  ],
+  "faq": [
+    { "question": "À partir de quel montant un loyer est-il considéré impayé en 2027 ?", "answer": "Dès que la dette cumulée dépasse 450 €, loyer et charges compris, selon Service Public. C'est la règle pour les locataires qui touchent une aide au logement à partir du 1er janvier 2027." },
+    { "question": "Un loyer impayé fait-il perdre l'APL en 2027 ?", "answer": "Non, pas automatiquement. Tu continues de percevoir ton aide, même si le bail est résilié. La Ccapex peut la suspendre seulement en cas de mauvaise foi prouvée ou de troubles." },
+    { "question": "C'est quoi la règle des 3 mois pour l'APL ?", "answer": "Si tu as un retard, même partiel, et que tu ne régularises pas dans les 3 mois, l'impayé est constaté. Ça vaut même si ta dette reste sous 450 €." },
+    { "question": "Combien de temps le propriétaire a-t-il pour prévenir la CAF ?", "answer": "Il a 2 mois après la constitution de l'impayé pour prévenir la CAF ou la MSA. S'il ne le fait pas, il risque une amende." },
+    { "question": "Quand la nouvelle règle des impayés APL s'applique-t-elle ?", "answer": "Le 1er janvier 2027, pour les impayés signalés à partir de cette date. Elle vient d'un décret du 12 février 2026." }
+  ],
+  "internalLinks": [
+    { "href": "/actualites/calendrier-versement-caf-rsa-2027", "label": "Les dates de paiement CAF en 2027" },
+    { "href": "/guides/garant-locataire-etudiant-2026", "label": "Garant locataire étudiant : Visale et alternatives" },
+    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" },
+    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : Loyers impayés et aides au logement, les règles évoluent (mis à jour le 8 décembre 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832",
+      "extrait": "Une nouvelle définition de la situation d'impayé de loyers a été apportée par un décret du 12 février 2026. Jusqu'ici, l'impayé est constitué quand la dette atteint 2 fois le montant du loyer (charges comprises), aide déduite. À partir du 1er janvier 2027, il le sera dès que la dette cumulée dépassera 450 € ou dès qu'un locataire aura accumulé 3 mois de défaut de paiement. Le bailleur dispose de 2 mois pour le faire ; s'il ne respecte pas ce délai, une amende peut lui être infligée. À compter du 1er janvier 2027, un locataire bénéficiaire de cette aide continuera de la percevoir. Les nouvelles règles sont applicables aux impayés qui seront signalés à partir du 1er janvier 2027."
+    },
+    {
+      "label": "Que Choisir : Loyers impayés, les aides au logement désormais maintenues (20 décembre 2026)",
+      "url": "https://www.quechoisir.org/actualite-loyers-impayes-les-aides-au-logement-desormais-maintenues-n180452/",
+      "extrait": "Deux décrets du 12 février 2026, applicables au 1er janvier prochain, changent la donne. L'impayé est constitué dès que sa dette dépassera 450 € (loyer et charges), ou si, 3 mois après un premier défaut de paiement, même partiel, il n'a pas régularisé sa situation. Le bailleur a deux mois à compter de la constitution de l'impayé pour informer la caisse, qui a 15 jours à compter du signalement pour alerter la Ccapex. Il faut que sa dette atteigne 1 100 € pour que l'impayé soit constitué aux yeux de la Caf (800 x 2 – 250 x 2)."
+    },
+    {
+      "label": "MCE TV : un loyer impayé de 450 euros ne suspend pas automatiquement les APL (23 décembre 2026)",
+      "url": "https://mcetv.ouest-france.fr/2026/apl-loyer-impaye-450-euros-janvier-2027-suspension/",
+      "extrait": "Dépasser 450 euros ne suspend pas l'APL automatiquement. Ce texte entre en application le 1er janvier 2027. Un défaut de paiement qui persiste trois mois après son premier constat constitue aussi un impayé, signalé dans un délai réglementaire de deux mois. Le locataire doit rassembler les quittances, les preuves de virement ainsi que le relevé de son aide au logement."
+    }
+  ],
+  "calculs": [
+    "Mois raté avec un loyer de 800 € et 250 € d'APL : 800 - 250 = 550 €, soit plus que 450 €",
+    "Ancienne règle : 800 x 2 - 250 x 2 = 1 100 €",
+    "Studio : 400 € à charge après l'APL, inférieur à 450 €"
+  ]
+}

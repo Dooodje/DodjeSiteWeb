@@ -365,6 +365,12 @@
       "date": "2026-11-29",
       "title": "Ticket restaurant supermarché 2027 : oui, c'est la loi",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "loyer-impaye-apl-2027-seuil-450-euros-3-mois",
+      "date": "2026-12-26",
+      "title": "Loyer impayé APL 2027 : dès 450 €, l'aide maintenue",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
