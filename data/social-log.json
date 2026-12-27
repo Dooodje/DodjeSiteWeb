@@ -1869,5 +1869,21 @@
       "id": "6b2fb7f71190b2fe8406ca4c",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-27-x-1",
+    "reseau": "x",
+    "date": "2026-12-27",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "theme": "budget",
+    "texte": "Même voiture neuve, immatriculée le 31 décembre ou le 4 janvier : jusqu'à 1 436 € de malus en plus.\n\nCe qui compte, c'est la date de la 1re immatriculation, pas celle de la commande. Au 1er janvier 2027, le malus CO2 démarre dès 103 g/km, contre 108 en 2026.\n\nPour le même modèle :\n→ 125 g/km : 540 € en 2026, 983 € en 2027 (+443 €)\n→ 140 g/km : 2 205 €, puis 3 119 € (+914 €)\n→ 150 g/km : 4 279 €, puis 5 715 € (+1 436 €)\n\nIl reste 4 jours ouvrés en 2026, du lundi 28 au jeudi 31 décembre. Livraison prévue en janvier ? Demande la date d'immatriculation prévue, et fais écrire qui paie l'écart.\n\nUne occasion déjà immatriculée en France ne paie pas de malus. Une électrique non plus.",
+    "commentaire": "Une voiture, un loyer, un abonnement : Dodje, un jeu gratuit pour comprendre l'argent, t'apprend à prévoir ces coûts avant de signer.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-27T05:12:51.293Z",
+    "buffer": {
+      "id": "6b309e547c55a0d3257943e5",
+      "status": "scheduled"
+    }
   }
 ]
