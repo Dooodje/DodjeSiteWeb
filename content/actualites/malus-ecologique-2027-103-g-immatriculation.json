@@ -1,0 +1,104 @@
+{
+  "kind": "actu",
+  "slug": "malus-ecologique-2027-103-g-immatriculation",
+  "kicker": "Voiture",
+  "title": "Malus écologique 2027 : dès 103 g/km, 983 € à 125 g",
+  "primaryKeyword": "malus écologique 2027",
+  "metaDescription": "Au 1er janvier 2027, le malus démarre à 103 g/km au lieu de 108 g. Une voiture à 125 g paie 983 € au lieu de 540 €. Exemples chiffrés et exonérations.",
+  "bluf": "Le 1er janvier 2027, le malus écologique se déclenche dès 103 g de CO2 par km, contre 108 g en 2026. Le premier palier reste à 50 €. Une voiture neuve à 125 g/km paiera 983 € au lieu de 540 €, soit 443 € de plus. Le plafond monte à 90 000 €. C'est la date d'immatriculation qui compte, pas celle de la commande.",
+  "keyFigures": [
+    { "value": "103 g/km", "label": "seuil du malus CO2 en 2027, contre 108 g en 2026" },
+    { "value": "+443 €", "label": "pour une voiture à 125 g/km immatriculée en 2027" },
+    { "value": "90 000 €", "label": "malus maximum, au-delà de 189 g/km" },
+    { "value": "0 €", "label": "pour une voiture électrique ou une occasion déjà immatriculée en France" }
+  ],
+  "keyPoints": [
+    "Selon economie.gouv.fr, le malus CO2 s'applique en 2027 dès 103 g/km, contre 108 g/km en 2026.",
+    "À 125 g/km, le malus passe de 540 € à 983 €, d'après JeChange.",
+    "Le barème appliqué est celui de la date d'immatriculation, pas celle de la commande.",
+    "Les voitures électriques ne paient ni malus CO2 ni malus au poids.",
+    "Une occasion déjà immatriculée en France ne paie pas de malus : la taxe vise la 1re immatriculation."
+  ],
+  "sections": [
+    {
+      "h2": "Quel est le seuil du malus écologique au 1er janvier 2027 ?",
+      "html": "<p><strong>Selon economie.gouv.fr, le malus CO2 s'applique en 2027 à partir de 103 g de CO2 par km.</strong> En 2026, il démarrait à 108 g/km. Le seuil baisse donc de 5 g en un an.</p><p>Le premier palier ne bouge pas. D'après JeChange, il coûte 50 € et s'applique désormais dès 103 g/km. Au sommet, le plafond grimpe de 80 000 € à 90 000 €. Il s'applique au-delà de 189 g/km, selon le ministère de l'Économie.</p><p>Ces règles concernent les voitures qui ont une réception européenne, c'est-à-dire presque toutes les voitures neuves vendues en France. Pour les autres, le barème se calcule en chevaux fiscaux. En 2027, il va de 750 € pour 3 CV à 90 000 € pour 15 CV et plus.</p>"
+    },
+    {
+      "h2": "Combien coûte le malus 2027 pour ta voiture ?",
+      "html": "<p><strong>D'après JeChange, une voiture à 125 g/km paiera 983 € de malus en 2027, contre 540 € en 2026.</strong> Ça fait 443 € de plus pour le même modèle.</p><p>L'écart grossit vite avec les émissions. Il atteint 914 € à 140 g/km et 1 436 € à 150 g/km. Avec le barème 2026 publié par Service Public, ça donne :</p><table><thead><tr><th>Émissions</th><th>Malus 2026</th><th>Malus 2027</th></tr></thead><tbody><tr><td>125 g/km</td><td>540 €</td><td>983 €</td></tr><tr><td>140 g/km</td><td>2 205 €</td><td>3 119 €</td></tr><tr><td>150 g/km</td><td>4 279 €</td><td>5 715 €</td></tr></tbody></table><p>Le chiffre des émissions figure dans la fiche technique du modèle, et ensuite sur la carte grise. Regarde-le avant de signer, pas après.</p>"
+    },
+    {
+      "h2": "Commandée en 2026, livrée en 2027 : quel barème ?",
+      "html": "<p><strong>Selon Service Public, le barème appliqué est celui en vigueur à la date d'immatriculation, pas à la date de commande ou d'achat.</strong> Une voiture commandée en novembre mais immatriculée le 4 janvier paie donc le malus 2027.</p><p>Le malus se règle au moment de la carte grise. Si le concessionnaire s'occupe de l'immatriculation, tu le paies avec la facture. Sinon, tu le paies en faisant ta demande sur le site de l'ANTS.</p><p>Il reste 4 jours ouvrés en 2026, du lundi 28 au jeudi 31 décembre. Si ta livraison est prévue en janvier, demande au vendeur la date d'immatriculation prévue. JeChange conseille aussi de faire préciser par écrit qui paie la différence de malus.</p>"
+    },
+    {
+      "h2": "Qui ne paie pas de malus en 2027 ?",
+      "html": "<p><strong>Selon Service Public, les voitures électriques et à hydrogène sont exonérées de malus.</strong> D'après JeChange, elles ne paient ni malus lié au CO2 ni malus au poids.</p><p>Bonne nouvelle pour la plupart des jeunes conducteurs : la taxe ne vise que la 1re immatriculation en France. Une voiture d'occasion déjà immatriculée en France n'en paie donc pas quand tu la rachètes.</p><p>Autres cas prévus par Service Public :</p><ul><li>un véhicule accessible en fauteuil roulant ;</li><li>une personne titulaire d'une carte mobilité inclusion mention « invalidité », pour un seul véhicule.</li></ul><p>Les familles d'au moins 3 enfants ont une réduction, selon economie.gouv.fr : 20 g/km en moins par enfant pour le malus CO2. Elles paient d'abord, puis demandent un remboursement partiel aux impôts.</p>"
+    },
+    {
+      "h2": "Et le malus au poids ?",
+      "html": "<p><strong>Le malus au poids s'ajoute au malus CO2, mais le total reste plafonné au maximum du malus CO2.</strong> En 2026, ce plafond est de 80 000 €, d'après economie.gouv.fr.</p><p>Selon le même site, le barème 2026 commence à 10 € par kilo pour la fraction comprise entre 1 500 kg et 1 699 kg. Il monte à 30 € par kilo à partir de 2 000 kg. Le ministère ne publie pas encore de seuil 2027 en kilos sur cette page.</p><p>La masse en ordre de marche est inscrite sur la carte grise. Les familles d'au moins 3 enfants retirent 200 kg par enfant.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire si tu achètes une voiture",
+      "html": "<p><strong>Le réflexe : vérifier les g/km et la date d'immatriculation avant de signer.</strong> Sur une voiture à 150 g/km, ces 4 jours valent 1 436 €.</p><ul><li>Neuve, livrée début janvier : demande si l'immatriculation peut se faire avant le 31 décembre 2026, et fais écrire qui paie l'écart.</li><li>Tu hésites entre deux modèles proches : compare le malus 2027 dans le prix total, pas seulement le prix affiché.</li><li>Petit budget : une occasion déjà immatriculée en France échappe au malus.</li></ul><p>Le malus n'est qu'une partie du coût. L'assurance, le carburant et l'entretien pèsent chaque mois. Dans Dodje, c'est le genre de dépense que tu apprends à prévoir avant de toucher à ta réserve.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Malus CO2", "definition": "Taxe payée à la première immatriculation en France d'une voiture qui émet trop de CO2 par kilomètre." },
+    { "term": "Réception européenne", "definition": "Homologation commune à l'Union européenne. Presque toutes les voitures neuves vendues en France en ont une." }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le seuil du malus écologique en 2027 ?",
+      "answer": "Le malus CO2 s'applique dès 103 g/km pour une voiture immatriculée à partir du 1er janvier 2027, selon economie.gouv.fr. En 2026, le seuil était de 108 g/km."
+    },
+    {
+      "question": "Quel est le montant maximum du malus en 2027 ?",
+      "answer": "Le malus maximum est de 90 000 € au-delà de 189 g/km en 2027, contre 80 000 € en 2026."
+    },
+    {
+      "question": "Voiture commandée en 2026 et livrée en 2027 : quel malus ?",
+      "answer": "C'est la date d'immatriculation qui compte. Une voiture immatriculée en janvier 2027 paie le barème 2027, même si elle a été commandée en 2026."
+    },
+    {
+      "question": "Combien coûte le malus 2027 pour 125 g/km ?",
+      "answer": "D'après JeChange, une voiture à 125 g/km paie 983 € de malus en 2027, contre 540 € en 2026."
+    },
+    {
+      "question": "Est-ce qu'on paie le malus sur une voiture d'occasion ?",
+      "answer": "Non, si la voiture est déjà immatriculée en France. Le malus ne vise que la première immatriculation en France."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/actualites/ce-qui-change-1er-janvier-2027-argent", "label": "Ce qui change au 1er janvier 2027" },
+    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" },
+    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" }
+  ],
+  "sources": [
+    {
+      "label": "Malus automobile : quelles taxes devez-vous payer sur votre véhicule ? (economie.gouv.fr, 22/12/2026)",
+      "url": "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/malus-automobile-quelles-taxes-devez-vous-payer-sur-votre-vehicule",
+      "extrait": "En 2027, le malus CO2 s'applique à partir d'un taux d'émission de CO2 de 103 g/km. Le tarif maximum est fixé à 90 000 euros au-delà de 189 g/km de CO2. En 2027, le barème va de 750 euros pour 3 chevaux fiscaux (CV), à 90 000 euros pour 15 CV et plus. Plafonné au montant maximum du malus CO2, soit 80 000 euros en 2026. 10 euros pour la fraction de la masse en ordre de marche comprise entre 1 500 kg et 1 699 kg, à 30 euros pour la fraction de masse à partir de 2 000 kg. Foyers d'au moins trois enfants : réduction de 200 kg par enfant pour le malus masse, de 20 g/km par enfant pour le malus CO2."
+    },
+    {
+      "label": "Taxe sur les émissions de CO2 des véhicules de tourisme (Service Public)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35947",
+      "extrait": "La taxe s'applique lors de la 1re immatriculation en France d'un véhicule de tourisme. Le barème appliqué est celui en vigueur à la date d'immatriculation. Barème 2026 : 50 € à 108 g, 100 € à 110 g, 310 € à 120 g, 540 € à 125 g, 983 € à 130 g, 2 205 € à 140 g, 4 279 € à 150 g, 80 000 € au-delà de 191 g. Exonération des véhicules électriques et/ou à hydrogène. Foyers d'au moins 3 enfants à charge : réduction."
+    },
+    {
+      "label": "Voiture neuve livrée en janvier : c'est le malus 2027 qui s'applique (JeChange)",
+      "url": "https://www.jechange.fr/assurance/auto/news/voiture-neuve-livree-janvier-malus-2027-pas-celui-du-devis",
+      "extrait": "En 2026, le malus démarre à 108 g/km, avec un premier palier à 50 €. En 2027, ce même palier de 50 € s'applique dès 103 g/km. Pour un modèle qui émet 125 g/km de CO2, le malus passe de 540 € en 2026 à 983 € en 2027, soit 443 € de plus. L'écart atteint 914 € à 140 g/km et 1 436 € à 150 g/km. 80 000 € dès 192 g/km en 2026, puis 90 000 € dès 190 g/km en 2027."
+    }
+  ],
+  "calculs": [
+    "Seuil : 108 g/km - 103 g/km = 5 g de moins",
+    "Malus 2027 à 140 g/km : 2 205 € + 914 € = 3 119 €",
+    "Malus 2027 à 150 g/km : 4 279 € + 1 436 € = 5 715 €",
+    "Jours ouvrés restants en 2026 : du lundi 28 au jeudi 31 décembre 2026 = 4 jours",
+    "Voiture immatriculée le lundi 4 janvier 2027 : barème 2027",
+    "Voiture électrique ou occasion déjà immatriculée en France : 0 € de malus"
+  ]
+}

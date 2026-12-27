@@ -371,6 +371,12 @@
       "date": "2026-12-26",
       "title": "Loyer impayé APL 2027 : dès 450 €, l'aide maintenue",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "malus-ecologique-2027-103-g-immatriculation",
+      "date": "2026-12-27",
+      "title": "Malus écologique 2027 : dès 103 g/km, 983 € à 125 g",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
