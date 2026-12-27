@@ -1,0 +1,52 @@
+{
+  "reseau": "x",
+  "date": "2026-12-27",
+  "posts": [
+    {
+      "id": "2026-12-27-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "budget",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Malus écologique 2027 : seuil abaissé à 103 g/km", "signal": "Repris par Que Choisir, JeChange, Selectra, Caroom et Économie Matin en décembre 2026, avec un compte à rebours avant le 1er janvier.", "url": "https://www.jechange.fr/assurance/auto/news/voiture-neuve-livree-janvier-malus-2027-pas-celui-du-devis" },
+          { "sujet": "Ce qui change au 1er janvier 2027 pour ton argent", "signal": "Dossiers publiés par MoneyVox, France Transactions et Ymanci sur les changements de janvier 2027.", "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-ce-qui-change-en-janvier-2027-pour-votre-budget" },
+          { "sujet": "Arnaques au faux colis en fin d'année", "signal": "Alertes répétées du ministère de l'Intérieur et de banques avant Noël 2026.", "url": "https://www.creditmutuel.fr/fr/particuliers/comptes/arnaque-colis.html" }
+        ],
+        "resultats": "Les guides à date limite ont un peu mieux marché que les calculs isolés, mais les volumes sont minuscules (quelques dizaines de vues) : un indice, pas une preuve. Aucun chiffre de clics fiable sur ce sujet. Le post garde donc une date butoir claire et un écart chiffré.",
+        "candidats": [
+          { "sujet": "Malus 2027 : la date d'immatriculation fixe le barème", "note": 21 },
+          { "sujet": "Taux du Livret A de février : formule et calcul au 15 janvier", "note": 14 },
+          { "sujet": "Faux SMS de livraison après Noël", "note": 15 },
+          { "sujet": "Loyer et IRL : indexation en janvier", "note": 15 },
+          { "sujet": "Bulle internet 2000 : -77 % et 15 ans pour revenir", "note": 16 }
+        ],
+        "pourquoi": "Le malus a une date butoir de 4 jours ouvrés, un écart chiffré concret (jusqu'à 1 436 €) et une idée reçue à corriger : on croit que la date de commande compte. Le Livret A a déjà été traité par LinkedIn cette semaine, et les arnaques sont moins précises."
+      },
+      "texte": "Même voiture neuve, immatriculée le 31 décembre ou le 4 janvier : jusqu'à 1 436 € de malus en plus.\n\nCe qui compte, c'est la date de la 1re immatriculation, pas celle de la commande. Au 1er janvier 2027, le malus CO2 démarre dès 103 g/km, contre 108 en 2026.\n\nPour le même modèle :\n→ 125 g/km : 540 € en 2026, 983 € en 2027 (+443 €)\n→ 140 g/km : 2 205 €, puis 3 119 € (+914 €)\n→ 150 g/km : 4 279 €, puis 5 715 € (+1 436 €)\n\nIl reste 4 jours ouvrés en 2026, du lundi 28 au jeudi 31 décembre. Livraison prévue en janvier ? Demande la date d'immatriculation prévue, et fais écrire qui paie l'écart.\n\nUne occasion déjà immatriculée en France ne paie pas de malus. Une électrique non plus.",
+      "commentaire": "Une voiture, un loyer, un abonnement : Dodje, un jeu gratuit pour comprendre l'argent, t'apprend à prévoir ces coûts avant de signer.\nhttps://dodje.fr",
+      "visuel": { "kicker": "Le piège carte grise", "titre": "Immatriculée le 4 janvier : jusqu'à +1 436 € de malus" },
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/assurance/auto/news/voiture-neuve-livree-janvier-malus-2027-pas-celui-du-devis",
+          "extrait": "En 2026, le malus démarre à 108 g/km, avec un premier palier à 50 €. En 2027, ce même palier de 50 € s'applique dès 103 g/km. Pour un modèle qui émet 125 g/km de CO2, le malus passe de 540 € en 2026 à 983 € en 2027, soit 443 € de plus. L'écart atteint 914 € à 140 g/km et 1 436 € à 150 g/km. La taxe se calcule à la date de la première immatriculation en France, et le barème change au 1er janvier. C'est cette date qui désigne le barème appliqué, quelle que soit la date de la commande."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35947",
+          "extrait": "La taxe s'applique lors de la 1re immatriculation en France d'un véhicule de tourisme. Le barème appliqué est celui en vigueur à la date d'immatriculation. Barème 2026 : 50 € à 108 g, 100 € à 110 g, 310 € à 120 g, 540 € à 125 g, 983 € à 130 g, 2 205 € à 140 g, 4 279 € à 150 g, 80 000 € au-delà de 191 g. Exonération des véhicules électriques et/ou à hydrogène."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/malus-automobile-quelles-taxes-devez-vous-payer-sur-votre-vehicule",
+          "extrait": "En 2027, le malus CO2 s'applique à partir d'un taux d'émission de CO2 de 103 g/km."
+        }
+      ],
+      "calculs": [
+        "983 € - 540 € = 443 € (125 g/km)",
+        "2 205 € + 914 € = 3 119 € (140 g/km)",
+        "4 279 € + 1 436 € = 5 715 € (150 g/km)",
+        "Seuil : 108 g/km - 103 g/km = 5 g de moins",
+        "Jours ouvrés restants en 2026 : lundi 28, mardi 29, mercredi 30, jeudi 31 décembre = 4 jours"
+      ]
+    }
+  ]
+}
