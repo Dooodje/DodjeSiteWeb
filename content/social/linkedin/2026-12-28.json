@@ -1,0 +1,53 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-28",
+  "posts": [
+    {
+      "id": "2026-12-28-li-1",
+      "heure": "09:30",
+      "rubrique": "calcul",
+      "theme": "banque",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Les tarifs bancaires montent trois fois plus vite que l'inflation", "signal": "Rapport 2026 de l'Observatoire des tarifs bancaires : +2,7 % entre février 2025 et février 2026, repris par la presse financière (MoneyVox le 30 juin, La Finance pour tous le 3 juillet).", "url": "https://www.lafinancepourtous.com/2026/07/03/tarifs-bancaires-2026-en-hausse-de-27-sur-un-an/" },
+          { "sujet": "Mobilité bancaire : changer de banque sans rien faire soi-même", "signal": "Fiche economie.gouv.fr sur le service d'aide à la mobilité, gratuit, 22 jours ouvrés.", "url": "https://www.economie.gouv.fr/particuliers/mobilite-bancaire-changer-banque" },
+          { "sujet": "Micro-entrepreneurs : cotisations prélevées par les plateformes à partir du 1er janvier 2027", "signal": "Annoncé par Bpifrance Création, mais statut de vote non confirmé à la date du post : écarté faute de preuve solide.", "url": "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-cotisations-sociales-prelevement-a-source-2027" }
+        ],
+        "resultats": "29 posts LinkedIn mesurés, de 6 à 212 vues : c'est un indice, pas une preuve. Les coulisses et les posts de l'appli marchent le mieux, les posts de calcul et d'histoire le moins. Le dernier calcul a fait 7 vues : celui-ci part donc d'un chiffre simple et d'un geste concret plutôt que d'un calcul abstrait. Les coulisses ont déjà eu leur place cette semaine (24 décembre). Pas de chiffres de clics disponibles.",
+        "candidats": [
+          { "sujet": "Tarifs bancaires +2,7 % : le calcul sur dix ans et la mobilité bancaire", "note": 21 },
+          { "sujet": "Cotisations des micro-entrepreneurs prélevées par les plateformes en 2027", "note": 17 },
+          { "sujet": "Coulisses : la première version de Dodje, vidéos et quiz, que personne ne rouvrait", "note": 16 },
+          { "sujet": "Gel de l'APL et de la prime d'activité en 2027", "note": 8 },
+          { "sujet": "Malus écologique 2027 et date d'immatriculation", "note": 8 }
+        ],
+        "pourquoi": "Les deux derniers sujets ont déjà été traités sur X cette semaine, donc exclus. Le prélèvement par les plateformes manque de preuve sur son vote. Les tarifs bancaires ont deux sources concordantes, un chiffre à contre-pied (+17,4 % en dix ans contre +22,1 % pour les prix) et une démarche gratuite à faire cette semaine, au moment où l'on regarde ses comptes avant janvier."
+      },
+      "texte": "Ta banque t'a facturé 2,7 % de plus en 2026. L'inflation, elle, a fait 0,9 %.\n\nEntre février 2025 et février 2026, les tarifs bancaires ont augmenté de 2,7 %, trois fois plus vite que les prix en général.\n\nLe détail : les frais de tenue de compte coûtent 22,39 € par an en moyenne, soit +3,71 % (+0,80 €). Une carte bancaire, environ 45 € par an.\n\nLe calcul :\n→ 22,39 € + 45 € = 67,39 € par an\n→ 67,39 € × 10 = 673,90 € en dix ans, aux tarifs d'aujourd'hui, sans un seul découvert\n\nUne nuance, parce que les chiffres le demandent : sur dix ans, les tarifs bancaires ont pris 17,4 %, contre 22,1 % pour l'ensemble des prix. Les banques n'ont pas toujours été plus gourmandes que le reste. Cette année, si.\n\nLe vrai piège, c'est que ça ne se voit pas. 1,87 € de tenue de compte par mois, 3,75 € de carte : jamais assez pour que tu y regardes.\n\nOr changer de banque est moins pénible que sa réputation. Le service d'aide à la mobilité bancaire est gratuit : ta nouvelle banque s'occupe, à ta place, du transfert de tes virements et prélèvements récurrents. Les deux banques ont 22 jours ouvrés au total. Et fermer l'ancien compte n'est même pas obligatoire.\n\nCette semaine, ouvre la brochure tarifaire de ta banque et relève trois lignes : tenue de compte, carte, virement. Si le total dépasse ce que tu paierais ailleurs, tu sais quoi faire.\n\nUn frais qui monte de 80 centimes ne fait jamais la une. C'est justement pour ça qu'il passe.",
+      "commentaire": "Tes frais bancaires, ton budget, ton épargne : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "673,90 € de frais bancaires en 10 ans"
+      },
+      "sources": [
+        {
+          "url": "https://www.lafinancepourtous.com/2026/07/03/tarifs-bancaires-2026-en-hausse-de-27-sur-un-an/",
+          "extrait": "Les prix des services bancaires ont augmenté de 2,7 % sur un an. Inflation générale : 0,9 %. Frais de tenue de compte : hausse de 3,71 % (+0,80 €), coût moyen de 22,39 € par an en 2026. Sur dix ans, les tarifs bancaires augmentent de 17,4 %, contre 22,1 % pour l'indice des prix à la consommation."
+        },
+        {
+          "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/109487/les-tarifs-bancaires-ont-augmente-trois-fois-plus-vite-que-inflation-cette-annee",
+          "extrait": "Les tarifs bancaires ont augmenté de 2,7 % entre février 2025 et février 2026, trois fois plus vite que l'inflation. Les frais de tenue de compte ont augmenté de 3,71 % pour atteindre 22,39 euros en moyenne. Les cartes à débit immédiat et différé coûtent environ 45 euros par an."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/mobilite-bancaire-changer-banque",
+          "extrait": "Ce service d'aide à la mobilité bancaire est gratuit. À compter de la réception des pièces requises, les deux banques ont au total un délai de 22 jours ouvrés pour opérer ces changements. C'est la banque d'accueil qui se charge de ces démarches avec la banque d'origine. La fermeture du compte d'origine n'est pas obligatoire. Le service couvre le transfert de vos opérations récurrentes (virements et prélèvements)."
+        }
+      ],
+      "calculs": [
+        "22,39 + 45 = 67,39 € par an ; 67,39 × 10 = 673,90 €",
+        "22,39 ÷ 12 = 1,87 € par mois ; 45 ÷ 12 = 3,75 € par mois",
+        "2,7 ÷ 0,9 = 3 : trois fois l'inflation"
+      ]
+    }
+  ]
+}
