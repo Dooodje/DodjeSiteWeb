@@ -83,6 +83,12 @@
       "date": "2026-12-25",
       "title": "CAC 40 : de 1 000 points en 1987 à 8 669 en 2026",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "passage-a-l-euro-2002-6-55957-francs",
+      "date": "2026-12-28",
+      "title": "Passage à l'euro : 1 € = 6,55957 francs en 2002",
+      "engine": "claude-scheduled"
     }
   ]
 }
