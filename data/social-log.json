@@ -1885,5 +1885,21 @@
       "id": "6b309e547c55a0d3257943e5",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-28-x-1",
+    "reseau": "x",
+    "date": "2026-12-28",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "theme": "logement",
+    "texte": "En 2027, ni ton APL ni ta prime d'activité ne seront revalorisées : le budget adopté le 18 décembre les gèle. Elles ne baissent pas, mais elles ne suivent plus les prix.\n\nD'habitude, l'APL est révisée chaque octobre et la prime d'activité chaque avril. L'article 74 du budget dit que ces révisions « ne sont pas appliquées en 2027 ».\n\nÇa concerne 5,47 millions de foyers en APL (septembre 2026) et 4,58 millions à la prime d'activité (2e trimestre 2026).\n\nOrdre de grandeur : en octobre 2026, la hausse de l'APL était de 1,15 %. Sur 250 € d'aide, ça fait 2,88 € de plus par mois. Petit chaque mois, mais l'écart avec tes dépenses grandit d'année en année.\n\nLe gel est réversible : un décret pourra revaloriser ces aides. Rien n'est annoncé à ce stade.\n\nTon réflexe pour 2027 : compte ton APL et ta prime à leur montant actuel, et n'attends pas de hausse en octobre ni en avril.",
+    "commentaire": "Aides, loyer, budget 2027 : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-28T05:09:02.482Z",
+    "buffer": {
+      "id": "6b31eef0ff2c8162dab66487",
+      "status": "scheduled"
+    }
   }
 ]
