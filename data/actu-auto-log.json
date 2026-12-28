@@ -325,12 +325,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "soldes-hiver-2027-dates-6-janvier-2-fevrier",
-      "date": "2026-12-19",
-      "title": "Soldes d'hiver 2027 : du 6 janvier au 2 février inclus",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "prix-gaz-2027-prix-repere-cre-hausse",
       "date": "2026-12-20",
       "title": "Prix du gaz janvier 2027 : +3,9 %, 12 € de plus",
@@ -376,6 +370,12 @@
       "slug": "malus-ecologique-2027-103-g-immatriculation",
       "date": "2026-12-27",
       "title": "Malus écologique 2027 : dès 103 g/km, 983 € à 125 g",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "soldes-hiver-2027-dates-6-janvier-2-fevrier",
+      "date": "2026-12-19",
+      "title": "Soldes d'hiver 2027 : du 6 janvier au 9 février inclus",
       "engine": "claude-scheduled"
     }
   ],
