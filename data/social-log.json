@@ -1901,5 +1901,21 @@
       "id": "6b31eef0ff2c8162dab66487",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-28-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-28",
+    "heure": "09:30",
+    "rubrique": "calcul",
+    "theme": "banque",
+    "texte": "Ta banque t'a facturé 2,7 % de plus en 2026. L'inflation, elle, a fait 0,9 %.\n\nEntre février 2025 et février 2026, les tarifs bancaires ont augmenté de 2,7 %, trois fois plus vite que les prix en général.\n\nLe détail : les frais de tenue de compte coûtent 22,39 € par an en moyenne, soit +3,71 % (+0,80 €). Une carte bancaire, environ 45 € par an.\n\nLe calcul :\n→ 22,39 € + 45 € = 67,39 € par an\n→ 67,39 € × 10 = 673,90 € en dix ans, aux tarifs d'aujourd'hui, sans un seul découvert\n\nUne nuance, parce que les chiffres le demandent : sur dix ans, les tarifs bancaires ont pris 17,4 %, contre 22,1 % pour l'ensemble des prix. Les banques n'ont pas toujours été plus gourmandes que le reste. Cette année, si.\n\nLe vrai piège, c'est que ça ne se voit pas. 1,87 € de tenue de compte par mois, 3,75 € de carte : jamais assez pour que tu y regardes.\n\nOr changer de banque est moins pénible que sa réputation. Le service d'aide à la mobilité bancaire est gratuit : ta nouvelle banque s'occupe, à ta place, du transfert de tes virements et prélèvements récurrents. Les deux banques ont 22 jours ouvrés au total. Et fermer l'ancien compte n'est même pas obligatoire.\n\nCette semaine, ouvre la brochure tarifaire de ta banque et relève trois lignes : tenue de compte, carte, virement. Si le total dépasse ce que tu paierais ailleurs, tu sais quoi faire.\n\nUn frais qui monte de 80 centimes ne fait jamais la une. C'est justement pour ça qu'il passe.",
+    "commentaire": "Tes frais bancaires, ton budget, ton épargne : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-28T05:44:13.989Z",
+    "buffer": {
+      "id": "6b31f72f65381f754b8bd4bd",
+      "status": "scheduled"
+    }
   }
 ]
