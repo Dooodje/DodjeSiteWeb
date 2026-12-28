@@ -1,0 +1,49 @@
+{
+  "reseau": "x",
+  "date": "2026-12-28",
+  "posts": [
+    {
+      "id": "2026-12-28-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "logement",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Gel des APL et de la prime d'activité en 2027", "signal": "Article 74 du budget 2027, repris par MoneyVox le 15 décembre puis dans les mesures des textes adoptés le 18 décembre", "url": "https://www.moneyvox.fr/votre-argent/actualites/111740/le-gel-des-apl-et-de-la-prime-activite-confirme-en-2027" },
+          { "sujet": "Taux du Livret A au 1er février 2027", "signal": "Calcul du taux le 15 janvier, projections publiées en décembre par plusieurs sites d'épargne", "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-le-taux-pourrait-remonter-a-2-60-en-2027.html" },
+          { "sujet": "Les changements d'argent de janvier 2027", "signal": "Dossier de MoneyVox sur les 18 changements de janvier 2027 pour le budget", "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget" }
+        ],
+        "resultats": "Les mesures de X sont faibles (100 posts mesurés, souvent moins de 50 vues, 0 à 7 interactions). Les écarts sont trop petits pour une preuve : indice seulement. Les posts concrets avec une date et une démarche (prélèvement à la source modulé) sont en tête ; les calculs abstraits en bas. Le post ancre donc une date et un geste, pas un calcul isolé.",
+        "candidats": [
+          { "sujet": "Gel des APL et de la prime d'activité en 2027", "note": 21 },
+          { "sujet": "Taux du Livret A de février 2027 (déjà traité par LinkedIn le 26 décembre)", "note": 12 },
+          { "sujet": "Faux conseiller bancaire, les phrases qui trahissent l'arnaque", "note": 17 },
+          { "sujet": "Flat tax à 31,4 % sur les dividendes et le PEA", "note": 16 },
+          { "sujet": "Bitcoin Pizza Day 2010, 10 000 bitcoins pour deux pizzas", "note": 14 }
+        ],
+        "pourquoi": "Sujet encore absent de X, qui touche des millions de foyers dont beaucoup de jeunes locataires et d'actifs, adopté le 18 décembre, avec des chiffres publiés et une nuance utile (le gel est réversible). Le Livret A est déjà pris par LinkedIn cette semaine."
+      },
+      "texte": "En 2027, ni ton APL ni ta prime d'activité ne seront revalorisées : le budget adopté le 18 décembre les gèle. Elles ne baissent pas, mais elles ne suivent plus les prix.\n\nD'habitude, l'APL est révisée chaque octobre et la prime d'activité chaque avril. L'article 74 du budget dit que ces révisions « ne sont pas appliquées en 2027 ».\n\nÇa concerne 5,47 millions de foyers en APL (septembre 2026) et 4,58 millions à la prime d'activité (2e trimestre 2026).\n\nOrdre de grandeur : en octobre 2026, la hausse de l'APL était de 1,15 %. Sur 250 € d'aide, ça fait 2,88 € de plus par mois. Petit chaque mois, mais l'écart avec tes dépenses grandit d'année en année.\n\nLe gel est réversible : un décret pourra revaloriser ces aides. Rien n'est annoncé à ce stade.\n\nTon réflexe pour 2027 : compte ton APL et ta prime à leur montant actuel, et n'attends pas de hausse en octobre ni en avril.",
+      "commentaire": "Aides, loyer, budget 2027 : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr",
+      "visuel": { "kicker": "Le gel 2027", "titre": "APL et prime d'activité : gelées en 2027" },
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111740/le-gel-des-apl-et-de-la-prime-activite-confirme-en-2027",
+          "extrait": "L'article 74 du projet de loi de finances pour 2027 dispose que la révision prévue à l'article L. 823-4 du code de la construction et de l'habitation et la revalorisation prévue au code de la sécurité sociale ne sont pas appliquées en 2027. Selon la DREES, 5,47 millions de foyers bénéficiaient d'une APL en septembre 2026. Une étude de la CAF sur le 2e trimestre 2026 compte 4,580 millions de foyers bénéficiaires de la prime d'activité. Les APL sont révisées en octobre, la prime d'activité est revalorisée en avril. Le texte prévoit une réversibilité qui vise à accorder au futur pouvoir réglementaire la faculté de revaloriser ces deux prestations."
+        },
+        {
+          "url": "https://stephanelarue.com/apl-gelees-en-2027-pres-de-6-millions-de-foyers-un-decret-reste-possible/",
+          "extrait": "Près de six millions de foyers touchent l'APL, l'ALF ou l'ALS. La Caf a relevé ces paramètres de 1,15 % en octobre 2026. Un amendement du gouvernement permettrait de rétablir la revalorisation par décret. Aucun dégel n'est annoncé à ce stade."
+        },
+        {
+          "url": "https://bourse.fortuneo.fr/actualites/budgets-2027-les-grandes-mesures-des-textes-adoptes-8182162",
+          "extrait": "Budgets 2027 : les grandes mesures des textes adoptés, 18/12/2026. Comme le montant des aides au logement (APL) et de la prime d'activité, le point d'indice des fonctionnaires est gelé."
+        }
+      ],
+      "calculs": [
+        "250 € x 1,15 % = 2,875 €, soit 2,88 € par mois",
+        "4,580 millions de foyers arrondis à 4,58 millions"
+      ]
+    }
+  ]
+}
