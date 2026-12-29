@@ -1,0 +1,115 @@
+{
+  "kind": "actu",
+  "slug": "taux-usure-janvier-2027-5-53-credit-immobilier",
+  "kicker": "Crédit",
+  "title": "Taux d'usure janvier 2027 : 5,53 % sur 20 ans et plus",
+  "primaryKeyword": "taux d'usure janvier 2027",
+  "metaDescription": "Taux d'usure au 1er janvier 2027 : 5,53 % pour un prêt immobilier de 20 ans et plus, contre 5,40 %. Tous les seuils et un exemple de dossier qui passe.",
+  "bluf": "Au 1er janvier 2027, le taux d'usure des prêts immobiliers à taux fixe de 20 ans et plus passe de 5,40 % à 5,53 %. Les nouveaux seuils ont été publiés au Journal officiel du 27 décembre 2026. Ils montent pour toutes les durées et valent jusqu'au 31 mars 2027. Un dossier refusé en décembre pour un TAEG trop élevé peut donc passer en janvier.",
+  "keyFigures": [
+    { "value": "5,53 %", "label": "taux d'usure des prêts immobiliers de 20 ans et plus au 1er janvier 2027" },
+    { "value": "+0,13 point", "label": "par rapport au seuil de 5,40 % en vigueur jusqu'au 31 décembre 2026" },
+    { "value": "4,73 %", "label": "seuil pour un prêt de 10 à moins de 20 ans" },
+    { "value": "23,84 %", "label": "seuil pour un crédit à la consommation jusqu'à 3 000 €" }
+  ],
+  "keyPoints": [
+    "Le taux d'usure d'un prêt immobilier de 20 ans et plus passe de 5,40 % à 5,53 % le 1er janvier 2027.",
+    "Tous les seuils immobiliers montent : 4,13 % sous 10 ans, 4,73 % de 10 à 20 ans, 5,76 % en taux variable.",
+    "Le taux d'usure s'applique au TAEG, donc assurance et frais compris, pas seulement au taux nominal.",
+    "Une offre de prêt émise le 31 décembre 2026 reste soumise à l'ancien plafond de 5,40 %.",
+    "Les seuils valent jusqu'au 31 mars 2027, avant une nouvelle révision le 1er avril 2027."
+  ],
+  "sections": [
+    {
+      "h2": "Quels sont les taux d'usure au 1er janvier 2027 ?",
+      "html": "<p><strong>Pour un prêt immobilier à taux fixe de 20 ans et plus, le plafond passe à 5,53 % au 1er janvier 2027.</strong> L'avis a été publié au Journal officiel du 27 décembre 2026. Il était de 5,40 % depuis le 1er octobre 2026, d'après Service Public. Tous les seuils immobiliers montent.</p><table><thead><tr><th>Prêt immobilier</th><th>Jusqu'au 31/12/2026</th><th>Au 1er janvier 2027</th></tr></thead><tbody><tr><td>Taux fixe, moins de 10 ans</td><td>4,09 %</td><td>4,13 %</td></tr><tr><td>Taux fixe, 10 à moins de 20 ans</td><td>4,68 %</td><td>4,73 %</td></tr><tr><td>Taux fixe, 20 ans et plus</td><td>5,40 %</td><td>5,53 %</td></tr><tr><td>Taux variable</td><td>5,52 %</td><td>5,76 %</td></tr><tr><td>Prêt relais</td><td>6,49 %</td><td>6,64 %</td></tr></tbody></table><p>La plus forte hausse concerne le taux variable : +0,24 point, selon France Épargne. C'est la sixième hausse consécutive du plafond, d'après JeChange.</p>"
+    },
+    {
+      "h2": "Et pour un crédit à la consommation ?",
+      "html": "<p><strong>Pour un petit crédit jusqu'à 3 000 €, le plafond passe de 23,60 % à 23,84 %, selon JeChange.</strong> Le seuil des prêts de 3 000 à 6 000 € baisse un peu, de 15,76 % à 15,73 %. Au-delà de 6 000 €, il passe de 8,56 % à 8,63 %.</p><p>La location avec option d'achat, la LOA, a son propre plafond depuis le 20 novembre 2026. Il grimpe de 10,99 % à 11,68 %. Si tu prépares une LOA pour une voiture, regarde bien le TAEG annoncé. Pour comparer plusieurs offres, notre <a href=\"/outils/calculateur-pret-consommation\">calculateur de prêt consommation</a> donne le coût total.</p>"
+    },
+    {
+      "h2": "Le taux d'usure, c'est quoi exactement ?",
+      "html": "<p><strong>C'est le TAEG maximal qu'une banque a le droit de te proposer, selon la Banque de France.</strong> Un prêt qui dépasse ce seuil au moment de l'octroi est usuraire. Il est interdit de l'accorder.</p><p>Le piège, c'est que le seuil s'applique au TAEG, pas au taux affiché. Le TAEG ajoute au taux nominal les frais de dossier, les frais de courtier et l'assurance emprunteur obligatoire. Un taux de 4,10 % peut donc devenir un TAEG d'environ 5,47 %, comme dans l'exemple plus bas.</p><p>Le calcul est simple. La Banque de France relève chaque trimestre le taux effectif moyen des prêts, puis ajoute un tiers. Pour les prêts de 20 ans et plus, cette moyenne est passée de 4,05 % à 4,15 %, selon France Épargne. Et 4,15 % plus un tiers, ça donne 5,53 %.</p>"
+    },
+    {
+      "h2": "Un exemple de dossier refusé en décembre, accepté en janvier",
+      "html": "<p><strong>Un prêt de 250 000 € sur 25 ans à 4,10 % peut afficher un TAEG d'environ 5,47 %, selon MySweetImmo.</strong> Dans cet exemple, il y a 3 500 € de frais et une assurance à 0,75 % du capital par an. Avec un plafond à 5,40 %, ce dossier est refusé. À 5,53 %, il passe.</p><p>Fais le calcul de ce que ça représente. Hors assurance, la mensualité est de 1 333,44 €. L'assurance ajoute 156,25 € par mois. Sur 25 ans, les intérêts seuls coûtent environ 150 031 €.</p><p>Le plafond plus haut ne rend donc pas le crédit moins cher. Il permet juste à des profils plus chers à assurer, ou à des projets avec plus de frais, d'obtenir un prêt. Pour tester ton propre cas, utilise notre <a href=\"/outils/calculateur-pret-immobilier\">calculateur de prêt immobilier</a>.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire si ton prêt a été refusé",
+      "html": "<p><strong>Si ton dossier a été bloqué par l'usure, redemande une offre datée du 1er janvier 2027 ou après.</strong> Une offre émise le 31 décembre 2026 reste soumise à l'ancien plafond de 5,40 %, rappelle JeChange. Le site conseille de relancer ta banque dès le lundi 4 janvier 2027.</p><ul><li><strong>Demande le détail du TAEG.</strong> Repère ce qui pèse le plus : l'assurance, les frais de dossier, la garantie.</li><li><strong>Regarde l'assurance emprunteur.</strong> Selon France Épargne, la marge d'assurance possible sur 250 000 € passe de 0,70 % à 0,79 % par an.</li><li><strong>Ne force pas.</strong> Un TAEG proche de 5,53 % veut dire un crédit très cher. Vérifie que la mensualité tient dans ton <a href=\"/guides/faire-son-budget\">budget</a>.</li></ul><p>Dans Dodje, c'est l'agence qui gère l'immobilier sur ton île. On y apprend vite qu'un bien acheté trop cher à crédit pèse des années.</p>"
+    },
+    {
+      "h2": "Les seuils vont-ils encore monter en avril 2027 ?",
+      "html": "<p><strong>Personne ne peut le dire, mais les taux de marché poussent à la hausse.</strong> La BCE a relevé ses taux de 0,25 point le 17 décembre 2026, selon France Épargne. Son taux de dépôt est passé à 2,75 %.</p><p>Selon l'Observatoire Crédit Logement, le taux moyen hors assurance était de 3,66 % en novembre 2026, contre 3,31 % en août. Le plafond suit avec un temps de retard, car il repose sur les prêts du trimestre écoulé. La prochaine révision tombera le 1er avril 2027. Pour comprendre le lien avec la BCE, lis notre article sur le <a href=\"/actualites/taux-bce-2-75-decembre-2026-credit-livret-a\">taux BCE à 2,75 %</a>.</p>"
+    }
+  ],
+  "definitions": [
+    { "term": "Taux d'usure", "definition": "Le TAEG maximal qu'un prêteur a le droit d'appliquer. La Banque de France le calcule chaque trimestre et il est publié au Journal officiel." },
+    { "term": "TAEG", "definition": "Le taux annuel effectif global. Il ajoute au taux nominal les frais de dossier, de courtage, d'assurance et de garantie obligatoires." }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le taux d'usure en janvier 2027 ?",
+      "answer": "Au 1er janvier 2027, le taux d'usure d'un prêt immobilier à taux fixe de 20 ans et plus est de 5,53 %. Il est de 4,73 % de 10 à moins de 20 ans et de 4,13 % sous 10 ans."
+    },
+    {
+      "question": "Quand le taux d'usure change-t-il ?",
+      "answer": "Il est révisé chaque trimestre. Les seuils du 1er janvier 2027 valent jusqu'au 31 mars 2027, avant une nouvelle révision le 1er avril 2027."
+    },
+    {
+      "question": "Le taux d'usure comprend-il l'assurance ?",
+      "answer": "Oui. Le seuil s'applique au TAEG, qui inclut l'assurance emprunteur obligatoire, les frais de dossier et les frais de courtier. C'est souvent l'assurance qui fait dépasser le plafond."
+    },
+    {
+      "question": "Mon offre de prêt du 31 décembre est-elle concernée ?",
+      "answer": "Non. Une offre émise le 31 décembre 2026 reste soumise à l'ancien plafond de 5,40 %. Il faut une offre émise à partir du 1er janvier 2027 pour profiter du seuil de 5,53 %."
+    },
+    {
+      "question": "Quel est le taux d'usure d'un crédit conso en 2027 ?",
+      "answer": "Au 1er janvier 2027, il est de 23,84 % jusqu'à 3 000 €. Il est de 15,73 % de 3 000 à 6 000 € et de 8,63 % au-delà."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/outils/calculateur-pret-immobilier", "label": "Calculateur de prêt immobilier" },
+    { "href": "/actualites/taux-bce-2-75-decembre-2026-credit-livret-a", "label": "Taux BCE : 2,75 % au 23/12/2026" },
+    { "href": "/guides/premier-achat-immobilier-france-2026", "label": "Premier achat immobilier en France 2026" },
+    { "href": "/outils/calculateur-pret-consommation", "label": "Calculateur prêt consommation" },
+    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" }
+  ],
+  "sources": [
+    {
+      "label": "Banque de France : le taux de l'usure",
+      "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+      "extrait": "Le taux est fixé à partir du taux effectif moyen constaté pendant le trimestre précédent, auquel on ajoute un tiers. Le taux est révisé chaque trimestre et chaque révision est publiée au Journal officiel. Le taux de l'usure correspond au TAEG maximal. Le TAEG englobe le taux nominal, les frais de dossier, les frais versés aux intermédiaires comme les courtiers, et les coûts d'assurance et de garanties obligatoires. Si le TAEG d'un prêt dépasse le taux de l'usure au moment de l'octroi, le prêt est qualifié d'usuraire, et il est interdit de l'accorder."
+    },
+    {
+      "label": "Service Public : plafonds du taux d'usure à compter du 1er octobre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17054",
+      "extrait": "Taux d'usure applicables à partir du 1er octobre 2026 pour un achat immobilier : 4,09 % pour les prêts à taux fixe de moins de 10 ans, 4,68 % de 10 ans à moins de 20 ans, 5,4 % de 20 ans et plus, 5,52 % pour les prêts à taux variable, 6,49 % pour les prêts-relais. Ces taux sont révisés chaque trimestre."
+    },
+    {
+      "label": "JeChange : taux d'usure au 1er janvier 2027",
+      "url": "https://www.jechange.fr/credit/news/taux-usure-1er-janvier-2027-credit-immobilier-5-53-pourcent-25-ans",
+      "extrait": "Avis publié au Journal officiel le 27 décembre 2026. Moins de 10 ans : 4,09 % → 4,13 %. 10 à moins de 20 ans : 4,68 % → 4,73 %. 20 ans et plus : 5,40 % → 5,53 %. Taux variable : 5,52 % → 5,76 %. Prêt relais : 6,49 % → 6,64 %. Jusqu'à 3 000 € : 23,60 % → 23,84 %. De 3 000 à 6 000 € : 15,76 % → 15,73 %. Plus de 6 000 € : 8,56 % → 8,63 %. LOA : 10,99 % → 11,68 %, plafond propre depuis le 20 novembre. Seuils jusqu'au 31 mars 2027, révision le 1er avril. Sixième hausse consécutive. Une offre datée du 31 décembre reste soumise à l'ancien plafond de 5,40 %. Relance dès le lundi 4 janvier."
+    },
+    {
+      "label": "France Épargne : le plafond du crédit immobilier monte moins que prévu",
+      "url": "https://www.france-epargne.fr/news/taux-dusure-le-plafond-du-credit-immobilier-monte-moins-que-prevu-au-1er-janvier-2027",
+      "extrait": "Taux fixe 20 ans et plus : 5,40 % → 5,53 % (+0,13 point). Taux variable : +0,24 point. Le taux effectif moyen des prêts de 20 ans et plus est passé de 4,05 % à 4,15 % ; le seuil est cette moyenne augmentée d'un tiers, soit 5,53 %. Marge d'assurance sur 250 000 € : de 0,70 % à 0,79 % par an. Taux moyen Crédit Logement : 3,66 % en novembre, 3,31 % en août. BCE : hausse de 0,25 point le 17 décembre, taux de dépôt à 2,75 %."
+    },
+    {
+      "label": "MySweetImmo : taux d'usure à 5,53 % en janvier 2027",
+      "url": "https://www.mysweetimmo.com/2026/12/28/credit-immobilier-taux-usure-janvier-2027/",
+      "extrait": "Au 1er janvier 2027, le taux d'usure des prêts immobiliers à taux fixe de 20 ans et plus passe de 5,40 % à 5,53 %. Les nouveaux seuils, publiés au Journal officiel du 27 décembre, sont en hausse pour toutes les durées. Un prêt de 250 000 euros sur 25 ans à 4,10 %, avec 3 500 euros de frais et une assurance à 0,75 % du capital par an, donne un TAEG d'environ 5,47 %."
+    }
+  ],
+  "calculs": [
+    "5,53 % - 5,40 % = 0,13 point",
+    "4,15 % + un tiers de 4,15 % = 5,533 %, arrondi à 5,53 %",
+    "Mensualité hors assurance de 250 000 € sur 25 ans (300 mois) à 4,10 % = 1 333,44 €",
+    "Intérêts sur 25 ans : 1 333,44 € x 300 - 250 000 € = 150 031 € environ",
+    "Assurance 0,75 % x 250 000 € / 12 = 156,25 € par mois"
+  ]
+}

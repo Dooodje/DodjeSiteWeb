@@ -377,6 +377,12 @@
       "date": "2026-12-19",
       "title": "Soldes d'hiver 2027 : du 6 janvier au 9 février inclus",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "taux-usure-janvier-2027-5-53-credit-immobilier",
+      "date": "2026-12-29",
+      "title": "Taux d'usure janvier 2027 : 5,53 % sur 20 ans et plus",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [
