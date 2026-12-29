@@ -1,0 +1,53 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-29",
+  "posts": [
+    {
+      "id": "2026-12-29-li-1",
+      "heure": "09:30",
+      "rubrique": "guide",
+      "theme": "logement",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Nouveaux taux d'usure au 1er janvier 2027", "signal": "Avis publié au Journal officiel le 27 décembre 2026, relayé par JeChange, France Épargne et MySweetImmo : le plafond des prêts de 20 ans et plus passe de 5,40 % à 5,53 %.", "url": "https://www.jechange.fr/credit/news/taux-usure-1er-janvier-2027-credit-immobilier-5-53-pourcent-25-ans" },
+          { "sujet": "La BCE relève ses taux et le crédit coûte plus cher", "signal": "Hausse de 0,25 point le 17 décembre 2026, taux de dépôt à 2,75 %, citée par France Épargne.", "url": "https://www.france-epargne.fr/news/taux-dusure-le-plafond-du-credit-immobilier-monte-moins-que-prevu-au-1er-janvier-2027" },
+          { "sujet": "Micro-entrepreneurs : cotisations prélevées par les plateformes en 2027", "signal": "Annoncé par Bpifrance Création, statut de vote non confirmé : écarté faute de preuve solide.", "url": "https://bpifrance-creation.fr/entrepreneur/actualites/micro-entrepreneurs-cotisations-sociales-prelevement-a-source-2027" }
+        ],
+        "resultats": "30 posts LinkedIn mesurés, de 6 à 214 vues : c'est un indice, pas une preuve. Les posts de coulisses et d'appli marchent le mieux, les calculs et l'histoire le moins. Pas de chiffres de clics. Ce post part d'une mécanique que personne ne connaît (le plafond est la moyenne plus un tiers) et d'un geste précis, plutôt que d'un calcul abstrait. Les coulisses ont eu leur place le 24 décembre.",
+        "candidats": [
+          { "sujet": "Taux d'usure : plafond = moyenne + un tiers, et dossiers refusés qui repassent en janvier", "note": 21 },
+          { "sujet": "Cotisations des micro-entrepreneurs prélevées par les plateformes en 2027", "note": 15 },
+          { "sujet": "Coulisses : une décision de design de l'appli", "note": 14 },
+          { "sujet": "Barème de l'impôt 2027 : seuils +2,2 %", "note": 13 },
+          { "sujet": "Gel de l'APL en 2027 (déjà traité sur X)", "note": 6 }
+        ],
+        "pourquoi": "Le sujet est daté (entrée en vigueur dans 3 jours), précis, sourcé par le Journal officiel relayé par trois sites, et il corrige une idée reçue : le taux d'usure n'est pas le taux que tu paies, c'est un plafond calculé sur le TAEG. Il n'a pas été traité sur X cette semaine. Les autres candidats ont une preuve plus faible ou déjà un passage sur X."
+      },
+      "texte": "Au 1er janvier 2027, la banque a le droit de te proposer jusqu'à 5,53 % de TAEG sur 20 ans et plus. Jusqu'au 31 décembre, c'était 5,40 %.\n\nCe chiffre ne sort pas d'un chapeau. Le taux d'usure, c'est le coût moyen des prêts du trimestre, plus un tiers.\n\nLe calcul :\n→ 4,05 % de moyenne + un tiers = 5,40 %\n→ 4,15 % de moyenne + un tiers = 5,53 %\n\nLa moyenne a monté de 0,10 point en trois mois, le plafond de 0,13. C'est la sixième hausse d'affilée.\n\nLe piège est que ce plafond s'applique au TAEG, pas au taux affiché. Le TAEG ajoute les frais de dossier, le courtier et l'assurance obligatoire. Un prêt de 250 000 € sur 25 ans à 4,10 %, avec 3 500 € de frais et une assurance à 0,75 % par an, tombe à un TAEG d'environ 5,47 %. Trop haut pour 5,40 %. Acceptable à 5,53 %.\n\nConcrètement, si ta banque t'a refusé un prêt en décembre pour cette raison, le dossier peut repasser en janvier. Et une offre datée du 31 décembre reste soumise à l'ancien plafond de 5,40 %.\n\nDemande à ta banque ou à ton courtier le TAEG de ton offre, ligne par ligne : taux, frais, assurance. Compare-le au plafond, pas au taux qu'on t'a annoncé au téléphone.\n\nCes seuils valent jusqu'au 31 mars 2027. Nouvelle révision le 1er avril.",
+      "commentaire": "Ton prêt, ton TAEG, ton budget : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+      "visuel": { "kicker": "Taux d'usure", "titre": "5,53 % : la moyenne + un tiers" },
+      "sources": [
+        {
+          "url": "https://www.france-epargne.fr/news/taux-dusure-le-plafond-du-credit-immobilier-monte-moins-que-prevu-au-1er-janvier-2027",
+          "extrait": "Taux fixe 20 ans et plus : 5,40 % → 5,53 % (+0,13 point). Le taux effectif moyen des prêts de 20 ans et plus est passé de 4,05 % à 4,15 % ; le seuil est cette moyenne augmentée d'un tiers, soit 5,53 %."
+        },
+        {
+          "url": "https://www.jechange.fr/credit/news/taux-usure-1er-janvier-2027-credit-immobilier-5-53-pourcent-25-ans",
+          "extrait": "Avis publié au Journal officiel le 27 décembre 2026. 20 ans et plus : 5,40 % → 5,53 %. Seuils jusqu'au 31 mars 2027, révision le 1er avril. Sixième hausse consécutive. Une offre datée du 31 décembre reste soumise à l'ancien plafond de 5,40 %. Les dossiers refusés repassent sous le plafond en janvier."
+        },
+        {
+          "url": "https://www.mysweetimmo.com/2026/12/28/credit-immobilier-taux-usure-janvier-2027/",
+          "extrait": "Un prêt de 250 000 euros sur 25 ans à 4,10 %, avec 3 500 euros de frais et une assurance à 0,75 % du capital par an, donne un TAEG d'environ 5,47 %."
+        },
+        {
+          "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
+          "extrait": "Le taux est fixé à partir du taux effectif moyen constaté pendant le trimestre précédent, auquel on ajoute un tiers. Le taux de l'usure correspond au TAEG maximal. Le TAEG englobe le taux nominal, les frais de dossier, les frais versés aux intermédiaires comme les courtiers, et les coûts d'assurance et de garanties obligatoires."
+        }
+      ],
+      "calculs": [
+        "4,05 × 4/3 = 5,40 ; 4,15 × 4/3 = 5,53",
+        "4,15 - 4,05 = 0,10 point ; 5,53 - 5,40 = 0,13 point"
+      ]
+    }
+  ]
+}
