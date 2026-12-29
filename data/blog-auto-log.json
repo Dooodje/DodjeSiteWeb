@@ -219,6 +219,12 @@
       "date": "2026-12-24",
       "title": "Première déclaration d'impôts : en ligne, même à 0 €",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "depot-de-garantie-montant-restitution-delai",
+      "date": "2026-12-29",
+      "title": "Dépôt de garantie : 1 mois de loyer, rendu sous 2 mois",
+      "engine": "claude-scheduled"
     }
   ]
 }

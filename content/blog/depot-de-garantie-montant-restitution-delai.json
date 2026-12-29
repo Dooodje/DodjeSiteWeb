@@ -1,0 +1,135 @@
+{
+  "kind": "blog",
+  "slug": "depot-de-garantie-montant-restitution-delai",
+  "kicker": "Logement",
+  "title": "Dépôt de garantie : 1 mois de loyer, rendu sous 2 mois",
+  "primaryKeyword": "dépôt de garantie",
+  "metaDescription": "Dépôt de garantie : 1 mois de loyer hors charges en vide, 2 en meublé, rendu sous 1 ou 2 mois. Retenues, pénalité de 10 % et exemple chiffré.",
+  "bluf": "Le dépôt de garantie ne peut pas dépasser 1 mois de loyer hors charges pour un logement vide, et 2 mois en meublé. Selon Service Public, le propriétaire doit te le rendre sous 1 mois si l'état des lieux de sortie est conforme, sous 2 mois sinon. Chaque mois de retard commencé lui coûte 10 % du loyer mensuel hors charges. Les retenues doivent être justifiées.",
+  "keyFigures": [
+    {
+      "value": "1 mois",
+      "label": "de loyer hors charges maximum en location vide"
+    },
+    {
+      "value": "2 mois",
+      "label": "de loyer hors charges maximum en meublé"
+    },
+    {
+      "value": "10 %",
+      "label": "du loyer par mois de retard de restitution"
+    },
+    {
+      "value": "3 ans",
+      "label": "pour saisir le juge si rien n'est rendu"
+    }
+  ],
+  "keyPoints": [
+    "Le dépôt de garantie est plafonné à 1 mois de loyer hors charges en vide et à 2 mois en meublé.",
+    "Le délai de restitution court à partir de la remise des clés, pas de la fin du préavis.",
+    "Le propriétaire a 1 mois si l'état des lieux de sortie est conforme, 2 mois s'il y a des retenues.",
+    "Chaque retenue doit être prouvée par un document : état des lieux, photos, facture ou devis.",
+    "L'usure normale du logement ne peut pas t'être facturée."
+  ],
+  "sections": [
+    {
+      "h2": "Combien peut-on te demander de dépôt de garantie ?",
+      "html": "<p><strong>Pour un logement vide, le dépôt de garantie ne doit pas dépasser 1 mois de loyer hors charges, selon Service Public.</strong> Pour un meublé, le plafond monte à 2 mois de loyer hors charges. Le montant doit être écrit dans le bail.</p><p>Le propriétaire ne peut pas l'augmenter en cours de bail. Il ne peut pas non plus l'augmenter au renouvellement. Si ton loyer se paie d'avance chaque trimestre, le dépôt est carrément interdit.</p><p>Un cas à connaître : le bail mobilité. D'après l'ADIL, il ne peut donner lieu à aucun dépôt de garantie. Si on t'en réclame un sur ce type de bail, c'est illégal.</p><table><thead><tr><th>Type de location</th><th>Dépôt maximum</th><th>Pour un loyer de 650 € hors charges</th></tr></thead><tbody><tr><td>Logement vide</td><td>1 mois hors charges</td><td>650 €</td></tr><tr><td>Logement meublé</td><td>2 mois hors charges</td><td>1 300 €</td></tr><tr><td>Bail mobilité</td><td>Interdit</td><td>0 €</td></tr></tbody></table><p>Attention au piège des charges. Si ton loyer est de 650 € plus 50 € de charges, le plafond en vide reste 650 €, pas 700 €.</p>"
+    },
+    {
+      "h2": "Quand le propriétaire doit-il te rendre ton dépôt ?",
+      "html": "<p><strong>Le propriétaire a 1 mois maximum si l'état des lieux de sortie est conforme à celui d'entrée, et 2 mois sinon, selon Service Public.</strong> Le compteur démarre le jour où tu rends les clés. Tu peux les remettre en mains propres ou par lettre recommandée avec avis de réception.</p><p>L'ADIL insiste sur un point. Le délai part de la remise des clés au bailleur ou à son mandataire, et non de la fin du préavis. Si ton préavis finit le 31 mais que tu rends les clés le 15, c'est le 15 qui compte.</p><p>Pense à donner ta nouvelle adresse par écrit. Sans elle, le propriétaire peut échapper à la pénalité de retard. Logique : il ne sait pas où t'envoyer l'argent.</p>"
+    },
+    {
+      "h2": "Que peut-il retenir sur ton dépôt de garantie ?",
+      "html": "<p><strong>Le propriétaire peut garder une partie du dépôt pour des loyers ou charges impayés, ou pour des dégradations, mais seulement avec des justificatifs.</strong> Service Public cite les états des lieux, les photos, un constat, des factures ou des devis.</p><p>Selon l'ANIL, il ne peut pas retenir une somme forfaitaire. Un devis suffit comme preuve. Mais le juge n'est pas tenu par ce devis s'il l'estime excessif.</p><p>Il y a une limite importante : la vétusté. L'ADIL le dit clairement : « Le locataire n'a pas à remettre le logement à neuf. » L'usure normale n'est pas pour toi. Une peinture défraîchie après six ans, une moquette usée aux passages, c'est de la vétusté. Un trou dans une porte ou une plaque de cuisson cassée, c'est une dégradation. Si ton bail contient une grille de vétusté, elle sert de référence.</p><p>En immeuble collectif, le propriétaire peut aussi garder une provision pour la régularisation des charges. Elle ne doit pas dépasser 20 % du dépôt de garantie, d'après Service Public. Le solde est réglé après l'arrêté des comptes de la copropriété.</p>"
+    },
+    {
+      "h2": "Exemple chiffré : combien te doit-il s'il traîne ?",
+      "html": "<p><strong>Chaque mois de retard commencé augmente la somme due de 10 % du loyer mensuel hors charges, selon Service Public.</strong> C'est une pénalité automatique, prévue par la loi.</p><p>Prenons Léa. Elle loue un studio vide à 650 € hors charges et a versé 650 € de dépôt. L'état des lieux de sortie est identique à celui d'entrée. Le propriétaire a donc 1 mois pour tout rendre.</p><ul><li>Pénalité par mois de retard commencé : 10 % de 650 €, soit 65 €.</li><li>Après 3 mois de retard commencés : 3 fois 65 €, soit 195 €.</li><li>Somme totale due à Léa : 650 € plus 195 €, soit 845 €.</li></ul><p>Même un jour de retard compte pour un mois commencé. Le propriétaire a tout intérêt à payer vite. Toi, tu as intérêt à garder la preuve de la date de remise des clés.</p>"
+    },
+    {
+      "h2": "Comment récupérer ton dépôt de garantie pas à pas ?",
+      "html": "<p><strong>Tout se joue à l'état des lieux : c'est la comparaison entrée-sortie qui décide si tu récupères 100 % de ton dépôt.</strong> Voici la méthode, inspirée des conseils de l'ADIL.</p><ol><li><strong>Garde ton état des lieux d'entrée.</strong> Prends aussi des photos datées le jour de ton arrivée. C'est ta meilleure preuve.</li><li><strong>Demande un pré-état des lieux</strong> quelques semaines avant ton départ. Tu sauras quoi réparer avant qu'on te le facture.</li><li><strong>Nettoie et répare les petites choses</strong> : trous de cheville rebouchés, joints, ampoules.</li><li><strong>Fais l'état des lieux de sortie à deux</strong>, en prenant le temps. Compare point par point avec celui d'entrée. Relève les compteurs et rends toutes les clés et badges.</li><li><strong>Ne signe rien que tu contestes.</strong> Écris tes réserves sur le document. Prends des photos.</li><li><strong>Donne ta nouvelle adresse par écrit</strong> et garde une preuve de la date de remise des clés.</li></ol><p>En cas de désaccord total sur l'état des lieux, l'ADIL indique qu'on peut faire appel à un commissaire de justice. Ses frais sont alors partagés entre toi et le propriétaire.</p>"
+    },
+    {
+      "h2": "Que faire si ton dépôt n'est pas rendu ?",
+      "html": "<p><strong>Si le délai est dépassé, envoie une mise en demeure par lettre recommandée. Tu as ensuite 3 ans pour saisir le juge, selon Service Public.</strong> Ces 3 ans partent du jour où le dépôt aurait dû être rendu.</p><p>Dans ta lettre, rappelle la date de remise des clés et le délai applicable. Réclame le dépôt plus la pénalité de 10 % par mois de retard commencé. Service Public propose un modèle de lettre gratuit pour ça.</p><p>Si le propriétaire a fait des retenues, demande le détail et les justificatifs. Une retenue sans facture, sans devis ou sans photo ne tient pas. Une remise à neuf facturée pour de la simple usure non plus.</p><p>Un conseil d'argent pour finir : ne compte pas sur ce dépôt pour payer celui de ton prochain logement. Les délais se chevauchent souvent. Mieux vaut avoir l'équivalent d'un mois de loyer de côté. Dans Dodje, c'est exactement le rôle du moulin : une réserve qui tourne pendant que tu déménages.</p>"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Dépôt de garantie",
+      "definition": "Somme versée au propriétaire à la signature du bail pour couvrir d'éventuels impayés ou dégradations. On l'appelle souvent « caution », à tort."
+    },
+    {
+      "term": "Vétusté",
+      "definition": "Usure normale d'un logement avec le temps. Elle ne peut pas être facturée au locataire."
+    },
+    {
+      "term": "État des lieux",
+      "definition": "Document qui décrit l'état du logement à l'entrée et à la sortie. Leur comparaison décide des retenues."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le montant maximum du dépôt de garantie ?",
+      "answer": "1 mois de loyer hors charges pour un logement vide, 2 mois hors charges pour un meublé. Aucun dépôt n'est possible pour un bail mobilité."
+    },
+    {
+      "question": "Quel délai pour rendre le dépôt de garantie ?",
+      "answer": "1 mois après la remise des clés si l'état des lieux de sortie est conforme à celui d'entrée. 2 mois s'il y a des différences justifiant des retenues."
+    },
+    {
+      "question": "Le propriétaire peut-il garder le dépôt de garantie pour la peinture ?",
+      "answer": "Seulement si la peinture est dégradée par un usage anormal, avec justificatif. L'usure normale due au temps, la vétusté, ne peut pas t'être facturée."
+    },
+    {
+      "question": "Dépôt de garantie non rendu : quelle pénalité ?",
+      "answer": "La somme due augmente de 10 % du loyer mensuel hors charges pour chaque mois de retard commencé. Sur un loyer de 650 €, cela fait 65 € par mois."
+    },
+    {
+      "question": "Dépôt de garantie et caution, c'est pareil ?",
+      "answer": "Non. Le dépôt de garantie est une somme d'argent versée au propriétaire. La caution est une personne, ou un organisme comme Visale, qui s'engage à payer à ta place."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/guides/garant-locataire-etudiant-2026", "label": "Garant locataire étudiant : Visale et alternatives" },
+    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" },
+    { "href": "/actualites/loyer-impaye-apl-2027-seuil-450-euros-3-mois", "label": "Loyer impayé et APL : ce que dit la règle" },
+    { "href": "/outils/calculateur-budget-mensuel", "label": "Calculateur de budget mensuel" }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : dépôt de garantie, logement vide (vérifié le 9 juin 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39713/0",
+      "extrait": "Le montant du dépôt de garantie ne doit pas dépasser 1 mois de loyer (hors charges). Lorsque le loyer est à payer d'avance chaque trimestre, le dépôt de garantie est interdit. Restitution dans un délai maximum de 1 mois si conforme, dans un délai maximum de 2 mois sinon. Le montant est augmenté d'une somme égale à 10 % du loyer mensuel (hors charges) pour chaque mois de retard commencé. Provision copropriété : il ne doit pas dépasser 20 % du montant du dépôt de garantie. Il faut saisir le juge dans un délai de 3 ans à partir du jour où le dépôt de garantie aurait dû être rendu."
+    },
+    {
+      "label": "Service Public : dépôt de garantie, logement meublé",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39713/1",
+      "extrait": "Le dépôt de garantie ne doit pas dépasser 2 mois de loyer (hors charges). Le propriétaire doit rendre le dépôt dans un délai maximum de 1 mois si l'état des lieux de sortie est conforme à celui d'entrée, et de 2 mois s'il ne l'est pas. Le délai court à partir de la remise des clés."
+    },
+    {
+      "label": "ADIL 66 : restitution du dépôt de garantie, comment éviter les litiges (3 septembre 2026)",
+      "url": "https://www.anil.org/adil-66/toutes-nos-actualites/details/restitution-du-depot-de-garantie-comment-eviter-les-litiges/",
+      "extrait": "Le locataire n'a pas à remettre le logement à neuf. Le délai court à partir de la remise des clés au bailleur ou à son mandataire. Restitution dans un délai maximal d'un mois, deux mois si des retenues sont justifiées. Majoration de 10 % du loyer mensuel hors charges par mois commencé. Le bail mobilité ne peut donner lieu à aucun dépôt de garantie. Provision de 20 % maximum du dépôt."
+    },
+    {
+      "label": "ANIL : retenue sur le dépôt de garantie et dédommagement du bailleur",
+      "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2010/retenue-sur-le-depot-de-garantie-et-dedommagement-du-bailleur/",
+      "extrait": "Le propriétaire doit fournir les justificatifs des sommes retenues sur le dépôt de garantie. Il ne peut donc pas retenir une somme forfaitaire. La seule production d'un devis est suffisante pour justifier les sommes dues. Le juge n'est pas tenu par ce devis, s'il l'estime excessif."
+    }
+  ],
+  "calculs": [
+    "Loyer de 650 € hors charges en vide : dépôt maximum 1 mois = 650 €",
+    "Loyer de 650 € hors charges en meublé : dépôt maximum 2 mois = 2 × 650 € = 1 300 €",
+    "650 € de loyer + 50 € de charges = 700 €, mais le plafond reste 650 €",
+    "Pénalité : 10 % de 650 € = 65 € par mois de retard commencé",
+    "3 mois de retard : 3 × 65 € = 195 €",
+    "Total dû : 650 € + 195 € = 845 €",
+    "Restitution intégrale : 100 % du dépôt",
+    "Bail mobilité : aucun dépôt, soit 0 €",
+    "Exemple de vétusté : peinture défraîchie après 6 ans"
+  ]
+}
