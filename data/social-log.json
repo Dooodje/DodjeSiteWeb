@@ -1933,5 +1933,21 @@
       "id": "6b33405a7ea0379e2218292a",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-29-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-29",
+    "heure": "09:30",
+    "rubrique": "guide",
+    "theme": "logement",
+    "texte": "Au 1er janvier 2027, la banque a le droit de te proposer jusqu'à 5,53 % de TAEG sur 20 ans et plus. Jusqu'au 31 décembre, c'était 5,40 %.\n\nCe chiffre ne sort pas d'un chapeau. Le taux d'usure, c'est le coût moyen des prêts du trimestre, plus un tiers.\n\nLe calcul :\n→ 4,05 % de moyenne + un tiers = 5,40 %\n→ 4,15 % de moyenne + un tiers = 5,53 %\n\nLa moyenne a monté de 0,10 point en trois mois, le plafond de 0,13. C'est la sixième hausse d'affilée.\n\nLe piège est que ce plafond s'applique au TAEG, pas au taux affiché. Le TAEG ajoute les frais de dossier, le courtier et l'assurance obligatoire. Un prêt de 250 000 € sur 25 ans à 4,10 %, avec 3 500 € de frais et une assurance à 0,75 % par an, tombe à un TAEG d'environ 5,47 %. Trop haut pour 5,40 %. Acceptable à 5,53 %.\n\nConcrètement, si ta banque t'a refusé un prêt en décembre pour cette raison, le dossier peut repasser en janvier. Et une offre datée du 31 décembre reste soumise à l'ancien plafond de 5,40 %.\n\nDemande à ta banque ou à ton courtier le TAEG de ton offre, ligne par ligne : taux, frais, assurance. Compare-le au plafond, pas au taux qu'on t'a annoncé au téléphone.\n\nCes seuils valent jusqu'au 31 mars 2027. Nouvelle révision le 1er avril.",
+    "commentaire": "Ton prêt, ton TAEG, ton budget : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-29T05:38:41.137Z",
+    "buffer": {
+      "id": "6b3347622e0f5d2fa0582a42",
+      "status": "scheduled"
+    }
   }
 ]
