@@ -1,0 +1,74 @@
+{
+  "reseau": "x",
+  "date": "2026-12-29",
+  "posts": [
+    {
+      "id": "2026-12-29-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "impots",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Dernier jour pour déduire un versement PER des revenus 2026",
+            "signal": "Articles de décembre 2026 (Meilleurtaux, JeChange) sur la date d'encaissement au 31 décembre, qui tombe un jeudi suivi du 1er janvier férié et d'un week-end",
+            "url": "https://placement.meilleurtaux.com/retraite/actualites/2026-decembre/per-jusq-quelle-date-verser-deduire-versement-revenus-2026.html"
+          },
+          {
+            "sujet": "DAC8 : les plateformes crypto transmettent leurs données au fisc",
+            "signal": "Première transmission attendue avant le 15 juin 2027, plusieurs articles de décembre 2026",
+            "url": "https://cryptoticker.io/fr/dac8-crypto-france-declaration-automatique-impots/"
+          },
+          {
+            "sujet": "Flat tax à 31,4 % depuis janvier 2026",
+            "signal": "Hausse de la CSG sur les revenus du capital, premier bilan en déclaration 2027",
+            "url": "https://placement.meilleurtaux.com/placement-financier/actualites/2026-avril/flat-tax-a-31-4-ce-qui-change-depuis-janvier-2026.html"
+          }
+        ],
+        "resultats": "Mesures de X faibles (101 posts, souvent moins de 50 vues, 0 à 7 interactions) : indice, pas preuve. Les posts avec une date limite et un geste (prélèvement à la source modulé) sont en tête, les calculs abstraits en bas. Le post ancre donc une date précise et une démarche, avec un seul chiffre de calcul.",
+        "candidats": [
+          {
+            "sujet": "Virement PER du 31 décembre : il arrive le 4 janvier et la déduction glisse d'un an",
+            "note": 22
+          },
+          {
+            "sujet": "DAC8 : le fisc recevra tes données crypto avant le 15 juin 2027",
+            "note": 19
+          },
+          {
+            "sujet": "Faux conseiller bancaire : les phrases qui trahissent l'arnaque",
+            "note": 16
+          },
+          {
+            "sujet": "Flat tax à 31,4 % sur dividendes et PEA",
+            "note": 15
+          },
+          {
+            "sujet": "Bitcoin Pizza Day 2010",
+            "note": 13
+          }
+        ],
+        "pourquoi": "Date limite dans 2 jours, piège de calendrier que peu de gens voient (jeudi 31, férié, week-end), chiffre concret et parade gratuite (virement instantané). Absent de X et de LinkedIn cette semaine. Le thème impots n'est pas revenu depuis le 23 décembre (réflexe don)."
+      },
+      "texte": "Un virement lancé le jeudi 31 décembre n'arrive pas le 31. Or pour déduire un versement PER de tes impôts 2026, l'argent doit être encaissé sur le contrat au plus tard ce jour-là.\n\nLe calendrier joue contre toi : le 1er janvier est férié, puis vient le week-end. Un virement classique émis le 31 arrive chez l'assureur le lundi 4 janvier 2027 et compte pour 2027. Émis le mercredi 30, il arrive le 31 : ça passe seulement si l'assureur l'encaisse le jour même.\n\nL'enjeu : à 30 % de tranche, 1 000 € versés réduisent ton impôt de 300 €. Si l'argent arrive trop tard, la déduction glisse d'un an.\n\nLa parade : le virement instantané, crédité en environ 10 secondes, même le 31 au soir. Depuis le 9 octobre 2025, les banques de la zone euro doivent le proposer, sans le facturer plus cher qu'un virement classique. Vérifie aussi la date limite de ton assureur : certains arrêtent les souscriptions en ligne plus tôt, la MIF s'est arrêtée au 26 décembre.\n\nPlafond 2026 : 10 % de tes revenus professionnels de 2025, jusqu'à 37 680 €. Et l'argent reste bloqué jusqu'à la retraite, sauf cas particuliers : ne verse que ce que tu peux laisser dormir.",
+      "commentaire": "Impôts, dates limites, pièges de calendrier : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Date limite",
+        "titre": "Virement du 31 décembre : arrivé le 4 janvier"
+      },
+      "sources": [
+        {
+          "url": "https://www.jechange.fr/banques/news/per-virement-31-decembre-2026-arrive-4-janvier-deduction-impot-glisse-un-an",
+          "extrait": "Le 31 décembre 2026 est un jeudi, suivi du 1er janvier férié puis du week-end. Un virement SEPA classique émis le jeudi 31 décembre arrive chez l'assureur le lundi 4 janvier 2027 et compte donc pour 2027. Émis le mercredi 30 décembre, il arrive le jeudi 31 : il ne compte pour 2026 que si l'assureur l'encaisse le jour même. Un virement instantané est crédité en environ 10 secondes. Depuis le 9 octobre 2025, les banques de la zone euro doivent le proposer, sans frais en plus. La MIF accepte les souscriptions en ligne jusqu'au 26 décembre. Plafond : 10 % des revenus de 2025, jusqu'à 37 680 €. Pour 1 000 € versés : 300 € (30 %)."
+        },
+        {
+          "url": "https://placement.meilleurtaux.com/retraite/actualites/2026-decembre/per-jusq-quelle-date-verser-deduire-versement-revenus-2026.html",
+          "extrait": "Pour déduire le versement des revenus 2026, l'argent doit être effectivement encaissé sur le contrat au plus tard le 31 décembre. Un virement SEPA lancé le dernier jour ne serait crédité qu'en janvier 2027, ce qui ferait perdre l'avantage pour 2026. Le plafond correspond généralement à 10 % des revenus professionnels de l'année précédente, sans dépasser huit fois le plafond annuel de la Sécurité sociale. Le maximum est de 37 680 euros en 2026. Un encaissement après le 31 décembre reporte la déduction à 2027."
+        }
+      ],
+      "calculs": [
+        "1 000 € x 30 % = 300 €"
+      ]
+    }
+  ]
+}
