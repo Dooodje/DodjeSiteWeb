@@ -1,0 +1,89 @@
+{
+  "reseau": "x",
+  "date": "2026-12-30",
+  "posts": [
+    {
+      "id": "2026-12-30-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "travail",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "CSG sur les allocations chômage à 9,2 % au 1er janvier 2027",
+            "signal": "Loi de financement de la Sécurité sociale adoptée le 18 décembre 2026, Conseil constitutionnel saisi le 21 décembre, décision attendue le 30 décembre",
+            "url": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027"
+          },
+          {
+            "sujet": "Virement PER du 31 décembre et date d'encaissement",
+            "signal": "Articles de décembre 2026 sur la date limite, déjà traité sur X le 29 décembre",
+            "url": "https://placement.meilleurtaux.com/retraite/actualites/2026-decembre/per-jusq-quelle-date-verser-deduire-versement-revenus-2026.html"
+          },
+          {
+            "sujet": "Taux d'usure de janvier 2027",
+            "signal": "Publié pour le 1er janvier 2027, déjà traité sur LinkedIn le 29 décembre",
+            "url": "https://dodje.fr/actualites/taux-usure-janvier-2027-5-53-credit-immobilier"
+          }
+        ],
+        "resultats": "Mesures de X faibles (102 posts, le plus souvent moins de 50 vues, 0 à 7 interactions) : indice, pas preuve. Les posts avec une date et un geste à faire en tête, les calculs abstraits en bas. Le post donne donc un calcul concret et une démarche. Aucune donnée ne justifie de changer l'heure : 12:30.",
+        "candidats": [
+          {
+            "sujet": "CSG chômage 9,2 % : calcul et vérification de ton taux",
+            "note": 21
+          },
+          {
+            "sujet": "PER du 31 décembre : date d'encaissement",
+            "note": 18
+          },
+          {
+            "sujet": "Taux d'usure 5,53 % en janvier 2027",
+            "note": 15
+          },
+          {
+            "sujet": "Bitcoin Pizza Day 2010",
+            "note": 13
+          },
+          {
+            "sujet": "Passage à l'euro, 6,55957 francs",
+            "note": 13
+          }
+        ],
+        "pourquoi": "Changement au 1er janvier, dans 2 jours, qui touche des jeunes au chômage ou à l'entrée dans l'emploi. Thème travail absent de X ces derniers jours. Un calcul concret (44 € par mois) et une démarche gratuite (envoyer l'avis d'imposition). Le texte reste conditionnel car le Conseil constitutionnel statue le 30 décembre."
+      },
+      "texte": "Au 1er janvier, la CSG sur ton allocation chômage peut passer de 6,2 % à 9,2 %, si le Conseil constitutionnel valide la mesure. Environ 44 € de moins par mois sur 1 500 € brut.\n\nLe calcul : la CSG porte sur 98,25 % du brut, à cause d'un abattement de 1,75 % pour frais de recherche d'emploi. Sur 1 500 €, l'assiette est de 1 473,75 €. À 6,2 %, ça fait 91,37 €. À 9,2 %, 135,59 €.\n\nTout le monde n'est pas touché : environ 800 000 allocataires sur 4,8 millions, ceux qui paient déjà le taux normal. Le taux dépend du revenu fiscal de référence de ton foyer, pas de ton allocation. Pour une personne seule en 2026 : 0 % jusqu'à 13 048 €, 3,8 % jusqu'à 17 057 €, taux normal au-delà. Ces deux premiers taux ne bougent pas.\n\nLe piège : sans ton avis d'imposition, France Travail applique le taux normal par défaut. Si ton revenu fiscal de référence est sous les seuils, envoie ton avis depuis ton espace personnel. Une révision reste possible si tu envoies tes justificatifs dans un délai de 2 ans.\n\nLa loi est adoptée depuis le 18 décembre, mais pas encore promulguée : vérifie ton relevé de janvier.",
+      "commentaire": "CSG, allocations, budget de janvier : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr/actualites/csg-chomage-2027-9-2-allocation-1er-janvier",
+      "visuel": {
+        "kicker": "Chômage 2027",
+        "titre": "CSG de 6,2 % à 9,2 % : 44 € de moins par mois"
+      },
+      "sources": [
+        {
+          "url": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027",
+          "extrait": "À compter du 1er janvier 2027, le taux normal de CSG applicable aux allocations chômage (6,2% jusqu'ici) est aligné sur celui des revenus d'activité (9,2%). Les allocataires exonérés ou relevant d'un taux réduit ne sont pas concernés. Le projet de loi a été définitivement adopté le 18 décembre 2026. Le 21 décembre 2026, le Conseil constitutionnel a été saisi à 3 reprises du projet de loi, par 120 députés et 60 sénateurs."
+        },
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971",
+          "extrait": "Allocations chômage, 1 part : taux zéro (0 %) jusqu'à 13 048 €, taux réduit de 3,8 % de 13 049 € à 17 057 €, taux normal de 6,2 % plus de 17 057 €. Demi-part supplémentaire : 3 484 € (taux zéro), 3 484 € (taux réduit), 4 555 € (taux normal). Revenu fiscal de référence 2024, seuils appliqués en 2026."
+        },
+        {
+          "url": "https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/lessentiel-a-savoir-sur-lallocat/quelle-somme-vais-je-recevoir/quelles-retenues-sociales-sont-a.html",
+          "extrait": "La CSG et la CRDS sont calculées après déduction d'un abattement de 1,75 % au titre des frais liés à la recherche d'emploi. Le taux de la CRDS est de 0,5 %. Le taux de la CSG est de 6,2 %. Un taux réduit de 3,8 % peut s'appliquer. Le prélèvement ne doit pas réduire l'allocation à un montant inférieur au SMIC journalier. Révision possible si les justificatifs arrivent dans un délai de 2 ans."
+        },
+        {
+          "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/csg-9-2-pourcent-chomage-800000-allocataires-375-euros-par-an-arrets-maladie",
+          "extrait": "Des documents parlementaires cités par Les Echos annoncent 800 000 chômeurs concernés, sur 4,8 millions d'allocataires. L'amendement en attend 300 millions d'euros de recettes : cela fait 375 € par an en moyenne, soit 31,25 € par mois. Sur 1 000 € bruts, la perte atteint 29,48 € par mois. Indemnités journalières : 800 millions d'euros, au plus 1,29 € par jour indemnisé, plafond de 42,97 € bruts par jour, 34,80 € sur un arrêt de 30 jours. Les deux mesures réunies : 1,1 milliard d'euros en 2027. Amendement du sénateur Martin Lévrier adopté le 9 novembre 2026."
+        }
+      ],
+      "calculs": [
+        "100 % - 1,75 % = 98,25 %",
+        "1 500 € x 98,25 % = 1 473,75 €",
+        "1 473,75 € x 6,2 % = 91,37 €",
+        "1 473,75 € x 9,2 % = 135,59 €",
+        "135,59 € - 91,37 € = 44,21 € (arrondi de 1 473,75 x 3 % = 44,21 €)",
+        "44,21 € x 12 = 530,52 €, soit environ 530 €",
+        "1 000 € x 98,25 % x 3 % = 29,48 €; perte de 30 à 45 € par mois entre 1 000 € et 1 500 € brut",
+        "135,59 € - 91,37 € = 44,22 €, soit environ 44 € de plus par mois"
+      ]
+    }
+  ]
+}
