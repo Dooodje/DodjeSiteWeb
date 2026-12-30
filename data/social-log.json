@@ -1965,5 +1965,21 @@
       "id": "6b3491abee76f8b08e4f2176",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-30-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-30",
+    "heure": "09:30",
+    "rubrique": "coulisses",
+    "theme": "entrepreneuriat",
+    "texte": "On a dessiné 60 skins. Le plus dur n'a pas été de les dessiner, mais de décider qui les recevrait.\n\nDans Dodje, notre jeu gratuit pour comprendre l'argent, la version 1.7.7 est sortie le 21 décembre. Deux skins à gagner dans chacun des 15 chapitres : un « rare » quand tu finis le dernier module, un « légendaire » quand tu finis tout avec un sans-faute au quiz final.\n\nSoit 30 skins, chacun dessiné en version homme et en version femme.\n\nLe piège, c'est que des joueurs avaient déjà terminé des chapitres avant que les skins existent. Si les récompenses ne comptaient qu'à partir de la sortie, ils seraient passés à côté de ce qu'ils avaient déjà gagné.\n\nOn a donc décidé un rattrapage. Au premier lancement de la 1.7.7, les skins de leurs chapitres terminés les attendent, sur un seul écran. Ça nous a coûté du code en plus, et c'est la partie que personne ne remarquera si elle est bien faite.\n\nOn a aussi tout sorti d'un coup, pas par vagues : un système à moitié vide donne l'impression d'un produit pas fini.\n\nLa leçon vaut pour ta boîte comme pour ton budget : quand tu ajoutes une récompense, une remise ou un avantage, regarde d'abord ceux qui sont déjà là. Ils t'ont fait confiance avant que ça existe. Les traiter comme des nouveaux arrivants, c'est leur dire que leur ancienneté ne compte pas.",
+    "commentaire": "Dodje, c'est un jeu gratuit pour comprendre l'argent : leçons courtes, une île à faire grandir, et des récompenses pour ceux qui avancent.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-30T05:38:12.465Z",
+    "buffer": {
+      "id": "6b3498c5f825697b229b6fb9",
+      "status": "scheduled"
+    }
   }
 ]
