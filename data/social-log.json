@@ -1949,5 +1949,21 @@
       "id": "6b3347622e0f5d2fa0582a42",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-30-x-1",
+    "reseau": "x",
+    "date": "2026-12-30",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "theme": "travail",
+    "texte": "Au 1er janvier, la CSG sur ton allocation chômage peut passer de 6,2 % à 9,2 %, si le Conseil constitutionnel valide la mesure. Environ 44 € de moins par mois sur 1 500 € brut.\n\nLe calcul : la CSG porte sur 98,25 % du brut, à cause d'un abattement de 1,75 % pour frais de recherche d'emploi. Sur 1 500 €, l'assiette est de 1 473,75 €. À 6,2 %, ça fait 91,37 €. À 9,2 %, 135,59 €.\n\nTout le monde n'est pas touché : environ 800 000 allocataires sur 4,8 millions, ceux qui paient déjà le taux normal. Le taux dépend du revenu fiscal de référence de ton foyer, pas de ton allocation. Pour une personne seule en 2026 : 0 % jusqu'à 13 048 €, 3,8 % jusqu'à 17 057 €, taux normal au-delà. Ces deux premiers taux ne bougent pas.\n\nLe piège : sans ton avis d'imposition, France Travail applique le taux normal par défaut. Si ton revenu fiscal de référence est sous les seuils, envoie ton avis depuis ton espace personnel. Une révision reste possible si tu envoies tes justificatifs dans un délai de 2 ans.\n\nLa loi est adoptée depuis le 18 décembre, mais pas encore promulguée : vérifie ton relevé de janvier.",
+    "commentaire": "CSG, allocations, budget de janvier : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr/actualites/csg-chomage-2027-9-2-allocation-1er-janvier",
+    "statut": "programme",
+    "envoyeLe": "2026-12-30T05:07:53.872Z",
+    "buffer": {
+      "id": "6b3491abee76f8b08e4f2176",
+      "status": "scheduled"
+    }
   }
 ]
