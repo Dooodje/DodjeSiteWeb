@@ -383,6 +383,12 @@
       "date": "2026-12-29",
       "title": "Taux d'usure janvier 2027 : 5,53 % sur 20 ans et plus",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "csg-chomage-2027-9-2-allocation-1er-janvier",
+      "date": "2026-12-30",
+      "title": "CSG chômage 2027 : 9,2 % en janvier, 375 € de moins/an",
+      "engine": "claude-scheduled"
     }
   ],
   "fingerprints": [

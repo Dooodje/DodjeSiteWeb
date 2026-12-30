@@ -1,0 +1,119 @@
+{
+  "kind": "actu",
+  "slug": "csg-chomage-2027-9-2-allocation-1er-janvier",
+  "kicker": "Chômage",
+  "title": "CSG chômage 2027 : 9,2 % en janvier, 375 € de moins/an",
+  "primaryKeyword": "csg chomage 2027",
+  "metaDescription": "CSG sur le chômage : 9,2 % au lieu de 6,2 % dès le 1er janvier 2027. Qui est concerné, les seuils de revenu et un exemple chiffré sur 1 500 € brut.",
+  "bluf": "Au 1er janvier 2027, la CSG prélevée sur les allocations chômage au taux normal passe de 6,2 % à 9,2 %. La loi de financement de la Sécurité sociale a été adoptée le 18 décembre 2026. Le Conseil constitutionnel rend sa décision le 30 décembre 2026. Environ 800 000 chômeurs seraient touchés, pour 375 € de moins par an en moyenne. Les allocataires exonérés ou au taux réduit de 3,8 % ne bougent pas.",
+  "keyFigures": [
+    { "value": "9,2 %", "label": "taux normal de CSG sur les allocations chômage au 1er janvier 2027, contre 6,2 %" },
+    { "value": "800 000", "label": "chômeurs concernés sur 4,8 millions d'allocataires, selon des documents parlementaires" },
+    { "value": "375 €", "label": "de prélèvement en plus par an en moyenne, soit 31,25 € par mois" },
+    { "value": "17 057 €", "label": "revenu fiscal de référence au-delà duquel une personne seule paie le taux normal (seuil 2026)" }
+  ],
+  "keyPoints": [
+    "La CSG sur les allocations chômage au taux normal passe de 6,2 % à 9,2 % le 1er janvier 2027.",
+    "Seuls les allocataires déjà au taux de 6,2 % paient plus. L'exonération et le taux réduit de 3,8 % restent.",
+    "Ton taux dépend du revenu fiscal de référence de ton foyer, pas du montant de ton allocation.",
+    "Sur 1 500 € brut par mois, la CSG passe de 91,37 € à 135,59 €, soit environ 44 € de moins.",
+    "Le Conseil constitutionnel se prononce le 30 décembre 2026 : la loi n'est pas encore promulguée."
+  ],
+  "definitions": [
+    { "term": "CSG", "definition": "La contribution sociale généralisée. Elle est prélevée sur les salaires, les allocations et les revenus du capital pour financer la Sécurité sociale." },
+    { "term": "Revenu fiscal de référence", "definition": "Le revenu de ton foyer retenu par les impôts. Il figure en première page de ton avis d'imposition." }
+  ],
+  "sections": [
+    {
+      "h2": "Qu'est-ce qui change le 1er janvier 2027 ?",
+      "html": "<p><strong>Le taux normal de CSG sur les allocations chômage passe de 6,2 % à 9,2 % au 1er janvier 2027, selon Vie publique.</strong> Il s'aligne sur le taux appliqué aux salaires. La mesure vient d'un amendement du sénateur Martin Lévrier, adopté au Sénat le 9 novembre 2026.</p><p>La loi de financement de la Sécurité sociale pour 2027 a été définitivement adoptée le 18 décembre 2026. Le 21 décembre, 120 députés et 60 sénateurs ont saisi le Conseil constitutionnel. Il rend sa décision le 30 décembre 2026. Tant que la loi n'est pas promulguée, un article peut encore tomber.</p><p>La CRDS, à 0,5 %, ne change pas. L'abattement de 1,75 % pour frais de recherche d'emploi reste aussi en place, d'après France Travail.</p>"
+    },
+    {
+      "h2": "Qui paie plus, et qui n'est pas concerné ?",
+      "html": "<p><strong>Seuls les allocataires déjà prélevés à 6,2 % passent à 9,2 %, soit environ 800 000 personnes sur 4,8 millions.</strong> Ce chiffre vient de documents parlementaires cités par JeChange. Les allocataires exonérés ou au taux réduit ne sont pas concernés, précise Vie publique.</p><p>Le taux ne dépend pas de ton allocation. Il dépend du revenu fiscal de référence de ton foyer. Voici les seuils appliqués en 2026 pour une part, selon Service Public :</p><table><thead><tr><th>Revenu fiscal de référence (1 part)</th><th>CSG en 2026</th><th>CSG en 2027</th></tr></thead><tbody><tr><td>Jusqu'à 13 048 €</td><td>0 %</td><td>0 %</td></tr><tr><td>De 13 049 € à 17 057 €</td><td>3,8 %</td><td>3,8 %</td></tr><tr><td>Plus de 17 057 €</td><td>6,2 %</td><td>9,2 %</td></tr></tbody></table><p>Chaque demi-part ajoute 4 555 € au seuil du taux normal. Pour 1,5 part, il monte donc à 21 612 €. Ces seuils sont revus chaque année : ceux de 2027 n'étaient pas encore publiés le 30 décembre 2026.</p>"
+    },
+    {
+      "h2": "Combien tu perds sur ton allocation ?",
+      "html": "<p><strong>Sur une allocation de 1 500 € brut par mois, la hausse coûte environ 44 € par mois, soit environ 530 € sur un an.</strong> La CSG se calcule sur 98,25 % du brut, à cause de l'abattement de 1,75 %. L'assiette est donc de 1 473,75 €.</p><ul><li>À 6,2 % : 91,37 € de CSG par mois.</li><li>À 9,2 % : 135,59 € de CSG par mois.</li></ul><p>Sur 1 000 € brut, la perte est de 29,48 € par mois. En moyenne, la mesure doit rapporter 300 millions d'euros pour 800 000 chômeurs. Ça fait 375 € par an et par personne, soit 31,25 € par mois.</p><p>Une protection reste en place. Selon France Travail, la CSG et la CRDS ne peuvent pas faire passer ton allocation sous le SMIC journalier.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire dès janvier 2027",
+      "html": "<p><strong>Vérifie le taux appliqué sur ton relevé de janvier 2027 et compare-le à ton avis d'imposition.</strong> France Travail applique le taux normal par défaut s'il n'a pas ton avis. Si ton revenu fiscal de référence est sous les seuils, tu paies peut-être trop.</p><ol><li>Prends ton dernier avis d'imposition et repère ton revenu fiscal de référence et ton nombre de parts.</li><li>Divise la CSG de ton relevé par 98,25 % de ton allocation brute. Tu retrouves le taux appliqué.</li><li>Si tu devrais être exonéré ou au taux réduit, envoie ton avis à France Travail depuis ton espace personnel.</li></ol><p>Selon France Travail, une révision reste possible si tu envoies tes justificatifs dans un délai de 2 ans. Selon le cabinet Kohen Avocats, c'est la date de versement qui compte. Une allocation de décembre versée début janvier pourrait donc déjà être prélevée à 9,2 %.</p>"
+    },
+    {
+      "h2": "Et les arrêts maladie ?",
+      "html": "<p><strong>Les indemnités journalières des arrêts maladie sont visées par le même alignement de 6,2 % à 9,2 %, selon JeChange.</strong> Le site cite un rendement attendu de 800 millions d'euros. Les deux mesures réunies devraient rapporter 1,1 milliard d'euros aux comptes sociaux en 2027.</p><p>La perte reste plus faible par jour. Au plafond de 42,97 € brut par jour, c'est au plus 1,29 € de moins par jour indemnisé. Sur un arrêt de 30 jours au plafond, ça fait 34,80 €.</p>"
+    },
+    {
+      "h2": "Comment absorber 30 à 45 € de moins par mois ?",
+      "html": "<p><strong>Refais ton budget de janvier avec le montant net réel de ton allocation, pas celui de décembre.</strong> Une baisse de 44 € par mois, c'est un abonnement ou deux. Mieux vaut le décider toi-même que le découvrir en fin de mois.</p><p>Si tu as une épargne de précaution, c'est exactement son rôle : amortir une baisse de revenu temporaire. Dans Dodje, c'est l'atelier qui fait tourner ton île : quand il ralentit, la réserve prend le relais.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le taux de CSG sur le chômage en 2027 ?",
+      "answer": "Au 1er janvier 2027, le taux normal passe de 6,2 % à 9,2 %. Le taux réduit de 3,8 % et l'exonération ne changent pas. La CRDS reste à 0,5 %."
+    },
+    {
+      "question": "Qui est concerné par la hausse de la CSG sur le chômage ?",
+      "answer": "Seuls les allocataires déjà prélevés au taux de 6,2 %, soit environ 800 000 personnes selon des documents parlementaires. En 2026, une personne seule y était soumise au-delà de 17 057 € de revenu fiscal de référence."
+    },
+    {
+      "question": "Combien je vais perdre sur mon allocation chômage ?",
+      "answer": "Sur 1 500 € brut par mois, la CSG passe de 91,37 € à 135,59 €, soit environ 44 € de moins. Sur 1 000 € brut, c'est 29,48 € de moins par mois."
+    },
+    {
+      "question": "La hausse de la CSG sur le chômage est-elle définitive ?",
+      "answer": "La loi a été adoptée le 18 décembre 2026, mais elle n'est pas encore promulguée. Le Conseil constitutionnel rend sa décision le 30 décembre 2026."
+    },
+    {
+      "question": "Comment ne pas payer la CSG sur le chômage ?",
+      "answer": "Si ton revenu fiscal de référence est sous les seuils, envoie ton avis d'imposition à France Travail. Sans cet avis, le taux normal s'applique par défaut."
+    }
+  ],
+  "internalLinks": [
+    { "href": "/guides/faire-son-budget", "label": "Faire son budget sans se mentir" },
+    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" },
+    { "href": "/actualites/smic-decembre-2026-hausse-1-6-montant-net", "label": "SMIC 2027 : 1 501,94 € net au 1er janvier" },
+    { "href": "/actualites/bareme-impot-2027-tranches-2-2-revenus-2026", "label": "Barème impôt 2027 : les nouvelles tranches" }
+  ],
+  "sources": [
+    {
+      "label": "Vie publique : loi de financement de la Sécurité sociale pour 2027",
+      "url": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027",
+      "extrait": "À compter du 1er janvier 2027, le taux normal de CSG applicable aux allocations chômage (6,2% jusqu'ici) est aligné sur celui des revenus d'activité (9,2%). Les allocataires exonérés ou relevant d'un taux réduit ne sont pas concernés. Le projet de loi a été définitivement adopté le 18 décembre 2026. Le 21 décembre 2026, le Conseil constitutionnel a été saisi à 3 reprises du projet de loi, par 120 députés et 60 sénateurs."
+    },
+    {
+      "label": "Service Public : CSG et CRDS sur les revenus de remplacement",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971",
+      "extrait": "Allocations chômage, 1 part : taux zéro (0 %) jusqu'à 13 048 €, taux réduit de 3,8 % de 13 049 € à 17 057 €, taux normal de 6,2 % plus de 17 057 €. Demi-part supplémentaire : 3 484 € (taux zéro), 3 484 € (taux réduit), 4 555 € (taux normal). Revenu fiscal de référence 2024, seuils appliqués en 2026."
+    },
+    {
+      "label": "France Travail : retenues sociales et fiscales sur l'allocation",
+      "url": "https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/lessentiel-a-savoir-sur-lallocat/quelle-somme-vais-je-recevoir/quelles-retenues-sociales-sont-a.html",
+      "extrait": "La CSG et la CRDS sont calculées après déduction d'un abattement de 1,75 % au titre des frais liés à la recherche d'emploi. Le taux de la CRDS est de 0,5 %. Le taux de la CSG est de 6,2 %. Un taux réduit de 3,8 % peut s'appliquer. Le prélèvement ne doit pas réduire l'allocation à un montant inférieur au SMIC journalier. Révision possible si les justificatifs arrivent dans un délai de 2 ans."
+    },
+    {
+      "label": "JeChange : CSG à 9,2 % sur le chômage et les arrêts maladie",
+      "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/csg-9-2-pourcent-chomage-800000-allocataires-375-euros-par-an-arrets-maladie",
+      "extrait": "Des documents parlementaires cités par Les Echos annoncent 800 000 chômeurs concernés, sur 4,8 millions d'allocataires. L'amendement en attend 300 millions d'euros de recettes : cela fait 375 € par an en moyenne, soit 31,25 € par mois. Sur 1 000 € bruts, la perte atteint 29,48 € par mois. Indemnités journalières : 800 millions d'euros, au plus 1,29 € par jour indemnisé, plafond de 42,97 € bruts par jour, 34,80 € sur un arrêt de 30 jours. Les deux mesures réunies : 1,1 milliard d'euros en 2027. Amendement du sénateur Martin Lévrier adopté le 9 novembre 2026."
+    },
+    {
+      "label": "Kohen Avocats : taux de CSG sur l'allocation chômage en 2027",
+      "url": "https://kohenavocats.fr/2026/12/11/taux-csg-allocation-chomage-budget-2027-verifier-prelevement/",
+      "extrait": "Sur 1 500 € bruts par mois, la CSG passerait d'environ 91,37 € à environ 135,59 €, soit environ 44 € de plus par mois. Seuls les allocataires actuellement au taux de 6,2 % seraient touchés. Comparer les relevés de décembre 2026 et janvier 2027, la date de versement étant le critère retenu."
+    }
+  ],
+  "calculs": [
+    "9,2 % - 6,2 % = 3 points",
+    "100 % - 1,75 % = 98,25 %",
+    "1 500 € x 98,25 % = 1 473,75 €",
+    "1 473,75 € x 6,2 % = 91,37 €",
+    "1 473,75 € x 9,2 % = 135,59 €",
+    "135,59 € - 91,37 € = 44,21 € (arrondi de 1 473,75 x 3 % = 44,21 €)",
+    "44,21 € x 12 = 530,52 €, soit environ 530 €",
+    "17 057 € + 4 555 € = 21 612 €",
+    "300 000 000 € / 800 000 = 375 € par an ; 375 € / 12 = 31,25 € par mois",
+    "1 000 € x 98,25 % x 3 % = 29,48 €; perte de 30 à 45 € par mois entre 1 000 € et 1 500 € brut"
+  ]
+}
