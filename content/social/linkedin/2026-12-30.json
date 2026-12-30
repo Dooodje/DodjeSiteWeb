@@ -1,0 +1,68 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-30",
+  "posts": [
+    {
+      "id": "2026-12-30-li-1",
+      "heure": "09:30",
+      "rubrique": "coulisses",
+      "theme": "entrepreneuriat",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Changements du 1er janvier 2027 pour les TPE et indépendants",
+            "signal": "Article de TPE Actu du 28 décembre 2026 : plafond de la Sécurité sociale à 4 075 € par mois, précompte des cotisations par les plateformes",
+            "url": "https://tpeactu.fr/2026/12/28/ce-qui-change-1er-janvier-2027-tpe-independants-salaries/"
+          },
+          {
+            "sujet": "Précompte des cotisations des micro-entrepreneurs par les plateformes",
+            "signal": "Généralisation prévue au 1er janvier 2027 selon un article du 3 octobre 2026, texte encore en discussion au Parlement à cette date",
+            "url": "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions"
+          },
+          {
+            "sujet": "CSG sur l'allocation chômage au 1er janvier 2027",
+            "signal": "Déjà traité sur X le 30 décembre 2026, donc écarté pour LinkedIn cette semaine",
+            "url": "https://dodje.fr/actualites/csg-chomage-2027-9-2-allocation-1er-janvier"
+          }
+        ],
+        "resultats": "Sur 31 posts LinkedIn mesurés, les coulisses font le meilleur score (214 vues et 12 interactions pour le 1er décembre) et les posts d'histoire ou de calcul sont les plus faibles. Échantillon petit, donc un indice, pas une preuve. Le post reprend le format coulisses avec une leçon réutilisable, sans doubler l'article du 24 décembre.",
+        "candidats": [
+          { "sujet": "Coulisses : skins de chapitre et rattrapage rétroactif des anciens joueurs (version 1.7.7)", "note": 21 },
+          { "sujet": "Précompte des cotisations des micro-entrepreneurs par les plateformes en 2027", "note": 17 },
+          { "sujet": "Plafond de la Sécurité sociale 2027 : 4 075 € par mois", "note": 16 },
+          { "sujet": "Franchise de TVA des micro-entrepreneurs : 37 500 € en services", "note": 16 },
+          { "sujet": "Bilan de fin d'année : ce que ton budget doit avoir bouclé avant le 31 décembre", "note": 14 }
+        ],
+        "pourquoi": "Le sujet coulisses est vérifiable dans notre propre dépôt, la version 1.7.7 est déjà dans les stores depuis le 21 décembre, et sa leçon (traiter les premiers clients comme des clients, pas comme des arrivants) sert à tout entrepreneur. Les sujets de loi et de cotisations restent plus incertains (texte pas confirmé au moment de l'écriture) ou touchent le même terrain que X cette semaine."
+      },
+      "texte": "On a dessiné 60 skins. Le plus dur n'a pas été de les dessiner, mais de décider qui les recevrait.\n\nDans Dodje, notre jeu gratuit pour comprendre l'argent, la version 1.7.7 est sortie le 21 décembre. Deux skins à gagner dans chacun des 15 chapitres : un « rare » quand tu finis le dernier module, un « légendaire » quand tu finis tout avec un sans-faute au quiz final.\n\nSoit 30 skins, chacun dessiné en version homme et en version femme.\n\nLe piège, c'est que des joueurs avaient déjà terminé des chapitres avant que les skins existent. Si les récompenses ne comptaient qu'à partir de la sortie, ils seraient passés à côté de ce qu'ils avaient déjà gagné.\n\nOn a donc décidé un rattrapage. Au premier lancement de la 1.7.7, les skins de leurs chapitres terminés les attendent, sur un seul écran. Ça nous a coûté du code en plus, et c'est la partie que personne ne remarquera si elle est bien faite.\n\nOn a aussi tout sorti d'un coup, pas par vagues : un système à moitié vide donne l'impression d'un produit pas fini.\n\nLa leçon vaut pour ta boîte comme pour ton budget : quand tu ajoutes une récompense, une remise ou un avantage, regarde d'abord ceux qui sont déjà là. Ils t'ont fait confiance avant que ça existe. Les traiter comme des nouveaux arrivants, c'est leur dire que leur ancienneté ne compte pas.",
+      "commentaire": "Dodje, c'est un jeu gratuit pour comprendre l'argent : leçons courtes, une île à faire grandir, et des récompenses pour ceux qui avancent.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Coulisses",
+        "titre": "60 skins, et ceux d'avant n'ont rien perdu"
+      },
+      "sources": [
+        {
+          "url": "interne",
+          "extrait": "Skin « fin de chapitre » | Dernier module du chapitre terminé | Rare. Skin « maîtrise » | Tous les modules du chapitre terminés avec le quiz final à 100 % | Légendaire."
+        },
+        {
+          "url": "interne",
+          "extrait": "Art : corps entier partout, version homme et femme pour chaque skin (60 SVG), comme Noël. Rattrapage : oui, les joueurs qui ont déjà fini des chapitres reçoivent les skins au 1er lancement, avec un écran groupé. Sortie : les 30 skins d'un coup (pas de vagues)."
+        },
+        {
+          "url": "interne",
+          "extrait": "version: '1.7.7', releasedAt: '2026-12-21'. Skins de chapitre : un skin rare quand tu termines le dernier module, un légendaire quand tu finis tout avec un sans-faute au quiz final. Rattrapage : déjà bien avancé ? Les skins de tes chapitres terminés t'attendent à ta prochaine ouverture."
+        },
+        {
+          "url": "interne",
+          "extrait": "Pour chacun des 15 biomes à modules (l'Arène, n° 16, n'en a pas)."
+        }
+      ],
+      "calculs": [
+        "15 chapitres × 2 skins = 30 skins",
+        "30 skins × 2 versions (homme et femme) = 60 dessins"
+      ]
+    }
+  ]
+}
