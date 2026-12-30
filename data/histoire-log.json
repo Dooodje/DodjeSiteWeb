@@ -89,6 +89,12 @@
       "date": "2026-12-28",
       "title": "Passage à l'euro : 1 € = 6,55957 francs en 2002",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "nouveau-franc-1960-100-anciens-francs",
+      "date": "2026-12-30",
+      "title": "Nouveau franc 1960 : 100 anciens francs = 1 franc",
+      "engine": "claude-scheduled"
     }
   ]
 }
