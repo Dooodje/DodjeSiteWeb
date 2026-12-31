@@ -1997,5 +1997,21 @@
       "id": "6b35e37c1ce30ac4b74b1f8e",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-31-li-1",
+    "reseau": "linkedin",
+    "date": "2026-12-31",
+    "heure": "09:30",
+    "rubrique": "guide",
+    "theme": "impots",
+    "texte": "Mi-janvier, le fisc vire en moyenne 640 € à près de 9 millions de foyers. Une partie de cet argent n'est peut-être pas à toi.\n\nC'est l'avance de 60 % sur tes crédits et réductions d'impôt : emploi à domicile, garde d'enfant, dons, cotisations syndicales. Elle se calcule sur tes dépenses de 2025, déclarées au printemps 2026. Le virement est attendu le vendredi 15 janvier, une date que la DGFiP n'a pas encore confirmée.\n\nUn exemple :\n→ 2 000 € de frais de garde en 2025 donnent 1 000 € de crédit d'impôt\n→ avance en janvier : 600 €\n→ solde de 400 € à l'été 2027, si tes dépenses de 2026 sont identiques\n\nLe piège, c'est que l'avance regarde en arrière. Si tu as arrêté la garde, ou le ménage à domicile, en 2026, tu touches quand même les 600 €. Ton avantage réel est plus bas. Le trop-perçu est réclamé avec ton solde d'impôt, à partir de septembre 2027. La modulation en ligne a fermé le 10 décembre : il est trop tard pour la changer.\n\nÀ l'inverse, si tu as commencé à déclarer ce type de dépense en 2026, il n'y a pas d'avance en janvier. Tu touches tout à l'été, et ta première avance arrive en janvier 2028. Déclare bien ces dépenses au printemps 2027, sinon tu ne reçois rien.\n\nTon geste avant le 15 : vérifie le RIB enregistré dans ton espace sur impots.gouv.fr. Sans coordonnées bancaires, le fisc t'envoie un chèque.\n\nEt si ta situation a changé en 2026, laisse l'écart sur un livret jusqu'en septembre. Ce n'est pas une prime.",
+    "commentaire": "Crédit d'impôt, avance, solde : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-31T05:37:51.836Z",
+    "buffer": {
+      "id": "6b35ea315871fb99d5b1005a",
+      "status": "scheduled"
+    }
   }
 ]
