@@ -1,0 +1,52 @@
+{
+  "reseau": "linkedin",
+  "date": "2026-12-31",
+  "posts": [
+    {
+      "id": "2026-12-31-li-1",
+      "heure": "09:30",
+      "rubrique": "guide",
+      "theme": "impots",
+      "analyse": {
+        "tendances": [
+          { "sujet": "Avance de 60 % sur les crédits d'impôt mi-janvier 2027", "signal": "Virement attendu le vendredi 15 janvier 2027 pour près de 9 millions de foyers, relayé par MoneyVox (9 décembre 2026) et Service Public (25 novembre 2026).", "url": "https://www.moneyvox.fr/impot/actualites/111618/impot-sur-le-revenu-pour-changer-le-virement-de-la-dgfip-a-la-mi-janvier-2027-la-date-limite-approche" },
+          { "sujet": "Ce qui change au 1er janvier 2027 pour les TPE, indépendants et salariés", "signal": "Dossier publié le 28 décembre 2026 par TPE Actu : le sujet de la semaine pour le public LinkedIn.", "url": "https://tpeactu.fr/2026/12/28/ce-qui-change-1er-janvier-2027-tpe-independants-salaries/" },
+          { "sujet": "Micro-entrepreneurs : cotisations prélevées par les plateformes en 2027", "signal": "Annoncé par Bpifrance Création et repris par JeChange, statut de vote non confirmé : écarté faute de preuve solide.", "url": "https://www.jechange.fr/banques/news/micro-entrepreneurs-plateformes-precompte-cotisations-2027-200-millions" }
+        ],
+        "resultats": "32 posts LinkedIn mesurés, de 6 à 214 vues : c'est un indice, pas une preuve. Les coulisses et l'appli marchent le mieux, les guides et calculs sont à la traîne (7 à 11 vues). Pas de chiffres de clics. Les coulisses ont déjà eu deux places cette semaine (24 et 30 décembre) : pas de troisième. Ce post part d'une situation vécue (un virement du fisc qui tombe dans 15 jours) et d'un piège concret plutôt que d'un calcul abstrait, avec un récit du mécanisme plus qu'un mode d'emploi.",
+        "candidats": [
+          { "sujet": "Avance fiscale du 15 janvier : 60 % versés, une partie à rendre en septembre", "note": 22 },
+          { "sujet": "Barème de l'impôt 2027 : seuils +2,2 %", "note": 14 },
+          { "sujet": "Micro-entrepreneurs : cotisations prélevées par les plateformes en 2027", "note": 14 },
+          { "sujet": "Taux BCE à 2,75 % et ce que ça change pour l'épargne", "note": 13 },
+          { "sujet": "Coulisses : une décision de design de l'appli", "note": 11 }
+        ],
+        "pourquoi": "Le sujet est daté (virement dans 15 jours), touche près de 9 millions de foyers, et corrige une idée reçue : cet argent arrive comme un cadeau alors qu'une partie peut être à rendre en septembre. Les sources sont officielles (Service Public, economie.gouv.fr) et relayées par MoneyVox et Légifiscal. X n'a pas traité ce sujet cette semaine. Les autres candidats ont une preuve plus faible ou un intérêt moins pressant."
+      },
+      "texte": "Mi-janvier, le fisc vire en moyenne 640 € à près de 9 millions de foyers. Une partie de cet argent n'est peut-être pas à toi.\n\nC'est l'avance de 60 % sur tes crédits et réductions d'impôt : emploi à domicile, garde d'enfant, dons, cotisations syndicales. Elle se calcule sur tes dépenses de 2025, déclarées au printemps 2026. Le virement est attendu le vendredi 15 janvier, une date que la DGFiP n'a pas encore confirmée.\n\nUn exemple :\n→ 2 000 € de frais de garde en 2025 donnent 1 000 € de crédit d'impôt\n→ avance en janvier : 600 €\n→ solde de 400 € à l'été 2027, si tes dépenses de 2026 sont identiques\n\nLe piège, c'est que l'avance regarde en arrière. Si tu as arrêté la garde, ou le ménage à domicile, en 2026, tu touches quand même les 600 €. Ton avantage réel est plus bas. Le trop-perçu est réclamé avec ton solde d'impôt, à partir de septembre 2027. La modulation en ligne a fermé le 10 décembre : il est trop tard pour la changer.\n\nÀ l'inverse, si tu as commencé à déclarer ce type de dépense en 2026, il n'y a pas d'avance en janvier. Tu touches tout à l'été, et ta première avance arrive en janvier 2028. Déclare bien ces dépenses au printemps 2027, sinon tu ne reçois rien.\n\nTon geste avant le 15 : vérifie le RIB enregistré dans ton espace sur impots.gouv.fr. Sans coordonnées bancaires, le fisc t'envoie un chèque.\n\nEt si ta situation a changé en 2026, laisse l'écart sur un livret jusqu'en septembre. Ce n'est pas une prime.",
+      "commentaire": "Crédit d'impôt, avance, solde : Dodje, c'est un jeu gratuit pour comprendre l'argent, leçon après leçon.\nhttps://dodje.fr",
+      "visuel": { "kicker": "Avance fiscale", "titre": "Le 15 janvier : 60 % versés, pas tous à toi" },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17881",
+          "extrait": "Une avance de 60 % du montant vous sera versée en janvier 2027. Elle sera calculée sur vos dépenses de 2025 déclarées en 2026. Une avance de 60 % du montant qui peut vous être alloué vous sera versée mi-janvier 2027. Si vous touchez un acompte trop important en janvier, vous devrez rembourser le trop-perçu à l'été 2027. Vous avez jusqu'au 10 décembre 2026 pour y procéder."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/particuliers/prelevement-source-credits-impot",
+          "extrait": "Un acompte de 60 % est versé par virement bancaire au milieu du mois de janvier. Les contribuables dont l'administration ne connaît pas les coordonnées bancaires reçoivent un chèque. Sont concernés les réductions pour investissement locatif (Pinel, Duflot, Scellier, Censi-Bouvard, Loc'Avantages), les dons, les cotisations syndicales, l'emploi à domicile. Si vous bénéficiez de l'avantage pour la première fois, vous ne recevez pas d'avance en janvier : vous touchez la totalité à l'été."
+        },
+        {
+          "url": "https://www.moneyvox.fr/impot/actualites/111618/impot-sur-le-revenu-pour-changer-le-virement-de-la-dgfip-a-la-mi-janvier-2027-la-date-limite-approche",
+          "extrait": "Le virement pourrait intervenir, selon toute vraisemblance, le vendredi 15 janvier. Près de 9 millions de foyers, et ce depuis 2019. Environ 640 euros, soit l'équivalent de 60% du montant habituel des crédits et réductions d'impôt. Frais de garde de 2 000 euros, soit 1 000 euros de crédit : 600 euros d'avance en janvier 2027. La modulation de l'avance est ouverte jusqu'au jeudi 10 décembre 2026."
+        },
+        {
+          "url": "https://www.legifiscal.fr/actualites-fiscales/4764-avance-janvier-2027-reductions-credits-impot-modulation-possible-10-decembre.html",
+          "extrait": "Comme chaque année, 60 % de certains avantages fiscaux seront versés par anticipation à la mi-janvier 2027. [...] le solde de 800 € étant versé à l'été 2027 si les dépenses de 2026 sont identiques. Le trop-perçu s'ajoute au solde d'impôt réclamé à partir de septembre 2027. La première avance intervenant en janvier 2028. Aucune avance n'est versée si son montant est inférieur à 8 €."
+        }
+      ],
+      "calculs": [
+        "60 % de 1 000 € = 600 € d'avance ; 1 000 € - 600 € = 400 € de solde à l'été 2027"
+      ]
+    }
+  ]
+}
