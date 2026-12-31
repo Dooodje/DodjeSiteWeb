@@ -1,0 +1,91 @@
+{
+  "kind": "actu",
+  "slug": "avance-credit-impot-janvier-2027-60-pourcent",
+  "kicker": "Impôts",
+  "title": "Avance crédit d'impôt 2027 : 60 % versés mi-janvier",
+  "primaryKeyword": "avance crédit d'impôt janvier 2027",
+  "metaDescription": "Avance de crédit d'impôt : 60 % versés mi-janvier 2027, sans doute le 15 janvier. Qui la touche, le calcul sur 1 000 € et le risque de devoir rembourser.",
+  "bluf": "Le fisc verse mi-janvier 2027 une avance de 60 % de certains crédits et réductions d'impôt, selon Service Public. Elle est calculée sur tes dépenses de 2025 déclarées en 2026. Le virement devrait tomber le vendredi 15 janvier 2027, date pas encore confirmée par la DGFiP. Près de 9 millions de foyers la touchent, environ 640 € en moyenne. Le solde, ou le trop-perçu à rendre, se règle à l'été 2027.",
+  "keyFigures": [
+    { "value": "60 %", "label": "de l'avantage fiscal versé en avance mi-janvier 2027" },
+    { "value": "15 janvier", "label": "date de virement la plus probable, pas encore confirmée par la DGFiP" },
+    { "value": "9 millions", "label": "de foyers concernés chaque année depuis 2019, selon MoneyVox" },
+    { "value": "640 €", "label": "d'avance moyenne par foyer" }
+  ],
+  "keyPoints": [
+    "L'avance représente 60 % de tes crédits et réductions d'impôt de l'an dernier.",
+    "Elle est calculée sur tes dépenses de 2025, déclarées au printemps 2026.",
+    "Le virement est attendu le vendredi 15 janvier 2027, sans confirmation officielle à ce jour.",
+    "Si tu as moins dépensé en 2026, tu rendras le trop-perçu à partir de septembre 2027.",
+    "La modulation en ligne a fermé le 10 décembre 2026 : l'avance de janvier ne peut plus changer."
+  ],
+  "definitions": [
+    { "term": "Crédit d'impôt", "definition": "Une somme déduite de ton impôt. Si elle dépasse ce que tu dois, le fisc te verse la différence, même si tu n'es pas imposable." },
+    { "term": "Réduction d'impôt", "definition": "Elle baisse ton impôt, mais pas en dessous de zéro. Si tu ne paies pas d'impôt, elle ne te rapporte rien." }
+  ],
+  "sections": [
+    {
+      "h2": "C'est quand, le versement de l'avance en janvier 2027 ?",
+      "html": "<p><strong>L'avance est versée mi-janvier 2027, selon Service Public, et le virement devrait arriver le vendredi 15 janvier.</strong> Cette date vient de MoneyVox, qui précise que la DGFiP ne l'a pas encore confirmée. Les années précédentes, le virement tombait aussi autour du 15 janvier.</p><p>L'argent arrive par virement sur le compte connu des impôts. Si l'administration n'a pas tes coordonnées bancaires, tu reçois un chèque par la poste, indique economie.gouv.fr. Sur ton relevé, le libellé mentionne en général la DGFiP.</p>"
+    },
+    {
+      "h2": "Quels crédits et réductions d'impôt sont concernés ?",
+      "html": "<p><strong>L'avance porte sur une liste précise d'avantages, détaillée par economie.gouv.fr et Légifiscal.</strong> Pour toi, les plus courants sont l'emploi à domicile et la garde d'enfant.</p><ul><li>le crédit d'impôt emploi à domicile (ménage, soutien scolaire, jardinage) ;</li><li>le crédit pour la garde des jeunes enfants (crèche, assistante maternelle) ;</li><li>la réduction pour les dons aux associations ;</li><li>le crédit pour cotisations syndicales ;</li><li>la réduction pour frais de dépendance en établissement ;</li><li>les réductions d'investissement locatif (Pinel, Duflot, Scellier, Censi-Bouvard, Loc'Avantages).</li></ul><p>Aucune avance n'est versée si son montant est inférieur à 8 €, précise Légifiscal.</p>"
+    },
+    {
+      "h2": "Combien tu vas toucher ? Un exemple sur 1 000 €",
+      "html": "<p><strong>Tu reçois 60 % de l'avantage inscrit sur ton avis d'impôt 2026, soit 600 € pour un crédit de 1 000 €.</strong> En moyenne, l'avance atteint environ 640 € par foyer, selon MoneyVox.</p><table><thead><tr><th>Avantage sur l'avis 2026</th><th>Avance mi-janvier 2027</th><th>Solde à l'été 2027</th></tr></thead><tbody><tr><td>Crédit garde d'enfant de 1 000 €</td><td>600 €</td><td>400 €</td></tr><tr><td>Réduction dépendance de 2 000 €</td><td>1 200 €</td><td>800 €</td></tr></tbody></table><p>Le solde suppose que tes dépenses de 2026 sont identiques à celles de 2025. Si elles ont augmenté, le fisc te verse plus à l'été. Si elles ont baissé, il te reprend la différence.</p>"
+    },
+    {
+      "h2": "Pourquoi tu pourrais devoir rembourser une partie",
+      "html": "<p><strong>Si l'avance dépasse ton avantage réel pour 2026, tu rends le trop-perçu à l'été 2027, selon Service Public.</strong> Légifiscal précise qu'il s'ajoute au solde d'impôt réclamé à partir de septembre 2027.</p><p>Le cas typique : ta nounou est partie en 2026, ou ton enfant est entré à l'école. Tu as arrêté les frais de garde, mais tu touches quand même 600 € en janvier. Cet argent n'est pas à toi. Il faudra le rendre.</p><p>Il était possible de baisser ou d'annuler l'avance jusqu'au 10 décembre 2026, d'après Service Public. Cette fenêtre est fermée. Si tu es dans ce cas, garde l'argent de côté jusqu'en septembre.</p>"
+    },
+    {
+      "h2": "Tu as commencé à payer une nounou en 2026 ?",
+      "html": "<p><strong>Pas d'avance en janvier 2027 si tu bénéficies de l'avantage pour la première fois, selon economie.gouv.fr.</strong> Ton crédit pour 2026 te sera versé en une fois à l'été 2027, après ta déclaration de revenus du printemps.</p><p>Ta première avance arrivera en janvier 2028, indique Légifiscal. Pense à bien déclarer ces dépenses au printemps 2027. Sinon, tu ne touches rien.</p>"
+    },
+    {
+      "h2": "Ce que tu peux faire avant le 15 janvier",
+      "html": "<p><strong>Vérifie le compte bancaire enregistré dans ton espace sur impots.gouv.fr et repère le montant attendu sur ton avis 2026.</strong> Prends l'avantage indiqué et calcule 60 %. Tu sauras combien attendre.</p><ol><li>Connecte-toi à ton espace « Finances Publiques » et contrôle ton RIB.</li><li>Compare tes dépenses de 2026 à celles de 2025.</li><li>Si tu as dépensé moins, mets l'écart de côté sur un livret jusqu'à l'été.</li></ol><p>Dans Dodje, c'est le rôle du moulin. Tu ranges un argent qui n'est pas encore vraiment à toi, et il ne te surprend pas en septembre.</p>"
+    }
+  ],
+  "faq": [
+    { "question": "C'est quand, le versement de l'avance de crédit d'impôt en janvier 2027 ?", "answer": "Mi-janvier 2027, selon Service Public. Le virement est attendu le vendredi 15 janvier, mais la DGFiP ne l'a pas encore confirmé." },
+    { "question": "Quel est le montant de l'avance de janvier 2027 ?", "answer": "60 % des crédits et réductions d'impôt concernés, calculés sur tes dépenses de 2025. Pour un crédit de 1 000 €, tu reçois 600 €. La moyenne tourne autour de 640 € par foyer." },
+    { "question": "Pourquoi je n'ai pas reçu d'avance en janvier ?", "answer": "Si tu bénéficies de l'avantage pour la première fois en 2026, il n'y a pas d'avance. Tout arrive à l'été 2027. Aucune avance n'est versée non plus si elle fait moins de 8 €." },
+    { "question": "Faut-il rembourser l'avance de crédit d'impôt ?", "answer": "Oui, si elle dépasse ton avantage réel de 2026. Le trop-perçu est réclamé avec le solde d'impôt, à partir de septembre 2027." },
+    { "question": "Peut-on encore modifier l'avance de janvier 2027 ?", "answer": "Non. La modulation en ligne était ouverte jusqu'au 10 décembre 2026. L'écart se régularise à l'été 2027." }
+  ],
+  "internalLinks": [
+    { "href": "/actualites/bareme-impot-2027-tranches-2-2-revenus-2026", "label": "Barème de l'impôt 2027 : les nouvelles tranches" },
+    { "href": "/blog/dons-associations-reduction-impot-2026", "label": "Dons aux associations : la réduction d'impôt expliquée" },
+    { "href": "/blog/epargne-de-precaution-combien-mettre-de-cote", "label": "Épargne de précaution : combien mettre de côté" },
+    { "href": "/outils/calculateur-impot-revenu", "label": "Calculateur d'impôt sur le revenu" }
+  ],
+  "sources": [
+    {
+      "label": "Service Public : Réductions et crédits d'impôt, vous avez jusqu'au 10 décembre pour modifier votre avance (25 novembre 2026)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17881",
+      "extrait": "Une avance de 60 % du montant vous sera versée en janvier 2027. Elle sera calculée sur vos dépenses de 2025 déclarées en 2026. Une avance de 60 % du montant qui peut vous être alloué vous sera versée mi-janvier 2027. Si vous touchez un acompte trop important en janvier, vous devrez rembourser le trop-perçu à l'été 2027. Vous avez jusqu'au 10 décembre 2026 pour y procéder."
+    },
+    {
+      "label": "economie.gouv.fr : Prélèvement à la source et crédits d'impôt",
+      "url": "https://www.economie.gouv.fr/particuliers/prelevement-source-credits-impot",
+      "extrait": "Un acompte de 60 % est versé par virement bancaire au milieu du mois de janvier. Les contribuables dont l'administration ne connaît pas les coordonnées bancaires reçoivent un chèque. Sont concernés les réductions pour investissement locatif (Pinel, Duflot, Scellier, Censi-Bouvard, Loc'Avantages), les dons, les cotisations syndicales, l'emploi à domicile. Si vous bénéficiez de l'avantage pour la première fois, vous ne recevez pas d'avance en janvier : vous touchez la totalité à l'été."
+    },
+    {
+      "label": "MoneyVox : Impôt sur le revenu, le virement de la DGFiP à la mi-janvier 2027 (9 décembre 2026)",
+      "url": "https://www.moneyvox.fr/impot/actualites/111618/impot-sur-le-revenu-pour-changer-le-virement-de-la-dgfip-a-la-mi-janvier-2027-la-date-limite-approche",
+      "extrait": "Le virement pourrait intervenir, selon toute vraisemblance, le vendredi 15 janvier. Près de 9 millions de foyers, et ce depuis 2019. Environ 640 euros, soit l'équivalent de 60% du montant habituel des crédits et réductions d'impôt. Frais de garde de 2 000 euros, soit 1 000 euros de crédit : 600 euros d'avance en janvier 2027. La modulation de l'avance est ouverte jusqu'au jeudi 10 décembre 2026."
+    },
+    {
+      "label": "Légifiscal : Avance de janvier 2027 sur les réductions et crédits d'impôt (4 décembre 2026)",
+      "url": "https://www.legifiscal.fr/actualites-fiscales/4764-avance-janvier-2027-reductions-credits-impot-modulation-possible-10-decembre.html",
+      "extrait": "Comme chaque année, 60 % de certains avantages fiscaux seront versés par anticipation à la mi-janvier 2027. [...] le solde de 800 € étant versé à l'été 2027 si les dépenses de 2026 sont identiques. Le trop-perçu s'ajoute au solde d'impôt réclamé à partir de septembre 2027. La première avance intervenant en janvier 2028. Aucune avance n'est versée si son montant est inférieur à 8 €."
+    }
+  ],
+  "calculs": [
+    "60 % de 1 000 € = 600 € d'avance ; 1 000 € - 600 € = 400 € de solde à l'été 2027",
+    "60 % de 2 000 € = 1 200 € d'avance ; 2 000 € - 1 200 € = 800 € de solde"
+  ]
+}

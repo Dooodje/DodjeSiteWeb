@@ -91,3 +91,6 @@
 
 # Actu BCE remplacée par la décision du 17 décembre 2026 (routine actu, 18/12/2026)
 /actualites/bce-taux-depot-2-50-septembre-2026 /actualites/taux-bce-2-75-decembre-2026-credit-livret-a 301
+
+# Actu datée (modulation avant le 10/12/2026) remplacée par le versement de l'avance mi-janvier 2027 (routine actu, 31/12/2026)
+/actualites/modifier-avance-credit-impot-10-decembre-2026 /actualites/avance-credit-impot-janvier-2027-60-pourcent 301
