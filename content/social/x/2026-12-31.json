@@ -1,0 +1,80 @@
+{
+  "reseau": "x",
+  "date": "2026-12-31",
+  "posts": [
+    {
+      "id": "2026-12-31-x-1",
+      "heure": "12:30",
+      "rubrique": "idee-recue",
+      "theme": "histoire",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "25 ans de l'euro en pièces et en billets, le 1er janvier 2027",
+            "signal": "Anniversaire du 1er janvier 2002, date fixée par la Banque de France et le ministère de l'Économie ; article du site publié le 28 décembre 2026",
+            "url": "https://www.economie.gouv.fr/20-ans-euro-dates-cles-histoire-monnaie-unique-europeenne"
+          },
+          {
+            "sujet": "Un Français sur deux convertit encore en francs",
+            "signal": "Sondage MoneyVox / YouGov France réalisé du 11 au 12 janvier 2024, 1 011 personnes, 51 % convertissent encore",
+            "url": "https://www.moneyvox.fr/votre-argent/actualites/96046/info-moneyvox-euro-fete-ses-25-ans-et-un-francais-sur-deux-continue-de-convertir-en-francs"
+          },
+          {
+            "sujet": "Nouveau franc 1960 : 100 anciens francs = 1 franc",
+            "signal": "Article du site du 30 décembre 2026, autre anniversaire monétaire du 1er janvier",
+            "url": "https://dodje.fr/histoire/nouveau-franc-1960-100-anciens-francs"
+          }
+        ],
+        "resultats": "Mesures de X faibles (104 posts, le plus souvent moins de 50 vues, 0 à 7 interactions) : indice, pas preuve. Les posts avec une date en tête et un fait daté marchent un peu mieux (ce-jour-la, guide). Ce post part d'une date (demain) et d'un chiffre concret. Aucune donnée ne justifie de changer l'heure : 12:30.",
+        "candidats": [
+          {
+            "sujet": "25 ans de l'euro : la baguette et l'inflation lente",
+            "note": 21
+          },
+          {
+            "sujet": "CSG chômage 9,2 % : décision du Conseil constitutionnel",
+            "note": 17
+          },
+          {
+            "sujet": "Taux d'usure 5,53 % en janvier 2027",
+            "note": 15
+          },
+          {
+            "sujet": "Avance de crédit d'impôt 60 % mi-janvier",
+            "note": 17
+          },
+          {
+            "sujet": "Nouveau franc 1960 : 100 anciens francs = 1 franc",
+            "note": 16
+          }
+        ],
+        "pourquoi": "Date du lendemain (25 ans de l'euro), idée reçue forte (l'euro aurait fait flamber les prix), sources officielles solides (Insee, Banque de France, BCE) et un enseignement réutilisable : comparer un prix à son salaire, pas à un souvenir. Les sujets d'actualité fiscale ont été traités sur X et LinkedIn cette semaine."
+      },
+      "texte": "Demain, l'euro en poche a 25 ans. Et un Français sur deux convertit encore en francs (YouGov, janvier 2024).\n\nLe piège : comparer avec un souvenir. Fin 2001, la baguette coûtait un peu plus de 4,30 francs, soit 0,66 €. En 2017, 0,87 € : +32 %. Ça ressemble à un hold-up, mais c'est étalé sur 15 ans, soit 1,4 % de hausse des prix par an en moyenne (Insee).\n\nLe passage à l'euro lui-même n'a ajouté que 0,1 à 0,2 % aux prix. Sauf au café : +1,5 point. Ton cerveau retient ce que tu achètes tous les jours, pas le frigo.\n\nPour juger un prix, compare-le à ton salaire d'aujourd'hui, pas à un souvenir en francs. Et vérifie que ton épargne bat au moins 1,4 % par an, sinon elle recule.",
+      "commentaire": "Comprendre pourquoi les prix montent, c'est la base de tout. Dodje, c'est un jeu gratuit pour comprendre l'argent.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "L'euro a 25 ans",
+        "titre": "Baguette : +32 % en 15 ans, 1,4 % par an"
+      },
+      "sources": [
+        {
+          "url": "https://www.insee.fr/fr/statistiques/2854085",
+          "extrait": "Depuis quinze ans et le passage à l'euro fiduciaire en 2002, les prix à la consommation ont augmenté de 1,4 % en moyenne par an. Un impact modéré du passage à l'euro, de l'ordre de + 0,1 % à + 0,2 % sur les prix. + 1,5 point pour la consommation dans les cafés. Pour la baguette, son prix actuel (0,87 euro en moyenne), comparé à son dernier prix de 2001, un peu plus de 4,30 francs (0,66 euro). La hausse de 32 % sur le prix de la baguette depuis le passage à l'euro."
+        },
+        {
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/96046/info-moneyvox-euro-fete-ses-25-ans-et-un-francais-sur-deux-continue-de-convertir-en-francs",
+          "extrait": "Sondage MoneyVox / YouGov France réalisé du 11 au 12 janvier 2024 auprès de 1 011 personnes : 51 % des personnes interrogées continuent à « convertir en francs le prix de leurs achats »."
+        },
+        {
+          "url": "https://www.economie.gouv.fr/20-ans-euro-dates-cles-histoire-monnaie-unique-europeenne",
+          "extrait": "1er janvier 2002 : ça y est, l'euro a cours légal en France et dans les douze États membres de l'Union monétaire européenne. Pour rappel, 1 euro = 6,55957 francs."
+        }
+      ],
+      "calculs": [
+        "Du 1er janvier 2002 au 1er janvier 2027 : 25 ans.",
+        "0,87 / 0,66 = 1,318 : +32 % sur la baguette.",
+        "2017 - 2002 = 15 ans."
+      ]
+    }
+  ]
+}
