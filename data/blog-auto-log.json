@@ -225,6 +225,12 @@
       "date": "2026-12-29",
       "title": "Dépôt de garantie : 1 mois de loyer, rendu sous 2 mois",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "refus-compte-bancaire-droit-au-compte",
+      "date": "2026-12-31",
+      "title": "Refus de compte bancaire : une banque imposée en 24 h",
+      "engine": "claude-scheduled"
     }
   ]
 }
