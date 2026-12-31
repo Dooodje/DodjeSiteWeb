@@ -1981,5 +1981,21 @@
       "id": "6b3498c5f825697b229b6fb9",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2026-12-31-x-1",
+    "reseau": "x",
+    "date": "2026-12-31",
+    "heure": "12:30",
+    "rubrique": "idee-recue",
+    "theme": "histoire",
+    "texte": "Demain, l'euro en poche a 25 ans. Et un Français sur deux convertit encore en francs (YouGov, janvier 2024).\n\nLe piège : comparer avec un souvenir. Fin 2001, la baguette coûtait un peu plus de 4,30 francs, soit 0,66 €. En 2017, 0,87 € : +32 %. Ça ressemble à un hold-up, mais c'est étalé sur 15 ans, soit 1,4 % de hausse des prix par an en moyenne (Insee).\n\nLe passage à l'euro lui-même n'a ajouté que 0,1 à 0,2 % aux prix. Sauf au café : +1,5 point. Ton cerveau retient ce que tu achètes tous les jours, pas le frigo.\n\nPour juger un prix, compare-le à ton salaire d'aujourd'hui, pas à un souvenir en francs. Et vérifie que ton épargne bat au moins 1,4 % par an, sinon elle recule.",
+    "commentaire": "Comprendre pourquoi les prix montent, c'est la base de tout. Dodje, c'est un jeu gratuit pour comprendre l'argent.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2026-12-31T05:09:15.164Z",
+    "buffer": {
+      "id": "6b35e37c1ce30ac4b74b1f8e",
+      "status": "scheduled"
+    }
   }
 ]
