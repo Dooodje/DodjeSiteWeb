@@ -2029,5 +2029,21 @@
       "id": "6b3734e35871fb99d53d2c31",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2027-01-01-li-1",
+    "reseau": "linkedin",
+    "date": "2027-01-01",
+    "heure": "09:30",
+    "rubrique": "calcul",
+    "theme": "epargne",
+    "texte": "Le PEL rapporte 2,5 % depuis ce matin. Après impôt, ça fait 1,75 %.\n\nL'arrêté a été publié au Journal officiel le 24 décembre : un Plan d'épargne logement ouvert en 2027 rapporte 2,5 % brut par an, contre 2 % pour un plan ouvert en 2026.\n\nSur 10 000 €, ça fait 250 € d'intérêts par an. Sauf que les intérêts du PEL sont taxés à 30 %. Tu en donnes 75 €, il t'en reste 175 €.\n\nUn PEL ouvert en 2026, c'est 200 € bruts et 140 € nets.\n\nLe Livret A ne paie aucun impôt. Il rapporte 1,7 % aujourd'hui, soit 170 € sur 10 000 €. Son nouveau taux sera connu avant le 1er février, et les estimations le situent entre 2,5 et 2,6 %. Ce n'est pas une décision. Mais s'il y arrive, 10 000 € rapporteront 250 € sans impôt et sans blocage, contre 175 € sur le PEL.\n\nLe PEL garde un vrai atout : son taux est fixé le jour de l'ouverture, et il ne bouge plus. En échange, si tu retires ton argent avant 2 ans, les intérêts sont recalculés à 1,25 %.\n\nLa leçon vaut pour tous les placements : deux taux bruts identiques ne valent rien s'ils ne sont pas taxés pareil. Compare toujours ce qu'il te reste.\n\n#épargne #PEL",
+    "commentaire": "Livret, PEL, impôts : Dodje t'apprend à comparer ce qui te reste vraiment, en jouant. Un jeu gratuit pour comprendre l'argent.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2027-01-01T05:43:23.615Z",
+    "buffer": {
+      "id": "6b373cfd4ded4d9c91c7c61c",
+      "status": "scheduled"
+    }
   }
 ]
