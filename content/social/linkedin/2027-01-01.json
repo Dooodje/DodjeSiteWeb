@@ -1,0 +1,65 @@
+{
+  "reseau": "linkedin",
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "id": "2027-01-01-li-1",
+      "heure": "09:30",
+      "rubrique": "calcul",
+      "theme": "epargne",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Taux du PEL relevé à 2,50 % pour les plans ouverts en 2027",
+            "signal": "Arrêté daté du 18 décembre 2026, publié au Journal officiel le 24 décembre 2026, repris par MoneyVox, France Épargne, Top10Banques et Zimo",
+            "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-c-est-officiel-le-taux-du-pel-remonte-a-2-50-au-1er-janvier-2027"
+          },
+          {
+            "sujet": "Décollecte record du Livret A et du LDDS en 2026",
+            "signal": "Caisse des Dépôts, chiffres du 23 décembre 2026 : 10,13 milliards d'euros retirés du Livret A en onze mois",
+            "url": "https://www.economiematin.fr/livret-a-decollecte-novembre-2026-crevel"
+          },
+          {
+            "sujet": "Taux du Livret A au 1er février 2027",
+            "signal": "Estimé entre 2,5 et 2,6 % selon la formule publique, décision pas encore prise",
+            "url": "https://www.economiematin.fr/livret-a-decollecte-novembre-2026-crevel"
+          }
+        ],
+        "resultats": "Sur 33 posts LinkedIn mesurés, les posts de calcul et de guide ont peu de vues (0 à 10) et les coulisses marchent le mieux. Échantillon petit, donc un indice, pas une preuve. Comme les coulisses ont déjà eu leur place cette semaine (30 décembre), je teste un calcul court, sans jargon et avec une accroche chiffrée sur un sujet daté d'aujourd'hui. Aucun chiffre de clics n'est disponible.",
+        "candidats": [
+          { "sujet": "PEL à 2,5 % brut : ce qu'il reste après 30 % d'impôt, face au Livret A", "note": 21 },
+          { "sujet": "Décollecte record du Livret A : 10,13 milliards retirés en 2026", "note": 18 },
+          { "sujet": "Plafond de la Sécurité sociale à 4 075 € par mois en 2027", "note": 16 },
+          { "sujet": "Hausse des cotisations et précompte des plateformes pour les indépendants", "note": 15 },
+          { "sujet": "Coulisses : la version 1.7.7 de Dodje, déjà traitée le 30 décembre", "note": 12 }
+        ],
+        "pourquoi": "Le PEL change de taux aujourd'hui même, la source est officielle (Journal officiel) et le calcul surprend : 2,5 % brut ne veut pas dire 2,5 % dans ta poche. Le sujet n'est pas sur X cette semaine, et le post du 26 décembre portait sur la formule du Livret A, pas sur le PEL. La décollecte record est intéressante mais moins actionnable."
+      },
+      "texte": "Le PEL rapporte 2,5 % depuis ce matin. Après impôt, ça fait 1,75 %.\n\nL'arrêté a été publié au Journal officiel le 24 décembre : un Plan d'épargne logement ouvert en 2027 rapporte 2,5 % brut par an, contre 2 % pour un plan ouvert en 2026.\n\nSur 10 000 €, ça fait 250 € d'intérêts par an. Sauf que les intérêts du PEL sont taxés à 30 %. Tu en donnes 75 €, il t'en reste 175 €.\n\nUn PEL ouvert en 2026, c'est 200 € bruts et 140 € nets.\n\nLe Livret A ne paie aucun impôt. Il rapporte 1,7 % aujourd'hui, soit 170 € sur 10 000 €. Son nouveau taux sera connu avant le 1er février, et les estimations le situent entre 2,5 et 2,6 %. Ce n'est pas une décision. Mais s'il y arrive, 10 000 € rapporteront 250 € sans impôt et sans blocage, contre 175 € sur le PEL.\n\nLe PEL garde un vrai atout : son taux est fixé le jour de l'ouverture, et il ne bouge plus. En échange, si tu retires ton argent avant 2 ans, les intérêts sont recalculés à 1,25 %.\n\nLa leçon vaut pour tous les placements : deux taux bruts identiques ne valent rien s'ils ne sont pas taxés pareil. Compare toujours ce qu'il te reste.\n\n#épargne #PEL",
+      "commentaire": "Livret, PEL, impôts : Dodje t'apprend à comparer ce qui te reste vraiment, en jouant. Un jeu gratuit pour comprendre l'argent.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Le calcul",
+        "titre": "PEL à 2,5 % : 1,75 % net, soit 175 € sur 10 000 €"
+      },
+      "sources": [
+        {
+          "url": "https://www.moneyvox.fr/placement/actualites/111887/plan-epargne-logement-c-est-officiel-le-taux-du-pel-remonte-a-2-50-au-1er-janvier-2027",
+          "extrait": "Taux officiel : 2,50 % brut annuel pour les PEL ouverts à compter du 1er janvier 2027. L'arrêté est daté du 18 décembre 2026 et publié au Journal officiel le jeudi 24 décembre 2026. Le PEL est soumis au prélèvement forfaitaire unique de 30 %. Le 2,50 % brut donne 1,75 % net. Le PEL 2026, à 2 % brut, ne rapporte que 1,40 % net."
+        },
+        {
+          "url": "https://www.mediaterranee.com/2772026-pel-vaut-il-mieux-louvrir-avant-ou-apres-le-1er-janvier-2027.html",
+          "extrait": "Un PEL ouvert à partir du 1er janvier 2027 rapporte 2,50 % brut par an, contre 2 % pour un plan ouvert en 2026. Le taux est fixé à l'ouverture et ne change pas pendant toute la durée du plan. Les intérêts sont taxés à 30 %. Retraits : avant deux ans, les intérêts sont recalculés au taux du compte épargne logement (1,25 % brut) et le droit au prêt est perdu. Livret A : 1,7 % net, disponible."
+        },
+        {
+          "url": "https://www.economiematin.fr/livret-a-decollecte-novembre-2026-crevel",
+          "extrait": "Le Livret A pour le 1er février 2027 devrait se situer entre 2,5 et 2,6 %, selon la moyenne semestrielle de l'inflation hors tabac (2,787 %) et de l'€STR (2,345 %). Le LEP : rémunération actuelle de 2,5 %, soit 0,8 point de plus que le Livret A."
+        }
+      ],
+      "calculs": [
+        "10 000 € x 2,5 % = 250 € ; 250 € x 30 % = 75 € ; 250 € - 75 € = 175 €, soit 1,75 % net",
+        "10 000 € x 2 % = 200 € ; 200 € x 30 % = 60 € ; 200 € - 60 € = 140 €, soit 1,40 % net",
+        "10 000 € x 1,7 % = 170 € ; 10 000 € x 2,5 % = 250 € sans impôt sur le Livret A"
+      ]
+    }
+  ]
+}
