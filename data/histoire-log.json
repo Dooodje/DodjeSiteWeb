@@ -95,6 +95,12 @@
       "date": "2026-12-30",
       "title": "Nouveau franc 1960 : 100 anciens francs = 1 franc",
       "engine": "claude-scheduled"
+    },
+    {
+      "slug": "bloc-genese-bitcoin-3-janvier-2009-message-aux-banques",
+      "date": "2027-01-01",
+      "title": "Bloc genèse Bitcoin 2009 : le message caché aux banques",
+      "engine": "claude-scheduled"
     }
   ]
 }

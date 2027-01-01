@@ -1,0 +1,167 @@
+{
+  "kind": "histoire",
+  "slug": "bloc-genese-bitcoin-3-janvier-2009-message-aux-banques",
+  "kicker": "Crypto",
+  "title": "Bloc genèse Bitcoin 2009 : le message caché aux banques",
+  "primaryKeyword": "bloc genèse bitcoin",
+  "metaDescription": "Le 3 janvier 2009, Satoshi Nakamoto crée le premier bloc de Bitcoin et y grave un titre du Times sur le sauvetage des banques. Son histoire, sa leçon.",
+  "eventDate": "2009-01-03",
+  "bluf": "Le 3 janvier 2009, Satoshi Nakamoto mine le premier bloc de la blockchain Bitcoin, le « bloc genèse ». Il y cache une phrase : « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». C'est le titre du jour d'un journal britannique sur un nouveau sauvetage des banques. Les 50 bitcoins de ce bloc ne pourront jamais être dépensés.",
+  "keyFigures": [
+    {
+      "value": "3 janvier 2009",
+      "label": "la date du bloc genèse, le bloc 0 de Bitcoin"
+    },
+    {
+      "value": "50 BTC",
+      "label": "la récompense du bloc genèse, impossible à dépenser"
+    },
+    {
+      "value": "6 jours",
+      "label": "l'écart entre le bloc genèse et le bloc suivant"
+    },
+    {
+      "value": "21 millions",
+      "label": "le nombre maximum de bitcoins prévu par le protocole"
+    }
+  ],
+  "keyPoints": [
+    "Le 31 octobre 2008, Satoshi Nakamoto publie le texte qui décrit Bitcoin. Le réseau démarre le 3 janvier 2009 avec le bloc genèse.",
+    "Dans ce bloc, il grave le titre du Times du jour : le ministre des Finances britannique s'apprête à sauver les banques une deuxième fois.",
+    "Les 50 bitcoins créés ce jour-là ne peuvent pas être dépensés, à cause d'une bizarrerie du code.",
+    "Le 12 janvier 2009, Satoshi envoie 10 bitcoins à Hal Finney : c'est la première transaction entre deux personnes.",
+    "En octobre 2009, un bitcoin vaut environ un dixième de centime de dollar. Le record de 2021 atteint 69 000 dollars."
+  ],
+  "sections": [
+    {
+      "h2": "Que s'est-il passé le 3 janvier 2009 ?",
+      "html": "<p><strong>Ce samedi-là, Satoshi Nakamoto crée le tout premier bloc de la blockchain Bitcoin, avec une récompense de 50 bitcoins, selon Blockworks.</strong> On l'appelle le bloc genèse, ou bloc 0.</p><p>Une blockchain, c'est un grand registre public. Chaque « bloc » est une page qui liste des transactions. Chaque page est attachée à la précédente. Le bloc genèse est la première page : il n'a pas de parent.</p><p>Personne ne sait qui est Satoshi Nakamoto. Un homme, une femme, un groupe ? La Banque de France parle d'« un certain Satoshi Nakamoto » qui met en ligne un article en 2008. Ce texte, publié le 31 octobre 2008 selon ForkLog, décrit une monnaie électronique sans banque au milieu. Deux mois plus tard, le réseau démarre.</p>"
+    },
+    {
+      "h2": "Quel est le message caché dans le bloc genèse ?",
+      "html": "<p><strong>Satoshi y grave le titre de une du Times du jour : « Chancellor on brink of second bailout for banks », selon Blockworks.</strong> En français : le ministre des Finances au bord d'un deuxième sauvetage des banques.</p><p>Le contexte, c'est la crise financière. En septembre 2008, la banque Lehman Brothers a fait faillite. Le 13 octobre 2008, le gouvernement britannique injecte jusqu'à 37 milliards de livres dans ses banques, selon l'AFP. Royal Bank of Scotland, Lloyds TSB et HBOS sont les premières servies. L'État peut monter jusqu'à 60 % du capital de RBS. Et en janvier 2009, la presse annonce déjà un deuxième plan.</p><p>Le message a une première utilité, très technique. Selon le wiki Bitcoin, il sert probablement de preuve que le bloc n'a pas été créé avant le 3 janvier 2009. Mais difficile de ne pas y lire un clin d'œil. Bitcoin naît au moment où les États renflouent les banques avec de l'argent public.</p>"
+    },
+    {
+      "h2": "Pourquoi les 50 premiers bitcoins sont bloqués à jamais ?",
+      "html": "<p><strong>La récompense du bloc genèse ne peut pas être dépensée, à cause d'une bizarrerie du code, selon le wiki Bitcoin.</strong> On ne sait pas si c'était voulu ou accidentel.</p><p>D'habitude, celui qui crée un bloc touche une récompense en bitcoins. C'est le « minage ». Au départ, chaque bloc rapporte 50 bitcoins, selon le Journal du Coin. Sauf que ces 50-là sont restés coincés. Personne, même pas Satoshi, ne peut y toucher.</p><p>Détail étonnant : des gens continuent d'envoyer des bitcoins à l'adresse du bloc genèse. Selon Decrypt, elle reçoit plusieurs paiements par semaine, et personne ne sait vraiment pourquoi. En janvier 2024, un utilisateur y a envoyé 26.92 BTC. Un merci à Satoshi, peut-être.</p>"
+    },
+    {
+      "h2": "Pourquoi 6 jours de silence après le premier bloc ?",
+      "html": "<p><strong>Le bloc suivant n'arrive que 6 jours après le bloc genèse, alors qu'un bloc sort en moyenne toutes les 10 minutes, selon le wiki Bitcoin.</strong> Ce trou reste un petit mystère.</p><p>Plusieurs explications circulent. Pour certains, Satoshi testait son réseau en privé, puis a tout effacé jusqu'au 9 janvier. D'autres y voient un clin d'œil biblique, note Decrypt : la Genèse raconte une création en sept jours. Aucune preuve ne tranche. C'est la partie légende de l'histoire, et il vaut mieux la garder comme telle.</p><p>Ce qui est établi, c'est la suite. Selon ForkLog, la version 0.1 du logiciel Bitcoin sort trois jours avant la première transaction. Et le 12 janvier 2009, Satoshi envoie 10 bitcoins au programmeur Hal Finney. C'est le premier échange de bitcoins entre deux personnes.</p>"
+    },
+    {
+      "h2": "Combien valait un bitcoin au début ?",
+      "html": "<p><strong>Presque rien : le 12 octobre 2009, un certain Martti vend 5 050 bitcoins pour 5,02 dollars, selon le Journal du Coin.</strong> Soit environ 0,001 dollar le bitcoin.</p><p>À ce prix, les 50 bitcoins du bloc genèse auraient valu environ 5 centimes de dollar. Pendant toute l'année 2009, quasiment personne ne s'intéresse à Bitcoin. Quelques passionnés font tourner leur ordinateur pour miner, surtout par curiosité.</p><p>Puis la machine s'emballe. En 2010, deux pizzas sont payées 10 000 bitcoins, selon la Banque de France. En 2021, le bitcoin touche un plus haut historique à 69 000 dollars, toujours selon la Banque de France. Entre les deux, il a connu des chutes brutales. Sa très grande volatilité est un risque, rappelle la même source.</p>"
+    },
+    {
+      "h2": "Qu'est-ce que le bloc genèse change pour toi aujourd'hui ?",
+      "html": "<p><strong>Il rappelle pourquoi Bitcoin a été conçu : une monnaie sans banque centrale, limitée à 21 millions d'unités, selon la Banque de France.</strong> Son prix n'est fixé par aucune institution, mais par l'offre et la demande.</p><p>C'est sa force et son danger. Aucune banque centrale ne peut imprimer plus de bitcoins. Mais aucune ne peut non plus stabiliser son cours quand il s'effondre. Selon la Banque de France, les crypto-actifs sont trop volatils pour comparer de façon fiable la valeur des biens.</p><p>Sur l'île de Dodje, c'est toute la différence entre la réserve et la foreuse. La réserve, c'est ta banque : encadrée et garantie. La foreuse, c'est la crypto : elle peut rapporter gros, ou tourner à vide. Pour démarrer proprement, lis notre guide pour <a href=\"/guides/comprendre-la-crypto\">comprendre la crypto sans se faire avoir</a>. Et celui sur les <a href=\"/guides/erreurs-crypto-debutant\">5 erreurs crypto des débutants</a>.</p>"
+    }
+  ],
+  "lesson": "Bitcoin est né d'une méfiance envers les banques, pas d'une promesse de gain. Avant d'en acheter, demande-toi si tu comprends ce que tu achètes. N'y mets que de l'argent dont tu n'auras pas besoin, et garde ton épargne de précaution ailleurs.",
+  "definitions": [
+    {
+      "term": "Bloc genèse",
+      "definition": "Le tout premier bloc d'une blockchain. Celui de Bitcoin date du 3 janvier 2009."
+    },
+    {
+      "term": "Blockchain",
+      "definition": "Un registre public et partagé, fait de blocs de transactions attachés les uns aux autres."
+    },
+    {
+      "term": "Minage",
+      "definition": "Faire tourner des ordinateurs pour valider les transactions du réseau, contre une récompense en bitcoins."
+    },
+    {
+      "term": "Bailout",
+      "definition": "Mot anglais pour un sauvetage financier, quand un État renfloue une banque en difficulté."
+    }
+  ],
+  "faq": [
+    {
+      "question": "C'est quoi le bloc genèse de Bitcoin ?",
+      "answer": "C'est le premier bloc de la blockchain Bitcoin, créé par Satoshi Nakamoto le 3 janvier 2009. Il contenait une récompense de 50 bitcoins, impossible à dépenser."
+    },
+    {
+      "question": "Quel est le message du bloc genèse ?",
+      "answer": "Le bloc genèse contient la phrase « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». C'est le titre du Times ce jour-là, sur un deuxième sauvetage des banques britanniques."
+    },
+    {
+      "question": "Quand Bitcoin a-t-il été créé ?",
+      "answer": "Satoshi Nakamoto publie le texte fondateur le 31 octobre 2008. Le réseau démarre le 3 janvier 2009 avec le bloc genèse."
+    },
+    {
+      "question": "Qui a reçu la première transaction en bitcoin ?",
+      "answer": "Le programmeur Hal Finney. Le 12 janvier 2009, Satoshi Nakamoto lui envoie 10 bitcoins."
+    },
+    {
+      "question": "Combien valait un bitcoin en 2009 ?",
+      "answer": "Presque rien. Le 12 octobre 2009, 5 050 bitcoins sont vendus pour 5,02 dollars, soit environ 0,001 dollar le bitcoin."
+    }
+  ],
+  "internalLinks": [
+    {
+      "href": "/guides/comprendre-la-crypto",
+      "label": "Comprendre la crypto"
+    },
+    {
+      "href": "/guides/erreurs-crypto-debutant",
+      "label": "5 erreurs crypto des débutants"
+    },
+    {
+      "href": "/histoire/bitcoin-pizza-day-2010-10000-bitcoins-deux-pizzas",
+      "label": "Bitcoin Pizza Day 2010"
+    },
+    {
+      "href": "/histoire/faillite-lehman-brothers-2008-crise-financiere",
+      "label": "La faillite de Lehman Brothers"
+    }
+  ],
+  "calculs": [
+    "5,02 dollars / 5 050 bitcoins = environ 0,001 dollar le bitcoin.",
+    "50 bitcoins x 0,001 dollar = 0,05 dollar, soit environ 5 centimes.",
+    "La Genèse : une création en 7 jours (sept jours)."
+  ],
+  "sources": [
+    {
+      "label": "Banque de France, ABC de l'économie, « Le bitcoin »",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-bitcoin",
+      "extrait": "En 2008, un certain Satoshi Nakamoto met en ligne un article décrivant le fonctionnement d'un système. Le protocole informatique de la blockchain Bitcoin prévoit un maximum de 21 millions de bitcoins en circulation. Du fait de leur très grande volatilité, les crypto-actifs ne peuvent pas servir à exprimer et à comparer la valeur de biens et de services."
+    },
+    {
+      "label": "Banque de France, « Le bitcoin » (fiche PDF)",
+      "url": "https://www.banque-france.fr/system/files/2024-08/le-bitcoin.pdf",
+      "extrait": "2009 : première transaction en bitcoin. 2010 : premier achat en bitcoin (2 pizzas, pour 10000 bitcoins). 2021 : plus haut historique à 69 000 dollars pour 1 bitcoin. Le cours du bitcoin n'est déterminé par aucune institution mais par le jeu de l'offre et de la demande. Il y a bien sûr le risque de perte financière lié à la volatilité des cours."
+    },
+    {
+      "label": "Journal du Coin, « L'enfance agitée de Bitcoin (2009) »",
+      "url": "https://journalducoin.com/analyse/enfance-agitee-bitcoin-2009-presque-tout-le-monde-se-fichait-bitcoin/",
+      "extrait": "Le bloc genèse est construit le 3 janvier 2009, avec le message « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». La transaction de récompense octroie 50 bitcoins. Le 12 octobre 2009, Martti vend 5050 bitcoins à l'utilisateur NewLibertyStandard pour 5,02 $, ce qui correspond à un prix d'environ 0,001 $ par bitcoin."
+    },
+    {
+      "label": "Blockworks, « Bitcoin's genesis block turns 15 »",
+      "url": "https://blockworks.com/news/bitcoin-genesis-block-fifteeth-birthday",
+      "extrait": "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks. That was the message contained in bitcoin's first-ever transaction block on Jan. 3, 2009. The so-called genesis block featured what was then a 50 bitcoin (BTC) block subsidy. Blocks occur roughly every ten minutes."
+    },
+    {
+      "label": "Bitcoin Wiki, « Genesis block »",
+      "url": "https://en.bitcoin.it/wiki/0",
+      "extrait": "The genesis block is dated 2009-01-03. Blocks are found on average every 10 minutes, yet the timestamp of the next block is a full 6 days after the genesis block. The 50 BTC reward can't be spent due to a quirk in the way that the genesis block is expressed in the code. The coinbase text was probably intended as proof that the block was created on or after January 3, 2009. Test blocks until January 9."
+    },
+    {
+      "label": "Decrypt, « The Bitcoin genesis block: how it all started »",
+      "url": "https://decrypt.co/resources/the-bitcoin-genesis-block-how-it-all-started",
+      "extrait": "On Saturday, January 3, 2009, Bitcoin was born. There was a 6-day delay between the creation of the first block and the second block. The address tends to receive several payments each week and nobody knows exactly why. In January 2024, one user sent 26.92 BTC. The genesis block is now generally called block 0."
+    },
+    {
+      "label": "ForkLog, « Seventeen years since Bitcoin's genesis block was mined »",
+      "url": "https://forklog.com/en/seventeen-years-since-bitcoins-genesis-block-was-mined/amp",
+      "extrait": "The white paper was published on October 31, 2008. On January 3, 2009, Satoshi Nakamoto launched the main Bitcoin network by mining the genesis block containing 50 BTC. The first transaction occurred on January 12, 2009, when Satoshi Nakamoto sent 10 BTC to Hal Finney. Three days prior, Bitcoin version 0.1 software was released."
+    },
+    {
+      "label": "AFP via Dawn, « Major banks partly nationalised in UK » (13 octobre 2008)",
+      "url": "https://www.dawn.com/news/325271",
+      "extrait": "LONDON, Oct 13, 2008: The government pumped as much as £37 billion into the banking sector on Monday. The immediate and major beneficiaries of the bailout package are Royal Bank of Scotland, Lloyds TSB and HBOS. The government will take a controlling stake of up to 60 per cent in RBS."
+    }
+  ]
+}
