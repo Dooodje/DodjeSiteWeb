@@ -211,12 +211,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "cheque-energie-2026-demande-31-decembre",
-      "date": "2026-12-01",
-      "title": "Chèque énergie 2026 : demande avant le 31 décembre",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "prelevement-a-la-source-2027-moduler-avant-6-decembre",
       "date": "2026-12-03",
       "title": "Prélèvement à la source 2027 : ton taux modulé expire",
@@ -388,6 +382,12 @@
       "slug": "avance-credit-impot-janvier-2027-60-pourcent",
       "date": "2026-12-31",
       "title": "Avance crédit d'impôt 2027 : 60 % versés mi-janvier",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "cheque-energie-2026-demande-31-decembre",
+      "date": "2026-12-01",
+      "title": "Chèque énergie raté ? Celui de 2027 part le 14 janvier",
       "engine": "claude-scheduled"
     }
   ],
