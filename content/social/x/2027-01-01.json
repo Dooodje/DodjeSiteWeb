@@ -1,0 +1,71 @@
+{
+  "reseau": "x",
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "id": "2027-01-01-x-1",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "banque",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Récap argent de début 2027",
+            "signal": "MoneyVox publie le 29 décembre 2026 un récapitulatif des 10 changements majeurs pour l'argent en 2027 (Livret A, retraites, TGV), signe que le public cherche des repères en janvier",
+            "url": "https://www.moneyvox.fr/votre-argent/actualites/111923/ce-qui-change-en-2027-pour-votre-argent-nouveaux-prix-des-tgv-les-3-infos-du-jour"
+          },
+          {
+            "sujet": "Taux du Livret A au 1er février 2027",
+            "signal": "Meilleurtaux (décembre 2026) évoque un Livret A qui pourrait remonter à 2,60 %, calculé mi-janvier (déjà traité sur LinkedIn le 26 décembre, écarté)",
+            "url": "https://placement.meilleurtaux.com/livret-epargne/actualites/2026-decembre/livret-a-le-taux-pourrait-remonter-a-2-60-en-2027.html"
+          },
+          {
+            "sujet": "Démarches bancaires simplifiées",
+            "signal": "MoneyVox note dans son récap du 29 décembre 2026 un décret qui simplifie les démarches de surendettement dès le mercredi 30 décembre : les démarches bancaires sont dans l'actualité de la semaine",
+            "url": "https://www.moneyvox.fr/votre-argent/actualites/111923/ce-qui-change-en-2027-pour-votre-argent-nouveaux-prix-des-tgv-les-3-infos-du-jour"
+          }
+        ],
+        "resultats": "105 posts X mesurés, mais souvent moins de 50 vues et 0 à 7 interactions : indice, pas preuve. Les guides avec une démarche et une date (prélèvement à la source, virement PER) sont en tête, les calculs abstraits en bas. Le post donne donc une démarche avec ses délais chiffrés. Aucune donnée sur l'heure : 12:30 par défaut.",
+        "candidats": [
+          {
+            "sujet": "Droit au compte : une banque imposée en 24 h après un refus",
+            "note": 20
+          },
+          {
+            "sujet": "Dépôt de garantie : 1 mois de loyer, rendu sous 2 mois, pénalité de 10 %",
+            "note": 19
+          },
+          {
+            "sujet": "Taux du Livret A au 1er février 2027",
+            "note": 14
+          },
+          {
+            "sujet": "Faux conseiller bancaire : les réflexes",
+            "note": 16
+          },
+          {
+            "sujet": "Malus écologique 2027 : dès 103 g/km",
+            "note": 12
+          }
+        ],
+        "pourquoi": "Le droit au compte est peu connu, gratuit, chiffré et actionnable, avec la preuve dans deux sources officielles. Le thème banque n'est pas revenu sur X depuis plusieurs jours. Le dépôt de garantie est proche mais moins actuel, le Livret A est déjà pris par LinkedIn."
+      },
+      "texte": "Une banque peut refuser de t'ouvrir un compte. Elle ne peut pas te laisser sans : la Banque de France t'en impose une sous 24 heures, et les services de base sont gratuits.\n\nPremier job sans fiche de paie, étudiant étranger, adresse chez un ami : une banque peut dire non. Mais tu as droit au compte si tu es domicilié en France, quelle que soit ta nationalité, et que tu n'as aucun autre compte à ton nom.\n\nLa marche à suivre :\n1. Demande l'ouverture par écrit et garde la preuve.\n2. Récupère la lettre de refus. Sans réponse de la banque en 15 jours, le silence vaut refus.\n3. Saisis la Banque de France avec cette lettre. Elle désigne une banque, qui doit ouvrir ton compte sous 3 jours ouvrés si ton dossier est complet.\n\nCe que tu obtiens : l'ouverture et les services bancaires de base gratuits, dont une carte dont chaque utilisation est autorisée par la banque. Les frais d'intervention sont plafonnés à 4 € par opération et 20 € par mois.\n\nLe piège : un compte déjà ouvert à ton nom bloque la demande. Seul un compte en cours de clôture passe.",
+      "commentaire": "Banque, droits, démarches : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Droit au compte",
+        "titre": "Refus de compte : une banque imposée en 24 h"
+      },
+      "sources": [
+        {
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2417?lang=fr",
+          "extrait": "Si la banque ne répond pas dans les 15 jours à votre demande d'ouverture de compte, cela vaut refus. La Banque de France désigne la banque dans 1 jour ouvré après réception des documents. La banque désignée doit ouvrir le compte dans les 3 jours ouvrés si vous avez fourni tous les documents. L'ouverture du compte et l'utilisation des services bancaires de base sont gratuites. Carte bancaire dont chaque utilisation est autorisée par la banque. Les commissions d'intervention sont plafonnées à 4 € par opération, dans la limite de 20 € par mois."
+        },
+        {
+          "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte-bancaire",
+          "extrait": "Être domicilié en France, sans condition de nationalité, ou être Français et résider à l'étranger. Ne disposer d'aucun compte individuel ouvert en nom propre, ou un compte en cours de clôture. La Banque de France désigne une banque sous 24 heures après réception du dossier complet. Vous bénéficiez gratuitement des services bancaires de base. Commissions d'intervention plafonnées à 4 euros par opération et 20 euros par mois."
+        }
+      ]
+    }
+  ]
+}
