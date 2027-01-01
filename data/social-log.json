@@ -2013,5 +2013,21 @@
       "id": "6b35ea315871fb99d5b1005a",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2027-01-01-x-1",
+    "reseau": "x",
+    "date": "2027-01-01",
+    "heure": "12:30",
+    "rubrique": "guide",
+    "theme": "banque",
+    "texte": "Une banque peut refuser de t'ouvrir un compte. Elle ne peut pas te laisser sans : la Banque de France t'en impose une sous 24 heures, et les services de base sont gratuits.\n\nPremier job sans fiche de paie, étudiant étranger, adresse chez un ami : une banque peut dire non. Mais tu as droit au compte si tu es domicilié en France, quelle que soit ta nationalité, et que tu n'as aucun autre compte à ton nom.\n\nLa marche à suivre :\n1. Demande l'ouverture par écrit et garde la preuve.\n2. Récupère la lettre de refus. Sans réponse de la banque en 15 jours, le silence vaut refus.\n3. Saisis la Banque de France avec cette lettre. Elle désigne une banque, qui doit ouvrir ton compte sous 3 jours ouvrés si ton dossier est complet.\n\nCe que tu obtiens : l'ouverture et les services bancaires de base gratuits, dont une carte dont chaque utilisation est autorisée par la banque. Les frais d'intervention sont plafonnés à 4 € par opération et 20 € par mois.\n\nLe piège : un compte déjà ouvert à ton nom bloque la demande. Seul un compte en cours de clôture passe.",
+    "commentaire": "Banque, droits, démarches : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr",
+    "statut": "programme",
+    "envoyeLe": "2027-01-01T05:08:49.943Z",
+    "buffer": {
+      "id": "6b3734e35871fb99d53d2c31",
+      "status": "scheduled"
+    }
   }
 ]
