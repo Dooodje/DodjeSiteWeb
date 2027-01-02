@@ -2045,5 +2045,21 @@
       "id": "6b373cfd4ded4d9c91c7c61c",
       "status": "scheduled"
     }
+  },
+  {
+    "id": "2027-01-02-x-1",
+    "reseau": "x",
+    "date": "2027-01-02",
+    "heure": "12:30",
+    "rubrique": "ce-jour-la",
+    "theme": "crypto",
+    "texte": "Le 3 janvier 2009, Satoshi Nakamoto grave dans le premier bloc de Bitcoin le titre du Times du jour : « Chancellor on brink of second bailout for banks ». Ça fait 18 ans demain.\n\nLe contexte : en octobre 2008, l'État britannique avait injecté jusqu'à 37 milliards de livres dans ses banques. Bitcoin naît avec ce titre dans sa première ligne.\n\nPuis presque rien. Le bloc suivant arrive 6 jours plus tard. Le 12 octobre 2009, 5 050 bitcoins sont vendus 5,02 $, soit environ 0,001 $ pièce. En 2010, deux pizzas s'achètent pour 10 000 bitcoins.\n\nAu plus haut de 2021, à 69 000 $ l'unité, ces 10 000 bitcoins valaient 690 millions de dollars. Le prix a été multiplié par 69 millions.\n\nMais la Banque de France le rappelle : aucune institution ne fixe ce cours, seuls l'offre et la demande le font, et la volatilité expose à une vraie perte. Un plus haut n'est pas un prix garanti.\n\nPas un conseil en investissement.",
+    "commentaire": "Crypto, banques, histoire de l'argent : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr/histoire/bloc-genese-bitcoin-3-janvier-2009-message-aux-banques",
+    "statut": "programme",
+    "envoyeLe": "2027-01-02T05:08:04.078Z",
+    "buffer": {
+      "id": "6b3886355871fb99d5ce3f3d",
+      "status": "scheduled"
+    }
   }
 ]
