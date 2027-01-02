@@ -1,0 +1,64 @@
+{
+  "reseau": "linkedin",
+  "date": "2027-01-02",
+  "posts": [
+    {
+      "id": "2027-01-02-li-1",
+      "heure": "09:30",
+      "rubrique": "actu",
+      "theme": "travail",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Plafond de la Sécurité sociale 2027",
+            "signal": "Relevé à 4 075 € par mois au 1er janvier 2027, repris par plusieurs médias et sites RH depuis début décembre 2026",
+            "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/plafond-de-la-securite-sociale-le-boss-annonce-les-nouveaux-montants"
+          },
+          {
+            "sujet": "Gratification de stage 2027",
+            "signal": "Certains articles annoncent qu'elle augmentera avec le plafond, d'autres la donnent inchangée à 4,50 € de l'heure : la confusion est publique",
+            "url": "https://www.legisocial.fr/reperes-sociaux/gratification-stagiaires-2027-montant-minimum-limite-exonerations-fixe-450-heure.html"
+          },
+          {
+            "sujet": "Ce qui change au 1er janvier 2027 pour les salariés",
+            "signal": "Nombreux récapitulatifs publiés fin décembre 2026 par les sites RH et juridiques",
+            "url": "https://www.juritravail.com/Actualite/check-list-rh-et-changements-a-venir-en-2027-etes-vous-a-jour-pour-bien-demarrer-lannee/Id/378655"
+          }
+        ],
+        "resultats": "34 posts LinkedIn mesurés, de 0 à 12 interactions : peu de recul, donc un indice seulement. Les coulisses et l'appli marchent le mieux, mais un coulisses est déjà sorti le 30 décembre et le thème entrepreneuriat est bloqué. Les guides et calculs des derniers jours ont peu marché (0 interaction) : ce post part donc d'une idée reçue précise plutôt que d'un guide de dates.",
+        "candidats": [
+          { "sujet": "Gratification de stage : le plafond monte, pas elle (4,50 €/h)", "note": 21 },
+          { "sujet": "Plafond de la Sécu 2027 : ce que +70 € par mois change sur la fiche de paie", "note": 17 },
+          { "sujet": "Bitcoin, bloc genèse du 3 janvier 2009", "note": 12 },
+          { "sujet": "Ticket resto et avantages salariés 2027", "note": 14 },
+          { "sujet": "Pourquoi on ne relit jamais un indicateur de loi avant de le répéter (coulisses)", "note": 13 }
+        ],
+        "pourquoi": "Sujet utile aux 18-35 ans (stage, premier job), daté du 1er janvier, surprenant (une hausse annoncée par certains médias n'a pas lieu) et sourcé par un calcul simple et vérifiable. Le bitcoin est déjà pris sur X aujourd'hui."
+      },
+      "texte": "Le plafond de la Sécurité sociale monte au 1er janvier. La gratification de ton stage, elle, ne bouge pas : 4,50 € de l'heure.\n\nLe plafond mensuel passe de 4 005 € à 4 075 €. Plusieurs articles en ont conclu que les stagiaires auraient une hausse.\n\nCe n'est pas ce que dit la règle. La gratification minimale vaut 15 % du plafond horaire de la Sécurité sociale, pas du plafond mensuel ni annuel. Or le plafond horaire reste à 30 € en 2027.\n\n30 € × 15 % = 4,50 €. Comme en 2026.\n\nÇa donne quoi dans ton mois ? Pour un temps plein de 151,67 heures, environ 682 € minimum. C'est un plancher : ton entreprise peut payer plus, et ça se discute avant de signer.\n\nDeux repères pour vérifier ta convention :\n→ la gratification est obligatoire quand le stage dépasse 2 mois, soit 308 heures de présence effective ;\n→ elle se calcule sur les heures réellement faites, pas sur un forfait.\n\nLe réflexe à garder : quand un chiffre « monte », regarde sur quoi il est indexé. Un plafond annuel qui bouge ne dit rien d'un taux horaire qui ne bouge pas.",
+      "commentaire": "Stage, premier salaire, plafonds : Dodje est un jeu gratuit pour comprendre l'argent, leçon après leçon, sans jargon.\nhttps://dodje.fr",
+      "visuel": {
+        "kicker": "Stage 2027",
+        "titre": "Le plafond monte, pas la gratification"
+      },
+      "sources": [
+        {
+          "url": "https://www.legisocial.fr/reperes-sociaux/gratification-stagiaires-2027-montant-minimum-limite-exonerations-fixe-450-heure.html",
+          "extrait": "4,50 € par heure de présence effective. Un montant identique à celui applicable en 2026. Plafond horaire de la Sécurité sociale fixé à 30 € en 2027. Le stage doit dépasser 2 mois, soit 308 heures de présence effective."
+        },
+        {
+          "url": "https://moicombien.fr/blog/gratification-stage-2027-4-50-euros-heure-inchange-calcul-mensuel",
+          "extrait": "Le minimum légal est égal à 15 % du plafond horaire de la Sécurité sociale. Le plafond horaire reste à 30 €. Le minimum reste donc à 30 € × 15 % = 4,50 € par heure. Pour un temps plein de 151,67 h, la gratification minimale est de 682,50 € par mois."
+        },
+        {
+          "url": "https://www.editions-tissot.fr/actualite/droit-du-travail/plafond-de-la-securite-sociale-le-boss-annonce-les-nouveaux-montants",
+          "extrait": "La valeur mensuelle du plafond de la Sécurité sociale 2027 sera fixée à 4075 euros. Le plafond 2026, soit 4005 euros."
+        }
+      ],
+      "calculs": [
+        "30 € × 15 % = 4,50 €",
+        "151,67 h × 4,50 € = 682,5 € (environ 682 €)"
+      ]
+    }
+  ]
+}
