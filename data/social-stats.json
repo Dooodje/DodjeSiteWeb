@@ -299,7 +299,7 @@
         "reach": 78,
         "shares": 1
       },
-      "releveLe": "2026-12-31T11:30:01.339Z"
+      "releveLe": "2027-01-01T11:30:13.313Z"
     },
     {
       "id": "2026-12-03-x-1",
@@ -419,7 +419,7 @@
         "reach": 117,
         "shares": 1
       },
-      "releveLe": "2026-12-31T11:30:01.255Z"
+      "releveLe": "2027-01-01T11:30:13.296Z"
     },
     {
       "id": "2026-12-04-x-1",
@@ -519,7 +519,7 @@
         "reach": 83,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.284Z"
+      "releveLe": "2027-01-01T11:30:13.294Z"
     },
     {
       "id": "2026-12-05-x-1",
@@ -679,7 +679,7 @@
         "reach": 35,
         "shares": 1
       },
-      "releveLe": "2026-12-31T11:30:01.228Z"
+      "releveLe": "2027-01-01T11:30:13.292Z"
     },
     {
       "id": "2026-12-07-x-1",
@@ -779,7 +779,7 @@
         "reach": 14,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.223Z"
+      "releveLe": "2027-01-01T11:30:13.266Z"
     },
     {
       "id": "2026-12-08-x-1",
@@ -879,7 +879,7 @@
         "reach": 17,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.257Z"
+      "releveLe": "2027-01-01T11:30:13.273Z"
     },
     {
       "id": "2026-12-09-x-1",
@@ -979,7 +979,7 @@
         "reach": 8,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.261Z"
+      "releveLe": "2027-01-01T11:30:13.307Z"
     },
     {
       "id": "2026-12-10-li-2",
@@ -999,7 +999,7 @@
         "reach": 16,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.253Z"
+      "releveLe": "2027-01-01T11:30:13.318Z"
     },
     {
       "id": "2026-12-10-x-1",
@@ -1099,7 +1099,7 @@
         "reach": 9,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.230Z"
+      "releveLe": "2027-01-01T11:30:13.284Z"
     },
     {
       "id": "2026-12-11-x-1",
@@ -1199,7 +1199,7 @@
         "reach": 11,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.286Z"
+      "releveLe": "2027-01-01T11:30:13.290Z"
     },
     {
       "id": "2026-12-12-x-1",
@@ -1299,7 +1299,7 @@
         "impressions": 23,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.847Z"
     },
     {
       "id": "2026-12-13-x-2",
@@ -1319,7 +1319,7 @@
         "impressions": 23,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-13-x-3",
@@ -1339,7 +1339,7 @@
         "impressions": 39,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-13-x-4",
@@ -1359,7 +1359,7 @@
         "impressions": 22,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-14-li-1",
@@ -1379,7 +1379,7 @@
         "reach": 27,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.283Z"
+      "releveLe": "2027-01-01T11:30:13.341Z"
     },
     {
       "id": "2026-12-14-li-2",
@@ -1399,7 +1399,7 @@
         "reach": 53,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.289Z"
+      "releveLe": "2027-01-01T11:30:13.423Z"
     },
     {
       "id": "2026-12-14-x-1",
@@ -1419,7 +1419,7 @@
         "impressions": 19,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-14-x-2",
@@ -1439,7 +1439,7 @@
         "impressions": 32,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-14-x-3",
@@ -1459,7 +1459,7 @@
         "impressions": 52,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-14-x-4",
@@ -1479,7 +1479,7 @@
         "impressions": 71,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-15-li-1",
@@ -1499,7 +1499,7 @@
         "reach": 84,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.268Z"
+      "releveLe": "2027-01-01T11:30:13.280Z"
     },
     {
       "id": "2026-12-15-x-1",
@@ -1519,7 +1519,7 @@
         "impressions": 30,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.592Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-15-x-2",
@@ -1539,7 +1539,7 @@
         "impressions": 13,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-15-x-3",
@@ -1559,7 +1559,7 @@
         "impressions": 20,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-15-x-4",
@@ -1579,7 +1579,7 @@
         "impressions": 15,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-16-li-1",
@@ -1599,7 +1599,7 @@
         "reach": 16,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.264Z"
+      "releveLe": "2027-01-01T11:30:13.355Z"
     },
     {
       "id": "2026-12-16-x-1",
@@ -1619,7 +1619,7 @@
         "impressions": 27,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-16-x-2",
@@ -1639,7 +1639,7 @@
         "impressions": 25,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-16-x-3",
@@ -1659,7 +1659,7 @@
         "impressions": 30,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.846Z"
     },
     {
       "id": "2026-12-16-x-4",
@@ -1679,7 +1679,7 @@
         "impressions": 10,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-17-li-1",
@@ -1699,7 +1699,7 @@
         "reach": 9,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.224Z"
+      "releveLe": "2027-01-01T11:30:13.270Z"
     },
     {
       "id": "2026-12-17-li-2",
@@ -1719,7 +1719,7 @@
         "reach": 9,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.265Z"
+      "releveLe": "2027-01-01T11:30:13.354Z"
     },
     {
       "id": "2026-12-17-x-1",
@@ -1739,7 +1739,7 @@
         "impressions": 28,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-17-x-2",
@@ -1759,7 +1759,7 @@
         "impressions": 10,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-17-x-3",
@@ -1779,7 +1779,7 @@
         "impressions": 40,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-17-x-4",
@@ -1799,7 +1799,7 @@
         "impressions": 22,
         "clicks": 2
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-18-li-1",
@@ -1819,7 +1819,7 @@
         "reach": 6,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.277Z"
+      "releveLe": "2027-01-01T11:30:13.272Z"
     },
     {
       "id": "2026-12-18-x-1",
@@ -1839,7 +1839,7 @@
         "impressions": 62,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-18-x-2",
@@ -1859,7 +1859,7 @@
         "impressions": 24,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-18-x-3",
@@ -1879,7 +1879,7 @@
         "impressions": 13,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-18-x-4",
@@ -1899,7 +1899,7 @@
         "impressions": 28,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-19-li-1",
@@ -1919,7 +1919,7 @@
         "reach": 8,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.250Z"
+      "releveLe": "2027-01-01T11:30:13.302Z"
     },
     {
       "id": "2026-12-19-x-1",
@@ -1939,7 +1939,7 @@
         "impressions": 20,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-19-x-2",
@@ -1959,7 +1959,7 @@
         "impressions": 17,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-19-x-3",
@@ -1979,7 +1979,7 @@
         "impressions": 16,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-19-x-4",
@@ -1999,7 +1999,7 @@
         "impressions": 23,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-20-x-1",
@@ -2019,7 +2019,7 @@
         "impressions": 27,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-20-x-2",
@@ -2039,7 +2039,7 @@
         "impressions": 83,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-20-x-3",
@@ -2059,7 +2059,7 @@
         "impressions": 24,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-20-x-4",
@@ -2079,7 +2079,7 @@
         "impressions": 19,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-21-li-1",
@@ -2099,7 +2099,7 @@
         "reach": 23,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.274Z"
+      "releveLe": "2027-01-01T11:30:13.282Z"
     },
     {
       "id": "2026-12-21-li-2",
@@ -2119,7 +2119,7 @@
         "reach": 8,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.275Z"
+      "releveLe": "2027-01-01T11:30:13.352Z"
     },
     {
       "id": "2026-12-21-x-1",
@@ -2139,7 +2139,7 @@
         "impressions": 31,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-21-x-2",
@@ -2159,7 +2159,7 @@
         "impressions": 15,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-21-x-3",
@@ -2179,7 +2179,7 @@
         "impressions": 44,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-21-x-4",
@@ -2199,7 +2199,7 @@
         "impressions": 32,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.845Z"
     },
     {
       "id": "2026-12-22-li-1",
@@ -2219,7 +2219,7 @@
         "reach": 5,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.288Z"
+      "releveLe": "2027-01-01T11:30:13.305Z"
     },
     {
       "id": "2026-12-22-x-1",
@@ -2239,7 +2239,7 @@
         "impressions": 14,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-22-x-2",
@@ -2259,7 +2259,7 @@
         "impressions": 13,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-22-x-3",
@@ -2279,7 +2279,7 @@
         "impressions": 18,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-22-x-4",
@@ -2299,7 +2299,7 @@
         "impressions": 29,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-23-li-1",
@@ -2319,7 +2319,7 @@
         "reach": 8,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.273Z"
+      "releveLe": "2027-01-01T11:30:13.351Z"
     },
     {
       "id": "2026-12-23-x-1",
@@ -2339,7 +2339,7 @@
         "impressions": 32,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-23-x-2",
@@ -2359,7 +2359,7 @@
         "impressions": 21,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-23-x-3",
@@ -2379,7 +2379,7 @@
         "impressions": 101,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-23-x-4",
@@ -2399,7 +2399,7 @@
         "impressions": 30,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-24-li-1",
@@ -2419,7 +2419,7 @@
         "reach": 7,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.272Z"
+      "releveLe": "2027-01-01T11:30:13.343Z"
     },
     {
       "id": "2026-12-24-li-2",
@@ -2439,7 +2439,7 @@
         "reach": 7,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.263Z"
+      "releveLe": "2027-01-01T11:30:13.279Z"
     },
     {
       "id": "2026-12-24-x-1",
@@ -2459,7 +2459,7 @@
         "impressions": 35,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-24-x-2",
@@ -2479,7 +2479,7 @@
         "impressions": 98,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.591Z"
+      "releveLe": "2027-01-02T02:26:45.844Z"
     },
     {
       "id": "2026-12-24-x-3",
@@ -2499,7 +2499,7 @@
         "impressions": 20,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-24-x-4",
@@ -2519,7 +2519,7 @@
         "impressions": 31,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-25-li-1",
@@ -2540,7 +2540,7 @@
         "reach": 142,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.231Z"
+      "releveLe": "2027-01-01T11:30:13.309Z"
     },
     {
       "id": "2026-12-26-li-1",
@@ -2561,7 +2561,7 @@
         "reach": 73,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.254Z"
+      "releveLe": "2027-01-01T11:30:13.299Z"
     },
     {
       "id": "2026-12-26-x-2",
@@ -2582,7 +2582,7 @@
         "impressions": 44,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-27-x-1",
@@ -2592,18 +2592,18 @@
       "rubrique": "guide",
       "theme": "budget",
       "accroche": "Même voiture neuve, immatriculée le 31 décembre ou le 4 janvier : jusqu'à 1 436 € de malus en plus.",
-      "vues": 49,
+      "vues": 52,
       "interactions": 1,
       "clics": 0,
       "mesures": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.04,
+        "engagementRate": 1.92,
         "reposts": 0,
-        "impressions": 49,
+        "impressions": 52,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-28-li-1",
@@ -2624,7 +2624,7 @@
         "reach": 6,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.278Z"
+      "releveLe": "2027-01-01T11:30:13.346Z"
     },
     {
       "id": "2026-12-28-x-1",
@@ -2645,7 +2645,7 @@
         "impressions": 27,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-29-li-1",
@@ -2666,7 +2666,7 @@
         "reach": 6,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.252Z"
+      "releveLe": "2027-01-01T11:30:13.373Z"
     },
     {
       "id": "2026-12-29-x-1",
@@ -2676,18 +2676,18 @@
       "rubrique": "guide",
       "theme": "impots",
       "accroche": "Un virement lancé le jeudi 31 décembre n'arrive pas le 31. Or pour déduire un versement PER de tes impôts 2026",
-      "vues": 170,
+      "vues": 176,
       "interactions": 4,
       "clics": 0,
       "mesures": {
         "reactions": 2,
         "comments": 2,
-        "engagementRate": 2.35,
+        "engagementRate": 2.27,
         "reposts": 0,
-        "impressions": 170,
+        "impressions": 176,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-30-li-1",
@@ -2708,7 +2708,7 @@
         "reach": 8,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.259Z"
+      "releveLe": "2027-01-01T11:30:13.304Z"
     },
     {
       "id": "2026-12-30-x-1",
@@ -2718,18 +2718,18 @@
       "rubrique": "guide",
       "theme": "travail",
       "accroche": "Au 1er janvier, la CSG sur ton allocation chômage peut passer de 6,2 % à 9,2 %, si le Conseil constitutionnel ",
-      "vues": 83,
+      "vues": 84,
       "interactions": 1,
       "clics": 0,
       "mesures": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.41,
+        "engagementRate": 2.38,
         "reposts": 0,
-        "impressions": 83,
+        "impressions": 84,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
     },
     {
       "id": "2026-12-31-li-1",
@@ -2739,18 +2739,18 @@
       "rubrique": "guide",
       "theme": "impots",
       "accroche": "Mi-janvier, le fisc vire en moyenne 640 € à près de 9 millions de foyers. Une partie de cet argent n'est peut-",
-      "vues": 7,
+      "vues": 10,
       "interactions": 0,
       "clics": null,
       "mesures": {
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "impressions": 7,
-        "reach": 3,
+        "impressions": 10,
+        "reach": 5,
         "shares": 0
       },
-      "releveLe": "2026-12-31T11:30:01.256Z"
+      "releveLe": "2027-01-01T11:30:13.297Z"
     },
     {
       "id": "2026-12-31-x-1",
@@ -2760,19 +2760,61 @@
       "rubrique": "idee-recue",
       "theme": "histoire",
       "accroche": "Demain, l'euro en poche a 25 ans. Et un Français sur deux convertit encore en francs (YouGov, janvier 2024).",
-      "vues": 17,
+      "vues": 20,
       "interactions": 1,
       "clics": 0,
       "mesures": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 5.88,
+        "engagementRate": 5,
         "reposts": 0,
-        "impressions": 17,
+        "impressions": 20,
         "clicks": 0
       },
-      "releveLe": "2027-01-01T03:26:34.590Z"
+      "releveLe": "2027-01-02T02:26:45.843Z"
+    },
+    {
+      "id": "2027-01-01-li-1",
+      "reseau": "linkedin",
+      "date": "2027-01-01",
+      "heure": "09:30",
+      "rubrique": "calcul",
+      "theme": "epargne",
+      "accroche": "Le PEL rapporte 2,5 % depuis ce matin. Après impôt, ça fait 1,75 %.",
+      "vues": 1,
+      "interactions": 0,
+      "clics": null,
+      "mesures": {
+        "reactions": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "impressions": 1,
+        "reach": 1,
+        "shares": 0
+      },
+      "releveLe": "2027-01-01T11:30:13.277Z"
+    },
+    {
+      "id": "2027-01-01-x-1",
+      "reseau": "x",
+      "date": "2027-01-01",
+      "heure": "12:30",
+      "rubrique": "guide",
+      "theme": "banque",
+      "accroche": "Une banque peut refuser de t'ouvrir un compte. Elle ne peut pas te laisser sans : la Banque de France t'en imp",
+      "vues": 32,
+      "interactions": 1,
+      "clics": 0,
+      "mesures": {
+        "reactions": 0,
+        "comments": 1,
+        "engagementRate": 3.13,
+        "reposts": 0,
+        "impressions": 32,
+        "clicks": 0
+      },
+      "releveLe": "2027-01-02T02:26:45.842Z"
     }
   ],
-  "majLe": "2027-01-01"
+  "majLe": "2027-01-02"
 }
