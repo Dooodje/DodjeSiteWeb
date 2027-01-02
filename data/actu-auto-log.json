@@ -295,12 +295,6 @@
       "engine": "claude-scheduled"
     },
     {
-      "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
-      "date": "2026-12-02",
-      "title": "Livret A : raté le 15/12 ? Verse avant le 31/12/2026",
-      "engine": "claude-scheduled"
-    },
-    {
       "slug": "nouveaux-billets-euro-2030-oiseaux-fleuves-bce",
       "date": "2026-12-17",
       "title": "Nouveaux billets euro : vers 2030, rien à échanger",
@@ -388,6 +382,12 @@
       "slug": "cheque-energie-2026-demande-31-decembre",
       "date": "2026-12-01",
       "title": "Chèque énergie raté ? Celui de 2027 part le 14 janvier",
+      "engine": "claude-scheduled"
+    },
+    {
+      "slug": "livret-a-verser-avant-15-decembre-2026-quinzaine",
+      "date": "2026-12-02",
+      "title": "Livret A : raté le 31/12 ? Verse avant le 15/01/2027",
       "engine": "claude-scheduled"
     }
   ],
