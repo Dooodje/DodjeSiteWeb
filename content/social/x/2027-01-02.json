@@ -1,0 +1,70 @@
+{
+  "reseau": "x",
+  "date": "2027-01-02",
+  "posts": [
+    {
+      "id": "2027-01-02-x-1",
+      "heure": "12:30",
+      "rubrique": "ce-jour-la",
+      "theme": "crypto",
+      "analyse": {
+        "tendances": [
+          {
+            "sujet": "Bitcoin fête ses 18 ans le 3 janvier 2027",
+            "signal": "Bitrue, Journal du Coin et plusieurs médias crypto publient fin décembre 2026 des dossiers sur les 18 ans de Bitcoin, et le site Dodje a publié le 1er janvier 2027 un article sur le bloc genèse",
+            "url": "https://journalducoin.com/bitcoin/bitcoin-18-ans-white-paper-5-chiffres/"
+          },
+          {
+            "sujet": "Crypto-actifs : recommandations de protection des détenteurs",
+            "signal": "Le CCSF, hébergé par la Banque de France, publie en novembre 2026 une recommandation pour renforcer la protection des détenteurs de crypto-actifs",
+            "url": "https://www.banque-france.fr/fr/communiques-de-presse/le-ccsf-formule-de-nouvelles-recommandations-pour-renforcer-la-protection-des-detenteurs-de-crypto"
+          },
+          {
+            "sujet": "Les changements argent de janvier 2027",
+            "signal": "MoneyVox publie le 29 décembre 2026 un récap des 10 changements majeurs pour l'argent en 2027, repris par plusieurs médias",
+            "url": "https://www.moneyvox.fr/votre-argent/actualites/111923/ce-qui-change-en-2027-pour-votre-argent-nouveaux-prix-des-tgv-les-3-infos-du-jour"
+          }
+        ],
+        "resultats": "106 posts X mesurés, souvent moins de 50 vues et 0 à 7 interactions : indice, pas preuve. Les posts d'histoire « ce jour-là » font partie des mieux classés (116 vues, 7 interactions pour le meilleur), les calculs abstraits des moins bons. Le post part donc d'un fait daté et d'un calcul concret. Aucune donnée fiable sur l'heure : 12:30 par défaut.",
+        "candidats": [
+          { "sujet": "Bitcoin a 18 ans le 3 janvier : le message du bloc genèse et ce que valent 10 000 bitcoins", "note": 21 },
+          { "sujet": "Dépôt de garantie : 1 mois de loyer, rendu sous 2 mois, pénalité de 10 %", "note": 18 },
+          { "sujet": "Faux agents de l'État : l'alerte de la DGCCRF", "note": 16 },
+          { "sujet": "Les 10 changements argent de 2027 (récap)", "note": 13 },
+          { "sujet": "Recommandation CCSF sur les crypto-actifs", "note": 15 }
+        ],
+        "pourquoi": "Le sujet est daté (anniversaire le lendemain), surprenant (6 jours entre les deux premiers blocs, 0,001 $ le bitcoin en 2009), et chiffré avec deux sources solides dont la Banque de France. Le thème crypto n'a pas été pris sur X depuis plus de 3 jours et LinkedIn n'en a pas parlé cette semaine. Le dépôt de garantie reste en réserve pour un autre jour."
+      },
+      "texte": "Le 3 janvier 2009, Satoshi Nakamoto grave dans le premier bloc de Bitcoin le titre du Times du jour : « Chancellor on brink of second bailout for banks ». Ça fait 18 ans demain.\n\nLe contexte : en octobre 2008, l'État britannique avait injecté jusqu'à 37 milliards de livres dans ses banques. Bitcoin naît avec ce titre dans sa première ligne.\n\nPuis presque rien. Le bloc suivant arrive 6 jours plus tard. Le 12 octobre 2009, 5 050 bitcoins sont vendus 5,02 $, soit environ 0,001 $ pièce. En 2010, deux pizzas s'achètent pour 10 000 bitcoins.\n\nAu plus haut de 2021, à 69 000 $ l'unité, ces 10 000 bitcoins valaient 690 millions de dollars. Le prix a été multiplié par 69 millions.\n\nMais la Banque de France le rappelle : aucune institution ne fixe ce cours, seuls l'offre et la demande le font, et la volatilité expose à une vraie perte. Un plus haut n'est pas un prix garanti.\n\nPas un conseil en investissement.",
+      "commentaire": "Crypto, banques, histoire de l'argent : Dodje est un jeu gratuit pour comprendre l'argent, une leçon courte à la fois.\nhttps://dodje.fr/histoire/bloc-genese-bitcoin-3-janvier-2009-message-aux-banques",
+      "visuel": {
+        "kicker": "Bitcoin a 18 ans",
+        "titre": "0,001 $ en 2009, 69 000 $ en 2021"
+      },
+      "sources": [
+        {
+          "url": "https://journalducoin.com/analyse/enfance-agitee-bitcoin-2009-presque-tout-le-monde-se-fichait-bitcoin/",
+          "extrait": "Le bloc genèse est construit le 3 janvier 2009, avec le message « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». La transaction de récompense octroie 50 bitcoins. Le 12 octobre 2009, Martti vend 5050 bitcoins à l'utilisateur NewLibertyStandard pour 5,02 $, ce qui correspond à un prix d'environ 0,001 $ par bitcoin."
+        },
+        {
+          "url": "https://www.banque-france.fr/system/files/2024-08/le-bitcoin.pdf",
+          "extrait": "2009 : première transaction en bitcoin. 2010 : premier achat en bitcoin (2 pizzas, pour 10000 bitcoins). 2021 : plus haut historique à 69 000 dollars pour 1 bitcoin. Le cours du bitcoin n'est déterminé par aucune institution mais par le jeu de l'offre et de la demande. Il y a bien sûr le risque de perte financière lié à la volatilité des cours."
+        },
+        {
+          "url": "https://en.bitcoin.it/wiki/0",
+          "extrait": "The genesis block is dated 2009-01-03. Blocks are found on average every 10 minutes, yet the timestamp of the next block is a full 6 days after the genesis block."
+        },
+        {
+          "url": "https://www.dawn.com/news/325271",
+          "extrait": "LONDON, Oct 13, 2008: The government pumped as much as £37 billion into the banking sector on Monday."
+        }
+      ],
+      "calculs": [
+        "2027 - 2009 = 18 ans",
+        "5.02 $ / 5 050 bitcoins = 0.000994 $, arrondi à 0.001 $ par bitcoin",
+        "10 000 bitcoins x 69 000 $ = 690 000 000 $",
+        "69 000 $ / 0,001 $ = 69 000 000, soit un prix multiplié par 69 millions"
+      ]
+    }
+  ]
+}
